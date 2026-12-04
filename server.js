@@ -1,9 +1,28 @@
 const http = require("http");
-
+const fs = require("fs");
+const path = require("path");
 const PORT = process.env.PORT || 3000;
 
 const server = http.createServer((req, res) => {
-  res.writeHead(200, {
+ if (req.url === "/images/logoh.png") {
+  const imagePath = path.join(__dirname, "public", "images", "logoh.png");
+
+  fs.readFile(imagePath, (err, data) => {
+    if (err) {
+      res.writeHead(404);
+      res.end("Imagen no encontrada");
+      return;
+    }
+
+    res.writeHead(200, {
+      "Content-Type": "image/png"
+    });
+
+    res.end(data);
+  });
+
+  return;
+} res.writeHead(200, {
     "Content-Type": "text/html; charset=utf-8"
   });
 
@@ -55,12 +74,25 @@ const server = http.createServer((req, res) => {
       gap: 30px;
     }
 
-    .logo {
-      font-size: 34px;
-      font-weight: 900;
-      color: #122b54;
-      letter-spacing: -1px;
-    }
+  .logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo img {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+}
+
+.logo-text {
+  font-size: 30px;
+  font-weight: 900;
+  color: #122b54;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
 
     .logo span {
       color: #c9a227;
@@ -371,7 +403,11 @@ const server = http.createServer((req, res) => {
 
 <header>
   <div class="container top-header">
-    <div class="logo">REAL <span>HALA</span> MADRID</div>
+ <div class="logo">
+  <img src="/images/logoh.png" alt="Real Hala Madrid">
+  <div class="logo-text">REAL <span>HALA</span> MADRID</div>
+</div>
+   
 
     <nav>
       <a href="#">Inicio</a>
