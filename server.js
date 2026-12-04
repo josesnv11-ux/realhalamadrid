@@ -22,7 +22,27 @@ const server = http.createServer((req, res) => {
   });
 
   return;
-} res.writeHead(200, {
+} 
+ 
+ if (req.url === "/images/portada.png") {
+  const imagePath = path.join(__dirname, "public", "images", "portada.png");
+
+  fs.readFile(imagePath, (err, data) => {
+    if (err) {
+      res.writeHead(404);
+      res.end("Imagen no encontrada");
+      return;
+    }
+
+    res.writeHead(200, {
+      "Content-Type": "image/png"
+    });
+
+    res.end(data);
+  });
+
+  return;
+}res.writeHead(200, {
     "Content-Type": "text/html; charset=utf-8"
   });
 
@@ -152,9 +172,9 @@ const server = http.createServer((req, res) => {
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      background:
-        linear-gradient(0deg, rgba(8,22,45,.95), rgba(18,43,84,.20)),
-        linear-gradient(135deg, #244775, #8194ad);
+    background:
+  linear-gradient(90deg, rgba(8,22,45,.92) 0%, rgba(8,22,45,.65) 45%, rgba(8,22,45,.18) 100%),
+  url("/images/portada.png") center / cover no-repeat;
     }
 
     .category {
