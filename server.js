@@ -25,5 +25,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, "0.0.0.0", () => {
-  console.log(\`Servidor iniciado en el puerto \${PORT}\`);
+  console.log(`Servidor iniciado en el puerto ${PORT}`);
+
 });
