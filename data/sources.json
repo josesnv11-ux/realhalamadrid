@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "name": "Google Noticias - Real Madrid",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=Real+Madrid&hl=es&gl=ES&ceid=ES:es",
+      "enabled": true,
+      "category": "Noticias"
+    }
+  ],
+  "settings": {
+    "checkIntervalMinutes": 60,
+    "maxArticlesPerRun": 5,
+    "avoidDuplicates": true,
+    "autoPublish": false,
+    "requireApproval": true
+  }
+}
