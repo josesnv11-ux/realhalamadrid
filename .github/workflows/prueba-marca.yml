@@ -1,0 +1,50 @@
+name: Prueba acceso directo MARCA
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar-acceso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probar acceso HTTP sin Gemini
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL='https://www.marca.com/radio/dsf/2026/12/04/futuro-endrick-apunta-milan-macallister-cae-opcion-centro-campo.html'
+          curl --location --max-redirs 5 --connect-timeout 10 --max-time 35 \
+            --user-agent 'RealHalaMadrid-Diagnostic/1.0 (read-only)' \
+            --silent --show-error \
+            --dump-header "$RUNNER_TEMP/marca-headers.txt" \
+            --output "$RUNNER_TEMP/marca-body.html" \
+            --write-out 'HTTP final: %{http_code}\nURL final: %{url_effective}\nTipo de contenido: %{content_type}\nBytes descargados: %{size_download}\n' \
+            "$URL" || echo 'La solicitud HTTP ha fallado (consulta el error anterior).'
+          echo '--- Diagnostico del contenido ---'
+          node - <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const tmp = process.env.RUNNER_TEMP;
+          const filename = path.join(tmp, 'marca-body.html');
+          if (!fs.existsSync(filename)) {
+            console.log('No se ha descargado contenido.');
+            process.exit(0);
+          }
+          const html = fs.readFileSync(filename, 'utf8');
+          const text = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ')
+            .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ')
+            .replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
+          const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.trim();
+          const canonical = html.match(/<link[^>]+rel=["']canonical["'][^>]*>/i)?.[0]
+            || html.match(/<link[^>]+href=["'][^"']+["'][^>]*rel=["']canonical["'][^>]*>/i)?.[0];
+          console.log('Titulo HTML:', (title || 'no encontrado').slice(0,180));
+          console.log('Etiqueta canonical:', (canonical || 'no encontrada').slice(0,250));
+          console.log('Caracteres de texto aproximados:', text.trim().length);
+          console.log('Menciona Endrick:', /Endrick/i.test(text));
+          console.log('Menciona Macallister/Mac Allister:', /Mac\s?Allister/i.test(text));
+          console.log('Posible bloqueo o captcha:', /captcha|access denied|enable javascript|cloudflare/i.test(html));
+          console.log('Esta prueba no verifica que el articulo completo sea extraible.');
+          NODE
