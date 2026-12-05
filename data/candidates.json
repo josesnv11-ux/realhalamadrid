@@ -8,7 +8,10 @@
     "discoveredAt": "2026-12-05T08:00:28.972Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:33.836Z"
   },
   {
     "id": "494f762cd40770f9c1e4",
@@ -19,7 +22,10 @@
     "discoveredAt": "2026-12-05T08:00:28.972Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:33.851Z"
   },
   {
     "id": "9c598fd5743fdf948366",
@@ -30,7 +36,10 @@
     "discoveredAt": "2026-12-05T08:00:28.972Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:33.869Z"
   },
   {
     "id": "5d8edc87b0376f46c4bc",
@@ -41,7 +50,10 @@
     "discoveredAt": "2026-12-05T08:00:28.972Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:33.943Z"
   },
   {
     "id": "8a41a0a089735eb85430",
@@ -52,7 +64,13 @@
     "discoveredAt": "2026-12-05T08:00:28.972Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "publisherName": "MARCA",
+    "publisherUrl": "https://www.marca.com/",
+    "originalUrl": "",
+    "rssDescription": "Real Madrid TV replica a Deco por el caso Negreira con un “lo saben de sobra” MARCA",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:33.980Z"
   },
   {
     "id": "d179377b7ea27ef55e53",
@@ -63,7 +81,10 @@
     "discoveredAt": "2026-12-05T08:55:04.608Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:33.989Z"
   },
   {
     "id": "8af6caea86488e454659",
@@ -74,7 +95,10 @@
     "discoveredAt": "2026-12-05T08:55:04.608Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:34.056Z"
   },
   {
     "id": "b02dae48f8839874b424",
@@ -85,7 +109,13 @@
     "discoveredAt": "2026-12-05T08:55:04.608Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "publisherName": "OkDiario",
+    "publisherUrl": "https://okdiario.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid activa la operación central OkDiario",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:34.098Z"
   },
   {
     "id": "75f1a7a1e3f80277a60c",
@@ -96,7 +126,10 @@
     "discoveredAt": "2026-12-05T08:55:04.608Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:34.108Z"
   },
   {
     "id": "17883d8fc6e8128c7462",
@@ -107,7 +140,10 @@
     "discoveredAt": "2026-12-05T08:55:04.608Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:34.156Z"
   },
   {
     "id": "a50cd0d5ee1efbb411e6",
@@ -118,7 +154,13 @@
     "discoveredAt": "2026-12-05T09:53:55.872Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "publisherName": "Mundo Deportivo",
+    "publisherUrl": "https://www.mundodeportivo.com/",
+    "originalUrl": "",
+    "rssDescription": "Real Madrid TV, contra Deco Mundo Deportivo",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:34.206Z"
   },
   {
     "id": "9cde5922bfe7cfa35efc",
@@ -129,7 +171,10 @@
     "discoveredAt": "2026-12-05T09:53:55.873Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "originalUrl": "",
+    "urlResolution": "google-unresolved",
+    "urlResolvedAt": "2026-12-05T11:47:34.225Z"
   },
   {
     "id": "756306cca32cda6d1898",
@@ -151,7 +196,11 @@
     "discoveredAt": "2026-12-05T09:53:55.873Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "publisherName": "Cadena SER",
+    "publisherUrl": "https://cadenaser.com/",
+    "originalUrl": "",
+    "rssDescription": "Athletic Club-Real Madrid: sigue en directo la rueda de prensa de José Mourinho previa al partido de LaLiga Cadena SER"
   },
   {
     "id": "bf76ed9283d9139a3979",
@@ -162,7 +211,11 @@
     "discoveredAt": "2026-12-05T09:53:55.873Z",
     "status": "pending_review",
     "category": "Noticias",
-    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+    "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
+    "publisherName": "El Confidencial",
+    "publisherUrl": "https://www.elconfidencial.com/",
+    "originalUrl": "",
+    "rssDescription": "Por qué Gasol carga contra el Real Madrid (y no contra el Barcelona) para justificar su huida del fútbol femenino El Confidencial"
   },
   {
     "id": "d79bd22f9afeb0ebf9ea",
@@ -218,5 +271,230 @@
     "status": "pending_review",
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada."
+  },
+  {
+    "id": "74b3c402f76fe622",
+    "title": "El Real Madrid-Getafe se jugará el domingo, 3 de enero, a las 16:15 h - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc2tHZGJjdUctVUZreDg5UmMyY3FydVNMNXFtMlEtUUpuQVlGZVdEMHBKSzkwdm56M1B6VDdoX1NaVFZwWlRObXNHaVF5NF9mTzJFT190NDVOV3daTGFpY1dHWjh2M0FPTm5xZzFmd25wVzZ1WkRWb05PZnMtUzg3U2I4SkRTZEttQ3FxS3VCV3hWcXFRZ3I1VXRxdk1OUGprRWVHU1JXT2kwa2pjamN6cW5DQjRRMXFRTU5ELWVVSHdhdDVVNGVCYzg4ZnB1V3RVQjJ1NlRwNkI4aDlxQnVMYUZyQVNrSGM?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid-Getafe se jugará el domingo, 3 de enero, a las 16:15 h Real Madrid CF | Web Oficial",
+    "originalDate": "Sat, 05 Dec 2026 10:03:00 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "840d1e34fc4943fc",
+    "title": "Descarga el boletín del Athletic Club - Real Madrid (LaLiga - J15) - Athletic Club",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWS1veWlHMUJYZEZZcEJBTTRnTHhtNGtzclFRek01cXc1aFpkZ051OTlCU1FYZXdKa0dFSXF1MEJ0WXBCN3QwTnlYNGJIOVNaN2wyYUdmazJOc0Rtc1NwaVMtcFlNS2xKVEstbFhlbDgxUkc0Q0JZblBOd3NSU0NMUEZXWVk4U09jRkRCUXprbkJMMlQtc0NYYU91d216emg4c3AtbDBpQ2E5NW5UYnFrUw?oc=5",
+    "publisherName": "Athletic Club",
+    "publisherUrl": "https://www.athletic-club.eus/",
+    "originalUrl": "",
+    "rssDescription": "Descarga el boletín del Athletic Club - Real Madrid (LaLiga - J15) Athletic Club",
+    "originalDate": "Sat, 05 Dec 2026 10:02:40 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "004932ad3ed3b7e2",
+    "title": "Ya hay fecha y hora para el histórico Real Ávila-Real Madrid de Copa del Rey - Tribuna de Ávila.",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZk9KQWVCMGg3cWZLeFp6aE9hM1BvbzF6TXB1QWRpLXlmUExGRHhYOFdaWW1vZ2FKeFJ2NWVfY2JjUEJUVVZCWVdZd1ZQUmFkN2tkcXhwRFA1U1g3emZoLXRQOGxXdDFfbXdkT0lzaUdwUFlNbU1DcG5zRjQydnF0X0RiRVNFbXZ3LUNqUmJQeUxqVGxsTlNqQ0xsT1pvN2tpYm5CYjhRa0FjM212Vkx1Ti1sWTM0Qk4zeGRkdF9B?oc=5",
+    "publisherName": "Tribuna de Ávila.",
+    "publisherUrl": "https://www.tribunaavila.com/",
+    "originalUrl": "",
+    "rssDescription": "Ya hay fecha y hora para el histórico Real Ávila-Real Madrid de Copa del Rey Tribuna de Ávila.",
+    "originalDate": "Sat, 05 Dec 2026 04:04:49 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "316f16f4641c8dc0",
+    "title": "Real Madrid TV rebate a Deco por el caso Negreira: “Tú no te apures, hombre” - La Vanguardia",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWI0c1dndXZVVWZ2NE9QeEh5Qmp6VG1tYTQwQ1EyZjRwZUlEZTZjNDFaNV9acld5RzBxcXNBazBXdzJudkEteklZcW5xVmdJVXFVOHFsYV9XbmN1LTUzdUZTQnZ2RGZSZldtWGRRd04xR0xuNVhkdkFIb1QybERqeEtiSTFtaFY3cDdiWHRSOVM0ZG1YY3pUZU52OGUtOGdyaHM5atIBqgFBVV95cUxQTy1McE52cC1hc3BDVHFydVRDV0U4VE9lOXVOTGtNWXZPU1Yxc2dQdVRTTUFzLTV0MDJDb2tJNWEyUW9lWF9GaXp4Qm1oWml1Skk0YnBZVTBoWnZaMEEtQldyb1g3UFpqOFNRRGM3amJnblEyX1NHM1dyaWRmUVFLeTIxdWJLNHRmMmN0Y3NxcHQ3djEtUVhJLXpvUjlfN01GY2lfWTFSMDY5Zw?oc=5",
+    "publisherName": "La Vanguardia",
+    "publisherUrl": "https://www.lavanguardia.com/",
+    "originalUrl": "",
+    "rssDescription": "Real Madrid TV rebate a Deco por el caso Negreira: “Tú no te apures, hombre” La Vanguardia",
+    "originalDate": "Sat, 05 Dec 2026 09:38:54 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "f756de37b1e56259",
+    "title": "El Real Madrid estrenará 2027 contra el Getafe de Carvajal el 3 de enero en el Bernabéu - OkDiario",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUxsazdidzhQNm1iaWZyZ1p4b1hhZ1FTN1ExSXNITWdhejNNeW5MM01CN29IdHFSVF9SR0NmNUw4Y044ZnJyX081UWNOazRpMnJuLWQwSlcwaXdKZGpuaDRFM1cxTndRaHI0bHBpYkxQQjZMTW52TzQ5RTVNZG1ZZVdMM0lyc3RDLU1fNmZwSlBHbFZfYk40Qnpway0tQ1Fmc1Q0cGFDeTVGdTE4NWo5c1dNWmZvSjU5aDVsel9Ua1h4V2vSAcgBQVVfeXFMTTNrYXFVTUdPVEJwNHpyNXpEemR1UGlXMl83SnlVVkVKdkJ3MGw4VmVQV0M1eXM4eElTT2JuUjlrSGtLQUlXRFdSQmhqTnZ4RHdSQ1F0bHY2cjc1TFd1MEZSaFVSb0xiMUN0c1FFQ3ZIV2V5Z2hPNXBCM2hOREdiZ3dtTnJnWVQ2OFpoVXE3RlAtVWFMbVFjamptZ19yT29sQWJsWGdGRDFQYmw3dEVUelR3WW9qdXBCWkNiMmdPdzV4bTFUaGdMWXU?oc=5",
+    "publisherName": "OkDiario",
+    "publisherUrl": "https://okdiario.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid estrenará 2027 contra el Getafe de Carvajal el 3 de enero en el Bernabéu OkDiario",
+    "originalDate": "Sat, 05 Dec 2026 11:29:31 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "641b96e1619bff76",
+    "title": "Ya hay día y hora del Ávila-Real Madrid - Mundo Deportivo",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDhDZndmOC1nTlhRdHhQcV93OFRNRS1MMWxsQ1FjN0QwV3JpM1JuSzYtam5iNWJ5SmkzNFJqOUh1R1hEenpEWjFHazF4NXJERTNYWTNCTUpLX1NtYnVjY3NVdE9YektoMXRnVlozSkc3T3RONUJQQnZONU4zckpJRk1Qc0xUTXJzOTJMa3FJWnVWclhJVEZMMlJiZTFBZ0ZaYjItTE5PU3XSAbYBQVVfeXFMUFR1TTFOelg1dURnMDZtVGFNMENYdVdBSERvV3NnLW9qZW9QdkNZZDBQeWdKejQ5OUZ3QXV2ZWZPNjQzbDlRSHdVOV9Jb3VVQXFmTzlWWFJtT0pOYmE2YTNUMjQxeUdzU1dybjZQTy1tNEVPRmx5LXliX1lZa01tcFVLeGJqYXl3c2J5SHNqeEpUS29EalU1cmV2Sl9oeGdfM21ZWWd5TU9oYW13UkZpek1TR1plX2c?oc=5",
+    "publisherName": "Mundo Deportivo",
+    "publisherUrl": "https://www.mundodeportivo.com/",
+    "originalUrl": "",
+    "rssDescription": "Ya hay día y hora del Ávila-Real Madrid Mundo Deportivo",
+    "originalDate": "Fri, 04 Dec 2026 18:47:23 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "87fcc932e98e5565",
+    "title": "El Real Jaén visita al Real Madrid Castilla tras la derrota copera - Extra Jaén",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaDhpdlJnS0hoc21NTjlGaUJwMFNXTUdzOXhZOGhyY2VaSmx4Q3EyVGlEQXpveE1mRlRpdW1vVjdhNWNQeXdLM0tiWUptZk1DTVlsOEk0UVVuUThIUkw0amNtZHJoc3RFMUtfcGFUd0xXVTZZaDh6OWVHRjNZemNNWUxfR0tRdmYxV0R0Qm45akRTMW1xRGV0MFBRdGpfdw?oc=5",
+    "publisherName": "Extra Jaén",
+    "publisherUrl": "https://extrajaen.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Jaén visita al Real Madrid Castilla tras la derrota copera Extra Jaén",
+    "originalDate": "Sat, 05 Dec 2026 10:31:17 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "1feb9810143879f2",
+    "title": "Horarios y resultados de la 15ª jornada de Liga - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXNLQUduM1BBZThTT255UW52enJCWE9VQXRaS0NTMWV4NW91UE9acU9SX1NfYm5CTEFMc1JMYkM3aThYT0dKeHZhNVliSVhXVWpZbEp3ZUdtc3E0dElfaTRrOXA2XzdOZUkzdWI2cU9FWmhNNW9ScDl3OHlHQWo5RkhkQjdlRndlNXN5dXZXLWNsYkRkek52N1VPZWFsRHI3czFQd0tucmRlanl5Y090VXR3WXFUbjFpTWc0?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "Horarios y resultados de la 15ª jornada de Liga Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 18:16:00 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "0f7875e35aa2b36a",
+    "title": "El Real Madrid suma su séptima victoria en la Liga U - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1BsYW9NSENpeTEwZlBEOERjTjNNd1A4enRCQWdkR0wxRG5qOEU1ZlJNX2xxNmFQb3o4bkxXcHVwNS1FM3dPS0NaVHhOa2k5UmJwZzJSbEQzYjBOZ19MWVU2cVF3cHZUeWsycEFiTGx6bG5SbFZyZ0pPWFlxM2g4Ti1BUXA4STdoRF9UREJ1LTNhQ0RoZ0dhZGROOWhHbGdPN3oybllFVS1oam42dG5uLXV0ZXc3YWsyUkpzVzZRVQ?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid suma su séptima victoria en la Liga U Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 15:36:00 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "4a81c88dc738cb0f",
+    "title": "Real Ávila-Real Madrid en los dieciseisavos de final de la Copa del Rey - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdU1VY2QtZmJNRkMzUEtBVkJsMGRxWTBOZjZjbTl4MTJUTzJGSGZGc1lmNDlzOGlHVWQwb3AxVTdvdlZUQUpISWtka2w1RUNsVXJZLW9Va19HclJoV1RjckxQcjB2RHFhalJ5VmF6VXhta1R1bi1KVERMWi1tNEJna0tNdWpCMmhvT2VnQURzZ1pFelhUSm1OQS1TdzB5VGxYQndVOHVWZ0ZqRzR5ZUJEYnY3aVNITkVCOHVrUQ?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "Real Ávila-Real Madrid en los dieciseisavos de final de la Copa del Rey Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 12:30:14 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "d8c98a6b3c317da8",
+    "title": "Fin de semana de la cantera - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1JMUFZZM3ktaU55RENWalpnLTBMN2dMTkk0VFFZZW9kam44bzVSUW5ab1QzT3lRRDJvT0ZTZi1MUnE4Y3o4c290OUZWZHJPbDJwdFdzZTYwQzE0aU9iQ2hxTm9iOFd1LWpPalhzRVhBZ3doUTRXUkQ0amhtV09qSXpxcWV0dU8wSHBVMGFDTVJoZnVuR0ltQ08weG9YMVlmNWY0emJ6ZmwyWDF3NnFlblJCS1pYMUE?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "Fin de semana de la cantera Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 11:09:00 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "745f9d5f00128ec8",
+    "title": "Comunicado Oficial: renovación de Valverde - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHQ3Q1YxRS1SMG5NcDNEZlJpYUxjQzNvM3ZHV1pzMEVpUVlwVGVvVmN2cHNqWFFiUWY2T0pmaEZ6N0w5NnA2bU94WGN5RFBxUVkyV0kyb3hoYVlScWxxVDgzNWRsQlZzelMzV09jN3pJVVkzNDZQYkdNbFByMkUtU1F3OTc3N1B4Qm1TVEZHY2FUNi10Z2lfZEZueWZ5T29MaTJaZDJBcDBGSmVjUEladw?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "Comunicado Oficial: renovación de Valverde Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 10:39:00 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "d7d0f133754df762",
+    "title": "El Real Madrid conocerá hoy a su rival en los dieciseisavos de la Copa del Rey - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcjBjeVF4S094TTVpbVlpczloQjE2YjYxaWJILXFadEdKQ3MzblV5a3RTQktzWnZiYmdsdThydUFYZU5uQkluSmJlQjhONlgzNnNJcS16LU93c1RfYkRzZi10cFMxbHRCblJqTktEdHFoYlFuMkl6LWxYNU5DVFItREdJQm9Sc1FYeU1WaXhxQWRjX0ZPSURaVDVCdVp3a29oa3N5aE1feEEtMERkbXl5bkIyTW1BMFl3VG16NXBxTHdmclozQXJOLWFBYS1MRng0NkJYMDRzWl91d1cxd0NCTFFzeW9rbFlHRl9ZZXd6dkZPY21lZGc?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid conocerá hoy a su rival en los dieciseisavos de la Copa del Rey Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 01:00:00 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "953d98e5175d497d",
+    "title": "El Real Madrid prepara el partido contra el Athletic Club - Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWUySjBaY0l1b1dCVmM2Q0Q3RUY1MldHTTZUeDh0c19SSF9YNGk1RWVoZXRFdGtyYWw3dnF0Nm5wbXlLbzRCSGpBRzBnMUZUSENneWR1TEw2dUJsR1NHUVZtcGx2STRqaXdKd1BaOTc2cE83bUdtZlYyMkxRQzdBRWlaUDduQTFlLUluZHgyaFVCSXZwS1pEZlRUS2xpdDFEOGtneEFQQ2YzVDhiVi1oWlVpS0tjTTdu?oc=5",
+    "publisherName": "Real Madrid CF | Web Oficial",
+    "publisherUrl": "https://www.realmadrid.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid prepara el partido contra el Athletic Club Real Madrid CF | Web Oficial",
+    "originalDate": "Fri, 04 Dec 2026 10:00:38 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "b7e90aaa0bc8ed37",
+    "title": "Athletic Club - Real Madrid: horario y dónde ver por TV la jornada 15 de LaLiga EA Sports - El Debate",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc3E5WXhpdDYyRkNjNExBeG9mZGswLVFoczcwN2ZLNUQzQ2lGUkVackRzQ3ZjUUUyM3R1WWNfR1VSNm1hNmlhZlRBVTR1bkt5NHFuOWRCeVlRc0pGSS1pU0J0STk5R1c1OG1Xdk42LTJiamZVdlBkNHRUaGRraDBvd21nUWdVcUlwY2p0czZ0LVhxZHFyZm1IZHlFNENROVEwcUJLLW1DWEZacEpIR2RLd3RjQWIzaWFZY0lBWWx1RXJFVkFnelNaZzVNdzBkWk9uUEdJRDBQeEQyQjdG0gHiAUFVX3lxTFAxWDQ2Znk3b1lJV0dmZE4waVQwOXhxYU9YOUlQS2hSN290SnhaeDhfWkduNHhvZHZ0VEoyV0I5TnNkbFdjbVVCTndMTDN6QTAxOEowbWJZRXhUa0o2enVYbDVJY29TQV9MSDk0ZUFqYVhyMll4VWl6R2w1c2YxamdKLUlXbk52cWdxaGkycFNJaF9vSkxhclRzTDdqQ1dsNldSelQ3SWNyeldEN1hfTXRuQUZGNmJmNjNBQUxXbm5hUXpZNzNlaDV3S001ZHJkTDZqZmJKQmhhMjBDV00yX2tuUVE?oc=5",
+    "publisherName": "El Debate",
+    "publisherUrl": "https://www.eldebate.com/",
+    "originalUrl": "",
+    "rssDescription": "Athletic Club - Real Madrid: horario y dónde ver por TV la jornada 15 de LaLiga EA Sports El Debate",
+    "originalDate": "Fri, 04 Dec 2026 17:12:37 GMT",
+    "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
   }
 ]
