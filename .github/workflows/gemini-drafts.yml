@@ -1,0 +1,27 @@
+name: Generar borrador Gemini (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  borrador:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generar borrador no verificado
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
+        run: node scripts/generate-drafts.js
+      - name: Guardar borrador para revision
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/drafts.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Guardar borrador pendiente de verificar'
+            git push
+          fi
