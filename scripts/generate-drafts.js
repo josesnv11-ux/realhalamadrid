@@ -112,7 +112,7 @@ async function collectGroupSources(group) {
   settled.forEach((result, index) => {
     if (result.status === 'fulfilled') {
       if (result.value.usable) sources.push(result.value);
-      else console.warn(`Fuente insuficiente (${group[index].title}): ${result.value.warnings.join(' ')}`);
+      else console.warn(`Fuente insuficiente (${group[index].title}): ${(result.value.warnings || []).join(' ')}`);
     } else {
       console.warn(`Fuente no accesible (${group[index].title}): ${result.reason?.message || result.reason}`);
     }
