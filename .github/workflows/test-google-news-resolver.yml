@@ -31,3 +31,5 @@ jobs:
 
       - name: Resolver tres noticias reales sin Gemini
         run: node scripts/test-google-news-live.js 3
+      - name: Probar extraccion de articulo de MARCA
+        run: node scripts/test-article-extraction.js
