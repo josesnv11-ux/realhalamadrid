@@ -10,8 +10,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:37.927Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.661Z"
   },
   {
     "id": "494f762cd40770f9c1e4",
@@ -24,8 +23,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:37.934Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.654Z"
   },
   {
     "id": "9c598fd5743fdf948366",
@@ -38,8 +36,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:37.938Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.651Z"
   },
   {
     "id": "5d8edc87b0376f46c4bc",
@@ -52,8 +49,10 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.053Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.803Z",
+    "publisherName": "SPORT",
+    "publisherUrl": "https://www.sport.es/",
+    "rssDescription": "La respuesta de Real Madrid TV a Deco: \"Lo saben de sobra\" SPORT"
   },
   {
     "id": "8a41a0a089735eb85430",
@@ -69,8 +68,7 @@
     "publisherUrl": "https://www.marca.com/",
     "originalUrl": "",
     "rssDescription": "Real Madrid TV replica a Deco por el caso Negreira con un “lo saben de sobra” MARCA",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.086Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.818Z"
   },
   {
     "id": "d179377b7ea27ef55e53",
@@ -83,8 +81,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.095Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.843Z"
   },
   {
     "id": "8af6caea86488e454659",
@@ -97,8 +94,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.220Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.965Z"
   },
   {
     "id": "b02dae48f8839874b424",
@@ -114,8 +110,7 @@
     "publisherUrl": "https://okdiario.com/",
     "originalUrl": "",
     "rssDescription": "El Real Madrid activa la operación central OkDiario",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.225Z"
+    "urlResolvedAt": "2026-12-05T12:36:42.970Z"
   },
   {
     "id": "75f1a7a1e3f80277a60c",
@@ -128,8 +123,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.251Z"
+    "urlResolvedAt": "2026-12-05T12:36:43.011Z"
   },
   {
     "id": "17883d8fc6e8128c7462",
@@ -142,8 +136,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.380Z"
+    "urlResolvedAt": "2026-12-05T12:36:43.117Z"
   },
   {
     "id": "a50cd0d5ee1efbb411e6",
@@ -159,8 +152,7 @@
     "publisherUrl": "https://www.mundodeportivo.com/",
     "originalUrl": "",
     "rssDescription": "Real Madrid TV, contra Deco Mundo Deportivo",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.366Z"
+    "urlResolvedAt": "2026-12-05T12:36:43.133Z"
   },
   {
     "id": "9cde5922bfe7cfa35efc",
@@ -173,8 +165,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:51:38.371Z"
+    "urlResolvedAt": "2026-12-05T12:36:43.196Z"
   },
   {
     "id": "756306cca32cda6d1898",
@@ -508,6 +499,21 @@
     "rssDescription": "Por qué el Athletic Club - Real Madrid se llama el 'Viejo Clásico' del fútbol español madridistahoy.com",
     "originalDate": "Sat, 05 Dec 2026 07:02:00 GMT",
     "discoveredAt": "2026-12-05T11:51:37.225Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "6017918f74b7e199",
+    "title": "El Real Madrid ya tiene fecha y hora para el primer partido del año - Mundo Deportivo",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2V6VWkxUEIyci16ZFR3ZEljSGdvMnZESWIxN0VHYzJQY1Jka2xhOXRjd3ctR2JNUW9ydnpBdDhLNDhaLXBUemhUdkR2UVRhOF9GZVh2eXoyeExwYVJ1Z3k5TWxFQzFVWThlM21QSHNIMHFTb3FrYnE2SEpRY215RmJib3hJTU9hcVFJZHJKUV9RdmgwaUJuYTl3aDNmZUpnYkNPRUhWVFdrM0hEMUF1T1dLZTRRTFnSAcQBQVVfeXFMUFBodE1oOXltUHhwb1Z5NzJoMy1kUk0zaE1UQTY5ZFpUWXUyMy13YXJRd2g0bTJPR0xUR3NDMjN4cDRpX0RLMXE4VGt4cHJ0MTloa3R5N0VzR0VHQmhXa1d1XzRRcE9WU2FDVjhSVzN2Tk1MdEhGYkxiZHdLeHFmNjR0YUFveFFXNndxRXR0X0c1TlFKUGliRWp4em9zR0p0Qm14YzA2ajB6UE9aZl9DcDBFSGxZWmFfQ3pVdUJmVnF3TFl1VA?oc=5",
+    "publisherName": "Mundo Deportivo",
+    "publisherUrl": "https://www.mundodeportivo.com/",
+    "originalUrl": "",
+    "rssDescription": "El Real Madrid ya tiene fecha y hora para el primer partido del año Mundo Deportivo",
+    "originalDate": "Sat, 05 Dec 2026 11:47:30 GMT",
+    "discoveredAt": "2026-12-05T12:36:41.929Z",
     "status": "pending_review",
     "category": "Noticias",
     "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
