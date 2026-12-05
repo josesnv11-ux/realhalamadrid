@@ -1,0 +1,39 @@
+name: Buscar noticias Real Hala Madrid
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias-rss
+  cancel-in-progress: false
+
+jobs:
+  buscar-noticias:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Buscar noticias nuevas
+        run: node scripts/rss-reader.js
+
+      - name: Guardar noticias detectadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/candidates.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar noticias pendientes de revisión"
+            git push
+          fi
