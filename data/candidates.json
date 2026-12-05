@@ -31,13 +31,25 @@
     "publisherHome": "https://www.mundodeportivo.com/",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSEpralFSMXl2anNGaHRxOWtIOWQ1aUduTm94dUVRdzZ0Q2hiVUktckFmMmJVNlhwZEZPZk5rSkY3ZWNwLWx6OFlpZXkzbzBxclhJNjlFN0xHODR6dG1jUTlpa2ZzV0lkZzVVLXB3MXg1RE54d19tVFhLd2d3ajJwOGR3dTJMUWNlNldHRFUyTFRHUy14Tnc0QWpSbWRkb2pkMVpVa3lqMnZNakhUTEdMOXlRVXRVYnc2cXB2Q3BxcDFBSmtvcVdndV9LUHNGMnQ4V09MNHNENjRVN3pnUklhTVAyMk45NG40N0pQNjB5YU_SAf4BQVVfeXFMTTBUd0lybFVaTng1UVVNdFgtbUh2SGRUOVM5STcxZzRIRTkxLWtlWW9pdExOcXNGcmFsT2dPejloVURtLTJwNml0aU51aUJMS3ZXajFEZ3VLMFMwRFU1MjVLSVZTdWxWeUY2RktjZzJ2ajV3QmxsVllvX2g1SGQyUDlTSTNfZ0V6UEN3LU1JWmdhOW1LVlVxNHBaaGZSTkRJemhXTDZfRDFjQUZNb1RMTGd4OTlRZDhoYjlmUTB1TlQ1N2NoMDNhMnkxM0R5YTk5UWVJS0VrSHAwQ2otMERZZi1qWnN6T3RQdWZ2TkFpUUNKbi0xVUVXSjFEV0VmWWc?oc=5",
     "rssUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSEpralFSMXl2anNGaHRxOWtIOWQ1aUduTm94dUVRdzZ0Q2hiVUktckFmMmJVNlhwZEZPZk5rSkY3ZWNwLWx6OFlpZXkzbzBxclhJNjlFN0xHODR6dG1jUTlpa2ZzV0lkZzVVLXB3MXg1RE54d19tVFhLd2d3ajJwOGR3dTJMUWNlNldHRFUyTFRHUy14Tnc0QWpSbWRkb2pkMVpVa3lqMnZNakhUTEdMOXlRVXRVYnc2cXB2Q3BxcDFBSmtvcVdndV9LUHNGMnQ4V09MNHNENjRVN3pnUklhTVAyMk45NG40N0pQNjB5YU_SAf4BQVVfeXFMTTBUd0lybFVaTng1UVVNdFgtbUh2SGRUOVM5STcxZzRIRTkxLWtlWW9pdExOcXNGcmFsT2dPejloVURtLTJwNml0aU51aUJMS3ZXajFEZ3VLMFMwRFU1MjVLSVZTdWxWeUY2RktjZzJ2ajV3QmxsVllvX2g1SGQyUDlTSTNfZ0V6UEN3LU1JWmdhOW1LVlVxNHBaaGZSTkRJemhXTDZfRDFjQUZNb1RMTGd4OTlRZDhoYjlmUTB1TlQ1N2NoMDNhMnkxM0R5YTk5UWVJS0VrSHAwQ2otMERZZi1qWnN6T3RQdWZ2TkFpUUNKbi0xVUVXSjFEV0VmWWc?oc=5",
-    "originalUrl": null,
-    "resolvedUrl": null,
+    "originalUrl": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+    "resolvedUrl": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
     "publishedAt": "Sat, 05 Dec 2026 16:29:18 GMT",
     "originalDate": "Sat, 05 Dec 2026 16:29:18 GMT",
-    "collectedAt": "2026-12-05T16:48:43.866Z",
-    "resolutionMethod": "pending",
-    "resolutionWarnings": []
+    "collectedAt": "2026-12-05T19:53:44.780Z",
+    "resolutionMethod": "google-html",
+    "resolutionWarnings": [
+      "No se pudo decodificar el identificador de Google Noticias mediante RPC."
+    ],
+    "resolutionAttempts": [
+      {
+        "input": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSEpralFSMXl2anNGaHRxOWtIOWQ1aUduTm94dUVRdzZ0Q2hiVUktckFmMmJVNlhwZEZPZk5rSkY3ZWNwLWx6OFlpZXkzbzBxclhJNjlFN0xHODR6dG1jUTlpa2ZzV0lkZzVVLXB3MXg1RE54d19tVFhLd2d3ajJwOGR3dTJMUWNlNldHRFUyTFRHUy14Tnc0QWpSbWRkb2pkMVpVa3lqMnZNakhUTEdMOXlRVXRVYnc2cXB2Q3BxcDFBSmtvcVdndV9LUHNGMnQ4V09MNHNENjRVN3pnUklhTVAyMk45NG40N0pQNjB5YU_SAf4BQVVfeXFMTTBUd0lybFVaTng1UVVNdFgtbUh2SGRUOVM5STcxZzRIRTkxLWtlWW9pdExOcXNGcmFsT2dPejloVURtLTJwNml0aU51aUJMS3ZXajFEZ3VLMFMwRFU1MjVLSVZTdWxWeUY2RktjZzJ2ajV3QmxsVllvX2g1SGQyUDlTSTNfZ0V6UEN3LU1JWmdhOW1LVlVxNHBaaGZSTkRJemhXTDZfRDFjQUZNb1RMTGd4OTlRZDhoYjlmUTB1TlQ1N2NoMDNhMnkxM0R5YTk5UWVJS0VrSHAwQ2otMERZZi1qWnN6T3RQdWZ2TkFpUUNKbi0xVUVXSjFEV0VmWWc?oc=5",
+        "output": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+        "method": "google-html",
+        "warnings": [
+          "No se pudo decodificar el identificador de Google Noticias mediante RPC."
+        ]
+      }
+    ]
   },
   {
     "id": "756306cca32cda6d1898",
@@ -64,6 +76,26 @@
     "resolutionWarnings": []
   },
   {
+    "id": "bf16c9f4d6cfa708e23fd24e3b17cc68",
+    "sourceId": "bf16c9f4d6cfa708e23fd24e3b17cc68",
+    "title": "Último entrenamiento antes del partido contra el Athletic Club",
+    "originalTitle": "Último entrenamiento antes del partido contra el Athletic Club - Real Madrid CF | Web Oficial",
+    "description": "Último entrenamiento antes del partido contra el Athletic Club Real Madrid CF | Web Oficial",
+    "rssDescription": "Último entrenamiento antes del partido contra el Athletic Club Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "publisher": "Real Madrid CF | Web Oficial",
+    "publisherHome": "https://www.realmadrid.com/",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWRXaDg2ZWJMcWR6UUlYUkpDN2JVbktPTWhkVEFCeXVFUXRYN0QyTkNPT09jUmF1bEJKY2NRYmt1MThaQnBjNWIyWXhZV0pUakt2b2dIUDZ4VFAtSGtxZWZjTjNjejloVXd3SmpjekozaUVuRUxDM2dlcF9tdW5sbEdoRDhYbkFmRDJfX0hnQjFrVG0zNlF1VkVRd2tjOUxwWlFVWmpUVTd6ZklOc3gyblozTlNWZUxj?oc=5",
+    "rssUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWRXaDg2ZWJMcWR6UUlYUkpDN2JVbktPTWhkVEFCeXVFUXRYN0QyTkNPT09jUmF1bEJKY2NRYmt1MThaQnBjNWIyWXhZV0pUakt2b2dIUDZ4VFAtSGtxZWZjTjNjejloVXd3SmpjekozaUVuRUxDM2dlcF9tdW5sbEdoRDhYbkFmRDJfX0hnQjFrVG0zNlF1VkVRd2tjOUxwWlFVWmpUVTd6ZklOc3gyblozTlNWZUxj?oc=5",
+    "originalUrl": null,
+    "resolvedUrl": null,
+    "publishedAt": "Sat, 05 Dec 2026 15:00:00 GMT",
+    "originalDate": "Sat, 05 Dec 2026 15:00:00 GMT",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
+    "resolutionMethod": "pending",
+    "resolutionWarnings": []
+  },
+  {
     "id": "2330275221c5ae4acd1df9adc10dba46",
     "sourceId": "2330275221c5ae4acd1df9adc10dba46",
     "title": "Endrick pide salir en enero rumbo al AC Milan, pero el Real Madrid tiene la última palabra",
@@ -86,20 +118,52 @@
   {
     "id": "f41cd3de6e74225fd117e29272af24d9",
     "sourceId": "f41cd3de6e74225fd117e29272af24d9",
-    "title": "Horario y dónde ver el Real Madrid Castilla – Real Jaén",
-    "originalTitle": "Horario y dónde ver el Real Madrid Castilla – Real Jaén - Hora Jaén",
-    "description": "Horario y dónde ver el Real Madrid Castilla – Real Jaén Hora Jaén",
-    "rssDescription": "Horario y dónde ver el Real Madrid Castilla – Real Jaén Hora Jaén",
+    "title": "Mourinho: “Será un partido difícil, pero vamos a intentar sacar los tres puntos”",
+    "originalTitle": "Mourinho: “Será un partido difícil, pero vamos a intentar sacar los tres puntos” - Real Madrid CF | Web Oficial",
+    "description": "Mourinho: “Será un partido difícil, pero vamos a intentar sacar los tres puntos” Real Madrid CF | Web Oficial",
+    "rssDescription": "Mourinho: “Será un partido difícil, pero vamos a intentar sacar los tres puntos” Real Madrid CF | Web Oficial",
     "sourceName": "Google Noticias - Real Madrid",
-    "publisher": "Hora Jaén",
-    "publisherHome": "https://www.horajaen.com/",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhfUVlUWXBMMW55QzFrVHlfbDIxRTFkTGo1QzBOU3VYMTREelhVZXAyeXVSTVM2bnNHbUhrZEhTSGs0SkswV0xGMUV5SGE1TE9CZThSZDloOFBIcDEtV01hdnY1bXItVllEXzZwLUFiZVdhQVpBM2JTSWVzSTViNzRwSmFnbFdGN1VhMlpR?oc=5",
-    "rssUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhfUVlUWXBMMW55QzFrVHlfbDIxRTFkTGo1QzBOU3VYMTREelhVZXAyeXVSTVM2bnNHbUhrZEhTSGs0SkswV0xGMUV5SGE1TE9CZThSZDloOFBIcDEtV01hdnY1bXItVllEXzZwLUFiZVdhQVpBM2JTSWVzSTViNzRwSmFnbFdGN1VhMlpR?oc=5",
+    "publisher": "Real Madrid CF | Web Oficial",
+    "publisherHome": "https://www.realmadrid.com/",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWljNmhuNG9zNWJUVkp4UkZnNHZsOUNlRnZXLWIxTUxWcW1KaUJMN19CN3AzNTkxRmRRUFg3Q3JNSjdRSUIxalRZcFd6dlVsTVhmWE9scW9idGJtOFcxTExiVkFpcTh4N0VZN2VVb3p5QmZYMllkVnp3cE9BQUEzZExrU3VyLVk5Q2VwMUU0Q0VrSDlNRl9HMENIY2FsVmtWUkRmNGllZklqejRBdVJYYzlzVFk0Zw?oc=5",
+    "rssUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWljNmhuNG9zNWJUVkp4UkZnNHZsOUNlRnZXLWIxTUxWcW1KaUJMN19CN3AzNTkxRmRRUFg3Q3JNSjdRSUIxalRZcFd6dlVsTVhmWE9scW9idGJtOFcxTExiVkFpcTh4N0VZN2VVb3p5QmZYMllkVnp3cE9BQUEzZExrU3VyLVk5Q2VwMUU0Q0VrSDlNRl9HMENIY2FsVmtWUkRmNGllZklqejRBdVJYYzlzVFk0Zw?oc=5",
+    "originalUrl": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+    "resolvedUrl": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+    "publishedAt": "Sat, 05 Dec 2026 14:30:00 GMT",
+    "originalDate": "Sat, 05 Dec 2026 14:30:00 GMT",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
+    "resolutionMethod": "google-html",
+    "resolutionWarnings": [
+      "No se pudo decodificar el identificador de Google Noticias mediante RPC."
+    ],
+    "resolutionAttempts": [
+      {
+        "input": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWljNmhuNG9zNWJUVkp4UkZnNHZsOUNlRnZXLWIxTUxWcW1KaUJMN19CN3AzNTkxRmRRUFg3Q3JNSjdRSUIxalRZcFd6dlVsTVhmWE9scW9idGJtOFcxTExiVkFpcTh4N0VZN2VVb3p5QmZYMllkVnp3cE9BQUEzZExrU3VyLVk5Q2VwMUU0Q0VrSDlNRl9HMENIY2FsVmtWUkRmNGllZklqejRBdVJYYzlzVFk0Zw?oc=5",
+        "output": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+        "method": "google-html",
+        "warnings": [
+          "No se pudo decodificar el identificador de Google Noticias mediante RPC."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5e19488169109d39161d4c19b1d7290a",
+    "sourceId": "5e19488169109d39161d4c19b1d7290a",
+    "title": "El Real Madrid ya está en Bilbao",
+    "originalTitle": "El Real Madrid ya está en Bilbao - Real Madrid CF | Web Oficial",
+    "description": "El Real Madrid ya está en Bilbao Real Madrid CF | Web Oficial",
+    "rssDescription": "El Real Madrid ya está en Bilbao Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "publisher": "Real Madrid CF | Web Oficial",
+    "publisherHome": "https://www.realmadrid.com/",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnRhRUpOMkE0cC1HMjdEY1VMQmJzQ2gxTTVUVU1rcTk0M0R1XzRWcktOOFUyRXEyajVZYjBaSkhaaW54VlZWeVY4NXhWU0tZYWhVZktBTFNJT1Vza1p1bHRsNExVSDNGMjZsYWtocUtqdWN5aG55UTlmQW4wU1Zkdi0wV1A3NV9GUWJ5VUR3b1RzVGhiS1g4d2N3RGFJS2RBQkJDNERVd28zWWlqT0dmMGtqQnNZdkFQ?oc=5",
+    "rssUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnRhRUpOMkE0cC1HMjdEY1VMQmJzQ2gxTTVUVU1rcTk0M0R1XzRWcktOOFUyRXEyajVZYjBaSkhaaW54VlZWeVY4NXhWU0tZYWhVZktBTFNJT1Vza1p1bHRsNExVSDNGMjZsYWtocUtqdWN5aG55UTlmQW4wU1Zkdi0wV1A3NV9GUWJ5VUR3b1RzVGhiS1g4d2N3RGFJS2RBQkJDNERVd28zWWlqT0dmMGtqQnNZdkFQ?oc=5",
     "originalUrl": null,
     "resolvedUrl": null,
-    "publishedAt": "Sat, 05 Dec 2026 14:14:28 GMT",
-    "originalDate": "Sat, 05 Dec 2026 14:14:28 GMT",
-    "collectedAt": "2026-12-05T15:44:47.696Z",
+    "publishedAt": "Sat, 05 Dec 2026 13:07:00 GMT",
+    "originalDate": "Sat, 05 Dec 2026 13:07:00 GMT",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "pending",
     "resolutionWarnings": []
   },
@@ -160,6 +224,26 @@
         ]
       }
     ]
+  },
+  {
+    "id": "3d18ba044271db738efd515c013cfc00",
+    "sourceId": "3d18ba044271db738efd515c013cfc00",
+    "title": "Procida: “Tenemos que afrontar este encuentro con mucha intensidad\"",
+    "originalTitle": "Procida: “Tenemos que afrontar este encuentro con mucha intensidad\" - Real Madrid CF | Web Oficial",
+    "description": "Procida: “Tenemos que afrontar este encuentro con mucha intensidad\" Real Madrid CF | Web Oficial",
+    "rssDescription": "Procida: “Tenemos que afrontar este encuentro con mucha intensidad\" Real Madrid CF | Web Oficial",
+    "sourceName": "Google Noticias - Real Madrid",
+    "publisher": "Real Madrid CF | Web Oficial",
+    "publisherHome": "https://www.realmadrid.com/",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3pyT1ozcWdNUHFOWV9lRWRtNGUxWjNJdk5xNVdIV19zUG9YbTlIVDlrYnNHSW0tQkVPOTVUYV9pRVZiSmxFX0thZUx3TkFDYzg5SGZlZTB5N0VJcDVmUGR0Rm1PblNhV1lfajR3LS1vbHBZOVBQUndXb1l0OVozOVdvY19CNWN4cVVRLXRUNm5nSG1hX1hHYlczVDBBYnVRdVRmVmpQVFBKWm83T0lRR0VnVkRRSHhFSHJER2Y0Yy1Kalk0NGNQeXhCc3NWaDhNN2QyUUNKQ2p5LU0?oc=5",
+    "rssUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN3pyT1ozcWdNUHFOWV9lRWRtNGUxWjNJdk5xNVdIV19zUG9YbTlIVDlrYnNHSW0tQkVPOTVUYV9pRVZiSmxFX0thZUx3TkFDYzg5SGZlZTB5N0VJcDVmUGR0Rm1PblNhV1lfajR3LS1vbHBZOVBQUndXb1l0OVozOVdvY19CNWN4cVVRLXRUNm5nSG1hX1hHYlczVDBBYnVRdVRmVmpQVFBKWm83T0lRR0VnVkRRSHhFSHJER2Y0Yy1Kalk0NGNQeXhCc3NWaDhNN2QyUUNKQ2p5LU0?oc=5",
+    "originalUrl": null,
+    "resolvedUrl": null,
+    "publishedAt": "Sat, 05 Dec 2026 12:31:00 GMT",
+    "originalDate": "Sat, 05 Dec 2026 12:31:00 GMT",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
+    "resolutionMethod": "pending",
+    "resolutionWarnings": []
   },
   {
     "id": "6017918f74b7e199",
@@ -245,7 +329,7 @@
     "resolvedUrl": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
     "publishedAt": "Sat, 05 Dec 2026 10:03:00 GMT",
     "originalDate": "Sat, 05 Dec 2026 10:03:00 GMT",
-    "collectedAt": "2026-12-05T18:50:08.176Z",
+    "collectedAt": "2026-12-05T19:53:44.779Z",
     "resolutionMethod": "google-html",
     "resolutionWarnings": [
       "No se pudo decodificar el identificador de Google Noticias mediante RPC."
@@ -368,7 +452,7 @@
     "resolvedUrl": null,
     "publishedAt": "Sat, 05 Dec 2026 08:46:00 GMT",
     "originalDate": "Sat, 05 Dec 2026 08:46:00 GMT",
-    "collectedAt": "2026-12-05T18:50:08.179Z",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "pending",
     "resolutionWarnings": []
   },
@@ -507,7 +591,7 @@
     "resolvedUrl": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
     "publishedAt": "Sat, 05 Dec 2026 04:04:49 GMT",
     "originalDate": "Sat, 05 Dec 2026 04:04:49 GMT",
-    "collectedAt": "2026-12-05T18:50:08.178Z",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "google-html",
     "resolutionWarnings": [
       "No se pudo decodificar el identificador de Google Noticias mediante RPC.",
@@ -646,7 +730,7 @@
     "rssUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXNLQUduM1BBZThTT255UW52enJCWE9VQXRaS0NTMWV4NW91UE9acU9SX1NfYm5CTEFMc1JMYkM3aThYT0dKeHZhNVliSVhXVWpZbEp3ZUdtc3E0dElfaTRrOXA2XzdOZUkzdWI2cU9FWmhNNW9ScDl3OHlHQWo5RkhkQjdlRndlNXN5dXZXLWNsYkRkek52N1VPZWFsRHI3czFQd0tucmRlanl5Y090VXR3WXFUbjFpTWc0?oc=5",
     "resolvedUrl": null,
     "publishedAt": "Fri, 04 Dec 2026 18:16:00 GMT",
-    "collectedAt": "2026-12-05T18:50:08.179Z",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "pending",
     "resolutionWarnings": []
   },
@@ -740,7 +824,7 @@
     "rssUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1BsYW9NSENpeTEwZlBEOERjTjNNd1A4enRCQWdkR0wxRG5qOEU1ZlJNX2xxNmFQb3o4bkxXcHVwNS1FM3dPS0NaVHhOa2k5UmJwZzJSbEQzYjBOZ19MWVU2cVF3cHZUeWsycEFiTGx6bG5SbFZyZ0pPWFlxM2g4Ti1BUXA4STdoRF9UREJ1LTNhQ0RoZ0dhZGROOWhHbGdPN3oybllFVS1oam42dG5uLXV0ZXc3YWsyUkpzVzZRVQ?oc=5",
     "resolvedUrl": null,
     "publishedAt": "Fri, 04 Dec 2026 15:36:00 GMT",
-    "collectedAt": "2026-12-05T18:50:08.179Z",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "pending",
     "resolutionWarnings": []
   },
@@ -778,7 +862,7 @@
     "rssUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdU1VY2QtZmJNRkMzUEtBVkJsMGRxWTBOZjZjbTl4MTJUTzJGSGZGc1lmNDlzOGlHVWQwb3AxVTdvdlZUQUpISWtka2w1RUNsVXJZLW9Va19HclJoV1RjckxQcjB2RHFhalJ5VmF6VXhta1R1bi1KVERMWi1tNEJna0tNdWpCMmhvT2VnQURzZ1pFelhUSm1OQS1TdzB5VGxYQndVOHVWZ0ZqRzR5ZUJEYnY3aVNITkVCOHVrUQ?oc=5",
     "resolvedUrl": null,
     "publishedAt": "Fri, 04 Dec 2026 12:30:14 GMT",
-    "collectedAt": "2026-12-05T18:50:08.179Z",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "pending",
     "resolutionWarnings": []
   },
@@ -854,7 +938,7 @@
     "rssUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHQ3Q1YxRS1SMG5NcDNEZlJpYUxjQzNvM3ZHV1pzMEVpUVlwVGVvVmN2cHNqWFFiUWY2T0pmaEZ6N0w5NnA2bU94WGN5RFBxUVkyV0kyb3hoYVlScWxxVDgzNWRsQlZzelMzV09jN3pJVVkzNDZQYkdNbFByMkUtU1F3OTc3N1B4Qm1TVEZHY2FUNi10Z2lfZEZueWZ5T29MaTJaZDJBcDBGSmVjUEladw?oc=5",
     "resolvedUrl": null,
     "publishedAt": "Fri, 04 Dec 2026 10:39:00 GMT",
-    "collectedAt": "2026-12-05T18:50:08.180Z",
+    "collectedAt": "2026-12-05T19:53:44.781Z",
     "resolutionMethod": "pending",
     "resolutionWarnings": []
   },
