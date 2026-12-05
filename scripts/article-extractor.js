@@ -106,7 +106,13 @@ function normalizeWhitespace(value) {
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
-
+function cleanText(value) {
+  return normalizeWhitespace(
+    decodeEntities(
+      String(value || "").replace(/<[^>]*>/g, " ")
+    )
+  );
+}
 function decodeHtmlEntities(value) {
   const named = {
     amp: '&',
@@ -1013,6 +1019,7 @@ Object.assign(module.exports, {
   collectInputUrls,
   decodeGoogleIdLocally,
     decodeEntities,
+  cleanText,
   constants: {
     DEFAULT_MIN_CHARS,
     DEFAULT_TIMEOUT_MS,
