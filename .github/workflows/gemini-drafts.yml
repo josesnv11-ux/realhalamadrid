@@ -36,7 +36,7 @@ jobs:
     timeout-minutes: 15
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      GEMINI_MODEL: 'gemini-3.8-flash'
       DRAFT_LIMIT: ${{ inputs.draft_limit }}
       RSS_MAX_ITEMS: ${{ inputs.rss_max_items }}
       RSS_RESOLVE_LIMIT: '12'
