@@ -1,0 +1,30 @@
+name: Probar sistema editorial
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/editorial-workflow.js'
+      - 'scripts/approve-draft.js'
+      - 'scripts/publish-approved-draft.js'
+      - 'test/editorial-workflow.test.js'
+      - '.github/workflows/test-editorial.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test-editorial:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ejecutar pruebas editoriales
+        run: node --test test/editorial-workflow.test.js
