@@ -55,9 +55,10 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Comprobar los tres scripts
+      - name: Comprobar los cuatro scripts
         run: |
           node --check scripts/article-extractor.js
+          node --check scripts/google-news-resolver.js
           node --check scripts/rss-reader.js
           node --check scripts/generate-drafts.js
 
