@@ -1,0 +1,33 @@
+name: Probar resolucion Google Noticias
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probar-resolucion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Comprobar sintaxis
+        run: |
+          node --check scripts/google-news-resolver.js
+          node --check scripts/google-news-resolver.test.js
+          node --check scripts/test-google-news-live.js
+
+      - name: Ejecutar pruebas sin red
+        run: node --test scripts/google-news-resolver.test.js
+
+      - name: Resolver tres noticias reales sin Gemini
+        run: node scripts/test-google-news-live.js 3
