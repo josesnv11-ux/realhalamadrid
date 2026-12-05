@@ -1005,6 +1005,20 @@ function decodeEntities(text) {
     }
   );
 }
+function normalizeUrl(value) {
+  try {
+    const url = new URL(String(value || "").trim());
+
+    if (url.protocol !== "https:" && url.protocol !== "http:") {
+      return null;
+    }
+
+    url.hash = "";
+    return url.href;
+  } catch {
+    return null;
+  }
+}
 module.exports = extractArticle;
 Object.assign(module.exports, {
   extractArticle,
@@ -1020,6 +1034,7 @@ Object.assign(module.exports, {
   decodeGoogleIdLocally,
     decodeEntities,
   cleanText,
+  normalizeUrl,
   constants: {
     DEFAULT_MIN_CHARS,
     DEFAULT_TIMEOUT_MS,
