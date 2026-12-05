@@ -983,6 +983,7 @@ Object.assign(module.exports, {
   isSufficientArticle,
   collectInputUrls,
   decodeGoogleIdLocally,
+    decodeEntities,
   constants: {
     DEFAULT_MIN_CHARS,
     DEFAULT_TIMEOUT_MS,
