@@ -11,7 +11,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:33.836Z"
+    "urlResolvedAt": "2026-12-05T11:51:37.927Z"
   },
   {
     "id": "494f762cd40770f9c1e4",
@@ -25,7 +25,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:33.851Z"
+    "urlResolvedAt": "2026-12-05T11:51:37.934Z"
   },
   {
     "id": "9c598fd5743fdf948366",
@@ -39,7 +39,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:33.869Z"
+    "urlResolvedAt": "2026-12-05T11:51:37.938Z"
   },
   {
     "id": "5d8edc87b0376f46c4bc",
@@ -53,7 +53,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:33.943Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.053Z"
   },
   {
     "id": "8a41a0a089735eb85430",
@@ -70,7 +70,7 @@
     "originalUrl": "",
     "rssDescription": "Real Madrid TV replica a Deco por el caso Negreira con un “lo saben de sobra” MARCA",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:33.980Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.086Z"
   },
   {
     "id": "d179377b7ea27ef55e53",
@@ -84,7 +84,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:33.989Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.095Z"
   },
   {
     "id": "8af6caea86488e454659",
@@ -98,7 +98,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:34.056Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.220Z"
   },
   {
     "id": "b02dae48f8839874b424",
@@ -115,7 +115,7 @@
     "originalUrl": "",
     "rssDescription": "El Real Madrid activa la operación central OkDiario",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:34.098Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.225Z"
   },
   {
     "id": "75f1a7a1e3f80277a60c",
@@ -129,7 +129,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:34.108Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.251Z"
   },
   {
     "id": "17883d8fc6e8128c7462",
@@ -143,7 +143,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:34.156Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.380Z"
   },
   {
     "id": "a50cd0d5ee1efbb411e6",
@@ -160,7 +160,7 @@
     "originalUrl": "",
     "rssDescription": "Real Madrid TV, contra Deco Mundo Deportivo",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:34.206Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.366Z"
   },
   {
     "id": "9cde5922bfe7cfa35efc",
@@ -174,7 +174,7 @@
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
     "urlResolution": "google-unresolved",
-    "urlResolvedAt": "2026-12-05T11:47:34.225Z"
+    "urlResolvedAt": "2026-12-05T11:51:38.371Z"
   },
   {
     "id": "756306cca32cda6d1898",
@@ -493,6 +493,21 @@
     "rssDescription": "Athletic Club - Real Madrid: horario y dónde ver por TV la jornada 15 de LaLiga EA Sports El Debate",
     "originalDate": "Fri, 04 Dec 2026 17:12:37 GMT",
     "discoveredAt": "2026-12-05T11:47:33.114Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "54cb580d896052f2",
+    "title": "Por qué el Athletic Club - Real Madrid se llama el 'Viejo Clásico' del fútbol español - madridistahoy.com",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DbGRnd0VNY0RhM2NCLXhhTWxhRkp5TUdpdUhUTHdBTmlHUjlSY1drZVVuVkotd294RF9neXVtekR4bmNKcURVMVV1bUNJUmJ3N0ZDWWdKQ18zREViOXVRaC1CSGZrZzhrMngtWmdadXFSMzNDWDlZcFRSdWRNcFE?oc=5",
+    "publisherName": "madridistahoy.com",
+    "publisherUrl": "https://madridistahoy.com/",
+    "originalUrl": "",
+    "rssDescription": "Por qué el Athletic Club - Real Madrid se llama el 'Viejo Clásico' del fútbol español madridistahoy.com",
+    "originalDate": "Sat, 05 Dec 2026 07:02:00 GMT",
+    "discoveredAt": "2026-12-05T11:51:37.225Z",
     "status": "pending_review",
     "category": "Noticias",
     "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
