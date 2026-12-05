@@ -1,27 +1,85 @@
 name: Generar borrador Gemini (manual)
+
+# Solo ejecución manual. No existe disparador programado ni paso de publicación.
 on:
   workflow_dispatch:
+    inputs:
+      draft_limit:
+        description: Número máximo de borradores nuevos
+        required: true
+        default: '1'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '3'
+      rss_max_items:
+        description: Entradas máximas que se leen por fuente RSS
+        required: true
+        default: '20'
+        type: choice
+        options:
+          - '10'
+          - '20'
+          - '30'
+
 permissions:
   contents: write
+
+concurrency:
+  group: realhalamadrid-gemini-drafts
+  cancel-in-progress: false
+
 jobs:
-  borrador:
+  preparar-borrador:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      DRAFT_LIMIT: ${{ inputs.draft_limit }}
+      RSS_MAX_ITEMS: ${{ inputs.rss_max_items }}
+      RSS_RESOLVE_LIMIT: '12'
+      MAX_SOURCES_PER_DRAFT: '3'
+      MIN_ARTICLE_CHARS: '350'
+      MIN_DRAFT_CHARS: '1200'
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
         with:
-          node-version: '22'
-      - name: Generar borrador no verificado
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.8-flash
-        run: node scripts/generate-drafts.js
-      - name: Guardar borrador para revision
+          fetch-depth: 0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Comprobar los tres scripts
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/drafts.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Guardar borrador pendiente de verificar'
-            git push
+          node --check scripts/article-extractor.js
+          node --check scripts/rss-reader.js
+          node --check scripts/generate-drafts.js
+
+      - name: Actualizar candidatos y resolver URLs originales
+        run: node scripts/rss-reader.js
+
+      - name: Extraer fuentes y generar borradores con Gemini
+        run: node scripts/generate-drafts.js
+
+      - name: Guardar únicamente candidatos y borradores
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # No se añade ningún archivo de la web ni existe un paso de publicación.
+          git add -- data/candidates.json data/drafts.json
+          if git diff --cached --quiet; then
+            echo "No hay cambios de datos que guardar."
+            exit 0
           fi
+
+          git commit -m "Preparar noticias y borradores pendientes de revisión"
+          git push
