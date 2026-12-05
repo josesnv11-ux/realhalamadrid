@@ -1,415 +1,992 @@
 'use strict';
 
-const net = require('node:net');
+/**
+ * Extractor de artÃ­culos para Real Hala Madrid.
+ *
+ * Objetivos:
+ * - Preferir siempre la URL original/resuelta frente al enlace RSS de Google News.
+ * - Resolver enlaces news.google.com cuando solo se recibe sourceUrl.
+ * - Extraer el cuerpo real desde JSON-LD y pÃ¡rrafos; tÃ­tulo y descripciÃ³n no se
+ *   cuentan como si fueran el artÃ­culo.
+ * - No inventar ni completar contenido. Si no hay texto suficiente, devuelve
+ *   ok:false y un diagnÃ³stico Ãºtil.
+ *
+ * Compatible con Node.js 18+ (fetch global) y CommonJS.
+ */
 
-const DEFAULT_TIMEOUT_MS = 20_000;
-const DEFAULT_MAX_BYTES = 2_500_000;
-const DEFAULT_MAX_TEXT_CHARS = 14_000;
-const USER_AGENT = process.env.ARTICLE_USER_AGENT ||
-  'Mozilla/5.0 (compatible; RealHalaMadridBot/1.0; +https://github.com/josesnv11-ux/realhalamadrid)';
+const DEFAULT_MIN_CHARS = positiveInteger(process.env.MIN_ARTICLE_CHARS, 350);
+const DEFAULT_TIMEOUT_MS = positiveInteger(process.env.ARTICLE_FETCH_TIMEOUT_MS, 15000);
+const DEFAULT_MAX_HTML_CHARS = positiveInteger(process.env.MAX_ARTICLE_HTML_CHARS, 6_000_000);
+const DEFAULT_MAX_CONTENT_CHARS = positiveInteger(process.env.MAX_ARTICLE_CONTENT_CHARS, 50_000);
 
-const BLOCKED_TEXT = [
-  /captcha/i,
-  /access denied/i,
-  /verify (?:that )?you are human/i,
-  /enable javascript and cookies/i,
-  /suscr[ií]bete para continuar/i,
-  /contenido exclusivo para suscriptores/i,
+const USER_AGENT =
+  process.env.ARTICLE_USER_AGENT ||
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
+    '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
+const GOOGLE_HOST_RE = /(^|\.)news\.google\.(com|[a-z.]+)$/i;
+const URL_FIELDS = [
+  'resolvedUrl',
+  'originalUrl',
+  'articleUrl',
+  'publisherUrl',
+  'finalUrl',
+  'canonicalUrl',
+  'url',
+  'link',
+  'sourceUrl'
 ];
 
-function decodeEntities(value = '') {
-  const named = {
-    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
-    ndash: '–', mdash: '—', hellip: '…', laquo: '«', raquo: '»',
-  };
-  return String(value)
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-    .replace(/&([a-z]+);/gi, (match, name) => named[name.toLowerCase()] ?? match);
+const BOILERPLATE_RE = new RegExp(
+  [
+    'aceptar (?:todas )?las cookies',
+    'configuraci[oÃ³]n de cookies',
+    'pol[iÃ­]tica de (?:cookies|privacidad)',
+    'todos los derechos reservados',
+    'inicia sesi[oÃ³]n',
+    'reg[iÃ­]strate',
+    'suscr[iÃ­]bete',
+    'newsletter',
+    'compartir en',
+    's[iÃ­]guenos en',
+    'contenido patrocinado',
+    'publicidad',
+    'advertisement',
+    'read more',
+    'click here',
+    'javascript (?:est[aÃ¡]|is) disabled',
+    'activar javascript',
+    'browser is not supported'
+  ].join('|'),
+  'i'
+);
+
+const BLOCKED_RE = new RegExp(
+  [
+    'access denied',
+    'forbidden',
+    'captcha',
+    'verify you are human',
+    'comprueba que eres humano',
+    'cloudflare',
+    'unusual traffic',
+    'contenido no disponible',
+    'enable javascript and cookies to continue'
+  ].join('|'),
+  'i'
+);
+
+const PAYWALL_RE = new RegExp(
+  [
+    'solo para suscriptores',
+    'contenido exclusivo para suscriptores',
+    'suscr[iÃ­]bete para continuar',
+    'subscribe to continue',
+    'already a subscriber',
+    'art[iÃ­]culo premium'
+  ].join('|'),
+  'i'
+);
+
+function positiveInteger(value, fallback) {
+  const number = Number.parseInt(value, 10);
+  return Number.isFinite(number) && number > 0 ? number : fallback;
 }
 
-function stripTags(html = '') {
-  return decodeEntities(String(html)
-    .replace(/<br\s*\/?>/gi, '\n')
-    .replace(/<\/p\s*>/gi, '\n')
-    .replace(/<[^>]+>/g, ' '));
+function normalizeOptions(options) {
+  if (typeof options === 'number') return { minChars: positiveInteger(options, DEFAULT_MIN_CHARS) };
+  return options && typeof options === 'object' ? { ...options } : {};
 }
 
-function cleanText(value = '') {
-  return stripTags(value)
-    .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '')
-    .replace(/[ \t]+/g, ' ')
+function normalizeWhitespace(value) {
+  return String(value || '')
+    .replace(/\u00a0/g, ' ')
+    .replace(/[\t\f\v ]+/g, ' ')
     .replace(/\s*\n\s*/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 }
 
-function safeJsonParse(value) {
-  try { return JSON.parse(value); } catch { return null; }
-}
+function decodeHtmlEntities(value) {
+  const named = {
+    amp: '&',
+    apos: "'",
+    gt: '>',
+    lt: '<',
+    nbsp: ' ',
+    quot: '"',
+    laquo: 'Â«',
+    raquo: 'Â»',
+    ndash: 'â€“',
+    mdash: 'â€”',
+    hellip: 'â€¦',
+    copy: 'Â©',
+    euro: 'â‚¬'
+  };
 
-function isPrivateHostname(hostname) {
-  const host = String(hostname || '').toLowerCase().replace(/^\[|\]$/g, '');
-  if (!host || host === 'localhost' || host.endsWith('.local') || host.endsWith('.internal')) return true;
-  if (net.isIP(host)) {
-    if (host === '::1' || host.startsWith('fc') || host.startsWith('fd') || host.startsWith('fe80:')) return true;
-    const octets = host.split('.').map(Number);
-    if (octets.length === 4) {
-      return octets[0] === 10 || octets[0] === 127 ||
-        (octets[0] === 169 && octets[1] === 254) ||
-        (octets[0] === 172 && octets[1] >= 16 && octets[1] <= 31) ||
-        (octets[0] === 192 && octets[1] === 168) || octets[0] === 0;
+  return String(value || '').replace(/&(#x?[0-9a-f]+|[a-z][a-z0-9]+);/gi, (entity, key) => {
+    if (key[0] === '#') {
+      const hex = key[1] && key[1].toLowerCase() === 'x';
+      const number = Number.parseInt(key.slice(hex ? 2 : 1), hex ? 16 : 10);
+      if (Number.isFinite(number) && number > 0 && number <= 0x10ffff) {
+        try {
+          return String.fromCodePoint(number);
+        } catch {
+          return entity;
+        }
+      }
+      return entity;
     }
-  }
-  return false;
+    return Object.prototype.hasOwnProperty.call(named, key.toLowerCase())
+      ? named[key.toLowerCase()]
+      : entity;
+  });
 }
 
-function normalizeUrl(value, base) {
+function stripTags(value) {
+  return normalizeWhitespace(
+    decodeHtmlEntities(
+      String(value || '')
+        .replace(/<(?:br|hr)\b[^>]*>/gi, '\n')
+        .replace(/<\/(?:p|div|section|article|li|h[1-6])>/gi, '\n')
+        .replace(/<[^>]+>/g, ' ')
+    )
+  );
+}
+
+function removeNonContentHtml(html) {
+  return String(html || '')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<(script|style|noscript|svg|canvas|template|iframe)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(nav|footer|aside|form)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ');
+}
+
+function safeUrl(value, baseUrl) {
+  if (typeof value !== 'string' || !value.trim()) return '';
   try {
-    const url = new URL(String(value || '').trim(), base);
-    if (!['http:', 'https:'].includes(url.protocol) || isPrivateHostname(url.hostname)) return null;
-    url.hash = '';
-    for (const key of [...url.searchParams.keys()]) {
-      if (/^(utm_|gclid$|fbclid$|mc_)/i.test(key)) url.searchParams.delete(key);
-    }
-    return url.href;
+    const parsed = baseUrl ? new URL(value.trim(), baseUrl) : new URL(value.trim());
+    if (!['http:', 'https:'].includes(parsed.protocol)) return '';
+    parsed.hash = '';
+    return parsed.href;
   } catch {
-    return null;
+    return '';
   }
 }
 
 function isGoogleNewsUrl(value) {
+  const url = safeUrl(value);
+  if (!url) return false;
   try {
-    const host = new URL(value).hostname.toLowerCase();
-    return host === 'news.google.com' || host.endsWith('.news.google.com');
+    return GOOGLE_HOST_RE.test(new URL(url).hostname);
   } catch {
     return false;
   }
 }
 
-function publisherHost(value) {
-  try { return new URL(value).hostname.replace(/^www\./, '').toLowerCase(); } catch { return ''; }
-}
+function collectInputUrls(input) {
+  const direct = [];
+  const google = [];
+  const seen = new Set();
 
-function isLikelyArticleUrl(value, preferredHost = '') {
-  const normalized = normalizeUrl(value);
-  if (!normalized || isGoogleNewsUrl(normalized)) return false;
-  const url = new URL(normalized);
-  if (/\.(?:jpg|jpeg|png|gif|webp|svg|css|js|xml|json|mp4|mp3)(?:$|\?)/i.test(url.pathname)) return false;
-  if (/google\.(?:com|es)$/.test(url.hostname) || /gstatic\.com$/.test(url.hostname)) return false;
-  if (preferredHost && publisherHost(normalized).endsWith(preferredHost)) return true;
-  return url.pathname.split('/').filter(Boolean).length >= 2;
-}
+  const add = value => {
+    const url = safeUrl(value);
+    if (!url || seen.has(url)) return;
+    seen.add(url);
+    (isGoogleNewsUrl(url) ? google : direct).push(url);
+  };
 
-async function readLimitedBody(response, maxBytes) {
-  const declared = Number(response.headers.get('content-length') || 0);
-  if (declared && declared > maxBytes) throw new Error(`Respuesta demasiado grande (${declared} bytes)`);
-  if (!response.body?.getReader) {
-    const text = await response.text();
-    if (Buffer.byteLength(text) > maxBytes) throw new Error(`Respuesta superior a ${maxBytes} bytes`);
-    return text;
-  }
-  const reader = response.body.getReader();
-  const decoder = new TextDecoder();
-  let bytes = 0;
-  let text = '';
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    bytes += value.byteLength;
-    if (bytes > maxBytes) {
-      await reader.cancel();
-      throw new Error(`Respuesta superior a ${maxBytes} bytes`);
+  if (typeof input === 'string') {
+    add(input);
+  } else if (input && typeof input === 'object') {
+    for (const field of URL_FIELDS) add(input[field]);
+
+    if (input.source && typeof input.source === 'object') {
+      for (const field of URL_FIELDS) add(input.source[field]);
     }
-    text += decoder.decode(value, { stream: true });
+    if (input.resolved && typeof input.resolved === 'object') {
+      for (const field of URL_FIELDS) add(input.resolved[field]);
+    }
   }
-  return text + decoder.decode();
+
+  return { direct, google, all: [...direct, ...google] };
 }
 
-async function fetchHtml(url, options = {}) {
-  const fetchImpl = options.fetchImpl || globalThis.fetch;
-  if (typeof fetchImpl !== 'function') throw new Error('Se necesita Node.js 18 o posterior (fetch no disponible)');
-  let current = normalizeUrl(url);
-  if (!current) throw new Error('URL no válida o no pública');
-  const timeoutMs = options.timeoutMs || DEFAULT_TIMEOUT_MS;
-  const maxBytes = options.maxBytes || DEFAULT_MAX_BYTES;
-  const maxRedirects = options.maxRedirects ?? 5;
+function sourceTitle(input) {
+  if (!input || typeof input !== 'object') return '';
+  return normalizeWhitespace(input.title || input.sourceTitle || input.headline || '');
+}
 
-  for (let redirects = 0; redirects <= maxRedirects; redirects += 1) {
-    const response = await fetchImpl(current, {
-      redirect: 'manual',
-      signal: AbortSignal.timeout(timeoutMs),
+function sourceName(input) {
+  if (!input || typeof input !== 'object') return '';
+  return normalizeWhitespace(
+    input.sourceName || input.publisher || input.siteName || input.source?.name || ''
+  );
+}
+
+function articleIdFromGoogleUrl(value) {
+  const url = safeUrl(value);
+  if (!url) return '';
+  try {
+    const match = new URL(url).pathname.match(/\/(?:rss\/)?articles\/([^/?]+)/i);
+    return match ? decodeURIComponent(match[1]) : '';
+  } catch {
+    return '';
+  }
+}
+
+function decodeGoogleIdLocally(id) {
+  if (!id) return '';
+  try {
+    const normalized = id.replace(/-/g, '+').replace(/_/g, '/');
+    const padding = '='.repeat((4 - (normalized.length % 4)) % 4);
+    const buffer = Buffer.from(normalized + padding, 'base64');
+    const text = buffer.toString('latin1');
+    const match = text.match(/https?:\/\/[^\x00-\x20"'<>\\]+/i);
+    if (!match) return '';
+    return safeUrl(match[0].replace(/[\x00-\x1f]+$/g, ''));
+  } catch {
+    return '';
+  }
+}
+
+async function fetchText(url, options = {}) {
+  const fetchImpl = options.fetch || globalThis.fetch;
+  if (typeof fetchImpl !== 'function') {
+    throw new Error('Esta versiÃ³n de Node.js no dispone de fetch. Se necesita Node.js 18 o posterior.');
+  }
+
+  const timeoutMs = positiveInteger(options.timeoutMs, DEFAULT_TIMEOUT_MS);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+
+  try {
+    const response = await fetchImpl(url, {
+      method: options.method || 'GET',
       headers: {
         'user-agent': USER_AGENT,
-        accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5',
-        'accept-language': 'es-ES,es;q=0.9,en;q=0.5',
+        accept: 'text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8',
+        'accept-language': 'es-ES,es;q=0.9,en;q=0.6',
         'cache-control': 'no-cache',
+        pragma: 'no-cache',
+        ...(options.headers || {})
       },
+      body: options.body,
+      redirect: options.redirect || 'follow',
+      signal: controller.signal
     });
-    if ([301, 302, 303, 307, 308].includes(response.status)) {
-      const next = normalizeUrl(response.headers.get('location'), current);
-      if (!next) throw new Error('Redirección a una URL no válida');
-      current = next;
+
+    const text = await response.text();
+    return {
+      ok: response.ok,
+      status: response.status,
+      statusText: response.statusText,
+      url: response.url || url,
+      contentType: response.headers?.get?.('content-type') || '',
+      text
+    };
+  } catch (error) {
+    if (error && error.name === 'AbortError') {
+      throw new Error(`Tiempo de espera agotado tras ${timeoutMs} ms.`);
+    }
+    throw error;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function decodeGoogleIdWithBatchExecute(id, options = {}) {
+  if (!id) return '';
+
+  const request = [
+    [
+      [
+        'Fbv4je',
+        JSON.stringify([
+          'garturlreq',
+          [
+            [
+              'es-ES',
+              'ES',
+              ['FINANCE_TOP_INDICES', 'WEB_TEST_1_0_0'],
+              null,
+              null,
+              1,
+              1,
+              'ES:es',
+              null,
+              180,
+              null,
+              null,
+              null,
+              null,
+              null,
+              0,
+              null,
+              null,
+              [1608992183, 723341000]
+            ],
+            'es-ES',
+            'ES',
+            1,
+            [2, 3, 4, 8],
+            1,
+            0,
+            '655000234',
+            0,
+            0,
+            null,
+            0
+          ],
+          id
+        ]),
+        null,
+        'generic'
+      ]
+    ]
+  ];
+
+  const body = new URLSearchParams({ 'f.req': JSON.stringify(request) }).toString();
+  const response = await fetchText(
+    'https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je',
+    {
+      ...options,
+      method: 'POST',
+      headers: {
+        'content-type': 'application/x-www-form-urlencoded;charset=UTF-8',
+        referer: 'https://news.google.com/',
+        ...(options.headers || {})
+      },
+      body
+    }
+  );
+
+  if (!response.ok) return '';
+
+  const match = response.text.match(/\[\\?"garturlres\\?",\\?"((?:\\\\.|[^"\\])*)\\?"/);
+  if (!match) return '';
+
+  try {
+    const decoded = JSON.parse(`"${match[1]}"`);
+    return safeUrl(decoded);
+  } catch {
+    return safeUrl(match[1].replace(/\\u003d/g, '=').replace(/\\\//g, '/'));
+  }
+}
+
+function externalLinksFromGoogleHtml(html, baseUrl) {
+  const links = [];
+  const seen = new Set();
+  const anchorRe = /<a\b[^>]*\bhref\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))[^>]*>/gi;
+  let match;
+
+  while ((match = anchorRe.exec(String(html || '')))) {
+    let candidate = decodeHtmlEntities(match[1] || match[2] || match[3] || '');
+    try {
+      const wrapper = new URL(candidate, baseUrl);
+      const nested = wrapper.searchParams.get('url') || wrapper.searchParams.get('q');
+      if (nested && /^https?:\/\//i.test(nested)) candidate = nested;
+    } catch {
+      // Se validarÃ¡ despuÃ©s.
+    }
+
+    const url = safeUrl(candidate, baseUrl);
+    if (!url || seen.has(url) || isGoogleNewsUrl(url)) continue;
+
+    let hostname = '';
+    try {
+      hostname = new URL(url).hostname.toLowerCase();
+    } catch {
       continue;
     }
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const type = response.headers.get('content-type') || '';
-    if (type && !/(?:text\/html|application\/xhtml\+xml|text\/plain)/i.test(type)) {
-      throw new Error(`Tipo de contenido no compatible: ${type}`);
+
+    if (
+      hostname.endsWith('google.com') ||
+      hostname.endsWith('google.es') ||
+      hostname.endsWith('gstatic.com') ||
+      hostname.endsWith('youtube.com')
+    ) {
+      continue;
     }
-    return {
-      html: await readLimitedBody(response, maxBytes),
-      url: normalizeUrl(response.url || current) || current,
-      status: response.status,
-      contentType: type,
-    };
+
+    seen.add(url);
+    links.push(url);
   }
-  throw new Error(`Demasiadas redirecciones (>${maxRedirects})`);
+
+  return links;
 }
 
-function decodeGoogleNewsToken(url) {
+function scorePublisherUrl(url, input) {
+  let score = 0;
   try {
-    const pathParts = new URL(url).pathname.split('/').filter(Boolean);
-    const token = pathParts[pathParts.length - 1];
-    if (!token || token.length < 20) return null;
-    const padded = token.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - token.length % 4) % 4);
-    const decoded = Buffer.from(padded, 'base64');
-    const ascii = decoded.toString('utf8');
-    const match = ascii.match(/https?:\/\/[^\s\u0000-\u001f"'<>]+/i);
-    return match ? normalizeUrl(match[0]) : null;
+    const parsed = new URL(url);
+    const path = parsed.pathname.toLowerCase();
+    if (path.split('/').filter(Boolean).length >= 2) score += 3;
+    if (/\d{4}|noticia|futbol|real-madrid|deportes|article|story/.test(path)) score += 2;
+    if (/privacy|privacidad|cookies|legal|login|signin|account|suscripcion|newsletter/.test(path)) score -= 8;
+    if (/facebook|twitter|x\.com|instagram|tiktok|linkedin/.test(parsed.hostname)) score -= 8;
+
+    const publisher = sourceName(input).toLowerCase().replace(/[^a-z0-9Ã¡Ã©Ã­Ã³ÃºÃ±]+/g, ' ');
+    const host = parsed.hostname.toLowerCase();
+    for (const token of publisher.split(/\s+/).filter(token => token.length >= 3)) {
+      if (host.includes(token.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))) score += 4;
+    }
   } catch {
-    return null;
+    return -100;
   }
+  return score;
 }
 
-function directUrlsFromGoogleHtml(html, baseUrl, preferredHost = '') {
-  const values = [];
+async function resolveGoogleNewsUrl(value, options = {}) {
+  const url = safeUrl(value);
+  if (!url || !isGoogleNewsUrl(url)) return url;
+
+  const diagnostics = options.diagnostics || [];
+  const id = articleIdFromGoogleUrl(url);
+
+  const local = decodeGoogleIdLocally(id);
+  if (local && !isGoogleNewsUrl(local)) {
+    diagnostics.push('URL de Google News decodificada localmente.');
+    return local;
+  }
+
+  if (id) {
+    try {
+      const decoded = await decodeGoogleIdWithBatchExecute(id, options);
+      if (decoded && !isGoogleNewsUrl(decoded)) {
+        diagnostics.push('URL de Google News resuelta mediante batchexecute.');
+        return decoded;
+      }
+    } catch (error) {
+      diagnostics.push(`No se pudo usar batchexecute: ${error.message}`);
+    }
+  }
+
+  try {
+    const response = await fetchText(url, options);
+    const redirected = safeUrl(response.url);
+    if (redirected && !isGoogleNewsUrl(redirected)) {
+      diagnostics.push('URL de Google News resuelta mediante redirecciÃ³n HTTP.');
+      return redirected;
+    }
+
+    const links = externalLinksFromGoogleHtml(response.text, url)
+      .map(link => ({ link, score: scorePublisherUrl(link, options.input) }))
+      .filter(item => item.score > -5)
+      .sort((a, b) => b.score - a.score);
+
+    if (links[0]) {
+      diagnostics.push('URL original localizada en el HTML de Google News.');
+      return links[0].link;
+    }
+  } catch (error) {
+    diagnostics.push(`No se pudo abrir el enlace de Google News: ${error.message}`);
+  }
+
+  return '';
+}
+
+async function resolveArticleUrl(input, options = {}) {
+  const urls = collectInputUrls(input);
+  const diagnostics = options.diagnostics || [];
+
+  if (urls.direct[0]) {
+    diagnostics.push('Se utiliza una URL directa del medio.');
+    return urls.direct[0];
+  }
+
+  for (const googleUrl of urls.google) {
+    const resolved = await resolveGoogleNewsUrl(googleUrl, {
+      ...options,
+      input,
+      diagnostics
+    });
+    if (resolved) return resolved;
+  }
+
+  return '';
+}
+
+function metaContent(html, key) {
+  const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const patterns = [
-    /data-n-au=["']([^"']+)["']/gi,
-    /<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/gi,
-    /<meta[^>]+property=["']og:url["'][^>]+content=["']([^"']+)["']/gi,
-    /(?:href|data-url)=["'](https?:\/\/[^"']+)["']/gi,
+    new RegExp(`<meta\\b[^>]*(?:property|name|itemprop)\\s*=\\s*["']${escaped}["'][^>]*content\\s*=\\s*["']([^"']*)["'][^>]*>`, 'i'),
+    new RegExp(`<meta\\b[^>]*content\\s*=\\s*["']([^"']*)["'][^>]*(?:property|name|itemprop)\\s*=\\s*["']${escaped}["'][^>]*>`, 'i')
   ];
   for (const pattern of patterns) {
-    let match;
-    while ((match = pattern.exec(html))) {
-      const candidate = normalizeUrl(decodeEntities(match[1]), baseUrl);
-      if (isLikelyArticleUrl(candidate, preferredHost)) values.push(candidate);
-    }
-  }
-  return [...new Set(values)].sort((a, b) => {
-    const aPreferred = preferredHost && publisherHost(a).endsWith(preferredHost) ? 1 : 0;
-    const bPreferred = preferredHost && publisherHost(b).endsWith(preferredHost) ? 1 : 0;
-    return bPreferred - aPreferred;
-  });
-}
-
-function googleDecodingParams(html) {
-  const signature = html.match(/data-n-a-sg=["']([^"']+)["']/i)?.[1];
-  const timestamp = html.match(/data-n-a-ts=["']([^"']+)["']/i)?.[1];
-  return signature && timestamp ? { signature: decodeEntities(signature), timestamp } : null;
-}
-
-async function decodeGoogleNewsBatch(token, params, options = {}) {
-  const fetchImpl = options.fetchImpl || globalThis.fetch;
-  const locale = 'es-ES';
-  const country = 'ES';
-  const request = [
-    'garturlreq',
-    [[locale, country, ['FINANCE_TOP_INDICES', 'WEB_TEST_1_0_0'], null, null, 1, 1, 'ES:es', null, 180, null, null, null, null, null, 0, 1], locale, country, 1, [2, 3, 4, 8], 1, 0, '655000234', 0, 0, null, 0],
-    token,
-    Number(params.timestamp),
-    params.signature,
-  ];
-  const rpc = [['Fbv4je', JSON.stringify(request), null, 'generic']];
-  const body = new URLSearchParams({ 'f.req': JSON.stringify([[rpc]]) });
-  const response = await fetchImpl('https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je', {
-    method: 'POST',
-    signal: AbortSignal.timeout(options.timeoutMs || DEFAULT_TIMEOUT_MS),
-    headers: {
-      'user-agent': USER_AGENT,
-      'content-type': 'application/x-www-form-urlencoded;charset=UTF-8',
-      'accept-language': 'es-ES,es;q=0.9',
-    },
-    body,
-  });
-  if (!response.ok) throw new Error(`Google News decoder HTTP ${response.status}`);
-  const text = await response.text();
-  const lines = text.split('\n').filter(line => line.trim().startsWith('[['));
-  for (const line of lines) {
-    const outer = safeJsonParse(line);
-    const innerText = outer?.[0]?.[2];
-    const inner = typeof innerText === 'string' ? safeJsonParse(innerText) : null;
-    const candidate = normalizeUrl(inner?.[1]);
-    if (isLikelyArticleUrl(candidate)) return candidate;
-  }
-  const fallback = text.match(/https?:\\?\/\\?\/[^"\\\s]+/g) || [];
-  for (const raw of fallback) {
-    const candidate = normalizeUrl(raw.replace(/\\\//g, '/').replace(/\\u0026/g, '&'));
-    if (isLikelyArticleUrl(candidate)) return candidate;
-  }
-  return null;
-}
-
-async function resolveArticleUrl(url, options = {}) {
-  const normalized = normalizeUrl(url);
-  if (!normalized) throw new Error('URL de noticia no válida');
-  if (!isGoogleNewsUrl(normalized)) return { url: normalized, resolved: false, method: 'direct' };
-
-  const decoded = decodeGoogleNewsToken(normalized);
-  if (decoded) return { url: decoded, resolved: true, method: 'google-token' };
-
-  const preferredHost = publisherHost(options.publisherUrl);
-  const page = await fetchHtml(normalized, options);
-  if (!isGoogleNewsUrl(page.url)) return { url: page.url, resolved: true, method: 'redirect' };
-
-  const embedded = directUrlsFromGoogleHtml(page.html, page.url, preferredHost)[0];
-  if (embedded) return { url: embedded, resolved: true, method: 'google-html' };
-
-  const params = googleDecodingParams(page.html);
-  const token = new URL(normalized).pathname.split('/').filter(Boolean).pop();
-  if (params && token) {
-    try {
-      const batchUrl = await decodeGoogleNewsBatch(token, params, options);
-      if (batchUrl) return { url: batchUrl, resolved: true, method: 'google-batchexecute' };
-    } catch (error) {
-      if (options.debug) console.warn(`No se pudo decodificar Google News: ${error.message}`);
-    }
-  }
-  return { url: normalized, resolved: false, method: 'google-unresolved' };
-}
-
-function metaContent(html, names) {
-  for (const name of names) {
-    const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const patterns = [
-      new RegExp(`<meta[^>]+(?:name|property|itemprop)=["']${escaped}["'][^>]+content=["']([^"']*)["']`, 'i'),
-      new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]+(?:name|property|itemprop)=["']${escaped}["']`, 'i'),
-    ];
-    for (const pattern of patterns) {
-      const match = html.match(pattern);
-      if (match?.[1]) return cleanText(match[1]);
-    }
+    const match = String(html || '').match(pattern);
+    if (match) return stripTags(match[1]);
   }
   return '';
 }
 
-function walkJson(value, visit) {
-  if (Array.isArray(value)) return value.forEach(item => walkJson(item, visit));
-  if (!value || typeof value !== 'object') return;
-  visit(value);
-  for (const child of Object.values(value)) walkJson(child, visit);
-}
-
-function jsonLdArticles(html) {
-  const articles = [];
-  const regex = /<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
-  let match;
-  while ((match = regex.exec(html))) {
-    const parsed = safeJsonParse(decodeEntities(match[1]).trim());
-    if (!parsed) continue;
-    walkJson(parsed, object => {
-      const types = Array.isArray(object['@type']) ? object['@type'] : [object['@type']];
-      if (types.some(type => /(?:NewsArticle|Article|ReportageNewsArticle|BlogPosting)/i.test(String(type || '')))) {
-        articles.push(object);
-      }
-    });
-  }
-  return articles.sort((a, b) => String(b.articleBody || '').length - String(a.articleBody || '').length);
-}
-
-function paragraphText(html) {
-  const paragraphs = [];
-  const regex = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
-  let match;
-  while ((match = regex.exec(html))) {
-    const text = cleanText(match[1]);
-    if (text.length < 40 || /^(?:publicidad|advertisement|lee tambi[eé]n|m[aá]s informaci[oó]n)\b/i.test(text)) continue;
-    if (!paragraphs.includes(text)) paragraphs.push(text);
-  }
-  return paragraphs.join('\n\n');
-}
-
-function candidateHtmlBlocks(html) {
-  const cleaned = html
-    .replace(/<(script|style|noscript|svg|nav|footer|aside|form|button)[^>]*>[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<!--([\s\S]*?)-->/g, ' ');
-  const blocks = [];
+function canonicalUrl(html, baseUrl) {
   const patterns = [
-    /<article\b[^>]*>([\s\S]*?)<\/article>/gi,
-    /<main\b[^>]*>([\s\S]*?)<\/main>/gi,
-    /<(?:div|section)\b[^>]*(?:class|id)=["'][^"']*(?:article|story|post|content|body|texto|noticia)[^"']*["'][^>]*>([\s\S]*?)<\/(?:div|section)>/gi,
+    /<link\b[^>]*\brel\s*=\s*["'][^"']*canonical[^"']*["'][^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>/i,
+    /<link\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*\brel\s*=\s*["'][^"']*canonical[^"']*["'][^>]*>/i
   ];
   for (const pattern of patterns) {
+    const match = String(html || '').match(pattern);
+    const url = match ? safeUrl(decodeHtmlEntities(match[1]), baseUrl) : '';
+    if (url) return url;
+  }
+  return '';
+}
+
+function findFirstTagText(html, tag) {
+  const match = String(html || '').match(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i'));
+  return match ? stripTags(match[1]) : '';
+}
+
+function toParagraphs(value) {
+  const values = Array.isArray(value) ? value : [value];
+  const output = [];
+  for (const item of values) {
+    const text = stripTags(item);
+    if (!text) continue;
+    const parts = text
+      .split(/\n{2,}|(?<=[.!?â€¦])\s+(?=[A-ZÃÃ‰ÃÃ“ÃšÃ‘Â¿Â¡])/)
+      .map(normalizeWhitespace)
+      .filter(Boolean);
+    output.push(...(parts.length ? parts : [text]));
+  }
+  return deduplicateParagraphs(output);
+}
+
+function deduplicateParagraphs(paragraphs) {
+  const result = [];
+  const seen = new Set();
+
+  for (const paragraph of paragraphs || []) {
+    const clean = normalizeWhitespace(paragraph);
+    if (!clean) continue;
+    const key = clean
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    result.push(clean);
+  }
+
+  return result;
+}
+
+function acceptableParagraph(text) {
+  const clean = normalizeWhitespace(text);
+  if (clean.length < 35) return false;
+  const words = clean.split(/\s+/).filter(Boolean);
+  if (words.length < 6) return false;
+  if (BOILERPLATE_RE.test(clean) && clean.length < 240) return false;
+  if (/^(?:inicio|portada|men[uÃº]|buscar|resultados|clasificaci[oÃ³]n)$/i.test(clean)) return false;
+  const letters = (clean.match(/[A-Za-zÃÃ‰ÃÃ“ÃšÃœÃ‘Ã¡Ã©Ã­Ã³ÃºÃ¼Ã±]/g) || []).length;
+  return letters / clean.length >= 0.45;
+}
+
+function paragraphsFromHtmlBlock(block) {
+  const cleaned = removeNonContentHtml(block);
+  const paragraphs = [];
+  const re = /<p\b[^>]*>([\s\S]*?)<\/p>/gi;
+  let match;
+  while ((match = re.exec(cleaned))) {
+    const text = stripTags(match[1]);
+    if (acceptableParagraph(text)) paragraphs.push(text);
+  }
+  return deduplicateParagraphs(paragraphs);
+}
+
+function htmlBodyCandidates(html) {
+  const candidates = [];
+  const source = String(html || '');
+  const selectors = [
+    { method: 'html:article', re: /<article\b[^>]*>[\s\S]*?<\/article>/gi, weight: 2400 },
+    { method: 'html:itemprop-articleBody', re: /<(?:div|section)\b[^>]*itemprop\s*=\s*["']articleBody["'][^>]*>[\s\S]*?<\/(?:div|section)>/gi, weight: 2200 },
+    { method: 'html:main', re: /<main\b[^>]*>[\s\S]*?<\/main>/gi, weight: 1200 }
+  ];
+
+  for (const selector of selectors) {
     let match;
-    while ((match = pattern.exec(cleaned))) {
-      const text = paragraphText(match[1]);
-      if (text.length >= 200) blocks.push(text);
+    let count = 0;
+    while ((match = selector.re.exec(source)) && count < 12) {
+      const paragraphs = paragraphsFromHtmlBlock(match[0]);
+      const content = paragraphs.join('\n\n');
+      if (content) candidates.push({ ...selector, paragraphs, content });
+      count += 1;
     }
   }
-  const allParagraphs = paragraphText(cleaned);
-  if (allParagraphs.length >= 200) blocks.push(allParagraphs);
-  return [...new Set(blocks)].sort((a, b) => b.length - a.length);
+
+  const allParagraphs = paragraphsFromHtmlBlock(source);
+  if (allParagraphs.length) {
+    candidates.push({
+      method: 'html:p',
+      weight: 0,
+      paragraphs: allParagraphs,
+      content: allParagraphs.join('\n\n')
+    });
+  }
+
+  return candidates;
+}
+
+function jsonLdObjects(value, output = []) {
+  if (!value) return output;
+  if (Array.isArray(value)) {
+    for (const item of value) jsonLdObjects(item, output);
+    return output;
+  }
+  if (typeof value !== 'object') return output;
+  output.push(value);
+  if (value['@graph']) jsonLdObjects(value['@graph'], output);
+  if (value.mainEntity) jsonLdObjects(value.mainEntity, output);
+  if (value.itemListElement) jsonLdObjects(value.itemListElement, output);
+  return output;
+}
+
+function jsonLdCandidates(html) {
+  const candidates = [];
+  const scripts = String(html || '').matchAll(
+    /<script\b[^>]*type\s*=\s*["']application\/ld\+json(?:;[^"']*)?["'][^>]*>([\s\S]*?)<\/script>/gi
+  );
+
+  for (const script of scripts) {
+    let raw = script[1].trim().replace(/^<!--|-->$/g, '').trim();
+    if (!raw) continue;
+    raw = decodeHtmlEntities(raw);
+
+    let parsed;
+    try {
+      parsed = JSON.parse(raw);
+    } catch {
+      continue;
+    }
+
+    for (const object of jsonLdObjects(parsed)) {
+      const body = object.articleBody || object.text;
+      const paragraphs = body ? toParagraphs(body) : [];
+      const content = paragraphs.join('\n\n');
+      const type = Array.isArray(object['@type']) ? object['@type'].join(',') : object['@type'] || '';
+      const articleType = /Article|News|Reportage|BlogPosting/i.test(String(type));
+      if (content) {
+        candidates.push({
+          method: 'json-ld:articleBody',
+          weight: articleType ? 5000 : 3200,
+          paragraphs,
+          content,
+          title: stripTags(object.headline || object.name || ''),
+          description: stripTags(object.description || ''),
+          author: authorName(object.author),
+          datePublished: normalizeWhitespace(object.datePublished || '')
+        });
+      } else if (articleType) {
+        candidates.push({
+          method: 'json-ld:metadata',
+          weight: -1000,
+          paragraphs: [],
+          content: '',
+          title: stripTags(object.headline || object.name || ''),
+          description: stripTags(object.description || ''),
+          author: authorName(object.author),
+          datePublished: normalizeWhitespace(object.datePublished || '')
+        });
+      }
+    }
+  }
+
+  return candidates;
 }
 
 function authorName(author) {
-  if (typeof author === 'string') return cleanText(author);
-  if (Array.isArray(author)) return author.map(authorName).filter(Boolean).join(', ');
-  return cleanText(author?.name || '');
+  if (!author) return '';
+  if (typeof author === 'string') return normalizeWhitespace(author);
+  if (Array.isArray(author)) return normalizeWhitespace(author.map(authorName).filter(Boolean).join(', '));
+  if (typeof author === 'object') return normalizeWhitespace(author.name || '');
+  return '';
 }
 
-function extractFromHtml(html, url, options = {}) {
-  const ld = jsonLdArticles(html)[0] || {};
-  const title = cleanText(ld.headline || metaContent(html, ['og:title', 'twitter:title']) || html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '');
-  const description = cleanText(ld.description || metaContent(html, ['description', 'og:description', 'twitter:description']));
-  const bodyCandidates = [cleanText(ld.articleBody || ''), ...candidateHtmlBlocks(html)].filter(Boolean);
-  let text = bodyCandidates.sort((a, b) => b.length - a.length)[0] || '';
-  if (text.length < 250 && description.length > text.length) text = description;
-  const maxChars = options.maxTextChars || DEFAULT_MAX_TEXT_CHARS;
-  if (text.length > maxChars) text = text.slice(0, maxChars).replace(/\s+\S*$/, '').trim();
-  const datePublished = cleanText(ld.datePublished || metaContent(html, ['article:published_time', 'datePublished', 'date']));
-  const publisher = cleanText(ld.publisher?.name || metaContent(html, ['og:site_name', 'application-name']));
-  const byline = authorName(ld.author) || metaContent(html, ['author', 'article:author']);
-  const blocked = BLOCKED_TEXT.some(pattern => pattern.test(cleanText(html).slice(0, 20_000)));
+function embeddedArticleBodyCandidates(html) {
+  const candidates = [];
+  const source = String(html || '');
+  const re = /["']articleBody["']\s*:\s*("(?:\\.|[^"\\])*")/gi;
+  let match;
+  let count = 0;
+
+  while ((match = re.exec(source)) && count < 20) {
+    count += 1;
+    try {
+      const value = JSON.parse(match[1]);
+      const paragraphs = toParagraphs(value);
+      const content = paragraphs.join('\n\n');
+      if (content) {
+        candidates.push({
+          method: 'embedded-json:articleBody',
+          weight: 3800,
+          paragraphs,
+          content
+        });
+      }
+    } catch {
+      // El fragmento no era una cadena JSON vÃ¡lida.
+    }
+  }
+
+  return candidates;
+}
+
+function scoreContentCandidate(candidate) {
+  const content = normalizeWhitespace(candidate.content);
+  if (!content) return -Infinity;
+  let score = (candidate.weight || 0) + Math.min(content.length, 30_000);
+  score += Math.min((candidate.paragraphs || []).length, 30) * 100;
+  if (BOILERPLATE_RE.test(content.slice(0, 500))) score -= 1200;
+  return score;
+}
+
+function chooseContentCandidate(candidates) {
+  return (candidates || [])
+    .filter(candidate => candidate && normalizeWhitespace(candidate.content))
+    .sort((a, b) => scoreContentCandidate(b) - scoreContentCandidate(a))[0] || null;
+}
+
+function extractArticleFromHtml(html, pageUrl = '', options = {}) {
+  options = normalizeOptions(options);
+  const minChars = positiveInteger(options.minChars, DEFAULT_MIN_CHARS);
+  const maxContentChars = positiveInteger(options.maxContentChars, DEFAULT_MAX_CONTENT_CHARS);
+  const diagnostics = Array.isArray(options.diagnostics) ? options.diagnostics : [];
+  const source = String(html || '').slice(0, positiveInteger(options.maxHtmlChars, DEFAULT_MAX_HTML_CHARS));
+
+  const jsonCandidates = jsonLdCandidates(source);
+  const allCandidates = [
+    ...jsonCandidates,
+    ...embeddedArticleBodyCandidates(source),
+    ...htmlBodyCandidates(source)
+  ];
+  const selected = chooseContentCandidate(allCandidates);
+  const metadata = jsonCandidates.find(candidate => candidate.title || candidate.description) || {};
+
+  const title =
+    selected?.title ||
+    metadata.title ||
+    metaContent(source, 'og:title') ||
+    metaContent(source, 'twitter:title') ||
+    findFirstTagText(source, 'h1') ||
+    findFirstTagText(source, 'title');
+
+  const description =
+    selected?.description ||
+    metadata.description ||
+    metaContent(source, 'description') ||
+    metaContent(source, 'og:description') ||
+    metaContent(source, 'twitter:description');
+
+  let content = normalizeWhitespace(selected?.content || '');
+  if (content.length > maxContentChars) content = content.slice(0, maxContentChars).trim();
+  const paragraphs = content ? deduplicateParagraphs(content.split(/\n{2,}/)) : [];
+  const charCount = content.length;
+  const wordCount = content ? content.split(/\s+/).filter(Boolean).length : 0;
+  const visiblePageText = stripTags(removeNonContentHtml(source)).slice(0, 5000);
+  const blocked = BLOCKED_RE.test(visiblePageText);
+  const paywall = PAYWALL_RE.test(visiblePageText);
+
+  if (!selected || charCount < minChars) {
+    const condition = blocked
+      ? 'La pÃ¡gina parece bloqueada o requiere una comprobaciÃ³n humana.'
+      : paywall
+        ? 'La pÃ¡gina parece estar limitada por una suscripciÃ³n.'
+        : `Contenido insuficiente: ${charCount} caracteres.`;
+    diagnostics.push(condition);
+    return {
+      ok: false,
+      error: condition,
+      reason: blocked ? 'blocked' : paywall ? 'paywall' : 'insufficient_content',
+      url: safeUrl(pageUrl),
+      finalUrl: safeUrl(pageUrl),
+      canonicalUrl: canonicalUrl(source, pageUrl),
+      title,
+      description,
+      content,
+      text: content,
+      articleBody: content,
+      paragraphs,
+      charCount,
+      wordCount,
+      extractionMethod: selected?.method || 'none',
+      diagnostics
+    };
+  }
+
   return {
-    url,
+    ok: true,
+    url: safeUrl(pageUrl),
+    finalUrl: safeUrl(pageUrl),
+    canonicalUrl: canonicalUrl(source, pageUrl),
     title,
     description,
-    text,
-    datePublished,
-    publisher,
-    byline,
-    wordCount: text ? text.split(/\s+/).length : 0,
-    extractionMethod: ld.articleBody ? 'json-ld' : text ? 'html-paragraphs' : 'metadata-only',
-    blocked,
+    author: selected.author || metadata.author || '',
+    datePublished: selected.datePublished || metadata.datePublished || '',
+    content,
+    text: content,
+    articleBody: content,
+    paragraphs,
+    charCount,
+    wordCount,
+    extractionMethod: selected.method,
+    paywallDetected: paywall,
+    diagnostics
   };
 }
 
-async function extractArticle(url, options = {}) {
-  const resolution = await resolveArticleUrl(url, options);
-  const page = await fetchHtml(resolution.url, options);
-  const article = extractFromHtml(page.html, page.url, options);
-  const minimumChars = options.minimumChars ?? 300;
-  const warnings = [];
-  if (article.blocked) warnings.push('La página muestra indicios de bloqueo, CAPTCHA o muro de pago.');
-  if (article.text.length < minimumChars) warnings.push(`Contenido insuficiente: ${article.text.length} caracteres.`);
+async function extractArticle(input, options = {}) {
+  options = normalizeOptions(options);
+  const minChars = positiveInteger(options.minChars, DEFAULT_MIN_CHARS);
+  const diagnostics = [];
+  const urls = collectInputUrls(input);
+
+  if (!urls.all.length) {
+    return failure('No se recibiÃ³ una URL vÃ¡lida del artÃ­culo.', 'invalid_url', {
+      title: sourceTitle(input),
+      sourceName: sourceName(input),
+      diagnostics
+    });
+  }
+
+  let articleUrl;
+  try {
+    articleUrl = await resolveArticleUrl(input, { ...options, diagnostics });
+  } catch (error) {
+    return failure(`No se pudo resolver la URL original: ${error.message}`, 'url_resolution_failed', {
+      sourceUrl: urls.all[0],
+      title: sourceTitle(input),
+      sourceName: sourceName(input),
+      diagnostics
+    });
+  }
+
+  if (!articleUrl) {
+    return failure(
+      'No se pudo resolver el enlace de Google Noticias hacia el medio original.',
+      'google_news_resolution_failed',
+      {
+        sourceUrl: urls.all[0],
+        title: sourceTitle(input),
+        sourceName: sourceName(input),
+        diagnostics
+      }
+    );
+  }
+
+  let response;
+  try {
+    response = await fetchText(articleUrl, options);
+  } catch (error) {
+    return failure(`No se pudo descargar el artÃ­culo: ${error.message}`, 'download_failed', {
+      sourceUrl: urls.all[0],
+      originalUrl: articleUrl,
+      finalUrl: articleUrl,
+      title: sourceTitle(input),
+      sourceName: sourceName(input),
+      diagnostics
+    });
+  }
+
+  if (!response.ok) {
+    return failure(`El medio respondiÃ³ con HTTP ${response.status}.`, 'http_error', {
+      httpStatus: response.status,
+      sourceUrl: urls.all[0],
+      originalUrl: articleUrl,
+      finalUrl: response.url,
+      title: sourceTitle(input),
+      sourceName: sourceName(input),
+      diagnostics
+    });
+  }
+
+  const contentType = String(response.contentType || '').toLowerCase();
+  if (contentType && !contentType.includes('html') && !contentType.includes('xhtml')) {
+    return failure(`Tipo de contenido no compatible: ${response.contentType}.`, 'unsupported_content_type', {
+      sourceUrl: urls.all[0],
+      originalUrl: articleUrl,
+      finalUrl: response.url,
+      title: sourceTitle(input),
+      sourceName: sourceName(input),
+      diagnostics
+    });
+  }
+
+  if (isGoogleNewsUrl(response.url)) {
+    return failure(
+      'La descarga sigue apuntando a Google Noticias; no se usarÃ¡ su pÃ¡gina como contenido periodÃ­stico.',
+      'google_news_not_resolved',
+      {
+        sourceUrl: urls.all[0],
+        originalUrl: articleUrl,
+        finalUrl: response.url,
+        title: sourceTitle(input),
+        sourceName: sourceName(input),
+        diagnostics
+      }
+    );
+  }
+
+  const extracted = extractArticleFromHtml(response.text, response.url || articleUrl, {
+    ...options,
+    minChars,
+    diagnostics
+  });
+
   return {
-    ...article,
-    requestedUrl: normalizeUrl(url),
-    resolutionMethod: resolution.method,
-    resolved: resolution.resolved || page.url !== normalizeUrl(url),
-    usable: !article.blocked && article.text.length >= minimumChars,
-    warnings,
+    ...extracted,
+    sourceUrl: urls.all[0],
+    originalUrl: articleUrl,
+    finalUrl: response.url || articleUrl,
+    title: extracted.title || sourceTitle(input),
+    sourceName: sourceName(input),
+    httpStatus: response.status
   };
 }
 
-module.exports = {
-  cleanText,
-  decodeEntities,
+function failure(error, reason, extra = {}) {
+  return {
+    ok: false,
+    error,
+    reason,
+    content: '',
+    text: '',
+    articleBody: '',
+    paragraphs: [],
+    charCount: 0,
+    wordCount: 0,
+    extractionMethod: 'none',
+    ...extra
+  };
+}
+
+function isSufficientArticle(result, minChars = DEFAULT_MIN_CHARS) {
+  if (!result || result.ok === false) return false;
+  const content = normalizeWhitespace(result.content || result.text || result.articleBody || '');
+  return content.length >= positiveInteger(minChars, DEFAULT_MIN_CHARS);
+}
+
+// ExportaciÃ³n compatible con ambos estilos:
+//   const extractArticle = require('./article-extractor');
+//   const { extractArticle, resolveArticleUrl } = require('./article-extractor');
+module.exports = extractArticle;
+Object.assign(module.exports, {
   extractArticle,
-  extractFromHtml,
-  fetchHtml,
-  isGoogleNewsUrl,
-  normalizeUrl,
+  extractArticleFromHtml,
+  extractArticleText: extractArticle,
+  fetchAndExtractArticle: extractArticle,
+  getArticleContent: extractArticle,
   resolveArticleUrl,
-};
+  resolveGoogleNewsUrl,
+  isGoogleNewsUrl,
+  isSufficientArticle,
+  collectInputUrls,
+  decodeGoogleIdLocally,
+  constants: {
+    DEFAULT_MIN_CHARS,
+    DEFAULT_TIMEOUT_MS,
+    DEFAULT_MAX_HTML_CHARS,
+    DEFAULT_MAX_CONTENT_CHARS
+  }
+});
