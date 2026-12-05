@@ -102,7 +102,7 @@ async function collectSource(candidate) {
     extractionMethod: article.extractionMethod,
     resolutionMethod: article.resolutionMethod,
     usable: article.usable,
-    warnings: article.warnings,
+    warnings: article.warnings || [],
   };
 }
 
