@@ -10,7 +10,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:42.661Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.162Z"
   },
   {
     "id": "494f762cd40770f9c1e4",
@@ -23,7 +23,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:42.654Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.115Z"
   },
   {
     "id": "9c598fd5743fdf948366",
@@ -36,7 +36,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:42.651Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.122Z"
   },
   {
     "id": "5d8edc87b0376f46c4bc",
@@ -49,7 +49,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:42.803Z",
+    "urlResolvedAt": "2026-12-05T12:58:26.357Z",
     "publisherName": "SPORT",
     "publisherUrl": "https://www.sport.es/",
     "rssDescription": "La respuesta de Real Madrid TV a Deco: \"Lo saben de sobra\" SPORT"
@@ -68,7 +68,7 @@
     "publisherUrl": "https://www.marca.com/",
     "originalUrl": "",
     "rssDescription": "Real Madrid TV replica a Deco por el caso Negreira con un “lo saben de sobra” MARCA",
-    "urlResolvedAt": "2026-12-05T12:36:42.818Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.424Z"
   },
   {
     "id": "d179377b7ea27ef55e53",
@@ -81,7 +81,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:42.843Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.395Z"
   },
   {
     "id": "8af6caea86488e454659",
@@ -94,7 +94,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:42.965Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.619Z"
   },
   {
     "id": "b02dae48f8839874b424",
@@ -110,7 +110,7 @@
     "publisherUrl": "https://okdiario.com/",
     "originalUrl": "",
     "rssDescription": "El Real Madrid activa la operación central OkDiario",
-    "urlResolvedAt": "2026-12-05T12:36:42.970Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.641Z"
   },
   {
     "id": "75f1a7a1e3f80277a60c",
@@ -123,7 +123,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:43.011Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.632Z"
   },
   {
     "id": "17883d8fc6e8128c7462",
@@ -136,7 +136,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:43.117Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.866Z"
   },
   {
     "id": "a50cd0d5ee1efbb411e6",
@@ -152,7 +152,7 @@
     "publisherUrl": "https://www.mundodeportivo.com/",
     "originalUrl": "",
     "rssDescription": "Real Madrid TV, contra Deco Mundo Deportivo",
-    "urlResolvedAt": "2026-12-05T12:36:43.133Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.879Z"
   },
   {
     "id": "9cde5922bfe7cfa35efc",
@@ -165,7 +165,7 @@
     "category": "Noticias",
     "note": "Referencia RSS: no es un articulo redactado ni una noticia verificada.",
     "originalUrl": "",
-    "urlResolvedAt": "2026-12-05T12:36:43.196Z"
+    "urlResolvedAt": "2026-12-05T12:58:26.862Z"
   },
   {
     "id": "756306cca32cda6d1898",
@@ -514,6 +514,21 @@
     "rssDescription": "El Real Madrid ya tiene fecha y hora para el primer partido del año Mundo Deportivo",
     "originalDate": "Sat, 05 Dec 2026 11:47:30 GMT",
     "discoveredAt": "2026-12-05T12:36:41.929Z",
+    "status": "pending_review",
+    "category": "Noticias",
+    "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
+  },
+  {
+    "id": "38d4771f5abf8920",
+    "title": "García Verdura pitará por cuarta vez al Real Madrid en su partido en San Mamés - OkDiario",
+    "sourceName": "Google Noticias - Real Madrid",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMm9HTF83dlQ2Ukx0WGhoaUdldWNRWmhUazhuSV9QVXRPNjN2RlQxWl9oa25VWU9ESDVHa0tGSUhXMldjNzJRYVEtbmFPLW1KNmpJb0p6Wm9PMEk3VDNyZnNkMlkwVUd3T2FfN3B6Z0pPMS1VNmxJbHJYQ211cVBmYVc1VGdyMzFXTTVINllHU2hldDlHRzQzWm1aUW5xRFo3bE9OZVBESXhRS0ZzaGZtNEhGUVR5c1BHRXFIVnZ30gHDAUFVX3lxTE1GWFFGY0EtVWdzVHN4SW1Ybzh6M0VibHd0bUZwaUhDU2ptWGk4VkcxcXB4VmczeFhEMFhFb0N6Mm5mTUpYYWJCeFlaam50bnE4ZEd3dFpQVmFzTGV0UFUyd216ZFdubUhiRDM2cHJTSndQSG0xUjJaYkFhU3JSVEFmU0NTdzItcVlYSS1oUERJSUJXTUF0c19hY2dWMlVKSG9TU3RFRVdqMkZHd3RGb05BQ3ZrQ1YxeEFLMWdPRDJLbkFEOA?oc=5",
+    "publisherName": "OkDiario",
+    "publisherUrl": "https://okdiario.com/",
+    "originalUrl": "",
+    "rssDescription": "García Verdura pitará por cuarta vez al Real Madrid en su partido en San Mamés OkDiario",
+    "originalDate": "Sat, 05 Dec 2026 12:47:25 GMT",
+    "discoveredAt": "2026-12-05T12:58:25.201Z",
     "status": "pending_review",
     "category": "Noticias",
     "note": "Referencia RSS pendiente de extracción y revisión; no es una noticia publicada."
