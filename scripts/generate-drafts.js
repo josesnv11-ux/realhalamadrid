@@ -19,6 +19,49 @@ function numberFromEnv(name, fallback, min, max) {
   return Number.isFinite(parsed) ? Math.min(max, Math.max(min, parsed)) : fallback;
 }
 
+function boundedInteger(value, fallback, min, max) {
+  const parsed = Number.parseInt(value, 10);
+  return Number.isFinite(parsed) ? Math.min(max, Math.max(min, parsed)) : fallback;
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isTransientHttpStatus(status) {
+  return status === 408 || status === 425 || status === 429 || (status >= 500 && status <= 599);
+}
+
+function isTransientGeminiError(error) {
+  if (!error) return false;
+  if (typeof error.transient === "boolean") return error.transient;
+  if (isTransientHttpStatus(Number(error.status))) return true;
+  const code = String(error.code || error.cause?.code || "").toUpperCase();
+  if (["ECONNRESET", "ECONNREFUSED", "EHOSTUNREACH", "ENETUNREACH", "ETIMEDOUT", "UND_ERR_CONNECT_TIMEOUT", "UND_ERR_HEADERS_TIMEOUT", "UND_ERR_SOCKET"].includes(code)) {
+    return true;
+  }
+  const message = String(error.message || error).toLowerCase();
+  return error.name === "AbortError" || /fetch failed|network|socket|timed?\s*out|timeout|aborted|temporar|overloaded|high demand|service unavailable/.test(message);
+}
+
+function geminiError(message, details = {}) {
+  const error = new Error(message, details.cause ? { cause: details.cause } : undefined);
+  error.name = "GeminiRequestError";
+  if (details.status) error.status = details.status;
+  if (details.retryAfterMs) error.retryAfterMs = details.retryAfterMs;
+  error.transient = Boolean(details.transient);
+  return error;
+}
+
+function retryAfterMs(response) {
+  const value = response?.headers?.get?.("retry-after");
+  if (!value) return 0;
+  const seconds = Number(value);
+  if (Number.isFinite(seconds)) return Math.max(0, seconds * 1000);
+  const date = Date.parse(value);
+  return Number.isFinite(date) ? Math.max(0, date - Date.now()) : 0;
+}
+
 function readJsonArray(file) {
   if (!fs.existsSync(file)) return [];
   const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -44,7 +87,7 @@ function normalizedTitle(value) {
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9ñ ]/g, " ")
+    .replace(/[^a-z0-9Ã± ]/g, " ")
     .replace(/\b(real|madrid|futbol|ultima|hora|directo|hoy|noticia|noticias)\b/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -143,7 +186,7 @@ async function collectSource(candidate, options = {}) {
   const rawUrl = normalizeUrl(candidate.sourceUrl || candidate.url || candidate.link);
   const warnings = [...new Set((article.warnings || []).filter(Boolean))];
   if (!article.usable && !warnings.length) {
-    warnings.push(`Contenido insuficiente: ${article.charCount || 0} caracteres; mínimo ${minChars}.`);
+    warnings.push(`Contenido insuficiente: ${article.charCount || 0} caracteres; mÃ­nimo ${minChars}.`);
   }
 
   return {
@@ -172,10 +215,10 @@ function diagnosticSummary(source) {
   try { host = new URL(source.sourceUrl).hostname; } catch { /* keep fallback */ }
   return [
     `host=${host}`,
-    `resolución=${source.resolutionMethod}`,
-    `extracción=${source.extractionMethod}`,
+    `resoluciÃ³n=${source.resolutionMethod}`,
+    `extracciÃ³n=${source.extractionMethod}`,
     `caracteres=${source.charCount || 0}`,
-    `párrafos=${source.diagnostics?.extractionCandidates?.[0]?.paragraphs || 0}`
+    `pÃ¡rrafos=${source.diagnostics?.extractionCandidates?.[0]?.paragraphs || 0}`
   ].join(", ");
 }
 
@@ -186,14 +229,14 @@ async function collectGroupSources(group, options = {}) {
   const sources = [];
 
   settled.forEach((result, index) => {
-    const title = selected[index]?.title || "sin título";
+    const title = selected[index]?.title || "sin tÃ­tulo";
     if (result.status === "fulfilled") {
       const source = result.value;
       if (source.usable) {
         sources.push(source);
         console.log(`Fuente utilizable (${title}): ${diagnosticSummary(source)}.`);
       } else {
-        const reason = (source.warnings || []).join(" ") || "El extractor no devolvió un motivo.";
+        const reason = (source.warnings || []).join(" ") || "El extractor no devolviÃ³ un motivo.";
         console.warn(`Fuente insuficiente (${title}): ${reason} [${diagnosticSummary(source)}]`);
         if (process.env.DEBUG_EXTRACTION === "1") console.warn(JSON.stringify(source.diagnostics, null, 2));
       }
@@ -216,28 +259,28 @@ function sourcePacket(sources) {
       source.publishedAt ? `Fecha: ${source.publishedAt}` : "",
       source.byline ? `Firma: ${source.byline}` : "",
       `Titular original: ${source.articleTitle || source.sourceTitle}`,
-      `Texto extraído (${source.extractionMethod}, ${source.charCount} caracteres):`,
+      `Texto extraÃ­do (${source.extractionMethod}, ${source.charCount} caracteres):`,
       text
     ].filter(Boolean).join("\n");
   }).join("\n\n---\n\n");
 }
 
 function buildPrompt(sources) {
-  return `Eres redactor de Real Hala Madrid. Redacta una pieza original en español usando EXCLUSIVAMENTE los hechos contenidos en las fuentes incluidas al final.
+  return `Eres redactor de Real Hala Madrid. Redacta una pieza original en espaÃ±ol usando EXCLUSIVAMENTE los hechos contenidos en las fuentes incluidas al final.
 
 REGLAS OBLIGATORIAS:
 - No inventes datos, cifras, declaraciones ni contexto.
 - Atribuye con claridad rumores, exclusivas, opiniones y versiones no oficiales al medio o persona que corresponda.
-- Si las fuentes discrepan, explica la discrepancia; no elijas una versión sin indicarlo.
+- Si las fuentes discrepan, explica la discrepancia; no elijas una versiÃ³n sin indicarlo.
 - No copies frases largas. Parafrasea salvo citas breves necesarias.
-- No presentes como oficial algo que la fuente describe como posibilidad, interés o negociación.
-- Si una fuente contiene dos asuntos independientes, no los mezcles artificialmente. Elige el asunto principal y menciona el segundo solo si es necesario para entender la misma información.
-- Incluye al final comprobaciones concretas para una revisión humana.
+- No presentes como oficial algo que la fuente describe como posibilidad, interÃ©s o negociaciÃ³n.
+- Si una fuente contiene dos asuntos independientes, no los mezcles artificialmente. Elige el asunto principal y menciona el segundo solo si es necesario para entender la misma informaciÃ³n.
+- Incluye al final comprobaciones concretas para una revisiÃ³n humana.
 - El texto debe superar ${numberFromEnv("MIN_DRAFT_CHARS", 1200, 700, 5000)} caracteres entre summary y paragraphs.
 
-Devuelve SOLO JSON válido con esta forma exacta:
+Devuelve SOLO JSON vÃ¡lido con esta forma exacta:
 {
-  "informationType": "información confirmada | información atribuida | rumor | análisis",
+  "informationType": "informaciÃ³n confirmada | informaciÃ³n atribuida | rumor | anÃ¡lisis",
   "title": "titular principal prudente",
   "headlineOptions": {
     "informative": "titular informativo",
@@ -245,8 +288,8 @@ Devuelve SOLO JSON válido con esta forma exacta:
     "seo": "titular SEO natural"
   },
   "summary": "resumen de 2 o 3 frases",
-  "paragraphs": ["párrafo 1", "párrafo 2", "párrafo 3", "párrafo 4"],
-  "verificationNeeded": ["comprobación 1", "comprobación 2"]
+  "paragraphs": ["pÃ¡rrafo 1", "pÃ¡rrafo 2", "pÃ¡rrafo 3", "pÃ¡rrafo 4"],
+  "verificationNeeded": ["comprobaciÃ³n 1", "comprobaciÃ³n 2"]
 }
 
 FUENTES:
@@ -259,44 +302,81 @@ function parseJsonResponse(text) {
     const start = cleaned.indexOf("{");
     const end = cleaned.lastIndexOf("}");
     if (start >= 0 && end > start) return JSON.parse(cleaned.slice(start, end + 1));
-    throw new Error("Gemini no devolvió JSON válido");
+    throw new Error("Gemini no devolviÃ³ JSON vÃ¡lido");
   }
 }
 
 async function callGemini(prompt, options = {}) {
   const apiKey = options.apiKey || process.env.GEMINI_API_KEY;
   if (!apiKey) throw new Error("Falta GEMINI_API_KEY");
-  const model = options.model || process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = options.model || process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   const fetchImpl = options.fetch || globalThis.fetch;
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), numberFromEnv("GEMINI_TIMEOUT_MS", 60_000, 5_000, 180_000));
+  const attempts = boundedInteger(options.maxAttempts, numberFromEnv("GEMINI_MAX_ATTEMPTS", 3, 1, 5), 1, 5);
+  const attemptTimeoutMs = boundedInteger(options.timeoutMs, numberFromEnv("GEMINI_TIMEOUT_MS", 30_000, 5_000, 120_000), 100, 120_000);
+  const totalTimeoutMs = boundedInteger(options.totalTimeoutMs, numberFromEnv("GEMINI_TOTAL_TIMEOUT_MS", 90_000, 10_000, 300_000), 100, 300_000);
+  const retryBaseMs = boundedInteger(options.retryBaseMs, numberFromEnv("GEMINI_RETRY_BASE_MS", 1_500, 250, 10_000), 0, 10_000);
+  const retryMaxMs = boundedInteger(options.retryMaxMs, numberFromEnv("GEMINI_RETRY_MAX_MS", 10_000, 1_000, 30_000), 0, 30_000);
+  const wait = options.sleep || sleep;
+  const random = options.random || Math.random;
+  const startedAt = Date.now();
+  let lastError;
 
-  try {
-    const response = await fetchImpl(endpoint, {
-      method: "POST",
-      signal: controller.signal,
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: {
-          temperature: 0.35,
-          topP: 0.9,
-          maxOutputTokens: 4096,
-          responseMimeType: "application/json"
-        }
-      })
-    });
-    const payload = await response.json().catch(() => ({}));
-    if (!response.ok) {
-      throw new Error(`Gemini HTTP ${response.status}: ${payload.error?.message || JSON.stringify(payload).slice(0, 500)}`);
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    const remainingMs = totalTimeoutMs - (Date.now() - startedAt);
+    if (remainingMs <= 0) break;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), Math.min(attemptTimeoutMs, remainingMs));
+
+    try {
+      const response = await fetchImpl(endpoint, {
+        method: "POST",
+        signal: controller.signal,
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          generationConfig: {
+            temperature: 0.35,
+            topP: 0.9,
+            maxOutputTokens: 4096,
+            responseMimeType: "application/json"
+          }
+        })
+      });
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw geminiError(
+          `Gemini HTTP ${response.status}: ${payload.error?.message || JSON.stringify(payload).slice(0, 500)}`,
+          { status: response.status, transient: isTransientHttpStatus(response.status), retryAfterMs: retryAfterMs(response) }
+        );
+      }
+      const text = (payload.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("");
+      if (!text) throw geminiError(`Gemini no devolviÃ³ texto (${payload.candidates?.[0]?.finishReason || "sin motivo"})`);
+      return parseJsonResponse(text);
+    } catch (error) {
+      if (error.name === "GeminiRequestError") {
+        lastError = error;
+      } else if (controller.signal.aborted || error.name === "AbortError") {
+        lastError = geminiError(`Gemini agotÃ³ el tiempo de espera de ${Math.min(attemptTimeoutMs, remainingMs)} ms`, { transient: true, cause: error });
+      } else {
+        lastError = geminiError(`Gemini: ${error.message || error}`, { transient: isTransientGeminiError(error), cause: error });
+      }
+
+      if (!isTransientGeminiError(lastError) || attempt >= attempts) throw lastError;
+
+      const exponential = Math.min(retryMaxMs, retryBaseMs * (2 ** (attempt - 1)));
+      const jittered = Math.round(exponential * (1 + (Math.max(0, random()) * 0.25)));
+      const delayMs = Math.max(lastError.retryAfterMs || 0, jittered);
+      const budgetLeft = totalTimeoutMs - (Date.now() - startedAt);
+      if (budgetLeft <= delayMs) break;
+      console.warn(`Fallo temporal de Gemini (${lastError.message}). Reintento ${attempt + 1}/${attempts} en ${delayMs} ms.`);
+      await wait(delayMs);
+    } finally {
+      clearTimeout(timer);
     }
-    const text = (payload.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("");
-    if (!text) throw new Error(`Gemini no devolvió texto (${payload.candidates?.[0]?.finishReason || "sin motivo"})`);
-    return parseJsonResponse(text);
-  } finally {
-    clearTimeout(timer);
   }
+
+  throw lastError || geminiError(`Gemini superÃ³ el lÃ­mite total de ${totalTimeoutMs} ms`, { transient: true });
 }
 
 function normalizeStringArray(value) {
@@ -323,7 +403,7 @@ function normalizeDraft(generated, sources) {
     status: "needs_fact_check",
     publicationStatus: "draft",
     autoPublish: false,
-    informationType: normalizeWhitespace(generated.informationType) || "información atribuida",
+    informationType: normalizeWhitespace(generated.informationType) || "informaciÃ³n atribuida",
     title: normalizeWhitespace(generated.title || headlineOptions.engaging || headlineOptions.informative),
     headlineOptions: {
       informative: normalizeWhitespace(headlineOptions.informative || generated.title),
@@ -345,11 +425,11 @@ function normalizeDraft(generated, sources) {
     notice: "BORRADOR NO VERIFICADO. No publicar sin leer las fuentes originales y confirmar que las atribuciones son fieles."
   };
 
-  if (!draft.title) throw new Error("El borrador no contiene título");
-  if (!summary || paragraphs.length < 3) throw new Error("El borrador no contiene resumen y al menos tres párrafos");
+  if (!draft.title) throw new Error("El borrador no contiene tÃ­tulo");
+  if (!summary || paragraphs.length < 3) throw new Error("El borrador no contiene resumen y al menos tres pÃ¡rrafos");
   const totalChars = summary.length + paragraphs.join("\n").length;
   const minimum = numberFromEnv("MIN_DRAFT_CHARS", 1200, 700, 5000);
-  if (totalChars < minimum) throw new Error(`Borrador demasiado corto: ${totalChars} caracteres; mínimo ${minimum}`);
+  if (totalChars < minimum) throw new Error(`Borrador demasiado corto: ${totalChars} caracteres; mÃ­nimo ${minimum}`);
   return draft;
 }
 
@@ -361,8 +441,22 @@ async function main(options = {}) {
   const pending = usableCandidates(candidates, drafts);
   const groups = groupCandidates(pending);
   const limit = numberFromEnv("DRAFT_LIMIT", 1, 1, 10);
+  const maxGroupsToScan = boundedInteger(
+    options.maxGroupsToScan,
+    numberFromEnv("MAX_CANDIDATE_GROUPS", Math.max(8, limit * 4), 1, 50),
+    1,
+    50
+  );
+  const maxGenerationGroups = boundedInteger(
+    options.maxGenerationGroups,
+    numberFromEnv("MAX_GENERATION_GROUPS", limit, 1, 10),
+    1,
+    10
+  );
   let created = 0;
+  let scannedGroups = 0;
   let usableGroups = 0;
+  let generationGroups = 0;
   const generationErrors = [];
 
   if (!pending.length) {
@@ -371,33 +465,45 @@ async function main(options = {}) {
   }
 
   for (const group of groups) {
-    if (created >= limit) break;
+    if (created >= limit || scannedGroups >= maxGroupsToScan || generationGroups >= maxGenerationGroups) break;
+    scannedGroups += 1;
     console.log(`Preparando borrador para: ${group[0].title}`);
     const sources = await collectGroupSources(group, options);
     if (!sources.length) {
-      console.warn("No se encontró contenido original accesible suficiente. No se llama a Gemini ni se crea un borrador.");
+      console.warn("No se encontrÃ³ contenido original accesible suficiente. No se llama a Gemini ni se crea un borrador.");
       continue;
     }
     usableGroups += 1;
+    generationGroups += 1;
 
     try {
       const generated = await callGemini(buildPrompt(sources), options);
       const draft = normalizeDraft(generated, sources);
       drafts.push(draft);
       created += 1;
+      writeJsonAtomic(draftsPath, drafts);
       console.log(`Borrador creado: ${draft.title}`);
     } catch (error) {
       generationErrors.push(error);
       console.error(`No se pudo crear el borrador para ${group[0].title}: ${error.message}`);
+      if (isTransientGeminiError(error)) {
+        console.warn("Gemini sigue temporalmente no disponible despuÃ©s de los reintentos. Se detiene la generaciÃ³n para no alargar ni sobrecargar la ejecuciÃ³n.");
+        break;
+      }
     }
   }
 
-  if (created) writeJsonAtomic(draftsPath, drafts);
   if (!created && usableGroups && generationErrors.length) {
-    throw new Error(`Había fuentes utilizables, pero falló la generación: ${generationErrors[0].message}`);
+    const permanentError = generationErrors.find((error) => !isTransientGeminiError(error));
+    if (permanentError) {
+      throw new Error(`HabÃ­a fuentes utilizables, pero fallÃ³ la generaciÃ³n: ${permanentError.message}`);
+    }
+    console.warn(`HabÃ­a fuentes utilizables, pero Gemini fallÃ³ temporalmente tras sus reintentos: ${generationErrors[0].message}. No se creÃ³ ningÃºn borrador; los existentes permanecen intactos.`);
+  } else if (!created && scannedGroups >= maxGroupsToScan) {
+    console.warn(`Se alcanzÃ³ el lÃ­mite de ${maxGroupsToScan} grupos revisados sin crear un borrador. La ejecuciÃ³n termina para evitar procesar decenas de noticias.`);
   }
-  console.log(`Proceso terminado. Borradores nuevos: ${created}. Total conservado: ${drafts.length}.`);
-  return { created, drafts };
+  console.log(`Proceso terminado. Grupos revisados: ${scannedGroups}. Llamadas de generaciÃ³n: ${generationGroups}. Borradores nuevos: ${created}. Total conservado: ${drafts.length}.`);
+  return { created, drafts, scannedGroups, generationGroups, generationErrors };
 }
 
 if (require.main === module) {
@@ -418,5 +524,7 @@ module.exports = {
   groupCandidates,
   usableCandidates,
   parseJsonResponse,
-  diagnosticSummary
+  diagnosticSummary,
+  isTransientGeminiError,
+  isTransientHttpStatus
 };
