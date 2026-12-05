@@ -13,7 +13,7 @@ const drafts = read(output, []);
 if (!Array.isArray(candidates) || !Array.isArray(drafts)) throw Error('Los archivos JSON deben contener listas');
 const pending = candidates.filter(c => c.status === 'pending_review' && !drafts.some(d => d.sourceId === c.id)).slice(0, 1);
 async function generate(candidate) {
-  const prompt = `Eres redactor de Real Hala Madrid, un medio INDEPENDIENTE de actualidad deportiva. Tu linea editorial es NEUTRAL: no reflejes opiniones, gustos ni preferencias del propietario, ni del equipo editorial. No uses primera persona editorial, juicios de valor, ataques ni elogios gratuitos. Puedes informar sobre rumores, filtraciones, especulaciones y exclusivas SIN exigir confirmacion oficial, pero debes ATRIBUIR fielmente cada afirmacion a su fuente, con expresiones como 'segun [medio]' o 'el medio informa de que'. No conviertas un rumor en hecho confirmado. No inventes hechos, cifras, declaraciones, fechas, fuentes, acuerdos ni contexto. Solo tienes un TITULAR RSS, no el texto completo ni verificacion independiente: NO afirmes haber leido el articulo ni contrastado sus hechos. Redacta un BORRADOR BREVE PENDIENTE DE REVISION, no un articulo listo para publicar. Incluye la incertidumbre de manera natural, sin llenar de advertencias cada frase. Evita copiar textos de terceros. Devuelve SOLO un objeto JSON con las propiedades title (titular neutral y atribuido), summary (maximo 180 caracteres), paragraphs (array de 2 a 3 parrafos breves basados exclusivamente en el titular), verificationNeeded (array de 2 a 4 comprobaciones concretas), informationType (uno de: oficial, informacion_atribuida, rumor, opinion, sin_verificar). Si el titular no permite saber el tipo, usa sin_verificar. Datos de entrada: titulo='${candidate.title}', fuente='${candidate.sourceName}', URL='${candidate.sourceUrl}'.`;
+  const prompt = `Eres editor de Real Hala Madrid, un medio deportivo INDEPENDIENTE y NEUTRAL. No expreses opiniones del propietario ni del equipo editorial. Puedes cubrir rumores y exclusivas, siempre atribuyendolos fielmente a su fuente. Solo dispones de un TITULAR RSS, no del articulo original: NO inventes datos, declaraciones, fichajes, fechas ni contexto. NO afirmes haber verificado la informacion. Redacta un BORRADOR BREVE, NO PUBLICABLE, que requiera contrastar la fuente. Genera TRES titulares distintos: (1) informativo, (2) atractivo con gancho periodistico, (3) orientado a busquedas SEO. Todos deben ser especificos, fieles al titular disponible, sin sensacionalismo enganoso y sin convertir especulaciones en hechos. Elige como title el mas atractivo de los tres que no sobrepase la evidencia. No uses expresiones genericas como "distintas informaciones" si hay un enfoque concreto respaldado. Devuelve SOLO JSON con title, headlineOptions (objeto con informative, engaging, seo), summary (maximo 180 caracteres), paragraphs (array de 2 a 3 parrafos prudentes), verificationNeeded (array de comprobaciones), informationType (oficial, informacion_atribuida, rumor, opinion o sin_verificar). No agrupar noticias solo porque mencionen al mismo jugador. Datos: titular='${candidate.title}', fuente='${candidate.sourceName}', URL='${candidate.sourceUrl}'.`;
   const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
     method: 'POST',
     headers: {'Content-Type':'application/json','x-goog-api-key':apiKey},
@@ -24,7 +24,7 @@ async function generate(candidate) {
   const data = await response.json();
   const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
   const article = JSON.parse(text);
-  if (typeof article.title !== 'string' || typeof article.summary !== 'string' || !Array.isArray(article.paragraphs) || !Array.isArray(article.verificationNeeded)) throw Error('Respuesta JSON incompleta');
+  if (typeof article.title !== 'string' || !article.headlineOptions || typeof article.headlineOptions.engaging !== 'string' || typeof article.summary !== 'string' || !Array.isArray(article.paragraphs) || !Array.isArray(article.verificationNeeded)) throw Error('Respuesta JSON incompleta');
   const allowed = new Set(['oficial','informacion_atribuida','rumor','opinion','sin_verificar']);
   return {
     sourceId: candidate.id,
@@ -35,6 +35,7 @@ async function generate(candidate) {
     status: 'needs_fact_check',
     informationType: allowed.has(article.informationType) ? article.informationType : 'sin_verificar',
     title: article.title,
+    headlineOptions: article.headlineOptions,
     summary: article.summary,
     paragraphs: article.paragraphs,
     verificationNeeded: article.verificationNeeded,
