@@ -970,6 +970,35 @@ function isSufficientArticle(result, minChars = DEFAULT_MIN_CHARS) {
 // ExportaciÃ³n compatible con ambos estilos:
 //   const extractArticle = require('./article-extractor');
 //   const { extractArticle, resolveArticleUrl } = require('./article-extractor');
+function decodeEntities(text) {
+  const entities = {
+    amp: "&",
+    lt: "<",
+    gt: ">",
+    quot: '"',
+    apos: "'",
+    nbsp: " "
+  };
+
+  return String(text || "").replace(
+    /&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi,
+    (match, entity) => {
+      if (entity.startsWith("#")) {
+        const hex = entity.toLowerCase().startsWith("#x");
+        const number = parseInt(entity.slice(hex ? 2 : 1), hex ? 16 : 10);
+
+        return Number.isInteger(number) &&
+          number >= 0 &&
+          number <= 0x10ffff &&
+          !(number >= 0xd800 && number <= 0xdfff)
+          ? String.fromCodePoint(number)
+          : match;
+      }
+
+      return entities[entity.toLowerCase()] ?? match;
+    }
+  );
+}
 module.exports = extractArticle;
 Object.assign(module.exports, {
   extractArticle,
