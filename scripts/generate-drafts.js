@@ -13,6 +13,7 @@ const {
 const root = path.resolve(__dirname, "..");
 const candidatesFile = path.join(root, "data", "candidates.json");
 const draftsFile = path.join(root, "data", "drafts.json");
+const newsFile = path.join(root, "data", "news.json");
 
 function numberFromEnv(name, fallback, min, max) {
   const parsed = Number.parseInt(process.env[name] || "", 10);
@@ -69,6 +70,18 @@ function readJsonArray(file) {
   return parsed;
 }
 
+function readNewsItems(file) {
+  if (!fs.existsSync(file)) return [];
+  const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (Array.isArray(parsed)) return parsed;
+  if (parsed && typeof parsed === "object") {
+    for (const key of ["news", "articles", "items", "posts"]) {
+      if (Array.isArray(parsed[key])) return parsed[key];
+    }
+  }
+  throw new Error(`${path.relative(root, file)} debe contener una lista o un objeto con news, articles, items o posts`);
+}
+
 function writeJsonAtomic(file, value) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const temp = `${file}.${process.pid}.tmp`;
@@ -87,7 +100,7 @@ function normalizedTitle(value) {
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9Ã± ]/g, " ")
+    .replace(/[^a-z0-9ñ ]/g, " ")
     .replace(/\b(real|madrid|futbol|ultima|hora|directo|hoy|noticia|noticias)\b/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -161,17 +174,32 @@ function isAlreadyProcessed(candidate, ids, urls, drafts) {
   return drafts.some((draft) => normalizedTitle(draft.sourceTitle || "") === title && title.length > 20);
 }
 
-function usableCandidates(candidates, drafts) {
-  const ids = processedSourceIds(drafts);
-  const urls = processedUrls(drafts);
-  return candidates
+function usableCandidates(candidates, drafts, published = []) {
+  const processed = [...drafts, ...published];
+  const ids = processedSourceIds(processed);
+  const urls = processedUrls(processed);
+  const eligible = candidates
     .filter((candidate) => candidate && candidate.title && (candidate.resolvedUrl || candidate.originalUrl || candidate.sourceUrl || candidate.url))
-    .filter((candidate) => !isAlreadyProcessed(candidate, ids, urls, drafts))
+    .filter((candidate) => !isAlreadyProcessed(candidate, ids, urls, processed))
     .sort((a, b) => {
       const da = Date.parse(a.publishedAt || a.originalDate || a.collectedAt || 0) || 0;
       const db = Date.parse(b.publishedAt || b.originalDate || b.collectedAt || 0) || 0;
       return db - da;
     });
+
+  const seenIds = new Set();
+  const seenUrls = new Set();
+  const seenTitles = new Set();
+  return eligible.filter((candidate) => {
+    const id = String(sourceId(candidate));
+    const url = normalizeUrl(candidate.resolvedUrl || candidate.originalUrl || candidate.sourceUrl || candidate.url);
+    const title = normalizedTitle(candidate.title);
+    if (seenIds.has(id) || (url && seenUrls.has(url)) || (title && seenTitles.has(title))) return false;
+    seenIds.add(id);
+    if (url) seenUrls.add(url);
+    if (title) seenTitles.add(title);
+    return true;
+  });
 }
 
 async function collectSource(candidate, options = {}) {
@@ -186,7 +214,7 @@ async function collectSource(candidate, options = {}) {
   const rawUrl = normalizeUrl(candidate.sourceUrl || candidate.url || candidate.link);
   const warnings = [...new Set((article.warnings || []).filter(Boolean))];
   if (!article.usable && !warnings.length) {
-    warnings.push(`Contenido insuficiente: ${article.charCount || 0} caracteres; mÃ­nimo ${minChars}.`);
+    warnings.push(`Contenido insuficiente: ${article.charCount || 0} caracteres; mínimo ${minChars}.`);
   }
 
   return {
@@ -215,10 +243,10 @@ function diagnosticSummary(source) {
   try { host = new URL(source.sourceUrl).hostname; } catch { /* keep fallback */ }
   return [
     `host=${host}`,
-    `resoluciÃ³n=${source.resolutionMethod}`,
-    `extracciÃ³n=${source.extractionMethod}`,
+    `resolución=${source.resolutionMethod}`,
+    `extracción=${source.extractionMethod}`,
     `caracteres=${source.charCount || 0}`,
-    `pÃ¡rrafos=${source.diagnostics?.extractionCandidates?.[0]?.paragraphs || 0}`
+    `párrafos=${source.diagnostics?.extractionCandidates?.[0]?.paragraphs || 0}`
   ].join(", ");
 }
 
@@ -229,14 +257,14 @@ async function collectGroupSources(group, options = {}) {
   const sources = [];
 
   settled.forEach((result, index) => {
-    const title = selected[index]?.title || "sin tÃ­tulo";
+    const title = selected[index]?.title || "sin título";
     if (result.status === "fulfilled") {
       const source = result.value;
       if (source.usable) {
         sources.push(source);
         console.log(`Fuente utilizable (${title}): ${diagnosticSummary(source)}.`);
       } else {
-        const reason = (source.warnings || []).join(" ") || "El extractor no devolviÃ³ un motivo.";
+        const reason = (source.warnings || []).join(" ") || "El extractor no devolvió un motivo.";
         console.warn(`Fuente insuficiente (${title}): ${reason} [${diagnosticSummary(source)}]`);
         if (process.env.DEBUG_EXTRACTION === "1") console.warn(JSON.stringify(source.diagnostics, null, 2));
       }
@@ -259,28 +287,28 @@ function sourcePacket(sources) {
       source.publishedAt ? `Fecha: ${source.publishedAt}` : "",
       source.byline ? `Firma: ${source.byline}` : "",
       `Titular original: ${source.articleTitle || source.sourceTitle}`,
-      `Texto extraÃ­do (${source.extractionMethod}, ${source.charCount} caracteres):`,
+      `Texto extraído (${source.extractionMethod}, ${source.charCount} caracteres):`,
       text
     ].filter(Boolean).join("\n");
   }).join("\n\n---\n\n");
 }
 
 function buildPrompt(sources) {
-  return `Eres redactor de Real Hala Madrid. Redacta una pieza original en espaÃ±ol usando EXCLUSIVAMENTE los hechos contenidos en las fuentes incluidas al final.
+  return `Eres redactor de Real Hala Madrid. Redacta una pieza original en español usando EXCLUSIVAMENTE los hechos contenidos en las fuentes incluidas al final.
 
 REGLAS OBLIGATORIAS:
 - No inventes datos, cifras, declaraciones ni contexto.
 - Atribuye con claridad rumores, exclusivas, opiniones y versiones no oficiales al medio o persona que corresponda.
-- Si las fuentes discrepan, explica la discrepancia; no elijas una versiÃ³n sin indicarlo.
+- Si las fuentes discrepan, explica la discrepancia; no elijas una versión sin indicarlo.
 - No copies frases largas. Parafrasea salvo citas breves necesarias.
-- No presentes como oficial algo que la fuente describe como posibilidad, interÃ©s o negociaciÃ³n.
-- Si una fuente contiene dos asuntos independientes, no los mezcles artificialmente. Elige el asunto principal y menciona el segundo solo si es necesario para entender la misma informaciÃ³n.
-- Incluye al final comprobaciones concretas para una revisiÃ³n humana.
+- No presentes como oficial algo que la fuente describe como posibilidad, interés o negociación.
+- Si una fuente contiene dos asuntos independientes, no los mezcles artificialmente. Elige el asunto principal y menciona el segundo solo si es necesario para entender la misma información.
+- Incluye al final señales concretas de verificación para la auditoría automática.
 - El texto debe superar ${numberFromEnv("MIN_DRAFT_CHARS", 1200, 700, 5000)} caracteres entre summary y paragraphs.
 
-Devuelve SOLO JSON vÃ¡lido con esta forma exacta:
+Devuelve SOLO JSON válido con esta forma exacta:
 {
-  "informationType": "informaciÃ³n confirmada | informaciÃ³n atribuida | rumor | anÃ¡lisis",
+  "informationType": "información confirmada | información atribuida | rumor | análisis",
   "title": "titular principal prudente",
   "headlineOptions": {
     "informative": "titular informativo",
@@ -288,8 +316,8 @@ Devuelve SOLO JSON vÃ¡lido con esta forma exacta:
     "seo": "titular SEO natural"
   },
   "summary": "resumen de 2 o 3 frases",
-  "paragraphs": ["pÃ¡rrafo 1", "pÃ¡rrafo 2", "pÃ¡rrafo 3", "pÃ¡rrafo 4"],
-  "verificationNeeded": ["comprobaciÃ³n 1", "comprobaciÃ³n 2"]
+  "paragraphs": ["párrafo 1", "párrafo 2", "párrafo 3", "párrafo 4"],
+  "verificationNeeded": ["comprobación 1", "comprobación 2"]
 }
 
 FUENTES:
@@ -302,14 +330,14 @@ function parseJsonResponse(text) {
     const start = cleaned.indexOf("{");
     const end = cleaned.lastIndexOf("}");
     if (start >= 0 && end > start) return JSON.parse(cleaned.slice(start, end + 1));
-    throw new Error("Gemini no devolviÃ³ JSON vÃ¡lido");
+    throw new Error("Gemini no devolvió JSON válido");
   }
 }
 
 async function callGemini(prompt, options = {}) {
   const apiKey = options.apiKey || process.env.GEMINI_API_KEY;
   if (!apiKey) throw new Error("Falta GEMINI_API_KEY");
-  const model = options.model || process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+  const model = options.model || process.env.GEMINI_MODEL || "gemini-2.5-flash";
   const fetchImpl = options.fetch || globalThis.fetch;
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
   const attempts = boundedInteger(options.maxAttempts, numberFromEnv("GEMINI_MAX_ATTEMPTS", 3, 1, 5), 1, 5);
@@ -351,13 +379,13 @@ async function callGemini(prompt, options = {}) {
         );
       }
       const text = (payload.candidates?.[0]?.content?.parts || []).map((part) => part.text || "").join("");
-      if (!text) throw geminiError(`Gemini no devolviÃ³ texto (${payload.candidates?.[0]?.finishReason || "sin motivo"})`);
+      if (!text) throw geminiError(`Gemini no devolvió texto (${payload.candidates?.[0]?.finishReason || "sin motivo"})`);
       return parseJsonResponse(text);
     } catch (error) {
       if (error.name === "GeminiRequestError") {
         lastError = error;
       } else if (controller.signal.aborted || error.name === "AbortError") {
-        lastError = geminiError(`Gemini agotÃ³ el tiempo de espera de ${Math.min(attemptTimeoutMs, remainingMs)} ms`, { transient: true, cause: error });
+        lastError = geminiError(`Gemini agotó el tiempo de espera de ${Math.min(attemptTimeoutMs, remainingMs)} ms`, { transient: true, cause: error });
       } else {
         lastError = geminiError(`Gemini: ${error.message || error}`, { transient: isTransientGeminiError(error), cause: error });
       }
@@ -376,7 +404,7 @@ async function callGemini(prompt, options = {}) {
     }
   }
 
-  throw lastError || geminiError(`Gemini superÃ³ el lÃ­mite total de ${totalTimeoutMs} ms`, { transient: true });
+  throw lastError || geminiError(`Gemini superó el límite total de ${totalTimeoutMs} ms`, { transient: true });
 }
 
 function normalizeStringArray(value) {
@@ -384,27 +412,94 @@ function normalizeStringArray(value) {
   return value.map((item) => normalizeWhitespace(item)).filter(Boolean);
 }
 
-function normalizeDraft(generated, sources) {
+function validDirectSourceUrl(value) {
+  try {
+    const url = new URL(value);
+    if (!/^https?:$/.test(url.protocol) || isGoogleNewsUrl(url.toString())) return false;
+    return !/\.(?:avif|gif|jpe?g|png|svg|webp)(?:$|[?#])/i.test(url.pathname);
+  } catch {
+    return false;
+  }
+}
+
+function qualityGate(draft, existingContent = []) {
+  const errors = [];
+  const warnings = [];
+  const body = [draft.summary, ...(draft.paragraphs || [])].join("\n");
+  const totalChars = body.length;
+  const minimum = numberFromEnv("MIN_DRAFT_CHARS", 1200, 700, 5000);
+  const titleLength = draft.title.length;
+
+  if (titleLength < 25 || titleLength > 140) errors.push(`El titular tiene ${titleLength} caracteres; debe tener entre 25 y 140.`);
+  if (draft.summary.length < 100 || draft.summary.length > 700) errors.push(`El resumen tiene ${draft.summary.length} caracteres; debe tener entre 100 y 700.`);
+  if (draft.paragraphs.length < 3 || draft.paragraphs.length > 12) errors.push("El artículo debe tener entre 3 y 12 párrafos.");
+  if (draft.paragraphs.some((paragraph) => paragraph.length < 60)) errors.push("Todos los párrafos deben tener al menos 60 caracteres.");
+  if (totalChars < minimum) errors.push(`El texto tiene ${totalChars} caracteres; el mínimo es ${minimum}.`);
+  if (!draft.sources.length) errors.push("El artículo no contiene fuentes.");
+  if (draft.sources.some((source) => !validDirectSourceUrl(source.sourceUrl))) errors.push("Todas las fuentes deben usar una URL directa HTTP(S), no una URL de Google News ni una imagen.");
+  if (/\b(no te lo vas a creer|no creerás|impactante|increíble|bombazo)\b/i.test(draft.title)) errors.push("El titular contiene una fórmula sensacionalista bloqueada.");
+
+  const attributed = draft.informationType === "rumor" || draft.informationType === "información atribuida";
+  if (attributed && !/\b(según|de acuerdo con|apunta|informa|asegura|publica|medio|fuente)\b/i.test(body)) {
+    errors.push("La información no confirmada no está atribuida de forma explícita en el texto.");
+  }
+
+  const duplicate = existingContent.find((item) => {
+    const otherTitle = normalizeWhitespace(item?.title || item?.headline || item?.sourceTitle || "");
+    return otherTitle && similarity(draft.title, otherTitle) >= 0.82;
+  });
+  if (duplicate) errors.push(`El titular es demasiado parecido a contenido ya existente: ${duplicate.title || duplicate.headline || duplicate.sourceTitle}.`);
+
+  if (draft.sources.length === 1) warnings.push("Artículo basado en una sola fuente; la atribución debe mantenerse visible.");
+  if (!draft.verificationNeeded.length) warnings.push("Gemini no devolvió señales adicionales de verificación.");
+
+  return {
+    version: 1,
+    passed: errors.length === 0,
+    checkedAt: new Date().toISOString(),
+    errors,
+    warnings,
+    metrics: {
+      titleChars: titleLength,
+      summaryChars: draft.summary.length,
+      bodyChars: totalChars,
+      paragraphs: draft.paragraphs.length,
+      sources: draft.sources.length
+    }
+  };
+}
+
+function normalizeInformationType(value) {
+  const normalized = normalizeWhitespace(value).toLowerCase();
+  return ["información confirmada", "información atribuida", "rumor", "análisis"].includes(normalized)
+    ? normalized
+    : "información atribuida";
+}
+
+function normalizeDraft(generated, sources, options = {}) {
   const paragraphs = normalizeStringArray(generated.paragraphs);
   const summary = normalizeWhitespace(generated.summary);
   const headlineOptions = generated.headlineOptions && typeof generated.headlineOptions === "object" ? generated.headlineOptions : {};
   const sourceIds = sources.map((source) => source.sourceId);
   const sourceUrls = sources.map((source) => source.sourceUrl).filter(Boolean);
   const main = sources[0];
+  const createdAt = new Date().toISOString();
+  const title = normalizeWhitespace(generated.title || headlineOptions.engaging || headlineOptions.informative);
 
   const draft = {
+    draftId: crypto.createHash("sha256").update([...sourceIds, title].join("\n")).digest("hex").slice(0, 24),
     sourceId: main.sourceId,
     sourceIds,
     sourceTitle: main.sourceTitle,
     sourceUrl: main.sourceUrl,
     sourceUrls,
     sourceName: main.sourceName,
-    createdAt: new Date().toISOString(),
-    status: "needs_fact_check",
-    publicationStatus: "draft",
+    createdAt,
+    status: "quality_check",
+    publicationStatus: "quality_check",
     autoPublish: false,
-    informationType: normalizeWhitespace(generated.informationType) || "informaciÃ³n atribuida",
-    title: normalizeWhitespace(generated.title || headlineOptions.engaging || headlineOptions.informative),
+    informationType: normalizeInformationType(generated.informationType),
+    title,
     headlineOptions: {
       informative: normalizeWhitespace(headlineOptions.informative || generated.title),
       engaging: normalizeWhitespace(headlineOptions.engaging || generated.title),
@@ -420,25 +515,34 @@ function normalizeDraft(generated, sources) {
       sourceUrl: source.sourceUrl,
       publishedAt: source.publishedAt,
       extractionMethod: source.extractionMethod,
-      charCount: source.charCount
+       charCount: source.charCount,
+       usable: source.usable
     })),
-    notice: "BORRADOR NO VERIFICADO. No publicar sin leer las fuentes originales y confirmar que las atribuciones son fieles."
+    notice: "Contenido generado automáticamente a partir de las fuentes indicadas."
   };
 
-  if (!draft.title) throw new Error("El borrador no contiene tÃ­tulo");
-  if (!summary || paragraphs.length < 3) throw new Error("El borrador no contiene resumen y al menos tres pÃ¡rrafos");
-  const totalChars = summary.length + paragraphs.join("\n").length;
-  const minimum = numberFromEnv("MIN_DRAFT_CHARS", 1200, 700, 5000);
-  if (totalChars < minimum) throw new Error(`Borrador demasiado corto: ${totalChars} caracteres; mÃ­nimo ${minimum}`);
+  if (!draft.title) throw new Error("El borrador no contiene título");
+  if (!summary || paragraphs.length < 3) throw new Error("El borrador no contiene resumen y al menos tres párrafos");
+  const gate = qualityGate(draft, options.existingContent || []);
+  draft.qualityGate = gate;
+  if (!gate.passed) throw new Error(`El borrador no supera el control automático: ${gate.errors.join(" ")}`);
+  draft.status = "approved";
+  draft.publicationStatus = "approved";
+  draft.autoPublish = true;
+  draft.approvedAt = createdAt;
+  draft.approvedBy = "automatic-quality-gate";
+  draft.notice = "APROBADO AUTOMÁTICAMENTE: superó el control básico de calidad y está listo para publicación automática.";
   return draft;
 }
 
 async function main(options = {}) {
   const candidatesPath = options.candidatesFile || candidatesFile;
   const draftsPath = options.draftsFile || draftsFile;
+  const newsPath = options.newsFile || newsFile;
   const candidates = readJsonArray(candidatesPath);
   const drafts = readJsonArray(draftsPath);
-  const pending = usableCandidates(candidates, drafts);
+  const published = readNewsItems(newsPath);
+  const pending = usableCandidates(candidates, drafts, published);
   const groups = groupCandidates(pending);
   const limit = numberFromEnv("DRAFT_LIMIT", 1, 1, 10);
   const maxGroupsToScan = boundedInteger(
@@ -470,7 +574,7 @@ async function main(options = {}) {
     console.log(`Preparando borrador para: ${group[0].title}`);
     const sources = await collectGroupSources(group, options);
     if (!sources.length) {
-      console.warn("No se encontrÃ³ contenido original accesible suficiente. No se llama a Gemini ni se crea un borrador.");
+      console.warn("No se encontró contenido original accesible suficiente. No se llama a Gemini ni se crea un borrador.");
       continue;
     }
     usableGroups += 1;
@@ -478,7 +582,7 @@ async function main(options = {}) {
 
     try {
       const generated = await callGemini(buildPrompt(sources), options);
-      const draft = normalizeDraft(generated, sources);
+      const draft = normalizeDraft(generated, sources, { existingContent: [...drafts, ...published] });
       drafts.push(draft);
       created += 1;
       writeJsonAtomic(draftsPath, drafts);
@@ -487,7 +591,7 @@ async function main(options = {}) {
       generationErrors.push(error);
       console.error(`No se pudo crear el borrador para ${group[0].title}: ${error.message}`);
       if (isTransientGeminiError(error)) {
-        console.warn("Gemini sigue temporalmente no disponible despuÃ©s de los reintentos. Se detiene la generaciÃ³n para no alargar ni sobrecargar la ejecuciÃ³n.");
+        console.warn("Gemini sigue temporalmente no disponible después de los reintentos. Se detiene la generación para no alargar ni sobrecargar la ejecución.");
         break;
       }
     }
@@ -496,13 +600,13 @@ async function main(options = {}) {
   if (!created && usableGroups && generationErrors.length) {
     const permanentError = generationErrors.find((error) => !isTransientGeminiError(error));
     if (permanentError) {
-      throw new Error(`HabÃ­a fuentes utilizables, pero fallÃ³ la generaciÃ³n: ${permanentError.message}`);
+      throw new Error(`Había fuentes utilizables, pero falló la generación: ${permanentError.message}`);
     }
-    console.warn(`HabÃ­a fuentes utilizables, pero Gemini fallÃ³ temporalmente tras sus reintentos: ${generationErrors[0].message}. No se creÃ³ ningÃºn borrador; los existentes permanecen intactos.`);
+    console.warn(`Había fuentes utilizables, pero Gemini falló temporalmente tras sus reintentos: ${generationErrors[0].message}. No se creó ningún borrador; los existentes permanecen intactos.`);
   } else if (!created && scannedGroups >= maxGroupsToScan) {
-    console.warn(`Se alcanzÃ³ el lÃ­mite de ${maxGroupsToScan} grupos revisados sin crear un borrador. La ejecuciÃ³n termina para evitar procesar decenas de noticias.`);
+    console.warn(`Se alcanzó el límite de ${maxGroupsToScan} grupos revisados sin crear un borrador. La ejecución termina para evitar procesar decenas de noticias.`);
   }
-  console.log(`Proceso terminado. Grupos revisados: ${scannedGroups}. Llamadas de generaciÃ³n: ${generationGroups}. Borradores nuevos: ${created}. Total conservado: ${drafts.length}.`);
+  console.log(`Proceso terminado. Grupos revisados: ${scannedGroups}. Llamadas de generación: ${generationGroups}. Borradores nuevos: ${created}. Total conservado: ${drafts.length}.`);
   return { created, drafts, scannedGroups, generationGroups, generationErrors };
 }
 
@@ -524,7 +628,11 @@ module.exports = {
   groupCandidates,
   usableCandidates,
   parseJsonResponse,
+  readNewsItems,
   diagnosticSummary,
+  qualityGate,
+  validDirectSourceUrl,
+  normalizeInformationType,
   isTransientGeminiError,
   isTransientHttpStatus
 };
