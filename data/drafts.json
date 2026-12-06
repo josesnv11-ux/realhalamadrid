@@ -112,5 +112,183 @@
       }
     ],
     "notice": "BORRADOR NO VERIFICADO. No publicar sin leer las fuentes originales y confirmar que las atribuciones son fieles."
+  },
+  {
+    "draftId": "20e188c1b502f5342d6b5798",
+    "sourceId": "ad36cce56f87ff028a121fdc38a12ff7",
+    "sourceIds": [
+      "ad36cce56f87ff028a121fdc38a12ff7"
+    ],
+    "sourceTitle": "Athletic Club-Real Madrid: a por la segunda victoria de la semana",
+    "sourceUrl": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/previas/athletic-club-real-madrid-a-por-la-segunda-victoria-de-la-semana-06-12-2026",
+    "sourceUrls": [
+      "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/previas/athletic-club-real-madrid-a-por-la-segunda-victoria-de-la-semana-06-12-2026"
+    ],
+    "sourceName": "Real Madrid CF | Web Oficial",
+    "createdAt": "2026-12-06T08:33:01.668Z",
+    "status": "published",
+    "publicationStatus": "published",
+    "autoPublish": false,
+    "informationType": "información confirmada",
+    "title": "El Real Madrid visita San Mamés para medirse al Athletic Club en la decimoquinta jornada",
+    "headlineOptions": {
+      "informative": "El Real Madrid se enfrenta al Athletic Club en San Mamés",
+      "engaging": "A por la segunda victoria de la semana en la visita a San Mamés",
+      "seo": "Athletic Club vs Real Madrid previa jornada 15 Liga"
+    },
+    "summary": "El Real Madrid afronta su segundo compromiso consecutivo a domicilio en el País Vasco para medirse al Athletic Club en San Mamés. Los de Mourinho buscarán sumar tres nuevos puntos tras la reciente victoria en Anoeta y con la novedad de Bellingham en la convocatoria.",
+    "paragraphs": [
+      "El conjunto dirigido por José Mourinho disputa este encuentro correspondiente a la decimoquinta jornada de Liga en el estadio de San Mamés a las 16:15 horas, con retransmisión por Orange TV y Movistar LaLiga. Este compromiso llega después de que los madridistas lograsen una contundente victoria en su visita a Anoeta frente a la Real Sociedad, en un encuentro correspondiente a la jornada 23 adelantada.",
+      "El calendario se mantiene muy exigente para el equipo blanco en estas semanas. Tras medirse recientemente al PSV en la Champions League y al Alavés en el campeonato doméstico, la presente semana incluye dos partidos a domicilio seguidos en el País Vasco, a los que seguirá la visita del próximo miércoles al Arsenal en competición europea y el posterior duelo contra Osasuna en el Santiago Bernabéu.",
+      "En la rueda de prensa previa al encuentro, el técnico José Mourinho señaló que el choque será difícil, aunque remarcó la intención del equipo de lograr la victoria y sumar los tres puntos en juego. Para este enfrentamiento, la lista de convocados madridista cuenta con el regreso de Bellingham, una vez cumplido su partido de sanción durante la jornada anterior.",
+      "Por su parte, el Athletic Club llega a este duelo liguero tras haber conseguido la clasificación para los dieciseisavos de final de la Copa del Rey después de imponerse al Numancia por cero a dos. El conjunto bilbaíno comenzó la jornada ocupando la octava posición en la tabla de clasificación de Liga, registrando cinco victorias, cuatro empates y cuatro derrotas, siendo Berenguer su máximo goleador con cinco tantos."
+    ],
+    "verificationNeeded": [
+      "Verificar el horario y la emisión televisiva del Athletic Club-Real Madrid de la 15ª jornada.",
+      "Confirmar la convocatoria de Bellingham y las declaraciones previas de José Mourinho."
+    ],
+    "sources": [
+      {
+        "sourceId": "ad36cce56f87ff028a121fdc38a12ff7",
+        "sourceTitle": "Athletic Club-Real Madrid: a por la segunda victoria de la semana",
+        "sourceName": "Real Madrid CF | Web Oficial",
+        "sourceUrl": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/previas/athletic-club-real-madrid-a-por-la-segunda-victoria-de-la-semana-06-12-2026",
+        "publishedAt": "2026-12-06T08:00:00.000Z",
+        "extractionMethod": "html-article",
+        "charCount": 1409,
+        "usable": true
+      }
+    ],
+    "notice": "PUBLICADO AUTOMÁTICAMENTE TRAS SUPERAR EL CONTROL BÁSICO DE CALIDAD.",
+    "qualityGate": {
+      "version": 1,
+      "passed": true,
+      "checkedAt": "2026-12-06T08:33:01.669Z",
+      "errors": [],
+      "warnings": [
+        "Artículo basado en una sola fuente; la atribución debe mantenerse visible."
+      ],
+      "metrics": {
+        "titleChars": 88,
+        "summaryChars": 266,
+        "bodyChars": 1854,
+        "paragraphs": 4,
+        "sources": 1
+      }
+    },
+    "approvedAt": "2026-12-06T08:33:01.668Z",
+    "approvedBy": "automatic-quality-gate",
+    "approval": {
+      "approvedAt": "2026-12-06T08:33:01.668Z",
+      "approvedBy": "automatic-quality-gate",
+      "factCheckConfirmed": true,
+      "reviewedSourceUrls": [
+        "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/previas/athletic-club-real-madrid-a-por-la-segunda-victoria-de-la-semana-06-12-2026"
+      ],
+      "headlineChoice": "current",
+      "notes": "Control automático superado; publicación solicitada por josesnv11-ux.",
+      "method": "automatic-quality-gate"
+    },
+    "automaticApproval": {
+      "approvedAt": "2026-12-06T08:33:01.668Z",
+      "qualityGateVersion": 1,
+      "publisher": "josesnv11-ux"
+    },
+    "publishedArticleId": "news-52b2b4685f2ea00e",
+    "publishedAt": "2026-12-06T08:33:04.039Z",
+    "publication": {
+      "publishedAt": "2026-12-06T08:33:04.039Z",
+      "publishedBy": "josesnv11-ux",
+      "method": "automatic-quality-gate"
+    }
+  },
+  {
+    "draftId": "90fa16487c400dc3b401c48c",
+    "sourceId": "90af1340deff5f223fe2cb31f1af6de6",
+    "sourceIds": [
+      "90af1340deff5f223fe2cb31f1af6de6"
+    ],
+    "sourceTitle": "Horarios y resultados de la 15ª jornada de Liga",
+    "sourceUrl": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/horarios-de-la-15a-jornada-de-liga-04-12-2026",
+    "sourceUrls": [
+      "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/horarios-de-la-15a-jornada-de-liga-04-12-2026"
+    ],
+    "sourceName": "Real Madrid CF | Web Oficial",
+    "createdAt": "2026-12-06T08:33:04.014Z",
+    "status": "published",
+    "publicationStatus": "published",
+    "autoPublish": false,
+    "informationType": "información confirmada",
+    "title": "Horarios y detalles de la decimoquinta jornada de Liga publicados por el club",
+    "headlineOptions": {
+      "informative": "El Real Madrid visita al Athletic Club en la jornada 15 de Liga",
+      "engaging": "Consulta los horarios y partidos clave de la jornada 15 del campeonato liguero",
+      "seo": "Athletic Club contra Real Madrid y calendario de la jornada 15 de Liga"
+    },
+    "summary": "La web oficial del Real Madrid ha dado a conocer los horarios y resultados correspondientes a la decimoquinta jornada de Liga. Entre los encuentros destacados de la jornada figura el enfrentamiento entre el Athletic Club y el conjunto madridista.",
+    "paragraphs": [
+      "El calendario oficial facilitado por el club abarca los encuentros disputados desde el viernes 4 de diciembre hasta el lunes 7 de diciembre de 2026. La jornada incluye diversos partidos con sus respectivos marcadores y canales de televisión asignados.",
+      "Entre los resultados ya confirmados de la jornada figuran el empate a dos entre el Alavés y el Espanyol, la victoria del Racing de Santander frente al Deportivo por 1-2, el triunfo del Rayo Vallecano por 2-1 ante el Levante, la victoria del Villarreal por 3-1 contra la Real Sociedad y el 4-1 del Barcelona frente al Celta.",
+      "Asimismo, la programación dominical contemplaba duelos como el Osasuna-Elche a las 14:00 horas, seguido por el partido entre el Athletic Club y el Real Madrid fijado para las 16:15 horas, ambos con retransmisión a través de Orange TV y Movistar LaLiga.",
+      "La jornada dominical se completa con el Getafe-Valencia a las 18:30 y el Atlético-Betis a las 21:00, mientras que el cierre de la decimoquinta jornada tendrá lugar el lunes a las 21:00 con el enfrentamiento entre el Sevilla y el Málaga."
+    ],
+    "verificationNeeded": [
+      "Verificar los horarios oficiales de la jornada 15 publicados en la web del Real Madrid.",
+      "Comprobar las cadenas de televisión asignadas para la retransmisión de los partidos."
+    ],
+    "sources": [
+      {
+        "sourceId": "90af1340deff5f223fe2cb31f1af6de6",
+        "sourceTitle": "Horarios y resultados de la 15ª jornada de Liga",
+        "sourceName": "Real Madrid CF | Web Oficial",
+        "sourceUrl": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/horarios-de-la-15a-jornada-de-liga-04-12-2026",
+        "publishedAt": "2026-12-06T18:16:00.000Z",
+        "extractionMethod": "json-ld-articleBody",
+        "charCount": 643,
+        "usable": true
+      }
+    ],
+    "notice": "PUBLICADO AUTOMÁTICAMENTE TRAS SUPERAR EL CONTROL BÁSICO DE CALIDAD.",
+    "qualityGate": {
+      "version": 1,
+      "passed": true,
+      "checkedAt": "2026-12-06T08:33:04.015Z",
+      "errors": [],
+      "warnings": [
+        "Artículo basado en una sola fuente; la atribución debe mantenerse visible."
+      ],
+      "metrics": {
+        "titleChars": 77,
+        "summaryChars": 246,
+        "bodyChars": 1312,
+        "paragraphs": 4,
+        "sources": 1
+      }
+    },
+    "approvedAt": "2026-12-06T08:33:04.014Z",
+    "approvedBy": "automatic-quality-gate",
+    "approval": {
+      "approvedAt": "2026-12-06T08:33:04.014Z",
+      "approvedBy": "automatic-quality-gate",
+      "factCheckConfirmed": true,
+      "reviewedSourceUrls": [
+        "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/horarios-de-la-15a-jornada-de-liga-04-12-2026"
+      ],
+      "headlineChoice": "current",
+      "notes": "Control automático superado; publicación solicitada por josesnv11-ux.",
+      "method": "automatic-quality-gate"
+    },
+    "automaticApproval": {
+      "approvedAt": "2026-12-06T08:33:04.014Z",
+      "qualityGateVersion": 1,
+      "publisher": "josesnv11-ux"
+    },
+    "publishedArticleId": "news-7cfe81f442e18d70",
+    "publishedAt": "2026-12-06T08:33:04.044Z",
+    "publication": {
+      "publishedAt": "2026-12-06T08:33:04.044Z",
+      "publishedBy": "josesnv11-ux",
+      "method": "automatic-quality-gate"
+    }
   }
 ]
