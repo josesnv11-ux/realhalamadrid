@@ -1,39 +1,51 @@
-name: Publicar borrador aprobado (manual)
+name: Publicar borradores aptos (recuperación)
 
-# Segunda compuerta editorial. Solo acepta borradores ya aprobados.
+# Flujo manual de recuperación. No pide aprobación editorial: solo publica
+# borradores que ya tengan autoPublish=true y qualityGate.passed=true.
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: Validar sin cambios o publicar pendientes aptos en main
+        required: true
+        default: validate
+        type: choice
+        options:
+          - validate
+          - publish
       draft_selector:
-        description: sourceId, draftId o título aprobado
-        required: true
-        default: 'Las piezas que debe encajar Terzic para el duelo liguero frente al Real Madrid'
+        description: draftId, sourceId o título exacto (vacío publica todos los aptos)
+        required: false
+        default: ''
         type: string
-      confirm_publish_now:
-        description: Confirmo que quiero publicar ahora en data/news.json
+      publish_limit:
+        description: Máximo de borradores pendientes que se publicarán
         required: true
-        default: false
-        type: boolean
-      publication_confirmation:
-        description: Escribe PUBLICAR
-        required: true
-        type: string
+        default: '5'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '5'
+          - '10'
 
 permissions:
   contents: write
 
 concurrency:
-  group: realhalamadrid-editorial-${{ github.ref }}
+  group: realhalamadrid-content-writer
   cancel-in-progress: false
 
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       DRAFT_SELECTOR: ${{ inputs.draft_selector }}
-      CONFIRM_PUBLISH_NOW: ${{ inputs.confirm_publish_now }}
-      PUBLICATION_CONFIRMATION: ${{ inputs.publication_confirmation }}
+      PUBLISH_LIMIT: ${{ inputs.publish_limit }}
+      RUN_PUBLISH: ${{ inputs.mode == 'publish' }}
+      MAX_PUSH_ATTEMPTS: '3'
       PUBLISHER: ${{ github.actor }}
 
     steps:
@@ -47,31 +59,71 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Comprobar scripts editoriales
-        run: |
-          node --check scripts/editorial-workflow.js
-          node --check scripts/approve-draft.js
-          node --check scripts/publish-approved-draft.js
-          node --test test/editorial-workflow.test.js
-
-      - name: Publicar únicamente el borrador ya aprobado
-        run: node scripts/publish-approved-draft.js
-
-      - name: Guardar noticia y auditoría del borrador
+      - name: Validar publicador y pruebas existentes
         shell: bash
         run: |
           set -euo pipefail
+          node --check scripts/editorial-workflow.js
+          node --check scripts/publish-approved-draft.js
+          if [[ -f test/editorial-workflow.test.js ]]; then
+            node --test test/editorial-workflow.test.js
+          fi
+          DRY_RUN=true AUTO_PUBLISH=false node scripts/publish-approved-draft.js
+
+      - name: Indicar resultado del modo de validación
+        if: env.RUN_PUBLISH != 'true'
+        run: echo "Validación completada. No se ha publicado ni guardado ningún cambio."
+
+      - name: Publicar pendientes aptos y guardar sin sobrescribir cambios
+        if: env.RUN_PUBLISH == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ "$GITHUB_REF" != "refs/heads/${DEFAULT_BRANCH}" ]]; then
+            echo "::error::La publicación solo puede ejecutarse desde ${DEFAULT_BRANCH}."
+            exit 1
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/drafts.json data/news.json
-          if git diff --cached --quiet; then
-            echo "La noticia ya estaba publicada; no hay cambios que guardar."
-            exit 0
-          fi
-          git commit -m "Publicar noticia aprobada manualmente"
-          git push
+
+          validate_json() {
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const drafts = JSON.parse(fs.readFileSync('data/drafts.json', 'utf8'));
+          if (!Array.isArray(drafts)) throw new Error('data/drafts.json debe contener una lista JSON');
+          const news = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+          const items = Array.isArray(news) ? news : ['news', 'articles', 'items', 'posts'].map((key) => news?.[key]).find(Array.isArray);
+          if (!items) throw new Error('data/news.json debe contener una lista o un objeto con news, articles, items o posts');
+          NODE
+          }
+
+          for attempt in $(seq 1 "$MAX_PUSH_ATTEMPTS"); do
+            git fetch --no-tags origin "$DEFAULT_BRANCH"
+            git reset --hard "origin/${DEFAULT_BRANCH}"
+
+            AUTO_PUBLISH=true DRY_RUN=false node scripts/publish-approved-draft.js
+            validate_json
+
+            git add -- data/drafts.json data/news.json
+            if git diff --cached --quiet; then
+              echo "No hay borradores pendientes que guardar."
+              exit 0
+            fi
+
+            git commit -m "Publicar borradores aptos automáticamente"
+            if git push origin "HEAD:${DEFAULT_BRANCH}"; then
+              exit 0
+            fi
+
+            echo "El repositorio cambió; se repite sobre la versión remota más reciente."
+            sleep $((attempt * 4))
+          done
+
+          echo "::error::No se pudo guardar sin riesgo de sobrescribir cambios remotos."
+          exit 1
 
       - name: Recordatorio de despliegue
-        run: |
-          echo "La noticia ya está en data/news.json."
-          echo "En main, el despliegue existente de la web debe recoger este commit sin modificar su configuración."
+        if: env.RUN_PUBLISH == 'true'
+        run: echo "data/news.json se actualizó; el despliegue existente de la web no se ha modificado."

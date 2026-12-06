@@ -1,20 +1,33 @@
-name: Generar borrador Gemini (manual)
+name: Pipeline editorial automático
 
-# Solo ejecución manual. No existe disparador programado ni paso de publicación.
+# La programación solo se ejecuta cuando la variable del repositorio
+# AUTO_PUBLISH_ENABLED vale "true". Hasta entonces, el modo manual por defecto
+# se limita a validar y no escribe ni publica nada.
 on:
+  schedule:
+    - cron: '17 */2 * * *'
   workflow_dispatch:
     inputs:
-      draft_limit:
-        description: Número máximo de borradores nuevos
+      mode:
+        description: Validar sin cambios o ejecutar el ciclo completo en main
         required: true
-        default: '1'
+        default: validate
+        type: choice
+        options:
+          - validate
+          - publish
+      draft_limit:
+        description: Máximo de artículos nuevos por ciclo
+        required: true
+        default: '2'
         type: choice
         options:
           - '1'
           - '2'
           - '3'
+          - '5'
       rss_max_items:
-        description: Entradas máximas que se leen por fuente RSS
+        description: Entradas máximas leídas por fuente RSS
         required: true
         default: '20'
         type: choice
@@ -26,23 +39,30 @@ on:
 permissions:
   contents: write
 
+# El mismo grupo se usa en el flujo de recuperación. Así solo un proceso
+# editorial puede modificar los JSON de datos en cada momento.
 concurrency:
-  group: realhalamadrid-gemini-drafts
+  group: realhalamadrid-content-writer
   cancel-in-progress: false
 
 jobs:
-  preparar-borrador:
+  editorial:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTO_PUBLISH_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      GEMINI_MODEL: 'gemini-3.8-flash'
-      DRAFT_LIMIT: ${{ inputs.draft_limit }}
-      RSS_MAX_ITEMS: ${{ inputs.rss_max_items }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      DRAFT_LIMIT: ${{ inputs.draft_limit || '2' }}
+      PUBLISH_LIMIT: ${{ inputs.draft_limit || '2' }}
+      RSS_MAX_ITEMS: ${{ inputs.rss_max_items || '20' }}
       RSS_RESOLVE_LIMIT: '12'
       MAX_SOURCES_PER_DRAFT: '3'
       MIN_ARTICLE_CHARS: '350'
       MIN_DRAFT_CHARS: '1200'
+      MAX_PUSH_ATTEMPTS: '3'
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      RUN_PIPELINE: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' }}
 
     steps:
       - name: Descargar repositorio
@@ -55,32 +75,100 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Comprobar los cuatro scripts
+      - name: Validar compatibilidad sin publicar
+        shell: bash
         run: |
+          set -euo pipefail
           node --check scripts/article-extractor.js
           node --check scripts/google-news-resolver.js
           node --check scripts/rss-reader.js
           node --check scripts/generate-drafts.js
+          node --check scripts/editorial-workflow.js
+          node --check scripts/publish-approved-draft.js
 
-      - name: Actualizar candidatos y resolver URLs originales
-        run: node scripts/rss-reader.js
+          node - <<'NODE'
+          const fs = require('node:fs');
+          for (const file of ['data/candidates.json', 'data/drafts.json']) {
+            if (!fs.existsSync(file)) continue;
+            const value = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (!Array.isArray(value)) throw new Error(`${file} debe contener una lista JSON`);
+            console.log(`${file}: JSON válido (${value.length} elementos)`);
+          }
+          if (fs.existsSync('data/news.json')) {
+            const value = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+            const items = Array.isArray(value) ? value : ['news', 'articles', 'items', 'posts'].map((key) => value?.[key]).find(Array.isArray);
+            if (!items) throw new Error('data/news.json debe contener una lista o un objeto con news, articles, items o posts');
+            console.log(`data/news.json: JSON válido (${items.length} elementos)`);
+          }
+          NODE
 
-      - name: Extraer fuentes y generar borradores con Gemini
-        run: node scripts/generate-drafts.js
+          if [[ -f test/editorial-workflow.test.js ]]; then
+            node --test test/editorial-workflow.test.js
+          fi
 
-      - name: Guardar únicamente candidatos y borradores
+      - name: Indicar resultado del modo de validación
+        if: env.RUN_PIPELINE != 'true'
+        run: echo "Validación completada. No se ha generado, publicado ni guardado ningún cambio."
+
+      - name: Generar y publicar de forma atómica
+        if: env.RUN_PIPELINE == 'true'
         shell: bash
         run: |
           set -euo pipefail
+
+          if [[ "$GITHUB_REF" != "refs/heads/${DEFAULT_BRANCH}" ]]; then
+            echo "::error::La publicación solo puede ejecutarse desde ${DEFAULT_BRANCH}. Ejecuta validate en las ramas de trabajo."
+            exit 1
+          fi
+          if [[ -z "${GEMINI_API_KEY:-}" ]]; then
+            echo "::error::Falta el secreto GEMINI_API_KEY."
+            exit 1
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # No se añade ningún archivo de la web ni existe un paso de publicación.
-          git add -- data/candidates.json data/drafts.json
-          if git diff --cached --quiet; then
-            echo "No hay cambios de datos que guardar."
-            exit 0
-          fi
+          validate_json() {
+          node - <<'NODE'
+          const fs = require('node:fs');
+          for (const file of ['data/candidates.json', 'data/drafts.json']) {
+            if (!fs.existsSync(file)) continue;
+            const value = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (!Array.isArray(value)) throw new Error(`${file} debe contener una lista JSON`);
+          }
+          if (fs.existsSync('data/news.json')) {
+            const value = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+            const items = Array.isArray(value) ? value : ['news', 'articles', 'items', 'posts'].map((key) => value?.[key]).find(Array.isArray);
+            if (!items) throw new Error('data/news.json debe contener una lista o un objeto con news, articles, items o posts');
+          }
+          NODE
+          }
 
-          git commit -m "Preparar noticias y borradores pendientes de revisión"
-          git push
+          for attempt in $(seq 1 "$MAX_PUSH_ATTEMPTS"); do
+            echo "Intento editorial ${attempt}/${MAX_PUSH_ATTEMPTS}"
+            git fetch --no-tags origin "$DEFAULT_BRANCH"
+            git reset --hard "origin/${DEFAULT_BRANCH}"
+
+            node scripts/rss-reader.js
+            node scripts/generate-drafts.js
+            AUTO_PUBLISH=true DRY_RUN=false node scripts/publish-approved-draft.js
+            validate_json
+
+            git add -- data/candidates.json data/drafts.json data/news.json
+            if git diff --cached --quiet; then
+              echo "No hay contenido nuevo que guardar."
+              exit 0
+            fi
+
+            git commit -m "Publicar noticias automáticamente"
+            if git push origin "HEAD:${DEFAULT_BRANCH}"; then
+              echo "Ciclo editorial guardado correctamente."
+              exit 0
+            fi
+
+            echo "El repositorio cambió durante el ciclo; se recalculará sobre la versión más reciente."
+            sleep $((attempt * 4))
+          done
+
+          echo "::error::No se pudo guardar tras ${MAX_PUSH_ATTEMPTS} intentos sin sobrescribir cambios remotos."
+          exit 1
