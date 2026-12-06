@@ -1,0 +1,327 @@
+(() => {
+  "use strict";
+
+  const state = { news: [], sports: null };
+  const routes = new Set(["inicio", "noticias", "fichajes", "partidos", "clasificacion-resultados"]);
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+  function clean(value) {
+    return String(value ?? "").replace(/\s+/g, " ").trim();
+  }
+
+  function escapeHtml(value) {
+    return clean(value).replace(/[&<>'"]/g, (character) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
+    })[character]);
+  }
+
+  function safeUrl(value, fallback = "") {
+    try {
+      const url = new URL(clean(value), window.location.origin);
+      if (!["http:", "https:"].includes(url.protocol)) return fallback;
+      return url.href;
+    } catch {
+      return fallback;
+    }
+  }
+
+  function normalizeText(value) {
+    return clean(value).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function isRealMadrid(value) {
+    return normalizeText(value).includes("real madrid");
+  }
+
+  function isDemo(article) {
+    return /demostracion|articulo de ejemplo|asi se vera una noticia completa/.test(normalizeText(`${article.category} ${article.title} ${article.summary}`));
+  }
+
+  function isTransfer(article) {
+    return /\b(fichaje|fichajes|traspaso|mercado|rumor|renovacion|cesion|cedido|agente|contrato|clausula|oferta)\b/.test(
+      normalizeText([article.category, article.informationType, article.title, article.summary, article.excerpt].join(" "))
+    );
+  }
+
+  function articleDate(article) {
+    for (const value of [article.publishedAt, article.date, article.createdAt, article.updatedAt]) {
+      const parsed = Date.parse(value);
+      if (Number.isFinite(parsed)) return parsed;
+    }
+    return 0;
+  }
+
+  function imageFor(article) {
+    const candidates = [article.imageUrl, article.image, article.coverImage, article.thumbnail, article.heroImage];
+    const external = candidates.map((value) => safeUrl(value)).find(Boolean);
+    if (external) return external;
+    return isTransfer(article) ? "/assets/transfer-default.svg" : "/assets/news-default.svg";
+  }
+
+  function categoryFor(article) {
+    return isTransfer(article) ? "Fichajes" : clean(article.category) || "Noticias";
+  }
+
+  function articleSummary(article) {
+    return clean(article.summary || article.excerpt || article.description || (article.paragraphs || [])[0]);
+  }
+
+  function articleSlug(article) {
+    return clean(article.slug || article.id || article.title)
+      .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 100);
+  }
+
+  function dateTime(value, options = {}) {
+    if (value === null || value === undefined || value === "" || value === 0) return "Fecha pendiente";
+    const date = new Date(value);
+    if (!Number.isFinite(date.getTime())) return "Fecha pendiente";
+    return new Intl.DateTimeFormat("es-ES", {
+      timeZone: "Europe/Madrid",
+      day: "numeric",
+      month: "short",
+      year: options.year === false ? undefined : "numeric",
+      hour: options.time ? "2-digit" : undefined,
+      minute: options.time ? "2-digit" : undefined
+    }).format(date);
+  }
+
+  function relativeFreshness(value) {
+    const timestamp = Date.parse(value);
+    if (!Number.isFinite(timestamp)) return "sin hora de actualización";
+    const hours = Math.max(0, (Date.now() - timestamp) / 3_600_000);
+    if (hours < 1) return "actualizado hace menos de una hora";
+    if (hours < 24) return `actualizado hace ${Math.round(hours)} h`;
+    return `actualizado el ${dateTime(value)}`;
+  }
+
+  async function fetchFirst(urls) {
+    let lastError;
+    for (const url of urls) {
+      try {
+        const response = await fetch(url, { cache: "no-store" });
+        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+        return await response.json();
+      } catch (error) {
+        lastError = error;
+      }
+    }
+    throw lastError || new Error("No se encontraron datos");
+  }
+
+  function unwrapNews(value) {
+    if (Array.isArray(value)) return value;
+    for (const key of ["news", "articles", "items", "posts"]) if (Array.isArray(value?.[key])) return value[key];
+    return [];
+  }
+
+  function newsCard(article) {
+    const slug = articleSlug(article);
+    return `<article class="news-card">
+      <a href="#articulo/${escapeHtml(slug)}" aria-label="Leer ${escapeHtml(article.title)}">
+        <div class="image"><img src="${escapeHtml(imageFor(article))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='/assets/news-default.svg'"></div>
+        <div class="body">
+          <span class="eyebrow">${escapeHtml(categoryFor(article))}</span>
+          <h3>${escapeHtml(article.title)}</h3>
+          <p>${escapeHtml(articleSummary(article).slice(0, 190))}</p>
+          <div class="meta"><time datetime="${escapeHtml(article.publishedAt || article.date || "")}">${escapeHtml(dateTime(articleDate(article)))}</time><span>${escapeHtml(article.sourceName || article.sources?.[0]?.sourceName || "Real Hala Madrid")}</span></div>
+        </div>
+      </a>
+    </article>`;
+  }
+
+  function compactCard(article) {
+    return `<a class="compact-card" href="#articulo/${escapeHtml(articleSlug(article))}">
+      <img src="${escapeHtml(imageFor(article))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='/assets/transfer-default.svg'">
+      <span><strong>${escapeHtml(article.title)}</strong><small>${escapeHtml(dateTime(articleDate(article)))}</small></span>
+    </a>`;
+  }
+
+  function renderFeatured(article) {
+    const target = $("#featured-story");
+    target.classList.remove("skeleton");
+    target.removeAttribute("aria-busy");
+    if (!article) {
+      target.innerHTML = `<div><span class="eyebrow">ACTUALIDAD</span><h1>La actualidad del Madrid, en un solo lugar</h1><p>Las noticias publicadas aparecerán aquí automáticamente.</p></div>`;
+      return;
+    }
+    target.style.setProperty("--featured-image", `url("${imageFor(article).replace(/["\\]/g, "")}")`);
+    target.innerHTML = `<a class="featured-link" href="#articulo/${escapeHtml(articleSlug(article))}" aria-label="Leer ${escapeHtml(article.title)}"></a>
+      <div><span class="eyebrow">DESTACADO · ${escapeHtml(categoryFor(article))}</span><h1>${escapeHtml(article.title)}</h1><p>${escapeHtml(articleSummary(article).slice(0, 245))}</p><div class="meta"><time>${escapeHtml(dateTime(articleDate(article), { time: true }))}</time><span>${escapeHtml(article.sourceName || article.sources?.[0]?.sourceName || "Real Hala Madrid")}</span></div></div>`;
+  }
+
+  function selectFeatured(news) {
+    if (!news.length) return null;
+    const now = Date.now();
+    return [...news].sort((a, b) => {
+      const score = (article) => {
+        const hours = Math.max(0, (now - articleDate(article)) / 3_600_000);
+        const recency = Math.max(0, 120 - hours);
+        const type = normalizeText(article.informationType);
+        const title = normalizeText(article.title);
+        const importance = /oficial|confirmado/.test(type) ? 30 : 0;
+        const keyStory = /lesion|fichaje|partido|resultado|convocatoria|renovacion/.test(title) ? 12 : 0;
+        return recency + importance + keyStory + (imageFor(article).startsWith("http") ? 8 : 0);
+      };
+      return score(b) - score(a);
+    })[0];
+  }
+
+  function renderNews() {
+    const featured = selectFeatured(state.news);
+    renderFeatured(featured);
+    const latest = state.news.filter((item) => item !== featured).slice(0, 6);
+    $("#latest-news").innerHTML = latest.length ? latest.map(newsCard).join("") : `<p class="empty-state">Las próximas noticias aparecerán aquí al publicarse.</p>`;
+    $("#all-news").innerHTML = state.news.length ? state.news.map(newsCard).join("") : `<p class="empty-state">Todavía no hay noticias publicadas.</p>`;
+    const transfers = state.news.filter(isTransfer);
+    $("#home-transfers").innerHTML = transfers.slice(0, 4).map(compactCard).join("") || `<p class="empty-state">No hay novedades de mercado en este momento.</p>`;
+    $("#all-transfers").innerHTML = transfers.length ? transfers.map(newsCard).join("") : `<p class="empty-state">No hay noticias de fichajes publicadas.</p>`;
+  }
+
+  function matchDate(match) {
+    return Date.parse(match.utcDate || match.date || match.startTime || 0);
+  }
+
+  function teamLine(name, crest) {
+    const logo = safeUrl(crest);
+    return `<span class="team-line">${logo ? `<img src="${escapeHtml(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<span>${escapeHtml(name)}</span></span>`;
+  }
+
+  function fixture(match) {
+    const complete = match.completed || match.homeScore !== null && match.homeScore !== undefined;
+    const realMadrid = isRealMadrid(match.homeTeam) || isRealMadrid(match.awayTeam);
+    const score = complete ? `${match.homeScore ?? "–"} · ${match.awayScore ?? "–"}` : dateTime(match.utcDate, { time: true });
+    return `<article class="fixture${realMadrid ? " highlight" : ""}">
+      <time datetime="${escapeHtml(match.utcDate || "")}">${escapeHtml(dateTime(matchDate(match), { year: false }))}<br>${escapeHtml(match.matchday ? `Jornada ${match.matchday}` : clean(match.stage || "LaLiga"))}</time>
+      <div class="teams">${teamLine(match.homeTeam, match.homeCrest)}${teamLine(match.awayTeam, match.awayCrest)}</div>
+      <div class="score">${escapeHtml(score)}<small>${complete ? "Final" : "Próximo"}</small></div>
+    </article>`;
+  }
+
+  function renderFixtureList(selector, matches, emptyText) {
+    $(selector).innerHTML = matches.length ? matches.map(fixture).join("") : `<p class="empty-state">${escapeHtml(emptyText)}</p>`;
+  }
+
+  function renderNextMatch(match) {
+    const target = $("#next-match-card");
+    target.classList.remove("skeleton");
+    target.removeAttribute("aria-busy");
+    if (!match) {
+      target.innerHTML = `<div><span class="label">PRÓXIMO PARTIDO</span><strong>Calendario pendiente</strong><time>Los datos se actualizarán automáticamente.</time></div>`;
+      return;
+    }
+    target.innerHTML = `<div><span class="label">PRÓXIMO PARTIDO</span><strong>${escapeHtml(dateTime(match.utcDate, { time: true }))}</strong><time>${escapeHtml(match.venue || "Estadio por confirmar")}</time></div>
+      <div class="match-teams"><span class="team">${teamLine(match.homeTeam, match.homeCrest)}</span><span class="versus">VS</span><span class="team">${teamLine(match.awayTeam, match.awayCrest)}</span></div>
+      <div class="competition">${escapeHtml(match.competition || "LaLiga")}<br>${escapeHtml(match.matchday ? `Jornada ${match.matchday}` : match.stage || "")}</div>`;
+  }
+
+  function renderTableSummary(realMadrid) {
+    const target = $("#table-summary");
+    target.classList.remove("skeleton");
+    target.removeAttribute("aria-busy");
+    if (!realMadrid?.position) {
+      target.innerHTML = `<div><span class="label">LALIGA</span><strong>Clasificación</strong><p>Consulta la tabla completa.</p></div><span class="position-badge">—</span>`;
+      return;
+    }
+    target.innerHTML = `<div><span class="label">LALIGA · REAL MADRID</span><strong>${escapeHtml(realMadrid.points)} puntos</strong><p>${escapeHtml(realMadrid.played)} partidos · diferencia ${realMadrid.goalDifference > 0 ? "+" : ""}${escapeHtml(realMadrid.goalDifference)}</p></div><span class="position-badge">${escapeHtml(realMadrid.position)}º</span>`;
+  }
+
+  function renderStandings(sports) {
+    const rows = sports?.standings || [];
+    $("#standings-body").innerHTML = rows.map((row, index) => {
+      const realMadrid = isRealMadrid(row.team);
+      const zone = row.position <= 4 ? " champions" : row.position > rows.length - 3 ? " relegation" : "";
+      const crest = safeUrl(row.crest);
+      return `<tr class="${realMadrid ? "real-madrid" : ""}${zone}">
+        <td>${escapeHtml(row.position || index + 1)}</td>
+        <td class="team-cell">${crest ? `<img src="${escapeHtml(crest)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<span>${escapeHtml(row.team)}${realMadrid ? " · RM" : ""}</span></td>
+        <td>${escapeHtml(row.played)}</td><td>${escapeHtml(row.won)}</td><td>${escapeHtml(row.drawn)}</td><td>${escapeHtml(row.lost)}</td><td>${row.goalDifference > 0 ? "+" : ""}${escapeHtml(row.goalDifference)}</td><td><strong>${escapeHtml(row.points)}</strong></td>
+      </tr>`;
+    }).join("") || `<tr><td colspan="8">Clasificación temporalmente no disponible.</td></tr>`;
+  }
+
+  function renderSports() {
+    const sports = state.sports || {};
+    const recent = sports.recentResults || [];
+    const upcoming = sports.upcomingMatches || [];
+    const madridFilter = (match) => isRealMadrid(match.homeTeam) || isRealMadrid(match.awayTeam);
+    const madridRecent = sports.realMadrid?.recentResults || recent.filter(madridFilter);
+    const madridUpcoming = upcoming.filter(madridFilter);
+    renderNextMatch(sports.realMadrid?.nextMatch || madridUpcoming[0] || null);
+    renderTableSummary(sports.realMadrid || null);
+    renderStandings(sports);
+    renderFixtureList("#madrid-upcoming", madridUpcoming.slice(0, 8), "No hay próximos partidos disponibles.");
+    renderFixtureList("#madrid-results", madridRecent.slice(0, 8), "No hay resultados recientes disponibles.");
+    renderFixtureList("#league-results", recent.slice(0, 20), "No hay resultados recientes disponibles.");
+    renderFixtureList("#league-upcoming", upcoming.slice(0, 20), "No hay próximos partidos disponibles.");
+    $("#competition-season").textContent = sports.competition?.season ? `Temporada ${sports.competition.season}` : "Temporada actual";
+    const sourceName = clean(sports.source?.name || "proveedor deportivo");
+    const sourceUrl = safeUrl(sports.source?.url);
+    $("#sports-source").innerHTML = `Datos actualizados automáticamente desde ${sourceUrl ? `<a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceName)}</a>` : escapeHtml(sourceName)} · ${escapeHtml(relativeFreshness(sports.updatedAt))}.`;
+  }
+
+  function renderArticle(slug) {
+    const article = state.news.find((item) => articleSlug(item) === slug);
+    const target = $("#article-content");
+    if (!article) {
+      target.innerHTML = `<div class="article-body"><h1>Noticia no encontrada</h1><p>Puede que el artículo se haya actualizado o retirado.</p></div>`;
+      return;
+    }
+    const paragraphs = Array.isArray(article.paragraphs) && article.paragraphs.length
+      ? article.paragraphs
+      : clean(article.content || article.body).split(/\n{2,}/).filter(Boolean);
+    const sources = (article.sources || []).map((source) => ({ name: clean(source.sourceName || source.name || "Fuente original"), url: safeUrl(source.sourceUrl || source.url) })).filter((source) => source.url);
+    if (!sources.length && safeUrl(article.sourceUrl)) sources.push({ name: clean(article.sourceName || "Fuente original"), url: safeUrl(article.sourceUrl) });
+    target.innerHTML = `<img class="article-hero" src="${escapeHtml(imageFor(article))}" alt="" referrerpolicy="no-referrer" onerror="this.src='/assets/news-default.svg'">
+      <div class="article-body"><span class="eyebrow">${escapeHtml(categoryFor(article))}</span><h1>${escapeHtml(article.title)}</h1><p class="lead">${escapeHtml(articleSummary(article))}</p><div class="article-meta">Publicado ${escapeHtml(dateTime(articleDate(article), { time: true }))}</div><div class="copy">${paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}</div>${sources.length ? `<aside class="sources"><h2>Fuentes</h2>${sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.name)}</a>`).join(" · ")}</aside>` : ""}</div>`;
+    document.title = `${article.title} — Real Hala Madrid`;
+  }
+
+  function route() {
+    const raw = location.hash.replace(/^#/, "") || "inicio";
+    const [name, ...parts] = raw.split("/");
+    const routeName = name === "articulo" ? "article" : routes.has(name) ? name : "inicio";
+    $$(".view").forEach((view) => { view.hidden = view.dataset.view !== routeName; });
+    $$(".main-nav a").forEach((link) => {
+      const active = link.dataset.route === (routeName === "article" ? "noticias" : routeName);
+      if (active) link.setAttribute("aria-current", "page"); else link.removeAttribute("aria-current");
+    });
+    if (routeName === "article") renderArticle(parts.join("/"));
+    else document.title = routeName === "inicio" ? "Real Hala Madrid — Actualidad madridista" : `${$("[data-view='${routeName}'] h1")?.textContent || "Real Hala Madrid"} — Real Hala Madrid`;
+    $("#main-nav").classList.remove("open");
+    $(".menu-toggle").setAttribute("aria-expanded", "false");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  function setupNavigation() {
+    $(".menu-toggle").addEventListener("click", (event) => {
+      const nav = $("#main-nav");
+      const open = nav.classList.toggle("open");
+      event.currentTarget.setAttribute("aria-expanded", String(open));
+    });
+    window.addEventListener("hashchange", route);
+  }
+
+  async function init() {
+    setupNavigation();
+    const status = $("#data-status");
+    const [newsResult, sportsResult] = await Promise.allSettled([
+      fetchFirst(["/data/news.json", "../data/news.json", "/api/news"]),
+      fetchFirst(["/data/sports.json", "../data/sports.json", "/api/sports"])
+    ]);
+
+    if (newsResult.status === "fulfilled") {
+      state.news = unwrapNews(newsResult.value).filter((article) => article && article.title && !isDemo(article)).sort((a, b) => articleDate(b) - articleDate(a));
+    }
+    if (sportsResult.status === "fulfilled") state.sports = sportsResult.value;
+
+    renderNews();
+    renderSports();
+    route();
+    const problems = [newsResult, sportsResult].filter((result) => result.status === "rejected").length;
+    status.textContent = problems ? "Algunos datos no están disponibles" : relativeFreshness(state.sports?.updatedAt || state.news[0]?.publishedAt);
+  }
+
+  document.addEventListener("DOMContentLoaded", init);
+})();
