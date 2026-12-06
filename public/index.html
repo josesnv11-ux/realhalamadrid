@@ -1,64 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Real Hala Madrid | Noticias, fichajes y partidos</title>
-
-  <meta name="description" content="Noticias, fichajes, partidos y actualidad madridista.">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Noticias, fichajes, resultados y clasificación del Real Madrid, actualizados automáticamente.">
+  <meta name="theme-color" content="#071a3a">
+  <title>Real Hala Madrid — Actualidad madridista</title>
+  <link rel="preconnect" href="https://site.api.espn.com">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Real Hala Madrid, inicio">
+        <img src="/assets/real-hala-mark.svg" width="56" height="56" alt="">
+        <span>REAL <strong>HALA</strong> MADRID</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menú</button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" data-route="inicio">Inicio</a>
+        <a href="#noticias" data-route="noticias">Noticias</a>
+        <a href="#fichajes" data-route="fichajes">Fichajes</a>
+        <a href="#partidos" data-route="partidos">Partidos</a>
+        <a href="#clasificacion-resultados" data-route="clasificacion-resultados">Clasificación / Resultados</a>
+      </nav>
+    </div>
+    <div class="ticker"><div><strong>ACTUALIDAD</strong><span>Sitio independiente de información madridista</span><span id="data-status" class="data-status" aria-live="polite">Actualizando…</span></div></div>
+  </header>
 
-<header>
-  <div class="container top-header">
-    <a href="/" class="logo">
-      <img src="/images/logoh.png" alt="Real Hala Madrid">
-      <span>REAL <strong>HALA</strong> MADRID</span>
-    </a>
-
-    <nav>
-      <a href="/">Inicio</a>
-      <a href="#noticias">Noticias</a>
-      <a href="#fichajes">Fichajes</a>
-      <a href="#partidos">Partidos</a>
-      <a href="#clasificacion">Clasificación</a>
-    </nav>
-  </div>
-</header>
-
-<div class="breaking">
-  <div class="container">
-    <strong>ÚLTIMA HORA</strong>
-    <span>Actualidad madridista, partidos, fichajes y análisis.</span>
-  </div>
-</div>
-
-<main class="container">
-
-  <section class="hero-grid">
-
-    <article class="hero">
-      <span class="category">DESTACADO</span>
-      <h1>La actualidad del Madrid, en un solo lugar</h1>
-      <p>Noticias, partidos, fichajes y análisis del Real Madrid.</p>
-    </article>
-
-    <div class="side-news">
-
-      <article class="side-card news">
-        <div class="side-content">
-          <span class="category">NOTICIAS</span>
-          <h2>El equipo prepara su próximo compromiso</h2>
-          <p>Actualidad y novedades deportivas.</p>
+  <main id="main" tabindex="-1">
+    <section id="view-inicio" class="view" data-view="inicio">
+      <div class="container hero-grid">
+        <article id="featured-story" class="featured-card skeleton" aria-busy="true"></article>
+        <div class="hero-side">
+          <a class="section-promo promo-news" href="#noticias">
+            <span>NOTICIAS</span><strong>Actualidad madridista</strong><small>Últimos artículos y análisis.</small>
+          </a>
+          <a class="section-promo promo-transfer" href="#fichajes">
+            <span>FICHAJES</span><strong>Mercado de fichajes</strong><small>Rumores y operaciones, siempre atribuidos.</small>
+          </a>
         </div>
-      </article>
+      </div>
 
-      <article class="side-card transfers">
-        <div class="side-content">
-          <span class="category">FICHAJES</span>
-          <h2>El mercado de fichajes</h2>
-          <p>Rumores, negociaciones y movimientos
+      <div class="container dashboard-strip">
+        <article id="next-match-card" class="match-card skeleton" aria-busy="true"></article>
+        <a id="table-summary" class="table-summary skeleton" href="#clasificacion-resultados" aria-busy="true"></a>
+      </div>
+
+      <section class="container content-section" aria-labelledby="latest-heading">
+        <div class="section-heading"><div><p>EN DIRECTO</p><h2 id="latest-heading">Últimas noticias</h2></div><a href="#noticias">Ver todas</a></div>
+        <div id="latest-news" class="card-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="container content-section transfer-band" aria-labelledby="transfer-heading">
+        <div class="section-heading"><div><p>MERCADO</p><h2 id="transfer-heading">Mercado de fichajes</h2></div><a href="#fichajes">Ver mercado</a></div>
+        <div id="home-transfers" class="compact-grid"></div>
+      </section>
+    </section>
+
+    <section id="view-noticias" class="view container page-view" data-view="noticias" hidden>
+      <header class="page-header"><p>ACTUALIDAD MADRIDISTA</p><h1>Noticias</h1><span>Información publicada automáticamente con fuente y fecha visibles.</span></header>
+      <div id="all-news" class="card-grid"></div>
+    </section>
+
+    <section id="view-fichajes" class="view container page-view" data-view="fichajes" hidden>
+      <header class="page-header"><p>MERCADO DE FICHAJES</p><h1>Fichajes</h1><span>Noticias confirmadas y rumores identificados y atribuidos a sus fuentes.</span></header>
+      <div id="all-transfers" class="card-grid"></div>
+    </section>
+
+    <section id="view-partidos" class="view container page-view" data-view="partidos" hidden>
+      <header class="page-header"><p>CALENDARIO</p><h1>Partidos</h1><span>Últimos resultados y próximos compromisos del Real Madrid.</span></header>
+      <div class="sports-columns">
+        <section><h2>Próximos partidos</h2><div id="madrid-upcoming" class="fixtures-list"></div></section>
+        <section><h2>Últimos resultados</h2><div id="madrid-results" class="fixtures-list"></div></section>
+      </div>
+    </section>
+
+    <section id="view-clasificacion-resultados" class="view container page-view" data-view="clasificacion-resultados" hidden>
+      <header class="page-header"><p>LALIGA</p><h1>Clasificación / Resultados</h1><span id="sports-source">Datos deportivos verificados y actualizados automáticamente.</span></header>
+      <div class="standings-panel">
+        <div class="panel-title"><div><h2>Clasificación de LaLiga</h2><p id="competition-season"></p></div><div class="legend"><span class="dot champions"></span>Champions <span class="dot relegation"></span>Descenso</div></div>
+        <div class="table-scroll">
+          <table class="standings-table">
+            <thead><tr><th>Pos.</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>DG</th><th>Pts.</th></tr></thead>
+            <tbody id="standings-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="sports-columns results-area">
+        <section><h2>Últimos resultados de LaLiga</h2><div id="league-results" class="fixtures-list"></div></section>
+        <section><h2>Próximos partidos</h2><div id="league-upcoming" class="fixtures-list"></div></section>
+      </div>
+    </section>
+
+    <section id="view-article" class="view container article-view" data-view="article" hidden>
+      <a class="back-link" href="#noticias">← Volver a noticias</a>
+      <article id="article-content"></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="brand footer-brand"><img src="/assets/real-hala-mark.svg" width="44" height="44" alt=""><span>REAL <strong>HALA</strong> MADRID</span></div><p>Información madridista independiente. Los resultados proceden de proveedores deportivos externos; las noticias enlazan sus fuentes.</p></div>
+  </footer>
+
+  <noscript>Activa JavaScript para consultar las noticias, la clasificación y los resultados actualizados.</noscript>
+</body>
+</html>
