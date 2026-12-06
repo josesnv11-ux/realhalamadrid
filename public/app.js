@@ -87,6 +87,21 @@
     }).format(date);
   }
 
+  function compactMatchDate(value) {
+    const date = new Date(value);
+    if (!Number.isFinite(date.getTime())) return "Fecha pendiente";
+    const parts = new Intl.DateTimeFormat("es-ES", {
+      timeZone: "Europe/Madrid",
+      day: "numeric",
+      month: "short",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false
+    }).formatToParts(date);
+    const part = (type) => parts.find((item) => item.type === type)?.value || "";
+    return `${part("day")} ${part("month").replace(".", "")} · ${part("hour")}:${part("minute")}`;
+  }
+
   function relativeFreshness(value) {
     const timestamp = Date.parse(value);
     if (!Number.isFinite(timestamp)) return "sin hora de actualización";
@@ -183,15 +198,23 @@
     return Date.parse(match.utcDate || match.date || match.startTime || 0);
   }
 
+  function isCompletedMatch(match) {
+    if (match?.completed === true) return true;
+    const status = normalizeText(match?.status).replace(/[\s-]+/g, "_");
+    if (/^(finished|full_time|final|completed|awarded|after_extra_time|after_penalties|status_final|status_full_time)$/.test(status)) return true;
+    const hasScore = [match?.homeScore, match?.awayScore].every((value) => value !== null && value !== undefined && value !== "" && Number.isFinite(Number(value)));
+    return hasScore && matchDate(match) <= Date.now();
+  }
+
   function teamLine(name, crest) {
     const logo = safeUrl(crest);
     return `<span class="team-line">${logo ? `<img src="${escapeHtml(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}<span>${escapeHtml(name)}</span></span>`;
   }
 
   function fixture(match) {
-    const complete = match.completed || match.homeScore !== null && match.homeScore !== undefined;
+    const complete = isCompletedMatch(match);
     const realMadrid = isRealMadrid(match.homeTeam) || isRealMadrid(match.awayTeam);
-    const score = complete ? `${match.homeScore ?? "–"} · ${match.awayScore ?? "–"}` : dateTime(match.utcDate, { time: true });
+    const score = complete ? `${match.homeScore ?? "–"} · ${match.awayScore ?? "–"}` : compactMatchDate(match.utcDate);
     return `<article class="fixture${realMadrid ? " highlight" : ""}">
       <time datetime="${escapeHtml(match.utcDate || "")}">${escapeHtml(dateTime(matchDate(match), { year: false }))}<br>${escapeHtml(match.matchday ? `Jornada ${match.matchday}` : clean(match.stage || "LaLiga"))}</time>
       <div class="teams">${teamLine(match.homeTeam, match.homeCrest)}${teamLine(match.awayTeam, match.awayCrest)}</div>
@@ -243,10 +266,11 @@
 
   function renderSports() {
     const sports = state.sports || {};
-    const recent = sports.recentResults || [];
-    const upcoming = sports.upcomingMatches || [];
+    const now = Date.now();
+    const recent = (sports.recentResults || []).filter(isCompletedMatch);
+    const upcoming = (sports.upcomingMatches || []).filter((match) => !isCompletedMatch(match) && matchDate(match) >= now - 3_600_000);
     const madridFilter = (match) => isRealMadrid(match.homeTeam) || isRealMadrid(match.awayTeam);
-    const madridRecent = sports.realMadrid?.recentResults || recent.filter(madridFilter);
+    const madridRecent = (sports.realMadrid?.recentResults || recent.filter(madridFilter)).filter(isCompletedMatch);
     const madridUpcoming = upcoming.filter(madridFilter);
     renderNextMatch(sports.realMadrid?.nextMatch || madridUpcoming[0] || null);
     renderTableSummary(sports.realMadrid || null);
