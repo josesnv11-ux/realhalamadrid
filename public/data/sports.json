@@ -5,11 +5,11 @@
     "country": "España",
     "season": "2026-2027"
   },
-  "updatedAt": "2026-12-06T22:02:53.441Z",
+  "updatedAt": "2026-12-06T23:00:45.186Z",
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-06T22:02:53.441Z"
+    "retrievedAt": "2026-12-06T23:00:45.186Z"
   },
   "standings": [
     {
@@ -52,12 +52,12 @@
       "crest": "https://crests.football-data.org/78.png",
       "played": 16,
       "won": 11,
-      "drawn": 2,
-      "lost": 3,
+      "drawn": 1,
+      "lost": 4,
       "goalsFor": 35,
-      "goalsAgainst": 19,
-      "goalDifference": 16,
-      "points": 35,
+      "goalsAgainst": 20,
+      "goalDifference": 15,
+      "points": 34,
       "form": ""
     },
     {
@@ -67,13 +67,13 @@
       "shortName": "Real Betis",
       "crest": "https://crests.football-data.org/90.png",
       "played": 15,
-      "won": 8,
-      "drawn": 4,
+      "won": 9,
+      "drawn": 3,
       "lost": 3,
-      "goalsFor": 26,
+      "goalsFor": 27,
       "goalsAgainst": 22,
-      "goalDifference": 4,
-      "points": 28,
+      "goalDifference": 5,
+      "points": 30,
       "form": ""
     },
     {
@@ -334,6 +334,23 @@
     }
   ],
   "recentResults": [
+    {
+      "id": "564771",
+      "utcDate": "2026-12-06T20:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Club Atlético de Madrid",
+      "awayTeam": "Real Betis Balompié",
+      "homeCrest": "https://crests.football-data.org/78.png",
+      "awayCrest": "https://crests.football-data.org/90.png",
+      "homeScore": 5,
+      "awayScore": 6,
+      "sourceUrl": "https://www.football-data.org/"
+    },
     {
       "id": "564774",
       "utcDate": "2026-12-06T17:30:00Z",
@@ -655,23 +672,6 @@
       "awayCrest": "https://crests.football-data.org/87.png",
       "homeScore": 0,
       "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564765",
-      "utcDate": "2026-11-27T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Levante UD",
-      "awayTeam": "Real Racing Club de Santander",
-      "homeCrest": "https://crests.football-data.org/88.png",
-      "awayCrest": "https://crests.football-data.org/5335.png",
-      "homeScore": 1,
-      "awayScore": 3,
       "sourceUrl": "https://www.football-data.org/"
     }
   ],
@@ -1105,7 +1105,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-06T22:02:53.441Z",
+    "attemptedAt": "2026-12-06T23:00:45.186Z",
     "errors": []
   }
 }
