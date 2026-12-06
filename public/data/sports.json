@@ -1,0 +1,24 @@
+{
+  "competition": {
+    "code": "PD",
+    "name": "LaLiga",
+    "country": "España",
+    "season": "actual"
+  },
+  "updatedAt": null,
+  "source": {
+    "name": "Pendiente de la primera actualización automática",
+    "url": "",
+    "retrievedAt": null
+  },
+  "standings": [],
+  "recentResults": [],
+  "upcomingMatches": [],
+  "realMadrid": {
+    "recentResults": [],
+    "nextMatch": null
+  },
+  "refresh": {
+    "status": "pending"
+  }
+}
