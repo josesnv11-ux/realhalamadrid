@@ -337,7 +337,7 @@ function parseJsonResponse(text) {
 async function callGemini(prompt, options = {}) {
   const apiKey = options.apiKey || process.env.GEMINI_API_KEY;
   if (!apiKey) throw new Error("Falta GEMINI_API_KEY");
-  const model = options.model || process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = options.model || process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   const fetchImpl = options.fetch || globalThis.fetch;
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
   const attempts = boundedInteger(options.maxAttempts, numberFromEnv("GEMINI_MAX_ATTEMPTS", 3, 1, 5), 1, 5);
