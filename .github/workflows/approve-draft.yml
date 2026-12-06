@@ -1,0 +1,94 @@
+name: Aprobar borrador revisado (manual)
+
+# Primera compuerta editorial. Nunca se ejecuta automáticamente.
+on:
+  workflow_dispatch:
+    inputs:
+      draft_selector:
+        description: sourceId, draftId o título completo del borrador
+        required: true
+        default: 'Las incógnitas de Terzic en la alineación del Athletic antes de recibir al Real Madrid, según Mundo Deportivo'
+        type: string
+      headline_choice:
+        description: Titular que se conservará al aprobar
+        required: true
+        default: engaging
+        type: choice
+        options:
+          - engaging
+          - informative
+          - seo
+          - current
+          - custom
+      custom_title:
+        description: Solo se usa si eliges custom
+        required: false
+        type: string
+      review_notes:
+        description: Qué comprobaste en las fuentes originales
+        required: true
+        type: string
+      confirm_source_review:
+        description: Confirmo que he leído las fuentes y comprobado los hechos
+        required: true
+        default: false
+        type: boolean
+      approval_confirmation:
+        description: Escribe APROBAR
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: realhalamadrid-editorial-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  aprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DRAFT_SELECTOR: ${{ inputs.draft_selector }}
+      HEADLINE_CHOICE: ${{ inputs.headline_choice }}
+      CUSTOM_TITLE: ${{ inputs.custom_title }}
+      REVIEW_NOTES: ${{ inputs.review_notes }}
+      CONFIRM_SOURCE_REVIEW: ${{ inputs.confirm_source_review }}
+      APPROVAL_CONFIRMATION: ${{ inputs.approval_confirmation }}
+      REVIEWER: ${{ github.actor }}
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Comprobar scripts editoriales
+        run: |
+          node --check scripts/editorial-workflow.js
+          node --check scripts/approve-draft.js
+          node --check scripts/publish-approved-draft.js
+          node --test test/editorial-workflow.test.js
+
+      - name: Aprobar el borrador sin publicarlo
+        run: node scripts/approve-draft.js
+
+      - name: Guardar únicamente la aprobación
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/drafts.json
+          if git diff --cached --quiet; then
+            echo "No hay cambios de aprobación que guardar."
+            exit 0
+          fi
+          git commit -m "Aprobar borrador tras revisión editorial"
+          git push

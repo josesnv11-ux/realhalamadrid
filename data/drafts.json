@@ -66,5 +66,51 @@
       "Contrastar con el entorno del Real Madrid y los representantes de ambos futbolistas la veracidad de estos supuestos movimientos."
     ],
     "notice": "BORRADOR NO VERIFICADO. No publicar sin leer la fuente original y confirmar que la atribucion es fiel."
+  },
+  {
+    "sourceId": "72caf4065c559091c987eae5fdafc1c2",
+    "sourceIds": [
+      "72caf4065c559091c987eae5fdafc1c2"
+    ],
+    "sourceTitle": "Las dudas de Terzic ante el Real Madrid persisten",
+    "sourceUrl": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261205/1004259348/dudas-terzic-real-madrid-persisten.html",
+    "sourceUrls": [
+      "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261205/1004259348/dudas-terzic-real-madrid-persisten.html"
+    ],
+    "sourceName": "Mundo Deportivo",
+    "createdAt": "2026-12-05T17:22:06.098Z",
+    "status": "needs_fact_check",
+    "publicationStatus": "draft",
+    "autoPublish": false,
+    "informationType": "información atribuida",
+    "title": "Las incógnitas de Terzic en la alineación del Athletic antes de recibir al Real Madrid, según Mundo Deportivo",
+    "headlineOptions": {
+      "informative": "Mundo Deportivo señala las dudas del Athletic de Terzic en defensa y centro del campo ante el Real Madrid",
+      "engaging": "Las piezas que debe encajar Terzic para el duelo liguero frente al Real Madrid",
+      "seo": "Alineación del Athletic ante el Real Madrid: dudas de Terzic según la prensa"
+    },
+    "summary": "El Athletic Club encara el choque de este domingo ante el Real Madrid con dudas pendientes en su once titular, según informa Mundo Deportivo. Tras reservar a gran parte de sus teóricos titulares en la eliminatoria de Copa ante el Numancia, el entrenador Terzic debe definir el acompañante de Laporte en el eje defensivo y reconfigurar el doble pivote por la baja confirmada de Galarreta.",
+    "paragraphs": [
+      "A falta de un solo día para el enfrentamiento ante el Real Madrid, conjunto dirigido por Mourinho, la configuración inicial del Athletic cuenta con varios interrogantes, según expone Mundo Deportivo. El técnico alemán Terzic ofreció diversas pistas sobre sus intenciones en el compromiso de Copa del Rey del pasado martes contra el Numancia en Los Pajaritos, cita en la que reservó a la mayor parte del bloque que apunta a la titularidad dominical. La base del equipo, salvo sorpresa, estaría formada por Unai Simón en la meta; Hugo Rincón, Laporte y Yuri en la zaga; junto a Berenguer, Sancet, Nico Williams e Iñaki Williams en la parcela ofensiva. Todos ellos fueron suplentes en Soria salvo Yuri, que no viajó, mientras que Berenguer y Sancet tuvieron minutos en el tramo final.",
+      "Las principales dudas tácticas del preparador rojiblanco se localizan en el perfil derecho del centro de la defensa y en la sala de máquinas. Para la demarcación de central diestro, Yeray y Paredes pugnan por la plaza disponible junto a Laporte. En el duelo copero frente al Numancia, Yeray partió de inicio en el once al lado de Rego, mientras que su competidor directo, Paredes, saltó al terreno de juego ya con la segunda parte avanzada.",
+      "En la medular, la única certeza a estas alturas es que Galarreta causará baja por acumulación de amonestaciones. El Athletic presentó alegaciones ante los estamentos disciplinarios para intentar que se le retirase la tarjeta amarilla mostrada en La Rosaleda, pero la reclamación no tuvo éxito. Esta ausencia obliga a Terzic a elegir entre cuatro o cinco alternativas para el doble pivote, entre las que se encuentra Gerenabarrena, quien no tuvo minutos en Los Pajaritos después de completar un buen primer tiempo en Málaga antes de diluirse con la entrada de Canales por el amonestado Galarreta.",
+      "Canales figura como otra de las alternativas que valora el entrenador, aunque la crónica advierte de que este esquema no ha funcionado bien hasta la fecha cuando Sancet actúa unos metros por delante. Las demás opciones para el doble eje son Jauregizar, Prados y Rego. Jauregizar anotó el segundo gol en Los Pajaritos pero ha perdido continuidad en Liga en las jornadas recientes; el navarro Prados va contando con mayor presencia sin ser titular habitual; y Rego apenas ha dispuesto de oportunidades en su posición natural, manteniendo la incógnita sobre la decisión final del técnico alemán."
+    ],
+    "verificationNeeded": [
+      "Verificar las convocatorias oficiales y las resoluciones de los comités disciplinarios respecto a la sanción de Galarreta tras el partido de La Rosaleda.",
+      "Confirmar la alineación definitiva que presente Terzic para constatar la elección en el puesto de central derecho entre Yeray y Paredes, así como los integrantes del doble pivote."
+    ],
+    "sources": [
+      {
+        "sourceId": "72caf4065c559091c987eae5fdafc1c2",
+        "sourceTitle": "Las dudas de Terzic ante el Real Madrid persisten",
+        "sourceName": "Mundo Deportivo",
+        "sourceUrl": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261205/1004259348/dudas-terzic-real-madrid-persisten.html",
+        "publishedAt": "2026-12-05T06:45:00Z",
+        "extractionMethod": "html-article",
+        "charCount": 2815
+      }
+    ],
+    "notice": "BORRADOR NO VERIFICADO. No publicar sin leer las fuentes originales y confirmar que las atribuciones son fieles."
   }
 ]

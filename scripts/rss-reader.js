@@ -10,7 +10,7 @@ const {
   normalizeUrl,
   resolveArticleUrl
 } = require("./article-extractor");
-
+const { resolveArticleUrl: resolveGoogleNewsArticle } = require("./google-news-resolver");
 const root = path.resolve(__dirname, "..");
 const candidatesFile = path.join(root, "data", "candidates.json");
 const DEFAULT_FEEDS = [
@@ -136,7 +136,7 @@ async function fetchFeed(feed, options = {}) {
 
 async function resolveCandidate(candidate, options = {}) {
   if (candidate.resolvedUrl && !isGoogleNewsUrl(candidate.resolvedUrl)) return candidate;
-  const resolution = await resolveArticleUrl(candidate, {
+  const resolution = await resolveGoogleNewsArticle(candidate.sourceUrl, {
     ...options,
     userAgent: USER_AGENT,
     timeoutMs: numberFromEnv("RSS_RESOLVE_TIMEOUT_MS", 12_000, 2_000, 60_000)
