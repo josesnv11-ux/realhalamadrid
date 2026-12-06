@@ -4,7 +4,7 @@ const path = require('path');
 const PORT = process.env.PORT || 3000;
 const PUBLIC = path.join(__dirname, 'public');
 const NEWS = path.join(__dirname, 'data', 'news.json');
-const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.ico':'image/x-icon'};
+const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.ico':'image/x-icon','.svg':'image/svg+xml','.json':'application/json; charset=utf-8'};
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function getNews() { const list = JSON.parse(fs.readFileSync(NEWS,'utf8')); return Array.isArray(list) ? list.filter(n => n.status === 'published') : []; }
 function layout(title, body, description) {
@@ -21,7 +21,15 @@ const server = http.createServer((req,res)=>{
  try {
   const pathname = new URL(req.url,'http://localhost').pathname;
   if (req.method !== 'GET' && req.method !== 'HEAD') { res.writeHead(405); return res.end(); }
-  if (pathname === '/' || pathname.startsWith('/noticias/')) {
+  if (pathname === '/') {
+   // Serve the current frontend instead of the obsolete server-rendered homepage.
+   return fs.readFile(path.join(PUBLIC, 'index.html'), (err, data) => {
+    if (err) { res.writeHead(500); return res.end('No se encuentra public/index.html'); }
+    res.writeHead(200, {'Content-Type': mime['.html'], 'Cache-Control': 'no-cache'});
+    res.end(req.method === 'HEAD' ? '' : data);
+   });
+  }
+  if (pathname.startsWith('/noticias/')) {
    const news = getNews(); const slug = pathname.slice('/noticias/'.length);
    const n = news.find(item=>item.slug === slug);
    const html = pathname === '/' ? home(news) : n ? article(n) : layout('No encontrada','<h1>Noticia no encontrada</h1>');
