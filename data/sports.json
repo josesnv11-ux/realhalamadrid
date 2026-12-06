@@ -5,11 +5,11 @@
     "country": "España",
     "season": "2026-2027"
   },
-  "updatedAt": "2026-12-06T12:21:41.206Z",
+  "updatedAt": "2026-12-06T13:44:14.368Z",
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-06T12:21:41.206Z"
+    "retrievedAt": "2026-12-06T13:44:14.368Z"
   },
   "standings": [
     {
@@ -174,6 +174,22 @@
     },
     {
       "position": 11,
+      "teamId": "79",
+      "team": "CA Osasuna",
+      "shortName": "Osasuna",
+      "crest": "https://crests.football-data.org/79.png",
+      "played": 15,
+      "won": 5,
+      "drawn": 4,
+      "lost": 6,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "goalDifference": -9,
+      "points": 19,
+      "form": ""
+    },
+    {
+      "position": 12,
       "teamId": "560",
       "team": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
@@ -189,7 +205,7 @@
       "form": ""
     },
     {
-      "position": 12,
+      "position": 13,
       "teamId": "87",
       "team": "Rayo Vallecano de Madrid",
       "shortName": "Rayo Vallecano",
@@ -205,7 +221,7 @@
       "form": ""
     },
     {
-      "position": 13,
+      "position": 14,
       "teamId": "80",
       "team": "RCD Espanyol de Barcelona",
       "shortName": "Espanyol",
@@ -218,22 +234,6 @@
       "goalsAgainst": 16,
       "goalDifference": 0,
       "points": 17,
-      "form": ""
-    },
-    {
-      "position": 14,
-      "teamId": "79",
-      "team": "CA Osasuna",
-      "shortName": "Osasuna",
-      "crest": "https://crests.football-data.org/79.png",
-      "played": 14,
-      "won": 4,
-      "drawn": 4,
-      "lost": 6,
-      "goalsFor": 14,
-      "goalsAgainst": 24,
-      "goalDifference": -10,
-      "points": 16,
       "form": ""
     },
     {
@@ -306,13 +306,13 @@
       "team": "Elche CF",
       "shortName": "Elche",
       "crest": "https://crests.football-data.org/285.png",
-      "played": 14,
+      "played": 15,
       "won": 2,
       "drawn": 5,
-      "lost": 7,
+      "lost": 8,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
+      "goalsAgainst": 25,
+      "goalDifference": -8,
       "points": 11,
       "form": ""
     },
@@ -334,74 +334,6 @@
     }
   ],
   "recentResults": [
-    {
-      "id": "564773",
-      "utcDate": "2026-12-05T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "FC Barcelona",
-      "awayTeam": "RC Celta de Vigo",
-      "homeCrest": "https://crests.football-data.org/81.png",
-      "awayCrest": "https://crests.football-data.org/558.png",
-      "homeScore": 4,
-      "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564776",
-      "utcDate": "2026-12-05T17:30:00Z",
-      "competition": "Primera Division",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Villarreal CF",
-      "awayTeam": "Real Sociedad de Fútbol",
-      "homeCrest": "https://crests.football-data.org/94.png",
-      "awayCrest": "https://crests.football-data.org/92.png",
-      "homeScore": 3,
-      "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564777",
-      "utcDate": "2026-12-05T15:15:00Z",
-      "competition": "Primera Division",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "awayTeam": "Levante UD",
-      "homeCrest": "https://crests.football-data.org/87.png",
-      "awayCrest": "https://crests.football-data.org/88.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564772",
-      "utcDate": "2026-12-05T13:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Real Racing Club de Santander",
-      "awayTeam": "RC Deportivo La Coruña",
-      "homeCrest": "https://crests.football-data.org/5335.png",
-      "awayCrest": "https://crests.football-data.org/560.png",
-      "homeScore": 1,
-      "awayScore": 2,
-      "sourceUrl": "https://www.football-data.org/"
-    },
     {
       "id": "564770",
       "utcDate": "2026-12-04T20:00:00Z",
@@ -672,6 +604,74 @@
       "awayCrest": "https://crests.football-data.org/84.png",
       "homeScore": 1,
       "awayScore": 0,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564750",
+      "utcDate": "2026-11-22T15:15:00Z",
+      "competition": "Primera Division",
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Real Racing Club de Santander",
+      "awayTeam": "Real Sociedad de Fútbol",
+      "homeCrest": "https://crests.football-data.org/5335.png",
+      "awayCrest": "https://crests.football-data.org/92.png",
+      "homeScore": 3,
+      "awayScore": 2,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564749",
+      "utcDate": "2026-11-22T13:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "FC Barcelona",
+      "awayTeam": "Villarreal CF",
+      "homeCrest": "https://crests.football-data.org/81.png",
+      "awayCrest": "https://crests.football-data.org/94.png",
+      "homeScore": 3,
+      "awayScore": 2,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564754",
+      "utcDate": "2026-11-21T20:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Real Madrid CF",
+      "awayTeam": "RC Celta de Vigo",
+      "homeCrest": "https://crests.football-data.org/86.png",
+      "awayCrest": "https://crests.football-data.org/558.png",
+      "homeScore": 2,
+      "awayScore": 1,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564756",
+      "utcDate": "2026-11-21T17:30:00Z",
+      "competition": "Primera Division",
+      "matchday": 13,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Sevilla FC",
+      "awayTeam": "Real Betis Balompié",
+      "homeCrest": "https://crests.football-data.org/559.png",
+      "awayCrest": "https://crests.football-data.org/90.png",
+      "homeScore": 1,
+      "awayScore": 1,
       "sourceUrl": "https://www.football-data.org/"
     }
   ],
@@ -1066,6 +1066,23 @@
         "homeScore": 1,
         "awayScore": 2,
         "sourceUrl": "https://www.football-data.org/"
+      },
+      {
+        "id": "564754",
+        "utcDate": "2026-11-21T20:00:00Z",
+        "competition": "Primera Division",
+        "matchday": 13,
+        "stage": "REGULAR_SEASON",
+        "venue": "",
+        "status": "FINISHED",
+        "completed": true,
+        "homeTeam": "Real Madrid CF",
+        "awayTeam": "RC Celta de Vigo",
+        "homeCrest": "https://crests.football-data.org/86.png",
+        "awayCrest": "https://crests.football-data.org/558.png",
+        "homeScore": 2,
+        "awayScore": 1,
+        "sourceUrl": "https://www.football-data.org/"
       }
     ],
     "nextMatch": {
@@ -1088,7 +1105,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-06T12:21:41.206Z",
+    "attemptedAt": "2026-12-06T13:44:14.368Z",
     "errors": []
   }
 }
