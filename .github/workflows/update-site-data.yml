@@ -1,0 +1,97 @@
+name: Actualizar portada y datos deportivos
+
+on:
+  schedule:
+    - cron: '43 */2 * * *'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Pipeline editorial automático"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+# Comparte el grupo con el pipeline editorial para impedir que dos procesos
+# escriban los JSON del sitio al mismo tiempo.
+concurrency:
+  group: realhalamadrid-content-writer
+  cancel-in-progress: false
+
+jobs:
+  update-site:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+      IMAGE_REFRESH_LIMIT: '12'
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      MAX_PUSH_ATTEMPTS: '3'
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validar scripts y pruebas
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --check scripts/update-sports-data.js
+          node --check scripts/refresh-news-metadata.js
+          node --test test/update-sports-data.test.js test/refresh-news-metadata.test.js
+
+      - name: Actualizar datos sin sobrescribir cambios remotos
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in $(seq 1 "$MAX_PUSH_ATTEMPTS"); do
+            echo "Intento ${attempt}/${MAX_PUSH_ATTEMPTS}"
+            git fetch --no-tags origin "$DEFAULT_BRANCH"
+            git reset --hard "origin/${DEFAULT_BRANCH}"
+
+            node scripts/update-sports-data.js
+            node scripts/refresh-news-metadata.js
+
+            node - <<'NODE'
+            const fs = require('node:fs');
+            const sports = JSON.parse(fs.readFileSync('data/sports.json', 'utf8'));
+            if (!Array.isArray(sports.standings) || sports.standings.length < 10) {
+              throw new Error('La clasificación recibida está incompleta.');
+            }
+            const news = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+            const items = Array.isArray(news) ? news : ['news', 'articles', 'items', 'posts'].map((key) => news?.[key]).find(Array.isArray);
+            if (!items) throw new Error('data/news.json no contiene una lista de noticias.');
+            if (items.some((item) => /demostración|artículo de ejemplo/i.test(`${item.category || ''} ${item.title || ''}`))) {
+              throw new Error('La noticia de demostración no se eliminó.');
+            }
+            console.log(`Validación correcta: ${sports.standings.length} equipos y ${items.length} noticias.`);
+            NODE
+
+            git add -- data/sports.json data/news.json public/data/sports.json public/data/news.json
+            if git diff --cached --quiet; then
+              echo "Los datos ya estaban actualizados."
+              exit 0
+            fi
+
+            git commit -m "Actualizar portada, clasificación y resultados"
+            if git push origin "HEAD:${DEFAULT_BRANCH}"; then
+              echo "Datos del sitio actualizados correctamente."
+              exit 0
+            fi
+
+            echo "El repositorio cambió durante la actualización; se recalculará."
+            sleep $((attempt * 4))
+          done
+
+          echo "::error::No se pudo guardar la actualización sin sobrescribir cambios remotos."
+          exit 1
