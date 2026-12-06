@@ -202,15 +202,30 @@ function uniqueMatches(matches) {
   });
 }
 
+function hasFinalScore(match) {
+  return [match?.homeScore, match?.awayScore].every((value) => (
+    value !== null && value !== undefined && value !== "" && Number.isFinite(Number(value))
+  ));
+}
+
+function isCompletedMatch(match, now = new Date()) {
+  if (match?.completed === true) return true;
+  const status = normalize(match?.status).replace(/[\s-]+/g, "_");
+  const finalStatus = /^(finished|full_time|final|completed|awarded|after_extra_time|after_penalties|status_final|status_full_time)$/.test(status);
+  if (finalStatus) return true;
+  const start = Date.parse(match?.utcDate);
+  return hasFinalScore(match) && Number.isFinite(start) && start <= now.getTime();
+}
+
 function splitMatches(matches, now = new Date()) {
   const nowMs = now.getTime();
   const sorted = uniqueMatches(matches).sort((a, b) => Date.parse(a.utcDate) - Date.parse(b.utcDate));
   const recentResults = sorted
-    .filter((match) => match.completed || Date.parse(match.utcDate) < nowMs)
+    .filter((match) => isCompletedMatch(match, now))
     .slice(-20)
     .reverse();
   const upcomingMatches = sorted
-    .filter((match) => !match.completed && Date.parse(match.utcDate) >= nowMs - 3_600_000)
+    .filter((match) => !isCompletedMatch(match, now) && Date.parse(match.utcDate) >= nowMs - 3_600_000)
     .slice(0, 20);
   return { recentResults, upcomingMatches };
 }
@@ -329,6 +344,7 @@ module.exports = {
   buildPayload,
   currentSeasonStart,
   flattenStandingEntries,
+  isCompletedMatch,
   isRealMadrid,
   loadFromEspn,
   loadFromFootballData,
