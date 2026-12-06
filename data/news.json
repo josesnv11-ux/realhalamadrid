@@ -73,7 +73,8 @@
         "paragraphs": 4,
         "sources": 1
       }
-    }
+    },
+    "imageUrl": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-J03-RM-MALAGA-ALEGRIA-ARDA-GRUPO_HE19204?wid=1200&hei=675"
   },
   {
     "id": "news-52b2b4685f2ea00e",
@@ -149,21 +150,7 @@
         "paragraphs": 4,
         "sources": 1
       }
-    }
-  },
-  {
-    "slug": "demostracion-preparacion-proximo-partido",
-    "title": "Así se verá una noticia completa en Real Hala Madrid",
-    "summary": "Ejemplo de artículo para comprobar el diseño y los enlaces antes de conectar fuentes reales.",
-    "category": "DEMOSTRACIÓN",
-    "date": "2026-12-05",
-    "status": "published",
-    "image": "/images/portada.png",
-    "paragraphs": [
-      "Este artículo es una demostración técnica. No describe ningún entrenamiento, resultado o acontecimiento real.",
-      "Cuando conectemos fuentes fiables, cada noticia tendrá un titular verificado, contexto propio y enlaces a sus fuentes.",
-      "La publicación automática se activará después de comprobar la calidad y exactitud de los borradores."
-    ],
-    "sourceUrl": ""
+    },
+    "imageUrl": "https://assets.realmadrid.com/is/image/realmadrid/ND-02-PREVIA-ALEGRIA-MBAPPE-BELLINGHAM-DIOMANDE_DB14194?wid=1200&hei=675"
   }
 ]
