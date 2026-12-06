@@ -5,11 +5,11 @@
     "country": "España",
     "season": "2026-2027"
   },
-  "updatedAt": "2026-12-06T11:29:37.372Z",
+  "updatedAt": "2026-12-06T12:21:41.206Z",
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-06T11:29:37.372Z"
+    "retrievedAt": "2026-12-06T12:21:41.206Z"
   },
   "standings": [
     {
@@ -341,14 +341,14 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "TIMED",
-      "completed": false,
+      "status": "FINISHED",
+      "completed": true,
       "homeTeam": "FC Barcelona",
       "awayTeam": "RC Celta de Vigo",
       "homeCrest": "https://crests.football-data.org/81.png",
       "awayCrest": "https://crests.football-data.org/558.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 1,
       "sourceUrl": "https://www.football-data.org/"
     },
     {
@@ -358,14 +358,14 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "TIMED",
-      "completed": false,
+      "status": "FINISHED",
+      "completed": true,
       "homeTeam": "Villarreal CF",
       "awayTeam": "Real Sociedad de Fútbol",
       "homeCrest": "https://crests.football-data.org/94.png",
       "awayCrest": "https://crests.football-data.org/92.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 1,
       "sourceUrl": "https://www.football-data.org/"
     },
     {
@@ -375,14 +375,14 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "TIMED",
-      "completed": false,
+      "status": "FINISHED",
+      "completed": true,
       "homeTeam": "Rayo Vallecano de Madrid",
       "awayTeam": "Levante UD",
       "homeCrest": "https://crests.football-data.org/87.png",
       "awayCrest": "https://crests.football-data.org/88.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 1,
       "sourceUrl": "https://www.football-data.org/"
     },
     {
@@ -392,14 +392,14 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "TIMED",
-      "completed": false,
+      "status": "FINISHED",
+      "completed": true,
       "homeTeam": "Real Racing Club de Santander",
       "awayTeam": "RC Deportivo La Coruña",
       "homeCrest": "https://crests.football-data.org/5335.png",
       "awayCrest": "https://crests.football-data.org/560.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "sourceUrl": "https://www.football-data.org/"
     },
     {
@@ -1088,7 +1088,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-06T11:29:37.372Z",
+    "attemptedAt": "2026-12-06T12:21:41.206Z",
     "errors": []
   }
 }
