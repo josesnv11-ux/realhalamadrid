@@ -5,11 +5,11 @@
     "country": "España",
     "season": "2026-2027"
   },
-  "updatedAt": "2026-12-06T17:27:14.540Z",
+  "updatedAt": "2026-12-06T19:35:08.590Z",
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-06T17:27:14.540Z"
+    "retrievedAt": "2026-12-06T19:35:08.590Z"
   },
   "standings": [
     {
@@ -238,6 +238,22 @@
     },
     {
       "position": 15,
+      "teamId": "95",
+      "team": "Valencia CF",
+      "shortName": "Valencia",
+      "crest": "https://crests.football-data.org/95.png",
+      "played": 15,
+      "won": 4,
+      "drawn": 4,
+      "lost": 7,
+      "goalsFor": 13,
+      "goalsAgainst": 21,
+      "goalDifference": -8,
+      "points": 16,
+      "form": ""
+    },
+    {
+      "position": 16,
       "teamId": "558",
       "team": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -253,34 +269,18 @@
       "form": ""
     },
     {
-      "position": 16,
-      "teamId": "95",
-      "team": "Valencia CF",
-      "shortName": "Valencia",
-      "crest": "https://crests.football-data.org/95.png",
-      "played": 14,
-      "won": 3,
-      "drawn": 4,
-      "lost": 7,
-      "goalsFor": 10,
-      "goalsAgainst": 21,
-      "goalDifference": -11,
-      "points": 13,
-      "form": ""
-    },
-    {
       "position": 17,
       "teamId": "82",
       "team": "Getafe CF",
       "shortName": "Getafe",
       "crest": "https://crests.football-data.org/82.png",
-      "played": 14,
+      "played": 15,
       "won": 3,
       "drawn": 4,
-      "lost": 7,
+      "lost": 8,
       "goalsFor": 8,
-      "goalsAgainst": 21,
-      "goalDifference": -13,
+      "goalsAgainst": 24,
+      "goalDifference": -16,
       "points": 13,
       "form": ""
     },
@@ -334,6 +334,23 @@
     }
   ],
   "recentResults": [
+    {
+      "id": "564774",
+      "utcDate": "2026-12-06T17:30:00Z",
+      "competition": "Primera Division",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Getafe CF",
+      "awayTeam": "Valencia CF",
+      "homeCrest": "https://crests.football-data.org/82.png",
+      "awayCrest": "https://crests.football-data.org/95.png",
+      "homeScore": 0,
+      "awayScore": 3,
+      "sourceUrl": "https://www.football-data.org/"
+    },
     {
       "id": "564775",
       "utcDate": "2026-12-06T15:15:00Z",
@@ -656,43 +673,9 @@
       "homeScore": 1,
       "awayScore": 3,
       "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564757",
-      "utcDate": "2026-11-23T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Levante UD",
-      "awayTeam": "Elche CF",
-      "homeCrest": "https://crests.football-data.org/88.png",
-      "awayCrest": "https://crests.football-data.org/285.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
     }
   ],
   "upcomingMatches": [
-    {
-      "id": "564774",
-      "utcDate": "2026-12-06T17:30:00Z",
-      "competition": "Primera Division",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "TIMED",
-      "completed": false,
-      "homeTeam": "Getafe CF",
-      "awayTeam": "Valencia CF",
-      "homeCrest": "https://crests.football-data.org/82.png",
-      "awayCrest": "https://crests.football-data.org/95.png",
-      "homeScore": null,
-      "awayScore": null,
-      "sourceUrl": "https://www.football-data.org/"
-    },
     {
       "id": "564771",
       "utcDate": "2026-12-06T20:00:00Z",
@@ -1015,6 +998,23 @@
       "homeScore": null,
       "awayScore": null,
       "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564789",
+      "utcDate": "2026-12-20T17:30:00Z",
+      "competition": "Primera Division",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "TIMED",
+      "completed": false,
+      "homeTeam": "Getafe CF",
+      "awayTeam": "Levante UD",
+      "homeCrest": "https://crests.football-data.org/82.png",
+      "awayCrest": "https://crests.football-data.org/88.png",
+      "homeScore": null,
+      "awayScore": null,
+      "sourceUrl": "https://www.football-data.org/"
     }
   ],
   "realMadrid": {
@@ -1105,7 +1105,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-06T17:27:14.540Z",
+    "attemptedAt": "2026-12-06T19:35:08.590Z",
     "errors": []
   }
 }
