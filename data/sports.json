@@ -5,11 +5,11 @@
     "country": "España",
     "season": "2026-2027"
   },
-  "updatedAt": "2026-12-06T15:25:33.796Z",
+  "updatedAt": "2026-12-06T17:27:14.540Z",
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-06T15:25:33.796Z"
+    "retrievedAt": "2026-12-06T17:27:14.540Z"
   },
   "standings": [
     {
@@ -38,8 +38,8 @@
       "won": 12,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": 38,
-      "goalsAgainst": 13,
+      "goalsFor": 39,
+      "goalsAgainst": 14,
       "goalDifference": 25,
       "points": 37,
       "form": ""
@@ -134,8 +134,8 @@
       "won": 5,
       "drawn": 5,
       "lost": 4,
-      "goalsFor": 19,
-      "goalsAgainst": 15,
+      "goalsFor": 20,
+      "goalsAgainst": 16,
       "goalDifference": 4,
       "points": 20,
       "form": ""
@@ -334,6 +334,23 @@
     }
   ],
   "recentResults": [
+    {
+      "id": "564775",
+      "utcDate": "2026-12-06T15:15:00Z",
+      "competition": "Primera Division",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Madrid CF",
+      "homeCrest": "https://crests.football-data.org/77.png",
+      "awayCrest": "https://crests.football-data.org/86.png",
+      "homeScore": 1,
+      "awayScore": 1,
+      "sourceUrl": "https://www.football-data.org/"
+    },
     {
       "id": "564768",
       "utcDate": "2026-12-06T13:00:00Z",
@@ -656,43 +673,9 @@
       "homeScore": 1,
       "awayScore": 1,
       "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564753",
-      "utcDate": "2026-11-22T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Getafe CF",
-      "awayTeam": "Club Atlético de Madrid",
-      "homeCrest": "https://crests.football-data.org/82.png",
-      "awayCrest": "https://crests.football-data.org/78.png",
-      "homeScore": 0,
-      "awayScore": 3,
-      "sourceUrl": "https://www.football-data.org/"
     }
   ],
   "upcomingMatches": [
-    {
-      "id": "564775",
-      "utcDate": "2026-12-06T15:15:00Z",
-      "competition": "Primera Division",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "IN_PLAY",
-      "completed": false,
-      "homeTeam": "Athletic Club",
-      "awayTeam": "Real Madrid CF",
-      "homeCrest": "https://crests.football-data.org/77.png",
-      "awayCrest": "https://crests.football-data.org/86.png",
-      "homeScore": null,
-      "awayScore": null,
-      "sourceUrl": "https://www.football-data.org/"
-    },
     {
       "id": "564774",
       "utcDate": "2026-12-06T17:30:00Z",
@@ -1015,6 +998,23 @@
       "homeScore": null,
       "awayScore": null,
       "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564794",
+      "utcDate": "2026-12-20T15:15:00Z",
+      "competition": "Primera Division",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "TIMED",
+      "completed": false,
+      "homeTeam": "RC Celta de Vigo",
+      "awayTeam": "Club Atlético de Madrid",
+      "homeCrest": "https://crests.football-data.org/558.png",
+      "awayCrest": "https://crests.football-data.org/78.png",
+      "homeScore": null,
+      "awayScore": null,
+      "sourceUrl": "https://www.football-data.org/"
     }
   ],
   "realMadrid": {
@@ -1027,12 +1027,29 @@
     "won": 12,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 38,
-    "goalsAgainst": 13,
+    "goalsFor": 39,
+    "goalsAgainst": 14,
     "goalDifference": 25,
     "points": 37,
     "form": "",
     "recentResults": [
+      {
+        "id": "564775",
+        "utcDate": "2026-12-06T15:15:00Z",
+        "competition": "Primera Division",
+        "matchday": 15,
+        "stage": "REGULAR_SEASON",
+        "venue": "",
+        "status": "FINISHED",
+        "completed": true,
+        "homeTeam": "Athletic Club",
+        "awayTeam": "Real Madrid CF",
+        "homeCrest": "https://crests.football-data.org/77.png",
+        "awayCrest": "https://crests.football-data.org/86.png",
+        "homeScore": 1,
+        "awayScore": 1,
+        "sourceUrl": "https://www.football-data.org/"
+      },
       {
         "id": "564855",
         "utcDate": "2026-12-02T18:00:00Z",
@@ -1069,18 +1086,18 @@
       }
     ],
     "nextMatch": {
-      "id": "564775",
-      "utcDate": "2026-12-06T15:15:00Z",
+      "id": "564780",
+      "utcDate": "2026-12-13T20:00:00Z",
       "competition": "Primera Division",
-      "matchday": 15,
+      "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "completed": false,
-      "homeTeam": "Athletic Club",
-      "awayTeam": "Real Madrid CF",
-      "homeCrest": "https://crests.football-data.org/77.png",
-      "awayCrest": "https://crests.football-data.org/86.png",
+      "homeTeam": "Real Madrid CF",
+      "awayTeam": "CA Osasuna",
+      "homeCrest": "https://crests.football-data.org/86.png",
+      "awayCrest": "https://crests.football-data.org/79.png",
       "homeScore": null,
       "awayScore": null,
       "sourceUrl": "https://www.football-data.org/"
@@ -1088,7 +1105,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-06T15:25:33.796Z",
+    "attemptedAt": "2026-12-06T17:27:14.540Z",
     "errors": []
   }
 }
