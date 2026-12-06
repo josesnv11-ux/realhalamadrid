@@ -62,20 +62,20 @@ jobs:
             node scripts/update-sports-data.js
             node scripts/refresh-news-metadata.js
 
-            node - <<'NODE'
-            const fs = require('node:fs');
-            const sports = JSON.parse(fs.readFileSync('data/sports.json', 'utf8'));
-            if (!Array.isArray(sports.standings) || sports.standings.length < 10) {
-              throw new Error('La clasificación recibida está incompleta.');
-            }
-            const news = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
-            const items = Array.isArray(news) ? news : ['news', 'articles', 'items', 'posts'].map((key) => news?.[key]).find(Array.isArray);
-            if (!items) throw new Error('data/news.json no contiene una lista de noticias.');
-            if (items.some((item) => /demostración|artículo de ejemplo/i.test(`${item.category || ''} ${item.title || ''}`))) {
-              throw new Error('La noticia de demostración no se eliminó.');
-            }
-            console.log(`Validación correcta: ${sports.standings.length} equipos y ${items.length} noticias.`);
-            NODE
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const sports = JSON.parse(fs.readFileSync('data/sports.json', 'utf8'));
+          if (!Array.isArray(sports.standings) || sports.standings.length < 10) {
+            throw new Error('La clasificación recibida está incompleta.');
+          }
+          const news = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+          const items = Array.isArray(news) ? news : ['news', 'articles', 'items', 'posts'].map((key) => news?.[key]).find(Array.isArray);
+          if (!items) throw new Error('data/news.json no contiene una lista de noticias.');
+          if (items.some((item) => /demostración|artículo de ejemplo/i.test(`${item.category || ''} ${item.title || ''}`))) {
+            throw new Error('La noticia de demostración no se eliminó.');
+          }
+          console.log(`Validación correcta: ${sports.standings.length} equipos y ${items.length} noticias.`);
+          NODE
 
             git add -- data/sports.json data/news.json public/data/sports.json public/data/news.json
             if git diff --cached --quiet; then
