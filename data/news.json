@@ -383,6 +383,38 @@
     "sourceFingerprint": "66fa3c498f5691e0f618b129"
   },
   {
+    "id": "editorial-56d7c1ee5e",
+    "slug": "el-real-madrid-se-aleja-de-laliga-tras-el-empate-en-san-mames-y-apunta-a-la-cham",
+    "title": "El Real Madrid se aleja de LaLiga tras el empate en San Mamés y apunta a la Champions",
+    "summary": "El empate ante el Athletic deja al Real Madrid muy tocado en LaLiga, según valoraciones radiofónicas que apuntan a la necesidad de centrar los esfuerzos en la Champions League.",
+    "paragraphs": [
+      "El empate del Real Madrid ante el Athletic Club en San Mamés (1-1) ha dejado un sabor especialmente amargo y sitúa al conjunto blanco prácticamente lejos de la pelea por LaLiga, según se valoró en RADIO MARCA.",
+      "Durante el análisis del encuentro, se señaló directamente la expulsión de Tchouaméni como un error grueso que condicionó el partido, obligando al equipo dirigido por Mourinho a jugar en inferioridad numérica durante más de una hora.",
+      "Asimismo, se respaldaron las quejas arbitrales del club madridista en las últimas jornadas y se apuntó que, si el Barcelona mantiene su regularidad, tendría el campeonato prácticamente asegurado.",
+      "Ante este escenario, se planteó un cambio de prioridades para el Real Madrid, señalando que las balas deben concentrarse ahora en el partido de Champions contra el Arsenal para buscar la primera plaza de la fase de grupos y lograr el mejor sorteo posible."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-06T18:21:12.000Z",
+    "publishedAt": "2026-12-06T18:21:12.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/06/madrid-centrar-balas-champions.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/06/madrid-centrar-balas-champions.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-6f5ae76199",
     "slug": "laporte-analiza-el-empate-ante-el-real-madrid-y-destaca-el-peligro-del-rival",
     "title": "Laporte analiza el empate ante el Real Madrid y destaca el peligro del rival",
@@ -982,6 +1014,37 @@
     "importance": 3,
     "editorialVersion": 2,
     "sourceFingerprint": "49e5814d140aa72d5cb89703"
+  },
+  {
+    "id": "editorial-dc6fb67208",
+    "slug": "gerenabarrena-se-cruza-en-el-camino-del-real-madrid-en-el-puente-de-diciembre",
+    "title": "Gerenabarrena se cruza en el camino del Real Madrid en el puente de diciembre",
+    "summary": "El centrocampista rojiblanco Gerenabarrena, de 23 años y pieza clave en el esquema de Terzic, se enfrenta por primera vez al Real Madrid este fin de semana en un contexto de negociaciones y análisis vinculados a la actualidad del club.",
+    "paragraphs": [
+      "La puerta de entrada en el puente de diciembre sitúa por vez primera a Gerenabarrena frente al Real Madrid. El centrocampista rojiblanco, de 23 años, ha debutado esta temporada en la máxima categoría tras una fructífera cesión en el Castellón.",
+      "Este domingo contará con una plaza relevante en el centro del campo debido a la baja por sanción de Galarreta. Gerenabarrena se ha consolidado como una pieza clave en el esquema de Terzic gracias a su capacidad de anticipación y su despliegue físico.",
+      "El técnico valora posibles retoques en la medular para el encuentro, en un contexto donde el nombre del jugador figura en la actualidad de la planificación deportiva y los movimientos del club."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-05T16:28:54.000Z",
+    "publishedAt": "2026-12-05T16:28:54.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/athletic/2026/12/05/gerenabarrena-pitbull-estreno.html",
+    "canonicalUrl": "https://marca.com/futbol/athletic/2026/12/05/gerenabarrena-pitbull-estreno.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "rhm-1c498ec2ef05c3d44b93e6fe",
