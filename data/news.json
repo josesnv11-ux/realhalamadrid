@@ -351,6 +351,37 @@
     "sourceFingerprint": "7681cfb58a05df4dcd247ecf"
   },
   {
+    "id": "editorial-dda895392b",
+    "slug": "empate-agonico-del-real-madrid-tras-un-partido-de-maxima-exigencia",
+    "title": "Empate agónico del Real Madrid tras un partido de máxima exigencia",
+    "summary": "El Real Madrid rescató un empate en un encuentro complicado que comenzó con la baja de Mbappé, la expulsión de Tchouameni y el gol inicial de Laporte. Huijsen firmó la igualada y Carlos Espí rozó el gol de la victoria en los instantes finales.",
+    "paragraphs": [
+      "El Real Madrid empató un encuentro que se le puso muy cuesta arriba desde el inicio debido a las pequeñas molestias que apartaron a Mbappé del once titular, obligando a Vinícius a ocupar una posición de delantero centro en la que no se siente cómodo. La situación empeoró con la expulsión de Tchouameni tras la revisión del VAR por un pisotón.",
+      "El marcador se desequilibró cuando Laporte adelantó al Athletic con un remate de cabeza en un córner en el que Huijsen no llegó a despejar el balón. Sin embargo, cinco minutos más tarde, el propio Huijsen enmendó la jugada al anotar el 1-1 tras un servicio de Arda Güler desde la izquierda, en una acción revisada por un posible fuera de juego de Vinícius.",
+      "En el tramo final, con Arda Güler sustituido y Mbappé ya sobre el terreno de juego tras recuperarse de sus molestias, el Real Madrid buscó la victoria. Carlos Espí estuvo cerca de obrar el milagro en el minuto 94 con un remate de cabeza que atrapó Unai Simón, dejando el definitivo empate en el marcador."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-06T19:05:52.000Z",
+    "publishedAt": "2026-12-06T19:05:52.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/06/carlos-espi-tuvo-milagro-cabeza.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/06/carlos-espi-tuvo-milagro-cabeza.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "rhm-66fa3c498f5691e0f618b129",
     "slug": "malestar-en-el-real-madrid-con-el-var-tras-el-partido-en-san-mames",
     "status": "published",
