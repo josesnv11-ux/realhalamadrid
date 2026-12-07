@@ -1,5 +1,68 @@
 [
   {
+    "id": "editorial-c3578b72df",
+    "slug": "nuevos-detalles-sobre-la-investigacion-en-francia-tras-la-detencion-de-varios-jo",
+    "title": "Nuevos detalles sobre la investigación en Francia tras la detención de varios jóvenes por presuntos asaltos",
+    "summary": "Seis jóvenes han sido detenidos en Francia por su presunta implicación en asaltos y en un supuesto plan que incluía el intento de secuestro de Kylian Mbappé, organizándose a través de redes sociales y presuntamente dirigido desde prisión.",
+    "paragraphs": [
+      "Seis jóvenes de entre 15 y 18 años fueron detenidos en Francia el pasado 30 de noviembre por su presunta participación en varios intentos de asalto a domicilios de personas adineradas, entre los que figura el del jugador del Real Madrid, Kylian Mbappé. Según la investigación publicada por 'Le Parisien', el supuesto cerebro de la organización habría dirigido la operación desde su celda en la prisión de Villepinte.",
+      "La investigación apunta a que el presunto cabecilla coordinaba los ataques a través de la red social Snapchat utilizando el nombre de 'Lester Z'. Los agentes localizaron dos teléfonos móviles en el interior de su celda, claves para descubrir una lista con 26 direcciones de personalidades conocidas, incluidos cantantes, empresarios y otros futbolistas.",
+      "El periodista Pierre Chaperon explicó en el programa 'Marcador' de Radio MARCA que entre los planes de la organización figuraba la intención de organizar el secuestro de Kylian Mbappé, quien aparecía en una lista junto a otras víctimas potenciales. Por el momento, las autoridades francesas continúan con las investigaciones para esclarecer el alcance real de los hechos."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-07T20:04:02.000Z",
+    "publishedAt": "2026-12-07T20:04:02.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/07/salen-luz-nuevos-detalles-intento-secuestro-mbappe-kylian-lista-organizaba-traves-snapchat.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/07/salen-luz-nuevos-detalles-intento-secuestro-mbappe-kylian-lista-organizaba-traves-snapchat.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-028bff2fe2",
+    "slug": "mbappe-duda-para-londres-pendiente-de-evolucion-y-konate-apunta-a-la-convocatori",
+    "title": "Mbappé, duda para Londres pendiente de evolución, y Konaté apunta a la convocatoria",
+    "summary": "El Real Madrid prepara su visita al Arsenal con la incógnita de Kylian Mbappé, cuya participación no está asegurada tras trabajar en el gimnasio por molestias, mientras que Konaté apunta a la convocatoria para el encuentro europeo.",
+    "paragraphs": [
+      "El Real Madrid prepara su próximo compromiso europeo para visitar al Arsenal tras el duro golpe recibido en San Mamés y un momento complicado por los resultados recientes y las dudas físicas. La principal incógnita es Kylian Mbappé, quien arrastraba molestias en el encuentro ante el Athletic Club, fue suplente y trabajó este lunes en el gimnasio.",
+      "La participación de Mbappé en Londres todavía no está asegurada y su evolución durante las próximas horas será determinante en la última sesión en Valdebebas antes de viajar a Inglaterra. El periodista Miguel Ángel Toribio recomendó en Radio MARCA apostar por la cautela y no forzar al delantero francés, señalando que el club debe valorar todas las circunstancias y el contexto de la fase de la Champions.",
+      "Por otro lado, Toribio adelantó que Konaté se apunta a la convocatoria y acompañará al equipo en su desplazamiento a Londres. El Real Madrid completará su preparación este martes en la Ciudad Real Madrid para viajar a las 15:00 horas, con las comparecencias previas de José Mourinho y un futbolista previstas para las 18:30 en tierras inglesas.",
+      "El análisis también abordó la distancia con el Barcelona en LaLiga tras dejarse cinco puntos en la última semana. A pesar de la considerable brecha y de que el conjunto azulgrana firma una primera vuelta extraordinaria, Toribio considera que el Real Madrid no debe dar por perdida la competición y debe estar fino para aprovechar los tropiezos que puedan venir."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-07T19:27:42.000Z",
+    "publishedAt": "2026-12-07T19:27:42.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/07/claves-toribio-viajar-londres-mbappe-pendiente-evolucion-konate-apunta-convocatoria.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/07/claves-toribio-viajar-londres-mbappe-pendiente-evolucion-konate-apunta-convocatoria.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-4cc0df1f53",
     "slug": "la-gestion-de-los-minutos-de-arda-guler-bajo-la-lupa-tras-el-partido-en-bilbao",
     "title": "La gestión de los minutos de Arda Güler bajo la lupa tras el partido en Bilbao",
@@ -45,7 +108,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-07T11:31:46.000Z",
     "publishedAt": "2026-12-07T11:31:46.000Z",
     "sourceName": "BBC Sport",
@@ -701,6 +764,37 @@
     "importance": 2,
     "editorialVersion": 2,
     "sourceFingerprint": "5bd7ae28a24d600b6fbe4258"
+  },
+  {
+    "id": "editorial-3b910379fe",
+    "slug": "jean-luc-ettori-recibe-el-premio-one-club-man-2026-en-san-mames",
+    "title": "Jean Luc Ettori recibe el premio One Club Man 2026 en San Mamés",
+    "summary": "El exguardameta francés Jean Luc Ettori ha sido galardonado con el premio One Club Man 2026 en los prolegómenos del partido entre el Athletic y el Real Madrid.",
+    "paragraphs": [
+      "El arranque del encuentro entre el Athletic y el Real Madrid ha tenido como protagonista a Jean Luc Ettori. A sus 71 años, el ex portero internacional francés recibió de manos de José Ángel Iribar el premio One Club Man 2026 en el estadio de San Mamés.",
+      "Ettori, que desarrolló toda su trayectoria profesional en el Mónaco durante 19 temporadas y 755 partidos, se une a una lista de galardonados que incluye a figuras como Maldini, Puyol o Giggs. El premiado agradeció el tributo tras haber recibido también un reconocimiento en la sala de prensa del estadio y una camiseta histórica en el hotel de concentración del equipo rojiblanco.",
+      "Ya sobre el terreno de juego, Ettori posó junto a los futbolistas de ambos equipos con pasado en el Mónaco: Robert Navarro por parte del Athletic, y Mbappé, Tchouameni y Bernardo Silva por el lado del Real Madrid. Por otro lado, el club bilbaíno anunció recientemente la ampliación de las bases del galardón con la creación de la categoría One Club Legend."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-06T15:25:48.000Z",
+    "publishedAt": "2026-12-06T15:25:48.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/athletic/2026/12/06/ettori-disfruta-san-mames.html",
+    "canonicalUrl": "https://marca.com/futbol/athletic/2026/12/06/ettori-disfruta-san-mames.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "rhm-65b2b5e50ef574e66fec688c",
