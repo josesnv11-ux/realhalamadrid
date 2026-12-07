@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Noticias, fichajes, resultados y clasificación del Real Madrid, actualizados automáticamente.">
+  <meta name="description" content="Noticias, fichajes, resultados, clasificaciones y plantillas del Real Madrid masculino y femenino.">
   <meta name="theme-color" content="#071a3a">
   <title>Real Hala Madrid — Actualidad madridista</title>
   <link rel="preconnect" href="https://site.api.espn.com">
@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#inicio" aria-label="Real Hala Madrid, inicio">
-        <img src="/assets/logo-hala.png" width="56" height="56" alt="">
+        <img src="/assets/real-hala-mark.svg" width="56" height="56" alt="">
         <span>REAL <strong>HALA</strong> MADRID</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menú</button>
@@ -25,6 +25,8 @@
         <a href="#fichajes" data-route="fichajes">Fichajes</a>
         <a href="#partidos" data-route="partidos">Partidos</a>
         <a href="#clasificacion-resultados" data-route="clasificacion-resultados">Clasificación / Resultados</a>
+        <a href="#plantillas" data-route="plantillas">Plantillas</a>
+        <a href="#femenino" data-route="femenino">Femenino</a>
       </nav>
     </div>
     <div class="ticker"><div><strong>ACTUALIDAD</strong><span>Sitio independiente de información madridista</span><span id="data-status" class="data-status" aria-live="polite">Actualizando…</span></div></div>
@@ -35,25 +37,18 @@
       <div class="container hero-grid">
         <article id="featured-story" class="featured-card skeleton" aria-busy="true"></article>
         <div class="hero-side">
-          <a class="section-promo promo-news" href="#noticias">
-            <span>NOTICIAS</span><strong>Actualidad madridista</strong><small>Últimos artículos y análisis.</small>
-          </a>
-          <a class="section-promo promo-transfer" href="#fichajes">
-            <span>FICHAJES</span><strong>Mercado de fichajes</strong><small>Rumores y operaciones, siempre atribuidos.</small>
-          </a>
+          <a class="section-promo promo-news" href="#noticias"><span>NOTICIAS</span><strong>Actualidad madridista</strong><small>Últimos artículos y análisis.</small></a>
+          <a class="section-promo promo-women" href="#femenino"><span>FEMENINO</span><strong>Real Madrid Femenino</strong><small>Noticias, competiciones y plantilla.</small></a>
         </div>
       </div>
-
       <div class="container dashboard-strip">
         <article id="next-match-card" class="match-card skeleton" aria-busy="true"></article>
         <a id="table-summary" class="table-summary skeleton" href="#clasificacion-resultados" aria-busy="true"></a>
       </div>
-
       <section class="container content-section" aria-labelledby="latest-heading">
         <div class="section-heading"><div><p>EN DIRECTO</p><h2 id="latest-heading">Últimas noticias</h2></div><a href="#noticias">Ver todas</a></div>
         <div id="latest-news" class="card-grid" aria-live="polite"></div>
       </section>
-
       <section class="container content-section transfer-band" aria-labelledby="transfer-heading">
         <div class="section-heading"><div><p>MERCADO</p><h2 id="transfer-heading">Mercado de fichajes</h2></div><a href="#fichajes">Ver mercado</a></div>
         <div id="home-transfers" class="compact-grid"></div>
@@ -71,7 +66,7 @@
     </section>
 
     <section id="view-partidos" class="view container page-view" data-view="partidos" hidden>
-      <header class="page-header"><p>CALENDARIO</p><h1>Partidos</h1><span>Últimos resultados y próximos compromisos del Real Madrid.</span></header>
+      <header class="page-header"><p>CALENDARIO MASCULINO</p><h1>Partidos</h1><span>Resultados y próximos compromisos del primer equipo en LaLiga y Champions League.</span></header>
       <div class="sports-columns">
         <section><h2>Próximos partidos</h2><div id="madrid-upcoming" class="fixtures-list"></div></section>
         <section><h2>Últimos resultados</h2><div id="madrid-results" class="fixtures-list"></div></section>
@@ -79,20 +74,61 @@
     </section>
 
     <section id="view-clasificacion-resultados" class="view container page-view" data-view="clasificacion-resultados" hidden>
-      <header class="page-header"><p>LALIGA</p><h1>Clasificación / Resultados</h1><span id="sports-source">Datos deportivos verificados y actualizados automáticamente.</span></header>
-      <div class="standings-panel">
-        <div class="panel-title"><div><h2>Clasificación de LaLiga</h2><p id="competition-season"></p></div><div class="legend"><span class="dot champions"></span>Champions <span class="dot relegation"></span>Descenso</div></div>
-        <div class="table-scroll">
-          <table class="standings-table">
-            <thead><tr><th>Pos.</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>DG</th><th>Pts.</th></tr></thead>
-            <tbody id="standings-body"></tbody>
-          </table>
+      <header class="page-header"><p>PRIMER EQUIPO MASCULINO</p><h1>Clasificación / Resultados</h1><span id="sports-source">Datos deportivos verificados y actualizados automáticamente.</span></header>
+      <div class="tab-list" role="tablist" aria-label="Competición masculina">
+        <button type="button" role="tab" aria-selected="true" data-competition-tab="laliga">LaLiga</button>
+        <button type="button" role="tab" aria-selected="false" data-competition-tab="champions">Champions League</button>
+      </div>
+      <div id="men-competition-panel" class="competition-panel">
+        <div class="standings-panel">
+          <div class="panel-title"><div><h2 id="men-competition-title">Clasificación de LaLiga</h2><p id="competition-season"></p></div><div id="men-legend" class="legend"></div></div>
+          <div class="table-scroll">
+            <table class="standings-table">
+              <thead><tr><th>Pos.</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>DG</th><th>Pts.</th></tr></thead>
+              <tbody id="standings-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="sports-columns results-area">
+          <section><h2 id="men-results-title">Últimos resultados</h2><div id="league-results" class="fixtures-list"></div></section>
+          <section><h2 id="men-upcoming-title">Próximos partidos</h2><div id="league-upcoming" class="fixtures-list"></div></section>
         </div>
       </div>
-      <div class="sports-columns results-area">
-        <section><h2>Últimos resultados de LaLiga</h2><div id="league-results" class="fixtures-list"></div></section>
-        <section><h2>Próximos partidos</h2><div id="league-upcoming" class="fixtures-list"></div></section>
+    </section>
+
+    <section id="view-femenino" class="view container page-view" data-view="femenino" hidden>
+      <header class="page-header women-header"><p>REAL MADRID FEMENINO</p><h1>Femenino</h1><span>Actualidad, fichajes, Liga F, Champions femenina y plantilla.</span></header>
+      <div class="tab-list women-tabs" role="tablist" aria-label="Sección femenina">
+        <button type="button" role="tab" aria-selected="true" data-women-tab="actualidad">Actualidad</button>
+        <button type="button" role="tab" aria-selected="false" data-women-tab="liga-f">Liga F</button>
+        <button type="button" role="tab" aria-selected="false" data-women-tab="women-champions">Champions femenina</button>
+        <button type="button" role="tab" aria-selected="false" data-women-tab="plantilla">Plantilla</button>
       </div>
+      <section class="subview" data-women-panel="actualidad">
+        <div class="section-heading"><div><p>ACTUALIDAD</p><h2>Noticias y fichajes</h2></div></div>
+        <div id="women-news" class="card-grid"></div>
+        <div class="section-heading subheading"><div><p>MERCADO</p><h2>Fichajes del femenino</h2></div></div>
+        <div id="women-transfers" class="compact-grid"></div>
+      </section>
+      <section class="subview" data-women-panel="liga-f" hidden>
+        <div id="liga-f-panel" class="competition-panel"></div>
+      </section>
+      <section class="subview" data-women-panel="women-champions" hidden>
+        <div id="women-champions-panel" class="competition-panel"></div>
+      </section>
+      <section class="subview" data-women-panel="plantilla" hidden>
+        <div id="women-squad-inline" class="squad-grid"></div>
+      </section>
+    </section>
+
+    <section id="view-plantillas" class="view container page-view" data-view="plantillas" hidden>
+      <header class="page-header"><p>PRIMEROS EQUIPOS</p><h1>Plantillas</h1><span>Jugadores y jugadoras, dorsales, posiciones y fotografías cuando la fuente las facilita.</span></header>
+      <div class="tab-list" role="tablist" aria-label="Plantillas">
+        <button type="button" role="tab" aria-selected="true" data-squad-tab="men">Primer equipo masculino</button>
+        <button type="button" role="tab" aria-selected="false" data-squad-tab="women">Primer equipo femenino</button>
+      </div>
+      <div class="squad-meta"><p id="squad-source"></p></div>
+      <div id="squad-grid" class="squad-grid"></div>
     </section>
 
     <section id="view-article" class="view container article-view" data-view="article" hidden>
@@ -102,9 +138,8 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container"><div class="brand footer-brand"><img src="/assets/real-hala-mark.svg" width="44" height="44" alt=""><span>REAL <strong>HALA</strong> MADRID</span></div><p>Información madridista independiente. Los resultados proceden de proveedores deportivos externos; las noticias enlazan sus fuentes.</p></div>
+    <div class="container"><div class="brand footer-brand"><img src="/assets/real-hala-mark.svg" width="44" height="44" alt=""><span>REAL <strong>HALA</strong> MADRID</span></div><p>Información madridista independiente. Los datos deportivos proceden de proveedores externos identificados; las noticias enlazan sus fuentes.</p></div>
   </footer>
-
-  <noscript>Activa JavaScript para consultar las noticias, la clasificación y los resultados actualizados.</noscript>
+  <noscript>Activa JavaScript para consultar las noticias, las clasificaciones, los resultados y las plantillas.</noscript>
 </body>
 </html>
