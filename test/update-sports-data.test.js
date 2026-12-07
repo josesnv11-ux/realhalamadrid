@@ -2,13 +2,22 @@
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const os = require("node:os");
+const path = require("node:path");
 const {
+  COMPETITIONS,
+  buildCompetitionPayload,
   buildPayload,
+  collectAthleteNodes,
   currentSeasonStart,
   isCompletedMatch,
   isRealMadrid,
+  main,
+  mapEspnAthlete,
   mapEspnEvent,
   mapFootballDataStanding,
+  mergePlayers,
   splitMatches
 } = require("../scripts/update-sports-data");
 
@@ -37,10 +46,11 @@ test("normaliza un evento de ESPN y detecta al Real Madrid", () => {
       { homeAway: "home", team: { displayName: "Real Madrid", logo: "https://example.test/rm.png" } },
       { homeAway: "away", team: { displayName: "Sevilla", logo: "https://example.test/sev.png" } }
     ], venue: { fullName: "Santiago Bernabéu" } }]
-  });
+  }, "LaLiga");
   assert.equal(match.homeTeam, "Real Madrid");
   assert.equal(match.completed, false);
   assert.equal(isRealMadrid(match.homeTeam), true);
+  assert.equal(match.competition, "LaLiga");
 });
 
 test("separa resultados y próximos partidos y crea el resumen del Real Madrid", () => {
@@ -75,4 +85,77 @@ test("solo considera finalizado un partido con estado final o marcador definitiv
   assert.equal(isCompletedMatch({ utcDate: "2026-12-05T20:00:00Z", completed: false, status: "SCHEDULED", homeScore: null, awayScore: null }, now), false);
   assert.equal(isCompletedMatch({ utcDate: "2026-12-05T20:00:00Z", completed: false, status: "FINISHED", homeScore: 1, awayScore: 0 }, now), true);
   assert.equal(isCompletedMatch({ utcDate: "2026-12-05T20:00:00Z", completed: false, status: "", homeScore: 0, awayScore: 0 }, now), true);
+});
+
+test("construye de forma genérica las cuatro competiciones sin mezclar sus nombres", () => {
+  const rows = Array.from({ length: 18 }, (_, index) => ({ position: index + 1, team: index === 4 ? "Real Madrid" : `Club ${index + 1}`, played: 6, won: 3, drawn: 2, lost: 1, goalDifference: 5, points: 11 }));
+  const result = buildCompetitionPayload({ config: COMPETITIONS.womenChampions, standings: rows, matches: [], source: "UEFA", sourceUrl: "https://uefa.com", now: new Date("2026-12-07T12:00:00Z") });
+  assert.equal(result.competition.name, "Champions femenina");
+  assert.equal(result.competition.gender, "women");
+  assert.equal(result.realMadrid.position, 5);
+  assert.equal(result.availability, "available");
+});
+
+test("extrae jugadoras de una respuesta agrupada y conserva dorsal, posición y foto", () => {
+  const response = {
+    groups: [{ athletes: [{
+      id: "p1", fullName: "Jugadora Verificada", jersey: "10", age: 24,
+      position: { displayName: "Centrocampista" },
+      citizenship: { displayName: "España" },
+      headshot: { href: "https://example.test/p1.png" }
+    }] }]
+  };
+  const nodes = collectAthleteNodes(response);
+  assert.equal(nodes.length, 1);
+  const player = mapEspnAthlete(nodes[0]);
+  assert.equal(player.name, "Jugadora Verificada");
+  assert.equal(player.shirtNumber, "10");
+  assert.equal(player.position, "Centrocampista");
+  assert.equal(player.photo, "https://example.test/p1.png");
+});
+
+test("fusiona fuentes de plantilla sin duplicar personas y completa la fotografía", () => {
+  const players = mergePlayers(
+    [{ id: "86", name: "Jugador Verificado", shirtNumber: "8", position: "Midfielder", nationality: "España", photo: "" }],
+    [{ id: "86", name: "Jugador Verificado", shirtNumber: "", position: "Midfielder", nationality: "", photo: "https://example.test/player.png" }]
+  );
+  assert.equal(players.length, 1);
+  assert.equal(players[0].shirtNumber, "8");
+  assert.equal(players[0].photo, "https://example.test/player.png");
+});
+
+test("genera de una sola vez el esquema completo usando fuentes JSON fiables configuradas", async () => {
+  const previous = Object.fromEntries(Object.keys(process.env).filter((key) => /^(LALIGA_DATA_URL|CHAMPIONS_DATA_URL|LIGA_F_DATA_URL|WOMEN_CHAMPIONS_DATA_URL|MEN_SQUAD_URL|WOMEN_SQUAD_URL)$/.test(key)).map((key) => [key, process.env[key]]));
+  process.env.LALIGA_DATA_URL = "https://laliga.com/data.json";
+  process.env.CHAMPIONS_DATA_URL = "https://uefa.com/champions.json";
+  process.env.LIGA_F_DATA_URL = "https://laliga.com/liga-f.json";
+  process.env.WOMEN_CHAMPIONS_DATA_URL = "https://uefa.com/women.json";
+  process.env.MEN_SQUAD_URL = "https://realmadrid.com/men.json";
+  process.env.WOMEN_SQUAD_URL = "https://realmadrid.com/women.json";
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), "real-hala-sports-"));
+  const output = path.join(temp, "sports.json");
+  const mirror = path.join(temp, "public-sports.json");
+  const rows = Array.from({ length: 20 }, (_, index) => ({ position: index + 1, team: index === 2 ? "Real Madrid" : `Equipo ${index + 1}`, played: 10, won: 6, drawn: 2, lost: 2, goalDifference: 8, points: 20 }));
+  const players = Array.from({ length: 20 }, (_, index) => ({ id: `p${index}`, name: `Persona ${index + 1}`, shirtNumber: index + 1, position: index === 0 ? "Portero" : "Defensa", photo: `https://realmadrid.com/p${index}.jpg` }));
+  const customFetch = async (url) => ({
+    ok: true,
+    status: 200,
+    statusText: "OK",
+    json: async () => String(url).includes("realmadrid.com")
+      ? { source: { name: "Real Madrid", url: "https://realmadrid.com" }, players }
+      : { source: { name: "Fuente oficial", url: String(url).includes("uefa.com") ? "https://uefa.com" : "https://laliga.com" }, standings: rows, matches: [] }
+  });
+  try {
+    const result = await main({ outputFile: output, publicOutputFile: mirror, now: new Date("2026-12-07T12:00:00Z"), fetch: customFetch });
+    assert.deepEqual(Object.keys(result.competitions), ["laliga", "champions", "ligaF", "womenChampions"]);
+    assert.equal(result.squads.men.players.length, 20);
+    assert.equal(result.squads.women.players.length, 20);
+    assert.equal(result.refresh.freshParts, 6);
+    assert.equal(JSON.parse(fs.readFileSync(mirror, "utf8")).schemaVersion, 2);
+  } finally {
+    for (const key of ["LALIGA_DATA_URL", "CHAMPIONS_DATA_URL", "LIGA_F_DATA_URL", "WOMEN_CHAMPIONS_DATA_URL", "MEN_SQUAD_URL", "WOMEN_SQUAD_URL"]) {
+      if (Object.hasOwn(previous, key)) process.env[key] = previous[key]; else delete process.env[key];
+    }
+    fs.rmSync(temp, { recursive: true, force: true });
+  }
 });
