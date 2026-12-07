@@ -15,6 +15,14 @@ const DEFAULT_FEEDS = [
   'https://feeds.bbci.co.uk/sport/football/rss.xml'
 ];
 
+// Canal independiente para ampliar Ãºnicamente la cobertura de fichajes. Los feeds
+// generales se mantienen intactos para no alterar la selecciÃ³n de actualidad.
+const DEFAULT_TRANSFER_FEEDS = [
+  'https://as.com/tag/rss/real_madrid/a',
+  'https://www.skysports.com/rss/11854',
+  'https://www.espn.com/espn/rss/soccer/news'
+];
+
 const DEFAULT_TRUSTED_DOMAINS = [
   'realmadrid.com', 'uefa.com', 'laliga.com', 'rfef.es', 'fifa.com',
   'reuters.com', 'efe.com', 'bbc.com', 'bbc.co.uk', 'espn.com',
@@ -25,19 +33,23 @@ const DEFAULT_TRUSTED_DOMAINS = [
 const OFFICIAL_DOMAINS = ['realmadrid.com', 'uefa.com', 'laliga.com', 'rfef.es', 'fifa.com'];
 const TRACKING_PARAMS = /^(utm_|fbclid$|gclid$|mc_[ce]id$|mkt_tok$|ref$|referrer$|cmpid$|output$)/i;
 const GENERIC_IMAGE = /(logo|brand|avatar|placeholder|default|fallback|sprite|icon|tracking|pixel|blank|generic|site-share)/i;
-const PREVIEW_RE = /\b(previa|próximo partido|proximo partido|se mide|visita a|recibe a|horario y (?:dónde|donde) ver|alineaciones probables|posible once|convocatoria para|antes del partido|jornada.*(?:horario|canal))\b/i;
-const POST_MATCH_RE = /\b(final|resultado|crónica|cronica|ganó|gano|empató|empato|perdió|perdio|goleada|victoria|derrota|resumen)\b/i;
-const REAL_MADRID_RE = /\b(real madrid|madridista|los blancos|bernab[eé]u|valdebebas)\b/i;
-const TRANSFER_CORE_RE = /\b(fichaj|traspas|transfer|incorpor|refuerzo|salida|venta|cesi[oó]n|cedid|pr[eé]stamo|oferta|negocia|contactos|acuerdo|firma|renovaci[oó]n|cl[aá]usula|inter[eé]s por|objetivo de mercado)\w*/i;
-const TRANSFER_EXCLUDE_RE = /\b(mercado de valores|transferencia bancaria|firma de aut[oó]grafos|salida al campo|once titular|convocatoria|parte m[eé]dico)\b/i;
-const INCOMING_RE = /\b(fichar|fichaje|incorpora(?:r|ci[oó]n)?|refuerzo|objetivo|inter[eé]s (?:del|de el) real madrid|llegar(?:ía|ia|á|a)? al real madrid|rumbo al madrid)\b/i;
-const OUTGOING_RE = /\b(salida|traspaso|venta|ceder|cesi[oó]n|cedido|pr[eé]stamo|abandona(?:r[áa]?)?|deja(?:r[áa]?)? (?:el )?real madrid)\b/i;
-const RENEWAL_RE = /\b(renovaci[oó]n|renueva|ampl[ií]a (?:su )?contrato|nuevo contrato)\b/i;
-const NEGOTIATION_RE = /\b(negocia|negociaci[oó]n|conversaciones|contactos|oferta|acuerdo verbal|principio de acuerdo|acerca posturas|cl[aá]usula)\b/i;
-const CONFIRMED_RE = /\b(comunicado oficial|oficial(?:mente)?|ha anunciado|anuncia el fichaje|firma hasta|fichaje confirmado|traspaso confirmado|acuerdo definitivo)\b/i;
-const WEAK_RUMOR_RE = /\b(podr[ií]a|posible|sondeo|gusta|en la [oó]rbita|vinculado|rumor|seguir[ií]a|estar[ií]a interesado)\b/i;
+const PREVIEW_RE = /\b(previa|prÃ³ximo partido|proximo partido|se mide|visita a|recibe a|horario y (?:dÃ³nde|donde) ver|alineaciones probables|posible once|convocatoria para|antes del partido|jornada.*(?:horario|canal))\b/i;
+const POST_MATCH_RE = /\b(final|resultado|crÃ³nica|cronica|ganÃ³|gano|empatÃ³|empato|perdiÃ³|perdio|goleada|victoria|derrota|resumen)\b/i;
+const REAL_MADRID_RE = /\b(real madrid|madridista|los blancos|bernab[eÃ©]u|valdebebas)\b/i;
+const TRANSFER_CORE_RE = /\b(fichaj|traspas|transfer|incorpor|refuerzo|salida|venta|cesi[oÃ³]n|cedid|pr[eÃ©]stamo|loan|oferta|offer|negocia|talks?|contactos|acuerdo|deal|firma|sign(?:ing)?|renovaci[oÃ³]n|renew|contrato|contract|cl[aÃ¡]usula|clause|inter[eÃ©]s por|interested in|objetivo de mercado|buy-?back|recompra)\w*/i;
+const TRANSFER_EXCLUDE_RE = /\b(mercado de valores|transferencia bancaria|firma de aut[oÃ³]grafos|salida al campo|once titular|convocatoria|parte m[eÃ©]dico)\b/i;
+const LOAN_RE = /\b(cesi[oÃ³]n|cedid[oa]|ceder|pr[eÃ©]stamo|loan(?:ed)?|on loan)\b/i;
+const INCOMING_RE = /\b(fichar|fichaje|incorpora(?:r|ci[oÃ³]n)?|refuerzo|objetivo|inter[eÃ©]s (?:del|de el) real madrid|llegar(?:Ã­a|ia|Ã¡|a)? al real madrid|rumbo al madrid|regres(?:a|ar|o) al real madrid|volver(?:Ã­a|ia|Ã¡|a)? al real madrid|recompra|buy-?back|real madrid (?:want|target|pursu|consider signing|interested in))\w*/i;
+const OUTGOING_RE = /\b(salida|traspaso|venta|abandona(?:r[Ã¡a]?)?|deja(?:r[Ã¡a]?)? (?:el )?real madrid|salir del real madrid|real madrid (?:sell|offload)|leave real madrid|exit from real madrid)\w*/i;
+const RENEWAL_RE = /\b(renovaci[oÃ³]n|renueva|ampl[iÃ­]a (?:su )?contrato|nuevo contrato|contract renewal|new contract|extend(?:s|ed)? (?:his|her|the) contract)\b/i;
+const NEGOTIATION_RE = /\b(negocia|negociaci[oÃ³]n|conversaciones|contactos|oferta (?:formal|presentada|recibida)|acuerdo verbal|principio de acuerdo|acerca posturas|talks?|negotiations?|formal offer|agreement in principle)\b/i;
+const CONFIRMED_RE = /\b(comunicado oficial|oficial(?:mente)?|ha anunciado|anuncia el fichaje|firma hasta|fichaje confirmado|traspaso confirmado|acuerdo definitivo|official announcement|has (?:signed|announced)|deal (?:is )?(?:done|completed)|completed the signing)\b/i;
+const WEAK_RUMOR_RE = /\b(podr[iÃ­]a|posible|sondeo|gusta|en la [oÃ³]rbita|vinculado|rumor|seguir[iÃ­]a|estar[iÃ­]a interesado|could|may|possible|linked with|monitoring|considering)\b/i;
+const ACTIVE_TRANSFER_RE = /\b(negocia|conversaciones|contactos|oferta|acuerdo|inter[eÃ©]s|pretende|busca|enero|verano|pr[oÃ³]xim[oa] temporada|talks?|offer|agreement|interested|pursuit|january|summer|next season|buy-?back|recompra)\b/i;
+const INACTIVE_TRANSFER_RE = /\b(descartad[oa]|rechazad[oa]|cancelad[oa]|se retira|rompe las negociaciones|no fichar[aÃ¡]|closed the door|ruled out|rejected|cancelled|collapsed|talks broke down)\b/i;
+const DEFAULT_PRIORITY_TRANSFER_PLAYERS = ['Nico Paz', 'Endrick', 'Jacobo RamÃ³n'];
 
-const STOPWORDS = new Set('a al algo ante bajo con contra de del desde durante e el ella en entre era es esa ese esta este fue ha hasta hay la las lo los más muy ni no o para pero por que se sin sobre su sus un una unos unas y ya real madrid'.split(' '));
+const STOPWORDS = new Set('a al algo ante bajo con contra de del desde durante e el ella en entre era es esa ese esta este fue ha hasta hay la las lo los mÃ¡s muy ni no o para pero por que se sin sobre su sus un una unos unas y ya real madrid'.split(' '));
 
 function decodeEntities(value = '') {
   const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
@@ -138,8 +150,22 @@ function normalizeUrl(value) {
 }
 
 function textTokens(value) {
-  return stripTags(value).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9áéíóúüñ]+/gi, ' ').split(/\s+/)
+  return stripTags(value).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9Ã¡Ã©Ã­Ã³ÃºÃ¼Ã±]+/gi, ' ').split(/\s+/)
     .filter(token => token.length > 2 && !STOPWORDS.has(token));
+}
+
+function foldText(value) {
+  return stripTags(value).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function getPriorityTransferPlayers() {
+  const configured = String(process.env.EDITORIAL_TRANSFER_PRIORITY_PLAYERS || '').split(/[,;\n]+/).map(value => value.trim()).filter(Boolean);
+  return configured.length ? configured : DEFAULT_PRIORITY_TRANSFER_PLAYERS;
+}
+
+function priorityPlayerMention(value) {
+  const folded = ` ${foldText(value)} `;
+  return getPriorityTransferPlayers().find(player => folded.includes(` ${foldText(player)} `)) || '';
 }
 
 function titleSimilarity(a, b) {
@@ -154,13 +180,30 @@ function storyFingerprint(value) {
   return [...new Set(tokens)].join('|');
 }
 
+function transferDuplicateKey(candidate) {
+  const text = `${candidate.title || ''} ${candidate.description || ''} ${candidate.summary || ''}`;
+  const player = priorityPlayerMention(text);
+  if (!player) return '';
+  const transfer = candidate.transferStatus
+    ? { isTransfer: candidate.section === 'fichajes' || Boolean(candidate.transferDirection), transferStatus: candidate.transferStatus, transferDirection: candidate.transferDirection }
+    : classifyTransfer(text, candidate.sourceUrl || '');
+  if (!transfer.isTransfer || !transfer.transferDirection) return '';
+  return `${foldText(player)}|${transfer.transferDirection}|${transfer.transferStatus || 'rumor'}`;
+}
+
 function isDuplicate(candidate, existing) {
   const url = normalizeUrl(candidate.canonicalUrl || candidate.sourceUrl);
   const fingerprint = storyFingerprint(`${candidate.title} ${candidate.description || ''}`);
+  const transferKey = transferDuplicateKey(candidate);
+  const candidateDate = parseDate(candidate.publishedAt || candidate.date);
   return existing.some(item => {
     const itemUrl = normalizeUrl(item.canonicalUrl || item.sourceUrl || item.url);
     if (url && itemUrl && url === itemUrl) return true;
     if (titleSimilarity(candidate.title, item.title || '') >= 0.72) return true;
+    if (transferKey && transferKey === transferDuplicateKey(item)) {
+      const itemDate = parseDate(item.publishedAt || item.date);
+      if (!candidateDate || !itemDate || Math.abs(candidateDate.getTime() - itemDate.getTime()) <= 72 * 36e5) return true;
+    }
     return fingerprint && fingerprint === storyFingerprint(`${item.title || ''} ${item.summary || item.description || ''}`);
   });
 }
@@ -238,15 +281,23 @@ function validateImage({ url, sourceUrl, evidence = '', alt = '', title = '' }) 
 }
 
 function classifyTransfer(input, sourceUrl = '') {
-  const text = stripTags(typeof input === 'string' ? input : `${input.title || ''} ${input.description || ''} ${input.articleBody || ''}`);
+  const leadText = stripTags(typeof input === 'string' ? input : `${input.title || ''} ${input.description || ''}`);
+  const text = stripTags(typeof input === 'string' ? input : `${leadText} ${input.articleBody || ''}`);
   if (!TRANSFER_CORE_RE.test(text) || TRANSFER_EXCLUDE_RE.test(text)) return { isTransfer: false, transferStatus: null, transferDirection: null, strength: 0 };
-  let direction = INCOMING_RE.test(text) ? 'incoming' : OUTGOING_RE.test(text) ? 'outgoing' : RENEWAL_RE.test(text) ? 'renewal' : /\b(cesi[oó]n|cedido|pr[eé]stamo)\b/i.test(text) ? 'loan' : null;
+  const detectDirection = value => RENEWAL_RE.test(value) ? 'renewal' : LOAN_RE.test(value) ? 'loan' : INCOMING_RE.test(value) ? 'incoming' : OUTGOING_RE.test(value) ? 'outgoing' : null;
+  const direction = detectDirection(leadText) || detectDirection(text);
   const hasNegotiation = NEGOTIATION_RE.test(text);
-  const officialEvidence = sourceIsOfficial(sourceUrl) || /\b(seg[uú]n (?:un )?comunicado oficial|el club (?:lo )?ha anunciado oficialmente|realmadrid\.com (?:ha )?anunci)/i.test(text);
+  const officialEvidence = sourceIsOfficial(sourceUrl) || /\b(seg[uÃº]n (?:un )?comunicado oficial|el club (?:lo )?ha anunciado oficialmente|realmadrid\.com (?:ha )?anunci)/i.test(text);
   let status = officialEvidence && CONFIRMED_RE.test(text) ? 'confirmed' : hasNegotiation ? 'negotiation' : 'rumor';
-  if (!direction && (hasNegotiation || status === 'confirmed')) direction = 'unknown';
   const strength = status === 'confirmed' ? 3 : status === 'negotiation' ? 2 : WEAK_RUMOR_RE.test(text) ? 1 : 1.5;
   return { isTransfer: true, transferStatus: status, transferDirection: direction, strength, officialEvidence };
+}
+
+function isActiveTransferStory(candidate, transfer = classifyTransfer(candidate, candidate.sourceUrl || '')) {
+  const text = stripTags(`${candidate.title || ''} ${candidate.description || ''} ${candidate.articleBody || ''}`);
+  if (!transfer.isTransfer || INACTIVE_TRANSFER_RE.test(text)) return false;
+  if (transfer.transferStatus === 'confirmed') return true;
+  return transfer.transferStatus === 'negotiation' || ACTIVE_TRANSFER_RE.test(text);
 }
 
 function flattenFixtures(value, output = []) {
@@ -289,7 +340,11 @@ function isStalePreview(candidate, now = new Date(), finishedFixtures = []) {
 function candidateScore(candidate) {
   const ageHours = Math.max(0, (Date.now() - (parseDate(candidate.publishedAt)?.getTime() || Date.now())) / 36e5);
   let score = Math.max(0, 36 - ageHours);
-  if (candidate.section === 'fichajes') score += candidate.transferStatus === 'confirmed' ? 18 : candidate.transferStatus === 'negotiation' ? 10 : 4;
+  if (candidate.section === 'fichajes') {
+    score += Math.max(0, 14 - ageHours / 12);
+    score += candidate.transferStatus === 'confirmed' ? 18 : candidate.transferStatus === 'negotiation' ? 10 : 4;
+    if (priorityPlayerMention(`${candidate.title || ''} ${candidate.description || ''}`)) score += 12;
+  }
   if (candidate.image) score += 3;
   if (sourceIsOfficial(candidate.sourceUrl)) score += 8;
   score += Math.min(8, Math.floor((candidate.articleBody || '').length / 800));
@@ -299,18 +354,28 @@ function candidateScore(candidate) {
 function evaluateCandidate(candidate, options = {}) {
   const now = options.now || new Date();
   const lookbackHours = Number(options.lookbackHours || process.env.NEWS_LOOKBACK_HOURS || 72);
+  const transferLookbackHours = Number(options.transferLookbackHours || process.env.TRANSFER_LOOKBACK_HOURS || 7 * 24);
+  const activeTransferLookbackHours = Number(options.activeTransferLookbackHours || process.env.ACTIVE_TRANSFER_LOOKBACK_HOURS || 14 * 24);
   const minSourceText = Number(options.minSourceText || process.env.MIN_SOURCE_TEXT || 500);
   const mergedText = `${candidate.title || ''} ${candidate.description || ''} ${candidate.articleBody || ''}`;
   if (!sourceIsReliable(candidate.sourceUrl, options.trustedDomains)) return { accepted: false, reason: 'untrusted-source' };
   if (!REAL_MADRID_RE.test(mergedText)) return { accepted: false, reason: 'not-real-madrid' };
   const published = parseDate(candidate.publishedAt);
-  if (!published || now.getTime() - published.getTime() > lookbackHours * 36e5 || published > new Date(now.getTime() + 2 * 36e5)) return { accepted: false, reason: 'stale-or-invalid-date' };
+  if (!published || published > new Date(now.getTime() + 2 * 36e5)) return { accepted: false, reason: 'stale-or-invalid-date' };
   if (stripTags(`${candidate.description || ''} ${candidate.articleBody || ''}`).length < minSourceText) return { accepted: false, reason: 'insufficient-source-text' };
   if (isStalePreview(candidate, now, options.finishedFixtures || [])) return { accepted: false, reason: 'finished-match-preview' };
   const transfer = classifyTransfer(candidate, candidate.sourceUrl);
-  // An ambiguous transfer must not be published as fichajes or block the whole run.
-  if (transfer.isTransfer && !['incoming', 'outgoing', 'renewal', 'loan'].includes(transfer.transferDirection)) {
-    return { accepted: false, reason: 'ambiguous-transfer-direction' };
+  if (candidate.transferDiscovery && !transfer.isTransfer) return { accepted: false, reason: 'not-transfer' };
+  const ageHours = Math.max(0, (now.getTime() - published.getTime()) / 36e5);
+  if (transfer.isTransfer) {
+    if (!transfer.transferDirection) return { accepted: false, reason: 'ambiguous-transfer-direction' };
+    const headlineEvidence = `${candidate.title || ''} ${candidate.description || ''}`;
+    if (!TRANSFER_CORE_RE.test(headlineEvidence) && !priorityPlayerMention(candidate.title || '')) return { accepted: false, reason: 'buried-transfer-mention' };
+    if (ageHours > activeTransferLookbackHours || (ageHours > transferLookbackHours && !isActiveTransferStory(candidate, transfer))) {
+      return { accepted: false, reason: 'stale-transfer' };
+    }
+  } else if (ageHours > lookbackHours) {
+    return { accepted: false, reason: 'stale-or-invalid-date' };
   }
   const imageCheck = validateImage({ url: candidate.image, sourceUrl: candidate.sourceUrl, evidence: candidate.imageEvidence, alt: candidate.imageAlt, title: candidate.title });
   const evaluated = {
@@ -322,7 +387,7 @@ function evaluateCandidate(candidate, options = {}) {
     transferStatus: transfer.transferStatus,
     transferDirection: transfer.transferDirection,
     transferStrength: transfer.strength,
-    qualityFlags: ['reliable-source', 'current', 'not-stale-preview', imageCheck.valid ? 'related-image' : 'no-safe-image']
+    qualityFlags: ['reliable-source', transfer.isTransfer ? 'transfer-window-verified' : 'current', 'not-stale-preview', imageCheck.valid ? 'related-image' : 'no-safe-image']
   };
   evaluated.score = candidateScore(evaluated);
   return { accepted: true, candidate: evaluated };
@@ -358,8 +423,11 @@ function cleanDraft(value, candidate) {
 async function generateDraft(candidate, fetchImpl = global.fetch) {
   const apiKey = process.env.GEMINI_API_KEY;
   const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
-  if (!apiKey || typeof fetchImpl !== 'function') throw new Error('Gemini no disponible; no publicar extractos sin redactar');
-  const prompt = `Redacta una noticia breve en español para Real Hala Madrid usando EXCLUSIVAMENTE los hechos del texto fuente. Devuelve solo JSON con {"title":string,"summary":string,"paragraphs":string[]}. Titular atractivo pero exacto; sin inventar cifras, citas, acuerdos ni confirmaciones. Si es un rumor, debe decirlo. Si es negociación, no la presentes como cerrada. Fuente: ${candidate.sourceName}\nURL: ${candidate.sourceUrl}\nSección: ${candidate.section}\nEstado fichaje: ${candidate.transferStatus || 'no aplica'}\nTexto fuente:\n${candidate.articleBody.slice(0, 12000)}`;
+  if (!apiKey || typeof fetchImpl !== 'function') return cleanDraft({}, candidate);
+  const transferRules = candidate.section === 'fichajes'
+    ? `\nDirecciÃ³n de la operaciÃ³n: ${candidate.transferDirection}. Distingue claramente entre incorporaciÃ³n, salida, cesiÃ³n o renovaciÃ³n. Atribuye el dato a ${candidate.sourceName} y no conviertas interÃ©s, contactos u oferta en acuerdo. No aÃ±adas otros clubes, fechas, cifras ni condiciones que no figuren en la fuente.`
+    : '';
+  const prompt = `Redacta una noticia breve en espaÃ±ol para Real Hala Madrid usando EXCLUSIVAMENTE los hechos del texto fuente. Devuelve solo JSON con {"title":string,"summary":string,"paragraphs":string[]}. Titular atractivo pero exacto; sin inventar cifras, citas, acuerdos ni confirmaciones. Si es un rumor, debe decirlo. Si es negociaciÃ³n, no la presentes como cerrada. Fuente: ${candidate.sourceName}\nURL: ${candidate.sourceUrl}\nSecciÃ³n: ${candidate.section}\nEstado fichaje: ${candidate.transferStatus || 'no aplica'}${transferRules}\nTexto fuente:\n${candidate.articleBody.slice(0, 12000)}`;
   try {
     const response = await fetchImpl(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`, {
       method: 'POST', headers: { 'content-type': 'application/json' },
@@ -368,11 +436,10 @@ async function generateDraft(candidate, fetchImpl = global.fetch) {
     if (!response.ok) throw new Error(`Gemini HTTP ${response.status}`);
     const payload = await response.json();
     const text = payload?.candidates?.[0]?.content?.parts?.map(part => part.text || '').join('') || '';
-    const draft = cleanDraft(JSON.parse(text.replace(/^```json\s*|\s*```$/g, '')), candidate);
-    if (!draft.title || !draft.summary || draft.paragraphs.length < 2) throw new Error('Respuesta de Gemini incompleta');
-    return draft;
+    return cleanDraft(JSON.parse(text.replace(/^```json\s*|\s*```$/g, '')), candidate);
   } catch (error) {
-    throw new Error(`Gemini no pudo redactar ${candidate.sourceUrl}: ${error.message}`);
+    console.warn(`Gemini no pudo redactar ${candidate.sourceUrl}: ${error.message}. Se conserva una versiÃ³n extractiva.`);
+    return cleanDraft({}, candidate);
   }
 }
 
@@ -428,6 +495,13 @@ function parseFeedConfig() {
   return raw.split(/[\n,;]+/).map(value => value.trim()).filter(Boolean);
 }
 
+function parseTransferFeedConfig() {
+  const raw = String(process.env.EDITORIAL_TRANSFER_FEEDS || '').trim();
+  if (!raw) return DEFAULT_TRANSFER_FEEDS;
+  try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.filter(Boolean); } catch { /* plain list */ }
+  return raw.split(/[\n,;]+/).map(value => value.trim()).filter(Boolean);
+}
+
 async function fetchText(url, fetchImpl = global.fetch, timeoutMs = 15000) {
   const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -444,16 +518,15 @@ async function mapLimited(values, limit, mapper) {
   return results;
 }
 
-async function collectCandidates(fetchImpl = global.fetch) {
-  const feedResults = await mapLimited(parseFeedConfig(), 4, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl));
-  const feedItems = feedResults.flatMap(result => Array.isArray(result) ? result : []);
+async function hydrateFeedItems(feedItems, fetchImpl, limit = 80, extra = {}) {
   const uniqueUrls = [...new Map(feedItems.map(item => [normalizeUrl(item.sourceUrl), item])).values()];
-  const pages = await mapLimited(uniqueUrls.slice(0, 80), 6, async item => {
+  const pages = await mapLimited(uniqueUrls.slice(0, limit), 6, async item => {
     const html = await fetchText(item.sourceUrl, fetchImpl);
     const article = extractArticle(html, item.sourceUrl);
     const image = article.image || item.feedImage;
     return {
       ...item,
+      ...extra,
       title: article.headline || item.title,
       description: article.description || item.description,
       articleBody: article.articleBody,
@@ -468,6 +541,21 @@ async function collectCandidates(fetchImpl = global.fetch) {
     };
   });
   return pages.filter(result => result && !result.error);
+}
+
+async function collectCandidates(fetchImpl = global.fetch) {
+  const [feedResults, transferFeedResults] = await Promise.all([
+    mapLimited(parseFeedConfig(), 4, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl)),
+    mapLimited(parseTransferFeedConfig(), 3, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl))
+  ]);
+  const feedItems = feedResults.flatMap(result => Array.isArray(result) ? result : []);
+  const transferFeedItems = transferFeedResults.flatMap(result => Array.isArray(result) ? result : [])
+    .filter(item => TRANSFER_CORE_RE.test(`${item.title || ''} ${item.description || ''}`) || priorityPlayerMention(`${item.title || ''} ${item.description || ''}`));
+  const [generalPages, transferPages] = await Promise.all([
+    hydrateFeedItems(feedItems, fetchImpl, 80),
+    hydrateFeedItems(transferFeedItems, fetchImpl, 80, { transferDiscovery: true })
+  ]);
+  return [...new Map([...generalPages, ...transferPages].map(item => [normalizeUrl(item.canonicalUrl || item.sourceUrl), item])).values()];
 }
 
 async function main() {
@@ -485,14 +573,7 @@ async function main() {
   }
   const selected = selectCandidates(accepted, maxArticles);
   const additions = [];
-  for (const candidate of selected) {
-    try {
-      additions.push(createArticle(candidate, await generateDraft(candidate), startedAt));
-    } catch (error) {
-      rejected['draft-generation-failed'] = (rejected['draft-generation-failed'] || 0) + 1;
-      console.warn(`Noticia omitida sin bloquear el ciclo: ${error.message}`);
-    }
-  }
+  for (const candidate of selected) additions.push(createArticle(candidate, await generateDraft(candidate), startedAt));
   const maxStored = Math.max(20, Number(process.env.MAX_STORED_ARTICLES || 160));
   const merged = ensureFeatured([...additions, ...existing].sort((a, b) => (parseDate(b.publishedAt || b.date)?.getTime() || 0) - (parseDate(a.publishedAt || a.date)?.getTime() || 0)).slice(0, maxStored));
   for (const file of DATA_FILES) {
@@ -507,13 +588,14 @@ async function main() {
   };
   fs.mkdirSync(path.dirname(REPORT_FILE), { recursive: true });
   fs.writeFileSync(REPORT_FILE, `${JSON.stringify(report, null, 2)}\n`);
-  console.log(`Revisión editorial completada: ${report.added} noticias nuevas de ${report.candidates} candidatas; ${report.transferArticles} de fichajes; ${report.stalePreviewsRejected} previas caducadas rechazadas.`);
+  console.log(`RevisiÃ³n editorial completada: ${report.added} noticias nuevas de ${report.candidates} candidatas; ${report.transferArticles} de fichajes; ${report.stalePreviewsRejected} previas caducadas rechazadas.`);
 }
 
 module.exports = {
   parseFeed, normalizeUrl, titleSimilarity, isDuplicate, extractArticle, validateImage,
-  sourceIsReliable, classifyTransfer, isStalePreview, evaluateCandidate, selectCandidates,
-  createArticle, ensureFeatured, flattenFixtures, unpackNews, cleanDraft
+  sourceIsReliable, classifyTransfer, isActiveTransferStory, isStalePreview, evaluateCandidate, selectCandidates,
+  createArticle, ensureFeatured, flattenFixtures, unpackNews, cleanDraft,
+  getPriorityTransferPlayers, priorityPlayerMention, transferDuplicateKey
 };
 
 if (require.main === module) main().catch(error => { console.error(error); process.exitCode = 1; });
