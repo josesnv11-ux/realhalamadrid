@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-3e50db269f",
+    "slug": "analizan-la-situacion-de-vinicius-y-su-impacto-en-el-real-madrid",
+    "title": "Analizan la situación de Vinicius y su impacto en el Real Madrid",
+    "summary": "El rendimiento de Vinicius Júnior y su encaje en el equipo bajo la gestión de Mourinho generan debate y dudas sobre su capacidad para recuperar su mejor versión.",
+    "paragraphs": [
+      "El nivel de Vinicius Júnior en el Real Madrid ha sido objeto de análisis en 'Marcador' por parte del periodista Iñaki Cano, quien ha señalado que el jugador ha ido perdiendo progresivamente el nivel que le llevó a ser segundo en el Balón de Oro y una gran referencia del club hasta la llegada de Mbappé.",
+      "Cano ha expresado su escepticismo sobre el futuro futbolístico del brasileño, afirmando que no cree que vuelva a ser el jugador de 2024 ni que recupere su mejor versión, argumentando que actualmente ya no consigue superar a su rival en el uno contra uno.",
+      "Asimismo, el periodista ha apuntado que la gestión de este caso por parte de José Mourinho es un quebradero de cabeza y un arma de doble filo, ya que el técnico confía en él para intentar recuperarle y mantenerlo como activo del club, pero a costa de alterar la dinámica colectiva y generar molestias en otros jugadores."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-07T21:57:51.000Z",
+    "publishedAt": "2026-12-07T21:57:51.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/07/sentencia-definitiva-sobre-vinicius-nunca-volvera-2024.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/07/sentencia-definitiva-sobre-vinicius-nunca-volvera-2024.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-c3578b72df",
     "slug": "nuevos-detalles-sobre-la-investigacion-en-francia-tras-la-detencion-de-varios-jo",
     "title": "Nuevos detalles sobre la investigación en Francia tras la detención de varios jóvenes por presuntos asaltos",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-07T20:04:02.000Z",
     "publishedAt": "2026-12-07T20:04:02.000Z",
     "sourceName": "Real Madrid // marca",
