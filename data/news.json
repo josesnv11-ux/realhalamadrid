@@ -32,6 +32,36 @@
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/03/6b116446d9e54.jpeg"
   },
   {
+    "id": "editorial-4a94aca3e0",
+    "slug": "mourinho-cuestiona-la-consistencia-del-var-tras-la-expulsion-de-tchouameni",
+    "title": "Mourinho cuestiona la consistencia del VAR tras la expulsión de Tchouameni",
+    "summary": "El técnico del Real Madrid, José Mourinho, criticó la consistencia del videoarbitraje después del empate 1-1 contra el Athletic Bilbao, donde Aurélien Tchouameni fue expulsado por intervención de los oficiales.",
+    "paragraphs": [
+      "El entrenador del Real Madrid, José Mourinho, ha cuestionado la consistencia del videoarbitraje (VAR) después de que los oficiales intervinieran para expulsar a Aurélien Tchouameni en el empate 1-1 de su equipo contra el Athletic Bilbao.",
+      "El mismo equipo arbitral estuvo a cargo de la victoria del Real Madrid por 3-2 sobre el Elche a principios de temporada, momento en el cual Mourinho declaró posteriormente que el equipo del VAR debería haber realizado múltiples intervenciones de tarjeta roja."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-07T11:31:46.000Z",
+    "publishedAt": "2026-12-07T11:31:46.000Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/videos/cr62pjd87gz6o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-395dce35e7",
     "slug": "las-declaraciones-de-jose-mourinho-y-las-estadisticas-de-faltas-reavivan-el-deba",
     "title": "Las declaraciones de José Mourinho y las estadísticas de faltas reavivan el debate arbitral",
@@ -46,7 +76,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-07T11:31:39.000Z",
     "publishedAt": "2026-12-07T11:31:39.000Z",
     "sourceName": "Real Madrid // marca",
@@ -62,6 +92,37 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16980b68fb5.jpeg"
+  },
+  {
+    "id": "editorial-78d5c4cd51",
+    "slug": "un-centimetro-diferencia-la-accion-de-bartra-ante-el-atletico-de-la-vivida-contr",
+    "title": "Un centímetro diferencia la acción de Bartra ante el Atlético de la vivida contra el Real Madrid",
+    "summary": "Marc Bartra volvió a ser protagonista en una jugada de penalti por invadir el área, recordando a una acción previa ante el Real Madrid donde no se mandó repetir el lanzamiento.",
+    "paragraphs": [
+      "Marc Bartra volvió a protagonizar una jugada relacionada con un penalti debido a su posición en el momento del lanzamiento, recordando mucho a la acción que tuvo lugar el pasado mes de septiembre ante el Real Madrid.",
+      "En aquel encuentro contra el Real Madrid, el defensa hizo un salto para llegar antes al rechace del penalti fallado por Kylian Mbappé, una acción que explicó haber estudiado y en la que aquella vez no se mandó repetir la pena máxima.",
+      "Sin embargo, en el reciente partido en el Metropolitano, el árbitro sí consideró que Bartra pisaba la línea del área por apenas un centímetro justo antes del lanzamiento de Grimaldo, lo que obligó a repetir el penalti que terminó significando el gol del Atlético."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-07T10:30:11.000Z",
+    "publishedAt": "2026-12-07T10:30:11.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/betis/2026/12/07/centimetro-salvo-bartra-madrid-le-condeno-metropolitano.html",
+    "canonicalUrl": "https://marca.com/futbol/betis/2026/12/07/centimetro-salvo-bartra-madrid-le-condeno-metropolitano.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "editorial-ca6f58c029",
@@ -318,6 +379,36 @@
     "importance": 4,
     "editorialVersion": 2,
     "sourceFingerprint": "66fa3c498f5691e0f618b129"
+  },
+  {
+    "id": "editorial-6f5ae76199",
+    "slug": "laporte-analiza-el-empate-ante-el-real-madrid-y-destaca-el-peligro-del-rival",
+    "title": "Laporte analiza el empate ante el Real Madrid y destaca el peligro del rival",
+    "summary": "El defensa del Athletic Laporte valoró el empate contra el Real Madrid en un partido donde destacó que el conjunto blanco supo lidiar con la situación tras ir por detrás en el marcador.",
+    "paragraphs": [
+      "El central del Athletic Laporte marcó un tanto en el encuentro frente al Real Madrid, un gol gestado desde el córner a partir del trabajo de estrategia que dirige el técnico Andrew Hughes.",
+      "Tras el partido, Laporte señaló que el punto les sabe a poco tras haberse puesto por delante y estar con un jugador más, reconociendo que el Real Madrid 'ha demostrado que sabe lidiar con estas situaciones' y que mostraron un buen fútbol aunque les faltó no encajar."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-06T18:09:13.000Z",
+    "publishedAt": "2026-12-06T18:09:13.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/athletic/2026/12/06/laporte-cita-nuevo-gol.html",
+    "canonicalUrl": "https://marca.com/futbol/athletic/2026/12/06/laporte-cita-nuevo-gol.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "rhm-ea5f630e504940b9e51c2efb",
@@ -792,6 +883,37 @@
     },
     "imageUrl": "https://assets.realmadrid.com/is/image/realmadrid/ND-02-PREVIA-ALEGRIA-MBAPPE-BELLINGHAM-DIOMANDE_DB14194?wid=1200&hei=675",
     "featured": false
+  },
+  {
+    "id": "editorial-79d133a6c7",
+    "slug": "la-primera-copa-de-europa-del-real-madrid-y-la-tension-previa-a-san-mames",
+    "title": "La primera Copa de Europa del Real Madrid y la tensión previa a San Mamés",
+    "summary": "El Real Madrid celebró en París su primera Copa de Europa lograda el 13 de junio, antes de afrontar un ambiente hostil en San Mamés para la vuelta de las semifinales de Copa contra el Athletic.",
+    "paragraphs": [
+      "El Real Madrid conquistó su primera Copa de Europa el miércoles 13 de junio en París. Tras pasar el día siguiente en la capital francesa con múltiples agasajos y visitas a instituciones como la sede de L’Équipe, el Ayuntamiento y la Federación Francesa de Fútbol, los jugadores regresaron a su hotel y prepararon su regreso a Madrid.",
+      "El viernes 15 de junio, la expedición voló a Barajas, donde miles de personas los recibieron y acudieron autoridades políticas y deportivas, aunque el plan inicial era no realizar actos oficiales debido a la inmediatez del partido de vuelta de las semifinales de Copa contra el Athletic en San Mamés.",
+      "Tras volar a Sondica y llegar a Bilbao, el equipo se alojó en el hotel Carlton bajo las órdenes de reposo absoluto de Villalonga. El ambiente estaba caldeado tras el partido de ida que finalizó 2-2, marcado por la tensión, las declaraciones previas y una gran pitada en San Mamés, donde el Athletic se impuso parcialmente antes de que el Madrid reaccionara al final sin lograr forzar el desempate."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-06T08:08:59.000Z",
+    "publishedAt": "2026-12-06T08:08:59.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/06/primera-derrota-campeon-europa.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/06/primera-derrota-campeon-europa.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "rhm-52bfc814c84bef23d7be4d7c",
