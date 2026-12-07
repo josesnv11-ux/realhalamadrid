@@ -286,6 +286,9 @@ function classifyTransfer(input, sourceUrl = '') {
   if (!TRANSFER_CORE_RE.test(text) || TRANSFER_EXCLUDE_RE.test(text)) return { isTransfer: false, transferStatus: null, transferDirection: null, strength: 0 };
   const detectDirection = value => RENEWAL_RE.test(value) ? 'renewal' : LOAN_RE.test(value) ? 'loan' : INCOMING_RE.test(value) ? 'incoming' : OUTGOING_RE.test(value) ? 'outgoing' : null;
   const direction = detectDirection(leadText) || detectDirection(text);
+  // Generic mentions of contracts or operations are not evidence of a transfer.
+  // Keep them in current news rather than rejecting them as ambiguous transfers.
+  if (!direction) return { isTransfer: false, transferStatus: null, transferDirection: null, strength: 0 };
   const hasNegotiation = NEGOTIATION_RE.test(text);
   const officialEvidence = sourceIsOfficial(sourceUrl) || /\b(seg[uÃº]n (?:un )?comunicado oficial|el club (?:lo )?ha anunciado oficialmente|realmadrid\.com (?:ha )?anunci)/i.test(text);
   let status = officialEvidence && CONFIRMED_RE.test(text) ? 'confirmed' : hasNegotiation ? 'negotiation' : 'rumor';
