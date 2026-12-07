@@ -8,10 +8,26 @@ const outputFile = process.env.SPORTS_FILE || path.join(root, "data", "sports.js
 const publicOutputFile = process.env.PUBLIC_SPORTS_FILE || path.join(root, "public", "data", "sports.json");
 const FOOTBALL_DATA_BASE = "https://api.football-data.org/v4";
 const ESPN_BASE = "https://site.api.espn.com/apis";
-const LALIGA_CODE = "PD";
-const ESPN_LEAGUE = "esp.1";
-const REAL_MADRID_ESPN_ID = "86";
 const REQUEST_TIMEOUT_MS = 20_000;
+const REAL_MADRID_ESPN_ID = "86";
+
+const COMPETITIONS = {
+  laliga: { key: "laliga", code: "PD", name: "LaLiga", country: "España", espnLeague: "esp.1", minTeams: 10, gender: "men" },
+  champions: { key: "champions", code: "CL", name: "Champions League", country: "Europa", espnLeague: "uefa.champions", minTeams: 8, gender: "men" },
+  ligaF: { key: "ligaF", code: "", name: "Liga F", country: "España", espnLeague: "esp.w.1", minTeams: 8, gender: "women" },
+  womenChampions: { key: "womenChampions", code: "", name: "Champions femenina", country: "Europa", espnLeague: "uefa.wchampions", minTeams: 4, gender: "women" }
+};
+
+const CUSTOM_URL_ENV = {
+  laliga: "LALIGA_DATA_URL",
+  champions: "CHAMPIONS_DATA_URL",
+  ligaF: "LIGA_F_DATA_URL",
+  womenChampions: "WOMEN_CHAMPIONS_DATA_URL"
+};
+
+const DEFAULT_TRUSTED_SPORTS_DOMAINS = [
+  "football-data.org", "espn.com", "uefa.com", "laliga.com", "rfef.es", "realmadrid.com"
+];
 
 function clean(value) {
   return String(value ?? "").replace(/\s+/g, " ").trim();
@@ -69,7 +85,11 @@ async function fetchJson(url, options = {}) {
   const timer = setTimeout(() => controller.abort(), options.timeoutMs || REQUEST_TIMEOUT_MS);
   try {
     const response = await (options.fetch || fetch)(url, {
-      headers: { "user-agent": "RealHalaMadrid/1.0 (+sports-data)", ...(options.headers || {}) },
+      headers: {
+        accept: "application/json",
+        "user-agent": "RealHalaMadrid/2.0 (+verified-sports-data)",
+        ...(options.headers || {})
+      },
       signal: controller.signal
     });
     if (!response.ok) throw new Error(`${response.status} ${response.statusText} al consultar ${url}`);
@@ -103,12 +123,12 @@ function mapFootballDataStanding(row) {
   };
 }
 
-function mapFootballDataMatch(match) {
+function mapFootballDataMatch(match, fallbackCompetition = "") {
   const completed = match.status === "FINISHED";
   return {
     id: clean(match.id),
     utcDate: match.utcDate || null,
-    competition: clean(match.competition?.name || "LaLiga"),
+    competition: clean(match.competition?.name || fallbackCompetition),
     matchday: match.matchday ?? null,
     stage: clean(match.stage),
     venue: clean(match.venue),
@@ -161,7 +181,7 @@ function mapEspnStanding(entry, index) {
   };
 }
 
-function mapEspnEvent(event) {
+function mapEspnEvent(event, fallbackCompetition = "") {
   const competition = event.competitions?.[0] || {};
   const competitors = competition.competitors || [];
   const home = competitors.find((item) => item.homeAway === "home") || competitors[0] || {};
@@ -176,7 +196,7 @@ function mapEspnEvent(event) {
   return {
     id: clean(event.id),
     utcDate: event.date || null,
-    competition: clean(event.league?.name || competition.type?.text || "LaLiga"),
+    competition: clean(event.league?.name || competition.type?.text || fallbackCompetition),
     matchday: event.season?.type ?? null,
     stage: clean(competition.type?.text || event.seasonType?.name),
     venue: clean(competition.venue?.fullName || competition.venue?.address?.city),
@@ -220,13 +240,8 @@ function isCompletedMatch(match, now = new Date()) {
 function splitMatches(matches, now = new Date()) {
   const nowMs = now.getTime();
   const sorted = uniqueMatches(matches).sort((a, b) => Date.parse(a.utcDate) - Date.parse(b.utcDate));
-  const recentResults = sorted
-    .filter((match) => isCompletedMatch(match, now))
-    .slice(-20)
-    .reverse();
-  const upcomingMatches = sorted
-    .filter((match) => !isCompletedMatch(match, now) && Date.parse(match.utcDate) >= nowMs - 3_600_000)
-    .slice(0, 20);
+  const recentResults = sorted.filter((match) => isCompletedMatch(match, now)).slice(-30).reverse();
+  const upcomingMatches = sorted.filter((match) => !isCompletedMatch(match, now) && Date.parse(match.utcDate) >= nowMs - 3_600_000).slice(0, 30);
   return { recentResults, upcomingMatches };
 }
 
@@ -235,101 +250,309 @@ function realMadridSummary(standings, recentResults, upcomingMatches) {
   const relevant = (match) => isRealMadrid(match.homeTeam) || isRealMadrid(match.awayTeam);
   return {
     ...(standing || {}),
-    recentResults: recentResults.filter(relevant).slice(0, 5),
+    recentResults: recentResults.filter(relevant).slice(0, 8),
     nextMatch: upcomingMatches.find(relevant) || null
   };
 }
 
-function buildPayload({ standings, matches, source, sourceUrl, now = new Date(), seasonStart = currentSeasonStart(now) }) {
-  const orderedStandings = standings
-    .filter((row) => row.team)
-    .sort((a, b) => a.position - b.position);
+function buildCompetitionPayload({ config, standings, matches, source, sourceUrl, now = new Date(), seasonStart = currentSeasonStart(now) }) {
+  const orderedStandings = standings.filter((row) => row.team).sort((a, b) => a.position - b.position);
   const { recentResults, upcomingMatches } = splitMatches(matches, now);
   return {
-    competition: { code: LALIGA_CODE, name: "LaLiga", country: "España", season: seasonLabel(seasonStart) },
+    competition: { code: config.code, name: config.name, country: config.country, season: seasonLabel(seasonStart), gender: config.gender },
     updatedAt: now.toISOString(),
     source: { name: source, url: sourceUrl, retrievedAt: now.toISOString() },
     standings: orderedStandings,
     recentResults,
     upcomingMatches,
-    realMadrid: realMadridSummary(orderedStandings, recentResults, upcomingMatches)
+    realMadrid: realMadridSummary(orderedStandings, recentResults, upcomingMatches),
+    availability: "available",
+    refresh: { status: "fresh", attemptedAt: now.toISOString(), errors: [] }
   };
 }
 
-async function loadFromFootballData({ token, now = new Date(), fetch: customFetch } = {}) {
+function buildPayload({ standings, matches, source, sourceUrl, now = new Date(), seasonStart = currentSeasonStart(now) }) {
+  return buildCompetitionPayload({ config: COMPETITIONS.laliga, standings, matches, source, sourceUrl, now, seasonStart });
+}
+
+function hostAllowed(value) {
+  let host;
+  try { host = new URL(value).hostname.toLowerCase().replace(/^www\./, ""); } catch { return false; }
+  const configured = clean(process.env.SPORTS_TRUSTED_DOMAINS).split(/[\s,;]+/).filter(Boolean);
+  return [...DEFAULT_TRUSTED_SPORTS_DOMAINS, ...configured].some((domain) => host === domain || host.endsWith(`.${domain}`));
+}
+
+function validateCustomStanding(row, index) {
+  return {
+    position: toNumber(row.position, index + 1), teamId: clean(row.teamId), team: clean(row.team || row.name),
+    shortName: clean(row.shortName || row.team || row.name), crest: clean(row.crest || row.logo),
+    played: toNumber(row.played), won: toNumber(row.won), drawn: toNumber(row.drawn), lost: toNumber(row.lost),
+    goalsFor: toNumber(row.goalsFor), goalsAgainst: toNumber(row.goalsAgainst), goalDifference: toNumber(row.goalDifference), points: toNumber(row.points), form: clean(row.form)
+  };
+}
+
+function validateCustomMatch(match, competitionName) {
+  return {
+    id: clean(match.id), utcDate: match.utcDate || match.date || null, competition: clean(match.competition || competitionName),
+    matchday: match.matchday ?? null, stage: clean(match.stage), venue: clean(match.venue), status: clean(match.status),
+    completed: Boolean(match.completed), homeTeam: clean(match.homeTeam), awayTeam: clean(match.awayTeam),
+    homeCrest: clean(match.homeCrest), awayCrest: clean(match.awayCrest),
+    homeScore: match.homeScore ?? null, awayScore: match.awayScore ?? null, sourceUrl: clean(match.sourceUrl)
+  };
+}
+
+async function loadCustomCompetition({ config, url, now = new Date(), fetch: customFetch }) {
+  if (!url || !hostAllowed(url)) throw new Error("URL personalizada ausente o dominio no autorizado");
+  const body = await fetchJson(url, { fetch: customFetch });
+  const standings = (body.standings || []).map(validateCustomStanding);
+  const matches = [...(body.recentResults || []), ...(body.upcomingMatches || []), ...(body.matches || [])].map((item) => validateCustomMatch(item, config.name));
+  if (standings.length < config.minTeams) throw new Error(`la fuente no devolvió una clasificación completa de ${config.name}`);
+  const sourceName = clean(body.source?.name || new URL(url).hostname);
+  const sourceUrl = clean(body.source?.url || url);
+  return buildCompetitionPayload({ config, standings, matches, source: sourceName, sourceUrl, now });
+}
+
+async function loadCompetitionFromFootballData({ config, token, now = new Date(), fetch: customFetch }) {
+  if (!config.code) throw new Error(`football-data.org no está configurado para ${config.name}`);
   if (!token) throw new Error("FOOTBALL_DATA_TOKEN no configurado");
   const headers = { "X-Auth-Token": token };
-  const from = isoDate(addDays(now, -30));
-  const to = isoDate(addDays(now, 60));
+  const from = isoDate(addDays(now, -45));
+  const to = isoDate(addDays(now, 75));
   const [standingBody, matchBody] = await Promise.all([
-    fetchJson(`${FOOTBALL_DATA_BASE}/competitions/${LALIGA_CODE}/standings`, { headers, fetch: customFetch }),
-    fetchJson(`${FOOTBALL_DATA_BASE}/competitions/${LALIGA_CODE}/matches?dateFrom=${from}&dateTo=${to}`, { headers, fetch: customFetch })
+    fetchJson(`${FOOTBALL_DATA_BASE}/competitions/${config.code}/standings`, { headers, fetch: customFetch }),
+    fetchJson(`${FOOTBALL_DATA_BASE}/competitions/${config.code}/matches?dateFrom=${from}&dateTo=${to}`, { headers, fetch: customFetch })
   ]);
   const total = (standingBody.standings || []).find((item) => item.type === "TOTAL") || standingBody.standings?.[0];
   const standings = (total?.table || []).map(mapFootballDataStanding);
-  const matches = (matchBody.matches || []).map(mapFootballDataMatch);
-  if (standings.length < 10) throw new Error("football-data.org no devolvió una clasificación completa");
-  return buildPayload({ standings, matches, source: "football-data.org", sourceUrl: "https://www.football-data.org/", now });
+  const matches = (matchBody.matches || []).map((match) => mapFootballDataMatch(match, config.name));
+  if (standings.length < config.minTeams) throw new Error(`football-data.org no devolvió una clasificación completa de ${config.name}`);
+  return buildCompetitionPayload({ config, standings, matches, source: "football-data.org", sourceUrl: "https://www.football-data.org/", now });
+}
+
+async function loadCompetitionFromEspn({ config, now = new Date(), fetch: customFetch }) {
+  const season = currentSeasonStart(now);
+  const from = compactDate(addDays(now, -45));
+  const to = compactDate(addDays(now, 75));
+  const standingsUrl = `${ESPN_BASE}/v2/sports/soccer/${config.espnLeague}/standings?region=es&lang=es&contentorigin=espn&isqualified=true&level=2&sort=rank:asc`;
+  const scoreboardUrl = `${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/scoreboard?dates=${from}-${to}&limit=300`;
+  const [standingBody, scoreboardBody] = await Promise.all([
+    fetchJson(standingsUrl, { fetch: customFetch }),
+    fetchJson(scoreboardUrl, { fetch: customFetch })
+  ]);
+  const standings = flattenStandingEntries(standingBody).map(mapEspnStanding);
+  const matches = (scoreboardBody.events || []).map((event) => mapEspnEvent(event, config.name));
+  if (standings.length < config.minTeams) throw new Error(`ESPN no devolvió una clasificación completa de ${config.name}`);
+  return buildCompetitionPayload({ config, standings, matches, source: "ESPN", sourceUrl: `https://www.espn.com/soccer/league/_/name/${config.espnLeague}`, now, seasonStart: season });
+}
+
+async function loadFromFootballData({ token, now = new Date(), fetch: customFetch } = {}) {
+  return loadCompetitionFromFootballData({ config: COMPETITIONS.laliga, token, now, fetch: customFetch });
 }
 
 async function loadFromEspn({ now = new Date(), fetch: customFetch } = {}) {
-  const season = currentSeasonStart(now);
-  const from = compactDate(addDays(now, -30));
-  const to = compactDate(addDays(now, 60));
-  const standingsUrl = `${ESPN_BASE}/v2/sports/soccer/${ESPN_LEAGUE}/standings?region=es&lang=es&contentorigin=espn&isqualified=true&level=2&sort=rank:asc`;
-  const scoreboardUrl = `${ESPN_BASE}/site/v2/sports/soccer/${ESPN_LEAGUE}/scoreboard?dates=${from}-${to}&limit=200`;
-  const teamScheduleUrl = `${ESPN_BASE}/site/v2/sports/soccer/${ESPN_LEAGUE}/teams/${REAL_MADRID_ESPN_ID}/schedule?season=${season}`;
-  const [standingBody, scoreboardBody, teamBody] = await Promise.all([
-    fetchJson(standingsUrl, { fetch: customFetch }),
-    fetchJson(scoreboardUrl, { fetch: customFetch }),
-    fetchJson(teamScheduleUrl, { fetch: customFetch })
-  ]);
-  const standings = flattenStandingEntries(standingBody).map(mapEspnStanding);
-  const matches = [...(scoreboardBody.events || []), ...(teamBody.events || [])].map(mapEspnEvent);
-  if (standings.length < 10) throw new Error("ESPN no devolvió una clasificación completa");
-  return buildPayload({ standings, matches, source: "ESPN", sourceUrl: "https://www.espn.com/soccer/league/_/name/esp.1", now, seasonStart: season });
+  return loadCompetitionFromEspn({ config: COMPETITIONS.laliga, now, fetch: customFetch });
+}
+
+function collectTeamNodes(node, result = []) {
+  if (!node || typeof node !== "object") return result;
+  if (node.id && (node.displayName || node.name) && (node.logo || node.logos || node.abbreviation)) result.push(node);
+  if (Array.isArray(node)) node.forEach((item) => collectTeamNodes(item, result));
+  else Object.values(node).forEach((item) => collectTeamNodes(item, result));
+  return result;
+}
+
+function collectAthleteNodes(node, result = [], seen = new Set()) {
+  if (!node || typeof node !== "object") return result;
+  const looksLikePlayer = node.id && (node.fullName || node.displayName || node.shortName) && (node.position || node.jersey || node.headshot || node.dateOfBirth || node.age);
+  if (looksLikePlayer) {
+    const key = clean(node.id || node.fullName || node.displayName);
+    if (!seen.has(key)) { seen.add(key); result.push(node); }
+  }
+  if (Array.isArray(node)) node.forEach((item) => collectAthleteNodes(item, result, seen));
+  else Object.values(node).forEach((item) => collectAthleteNodes(item, result, seen));
+  return result;
+}
+
+function mapEspnAthlete(athlete) {
+  const nationality = athlete.citizenship || athlete.nationality || athlete.birthPlace?.country || {};
+  return {
+    id: clean(athlete.id), name: clean(athlete.fullName || athlete.displayName || athlete.shortName),
+    shirtNumber: clean(athlete.jersey || athlete.number), position: clean(athlete.position?.displayName || athlete.position?.name || athlete.position?.abbreviation),
+    nationality: clean(typeof nationality === "string" ? nationality : nationality.displayName || nationality.name),
+    age: toNumber(athlete.age, null), dateOfBirth: clean(athlete.dateOfBirth),
+    photo: clean(athlete.headshot?.href || athlete.headshot || athlete.image?.href),
+    sourceId: "espn"
+  };
+}
+
+function mapFootballDataPlayer(player) {
+  return {
+    id: clean(player.id), name: clean(player.name), shirtNumber: clean(player.shirtNumber), position: clean(player.position),
+    nationality: clean(player.nationality), age: null, dateOfBirth: clean(player.dateOfBirth), photo: "", sourceId: "football-data"
+  };
+}
+
+function mergePlayers(...lists) {
+  const merged = new Map();
+  for (const player of lists.flat()) {
+    if (!clean(player?.name)) continue;
+    const key = normalize(player.name);
+    const existing = merged.get(key) || {};
+    merged.set(key, Object.fromEntries(Object.entries({ ...existing, ...player }).map(([field, value]) => [field, value || existing[field] || ""])));
+  }
+  const positionOrder = { goalkeeper: 1, portero: 1, defender: 2, defensa: 2, midfielder: 3, centrocampista: 3, midfield: 3, attacker: 4, delantero: 4, forward: 4 };
+  return [...merged.values()].sort((a, b) => (positionOrder[normalize(a.position)] || 9) - (positionOrder[normalize(b.position)] || 9) || toNumber(a.shirtNumber, 999) - toNumber(b.shirtNumber, 999) || a.name.localeCompare(b.name, "es"));
+}
+
+async function findEspnRealMadridTeamId(config, customFetch) {
+  if (config.gender === "men" && config.espnLeague === "esp.1") return REAL_MADRID_ESPN_ID;
+  const body = await fetchJson(`${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/teams?region=es&lang=es&limit=200`, { fetch: customFetch });
+  const team = collectTeamNodes(body).find((item) => isRealMadrid(item.displayName || item.name));
+  if (!team?.id) throw new Error(`no se localizó al Real Madrid en ${config.name}`);
+  return clean(team.id);
+}
+
+async function loadEspnSquad({ config, now = new Date(), fetch: customFetch }) {
+  const teamId = await findEspnRealMadridTeamId(config, customFetch);
+  const body = await fetchJson(`${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/teams/${teamId}/roster?region=es&lang=es`, { fetch: customFetch });
+  const players = mergePlayers(collectAthleteNodes(body).map(mapEspnAthlete));
+  if (players.length < 10) throw new Error(`ESPN no devolvió una plantilla completa para ${config.gender === "women" ? "el femenino" : "el masculino"}`);
+  return { updatedAt: now.toISOString(), availability: "available", source: { name: "ESPN", url: `https://www.espn.com/soccer/team/squad/_/id/${teamId}`, retrievedAt: now.toISOString() }, players };
+}
+
+async function loadFootballDataSquad({ competition, token, now = new Date(), fetch: customFetch }) {
+  if (!token) throw new Error("FOOTBALL_DATA_TOKEN no configurado");
+  const teamId = competition?.standings?.find((row) => isRealMadrid(row.team))?.teamId;
+  if (!teamId) throw new Error("no se obtuvo el identificador del Real Madrid");
+  const body = await fetchJson(`${FOOTBALL_DATA_BASE}/teams/${teamId}`, { headers: { "X-Auth-Token": token }, fetch: customFetch });
+  const players = mergePlayers((body.squad || []).map(mapFootballDataPlayer));
+  if (players.length < 10) throw new Error("football-data.org no devolvió una plantilla masculina completa");
+  return { updatedAt: now.toISOString(), availability: "available", source: { name: "football-data.org", url: "https://www.football-data.org/", retrievedAt: now.toISOString() }, players };
+}
+
+function validateCustomPlayer(player) {
+  return {
+    id: clean(player.id), name: clean(player.name || player.displayName), shirtNumber: clean(player.shirtNumber || player.jersey || player.number),
+    position: clean(player.position), nationality: clean(player.nationality), age: toNumber(player.age, null),
+    dateOfBirth: clean(player.dateOfBirth), photo: clean(player.photo || player.headshot || player.image), sourceId: "custom"
+  };
+}
+
+async function loadCustomSquad({ url, gender, now = new Date(), fetch: customFetch }) {
+  if (!url || !hostAllowed(url)) throw new Error("URL de plantilla ausente o dominio no autorizado");
+  const body = await fetchJson(url, { fetch: customFetch });
+  const players = mergePlayers((body.players || body.squad || []).map(validateCustomPlayer));
+  if (players.length < 10) throw new Error(`la fuente no devolvió una plantilla ${gender === "women" ? "femenina" : "masculina"} completa`);
+  return { updatedAt: now.toISOString(), availability: "available", source: { name: clean(body.source?.name || new URL(url).hostname), url: clean(body.source?.url || url), retrievedAt: now.toISOString() }, players };
+}
+
+function staleCopy(existing, now, errors, label) {
+  if (existing && ((existing.standings?.length || 0) >= 4 || (existing.players?.length || 0) >= 10)) {
+    return { ...existing, availability: "stale", refresh: { status: "stale", attemptedAt: now.toISOString(), errors } };
+  }
+  return {
+    competition: label ? { name: label, season: seasonLabel(currentSeasonStart(now)) } : undefined,
+    updatedAt: existing?.updatedAt || null,
+    availability: "pending",
+    source: existing?.source || { name: "Pendiente de una fuente fiable", url: "", retrievedAt: null },
+    standings: label ? [] : undefined,
+    recentResults: label ? [] : undefined,
+    upcomingMatches: label ? [] : undefined,
+    realMadrid: label ? { recentResults: [], nextMatch: null } : undefined,
+    players: label ? undefined : [],
+    refresh: { status: "unavailable", attemptedAt: now.toISOString(), errors }
+  };
+}
+
+function existingCompetitions(existing) {
+  if (existing?.competitions) return existing.competitions;
+  if (existing?.standings) return { laliga: existing };
+  return {};
+}
+
+async function updateCompetition(config, { existing, token, now, fetch: customFetch }) {
+  const errors = [];
+  const customUrl = process.env[CUSTOM_URL_ENV[config.key]];
+  if (customUrl) {
+    try { return await loadCustomCompetition({ config, url: customUrl, now, fetch: customFetch }); }
+    catch (error) { errors.push(`fuente configurada: ${error.message}`); }
+  }
+  if (config.code) {
+    try { return await loadCompetitionFromFootballData({ config, token, now, fetch: customFetch }); }
+    catch (error) { errors.push(`football-data.org: ${error.message}`); }
+  }
+  try { return await loadCompetitionFromEspn({ config, now, fetch: customFetch }); }
+  catch (error) { errors.push(`ESPN: ${error.message}`); }
+  console.warn(`${config.name}: se conserva la última instantánea válida. ${errors.join(" | ")}`);
+  return staleCopy(existing, now, errors, config.name);
+}
+
+async function updateSquad(gender, { existing, competition, token, now, fetch: customFetch }) {
+  const errors = [];
+  const customUrl = process.env[gender === "women" ? "WOMEN_SQUAD_URL" : "MEN_SQUAD_URL"];
+  if (customUrl) {
+    try { return await loadCustomSquad({ url: customUrl, gender, now, fetch: customFetch }); }
+    catch (error) { errors.push(`fuente configurada: ${error.message}`); }
+  }
+  let footballDataSquad = null;
+  if (gender === "men") {
+    try { footballDataSquad = await loadFootballDataSquad({ competition, token, now, fetch: customFetch }); }
+    catch (error) { errors.push(`football-data.org: ${error.message}`); }
+  }
+  try {
+    const espnSquad = await loadEspnSquad({ config: gender === "women" ? COMPETITIONS.ligaF : COMPETITIONS.laliga, now, fetch: customFetch });
+    if (footballDataSquad) {
+      return { ...espnSquad, source: { name: "football-data.org + ESPN", url: "https://www.football-data.org/", retrievedAt: now.toISOString() }, players: mergePlayers(footballDataSquad.players, espnSquad.players) };
+    }
+    return espnSquad;
+  } catch (error) { errors.push(`ESPN: ${error.message}`); }
+  if (footballDataSquad) return footballDataSquad;
+  console.warn(`Plantilla ${gender}: se conserva la última instantánea válida. ${errors.join(" | ")}`);
+  return staleCopy(existing, now, errors);
 }
 
 async function main(options = {}) {
   const now = options.now || new Date();
-  const existing = readExisting(options.outputFile || outputFile);
-  const errors = [];
-  let payload;
-
-  try {
-    payload = await loadFromFootballData({ token: options.token ?? process.env.FOOTBALL_DATA_TOKEN, now, fetch: options.fetch });
-  } catch (error) {
-    errors.push(`football-data.org: ${error.message}`);
-    console.warn(`Fuente principal no disponible: ${error.message}`);
-  }
-
-  if (!payload) {
-    try {
-      payload = await loadFromEspn({ now, fetch: options.fetch });
-    } catch (error) {
-      errors.push(`ESPN: ${error.message}`);
-      console.warn(`Fuente alternativa no disponible: ${error.message}`);
-    }
-  }
-
-  if (!payload) {
-    if (!existing?.standings?.length) throw new Error(`No fue posible actualizar los datos deportivos. ${errors.join(" | ")}`);
-    payload = {
-      ...existing,
-      refresh: { status: "stale", attemptedAt: now.toISOString(), errors }
-    };
-    console.warn("Se conserva la última instantánea deportiva válida.");
-  } else {
-    payload.refresh = { status: "fresh", attemptedAt: now.toISOString(), errors };
-  }
-
   const targetFile = options.outputFile || outputFile;
+  const existing = readExisting(targetFile) || {};
+  const previousCompetitions = existingCompetitions(existing);
+  const token = options.token ?? process.env.FOOTBALL_DATA_TOKEN;
+  const competitions = {};
+
+  for (const config of Object.values(COMPETITIONS)) {
+    competitions[config.key] = await updateCompetition(config, { existing: previousCompetitions[config.key], token, now, fetch: options.fetch });
+  }
+
+  if (!competitions.laliga?.standings?.length && !previousCompetitions.laliga?.standings?.length) {
+    throw new Error("No fue posible obtener ni conservar una clasificación válida de LaLiga.");
+  }
+
+  const squads = {
+    men: await updateSquad("men", { existing: existing.squads?.men, competition: competitions.laliga, token, now, fetch: options.fetch }),
+    women: await updateSquad("women", { existing: existing.squads?.women, competition: competitions.ligaF, token, now, fetch: options.fetch })
+  };
+
+  const freshParts = [...Object.values(competitions), ...Object.values(squads)].filter((part) => part.availability === "available").length;
+  const laliga = competitions.laliga;
+  const payload = {
+    schemaVersion: 2,
+    updatedAt: freshParts ? now.toISOString() : existing.updatedAt || null,
+    competitions,
+    squads,
+    refresh: { status: freshParts ? "fresh" : "stale", attemptedAt: now.toISOString(), freshParts, totalParts: 6 },
+    // Alias de compatibilidad para versiones anteriores de la portada.
+    competition: laliga.competition,
+    source: laliga.source,
+    standings: laliga.standings,
+    recentResults: laliga.recentResults,
+    upcomingMatches: laliga.upcomingMatches,
+    realMadrid: laliga.realMadrid
+  };
+
   writeJsonAtomic(targetFile, payload);
-  const mirrorFile = options.publicOutputFile !== undefined
-    ? options.publicOutputFile
-    : (options.outputFile || (process.env.SPORTS_FILE && !process.env.PUBLIC_SPORTS_FILE) ? null : publicOutputFile);
+  const mirrorFile = options.publicOutputFile !== undefined ? options.publicOutputFile : (options.outputFile || (process.env.SPORTS_FILE && !process.env.PUBLIC_SPORTS_FILE) ? null : publicOutputFile);
   if (mirrorFile) writeJsonAtomic(mirrorFile, payload);
-  console.log(`Datos deportivos guardados: ${payload.standings?.length || 0} equipos, ${payload.recentResults?.length || 0} resultados y ${payload.upcomingMatches?.length || 0} próximos partidos.`);
+  console.log(`Datos deportivos guardados: ${Object.keys(competitions).length} competiciones; plantillas masculina y femenina; ${freshParts}/6 bloques actualizados.`);
   return payload;
 }
 
@@ -341,17 +564,26 @@ if (require.main === module) {
 }
 
 module.exports = {
+  COMPETITIONS,
+  buildCompetitionPayload,
   buildPayload,
+  collectAthleteNodes,
+  collectTeamNodes,
   currentSeasonStart,
   flattenStandingEntries,
   isCompletedMatch,
   isRealMadrid,
+  loadCompetitionFromEspn,
+  loadCompetitionFromFootballData,
   loadFromEspn,
   loadFromFootballData,
   main,
+  mapEspnAthlete,
   mapEspnEvent,
   mapEspnStanding,
   mapFootballDataMatch,
+  mapFootballDataPlayer,
   mapFootballDataStanding,
+  mergePlayers,
   splitMatches
 };
