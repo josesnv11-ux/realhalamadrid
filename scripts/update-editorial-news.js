@@ -308,6 +308,10 @@ function evaluateCandidate(candidate, options = {}) {
   if (stripTags(`${candidate.description || ''} ${candidate.articleBody || ''}`).length < minSourceText) return { accepted: false, reason: 'insufficient-source-text' };
   if (isStalePreview(candidate, now, options.finishedFixtures || [])) return { accepted: false, reason: 'finished-match-preview' };
   const transfer = classifyTransfer(candidate, candidate.sourceUrl);
+  // An ambiguous transfer must not be published as fichajes or block the whole run.
+  if (transfer.isTransfer && !['incoming', 'outgoing', 'renewal', 'loan'].includes(transfer.transferDirection)) {
+    return { accepted: false, reason: 'ambiguous-transfer-direction' };
+  }
   const imageCheck = validateImage({ url: candidate.image, sourceUrl: candidate.sourceUrl, evidence: candidate.imageEvidence, alt: candidate.imageAlt, title: candidate.title });
   const evaluated = {
     ...candidate,
@@ -354,7 +358,7 @@ function cleanDraft(value, candidate) {
 async function generateDraft(candidate, fetchImpl = global.fetch) {
   const apiKey = process.env.GEMINI_API_KEY;
   const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
-  if (!apiKey || typeof fetchImpl !== 'function') return cleanDraft({}, candidate);
+  if (!apiKey || typeof fetchImpl !== 'function') throw new Error('Gemini no disponible; no publicar extractos sin redactar');
   const prompt = `Redacta una noticia breve en español para Real Hala Madrid usando EXCLUSIVAMENTE los hechos del texto fuente. Devuelve solo JSON con {"title":string,"summary":string,"paragraphs":string[]}. Titular atractivo pero exacto; sin inventar cifras, citas, acuerdos ni confirmaciones. Si es un rumor, debe decirlo. Si es negociación, no la presentes como cerrada. Fuente: ${candidate.sourceName}\nURL: ${candidate.sourceUrl}\nSección: ${candidate.section}\nEstado fichaje: ${candidate.transferStatus || 'no aplica'}\nTexto fuente:\n${candidate.articleBody.slice(0, 12000)}`;
   try {
     const response = await fetchImpl(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`, {
@@ -364,10 +368,11 @@ async function generateDraft(candidate, fetchImpl = global.fetch) {
     if (!response.ok) throw new Error(`Gemini HTTP ${response.status}`);
     const payload = await response.json();
     const text = payload?.candidates?.[0]?.content?.parts?.map(part => part.text || '').join('') || '';
-    return cleanDraft(JSON.parse(text.replace(/^```json\s*|\s*```$/g, '')), candidate);
+    const draft = cleanDraft(JSON.parse(text.replace(/^```json\s*|\s*```$/g, '')), candidate);
+    if (!draft.title || !draft.summary || draft.paragraphs.length < 2) throw new Error('Respuesta de Gemini incompleta');
+    return draft;
   } catch (error) {
-    console.warn(`Gemini no pudo redactar ${candidate.sourceUrl}: ${error.message}. Se conserva una versión extractiva.`);
-    return cleanDraft({}, candidate);
+    throw new Error(`Gemini no pudo redactar ${candidate.sourceUrl}: ${error.message}`);
   }
 }
 
@@ -480,7 +485,14 @@ async function main() {
   }
   const selected = selectCandidates(accepted, maxArticles);
   const additions = [];
-  for (const candidate of selected) additions.push(createArticle(candidate, await generateDraft(candidate), startedAt));
+  for (const candidate of selected) {
+    try {
+      additions.push(createArticle(candidate, await generateDraft(candidate), startedAt));
+    } catch (error) {
+      rejected['draft-generation-failed'] = (rejected['draft-generation-failed'] || 0) + 1;
+      console.warn(`Noticia omitida sin bloquear el ciclo: ${error.message}`);
+    }
+  }
   const maxStored = Math.max(20, Number(process.env.MAX_STORED_ARTICLES || 160));
   const merged = ensureFeatured([...additions, ...existing].sort((a, b) => (parseDate(b.publishedAt || b.date)?.getTime() || 0) - (parseDate(a.publishedAt || a.date)?.getTime() || 0)).slice(0, maxStored));
   for (const file of DATA_FILES) {
