@@ -5,11 +5,11 @@
     "country": "España",
     "season": "2026-2027"
   },
-  "updatedAt": "2026-12-07T08:58:17.876Z",
+  "updatedAt": "2026-12-07T09:55:12.476Z",
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-07T08:58:17.876Z"
+    "retrievedAt": "2026-12-07T09:55:12.476Z"
   },
   "standings": [
     {
@@ -1105,7 +1105,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-07T08:58:17.876Z",
+    "attemptedAt": "2026-12-07T09:55:12.476Z",
     "errors": []
   }
 }
