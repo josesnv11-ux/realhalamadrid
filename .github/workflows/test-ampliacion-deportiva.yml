@@ -1,0 +1,35 @@
+name: Probar ampliacion deportiva
+
+on:
+  push:
+    branches:
+      - ampliacion-champions-femenino
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-deportivo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Comprobar sintaxis
+        run: |
+          node --check scripts/update-sports-data.js
+          node --check public/app.js
+
+      - name: Ejecutar pruebas deportivas
+        run: node --test test/update-sports-data.test.js

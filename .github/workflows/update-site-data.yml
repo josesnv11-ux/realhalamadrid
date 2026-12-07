@@ -1,4 +1,4 @@
-name: Actualizar portada y datos deportivos
+name: Actualizar competiciones y plantillas
 
 on:
   schedule:
@@ -11,8 +11,8 @@ on:
 permissions:
   contents: write
 
-# Comparte el grupo con el pipeline editorial para impedir que dos procesos
-# escriban los JSON del sitio al mismo tiempo.
+# Comparte el grupo con el pipeline editorial estabilizado: nunca se escriben
+# los JSON de noticias y deportes al mismo tiempo.
 concurrency:
   group: realhalamadrid-content-writer
   cancel-in-progress: false
@@ -21,9 +21,18 @@ jobs:
   update-site:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
       FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+      # Fuentes JSON opcionales. Solo se usan si su dominio pertenece a la lista
+      # fiable del script y si entregan un bloque completo y coherente.
+      LALIGA_DATA_URL: ${{ vars.LALIGA_DATA_URL }}
+      CHAMPIONS_DATA_URL: ${{ vars.CHAMPIONS_DATA_URL }}
+      LIGA_F_DATA_URL: ${{ vars.LIGA_F_DATA_URL }}
+      WOMEN_CHAMPIONS_DATA_URL: ${{ vars.WOMEN_CHAMPIONS_DATA_URL }}
+      MEN_SQUAD_URL: ${{ vars.MEN_SQUAD_URL }}
+      WOMEN_SQUAD_URL: ${{ vars.WOMEN_SQUAD_URL }}
+      SPORTS_TRUSTED_DOMAINS: ${{ vars.SPORTS_TRUSTED_DOMAINS }}
       IMAGE_REFRESH_LIMIT: '12'
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       MAX_PUSH_ATTEMPTS: '3'
@@ -62,20 +71,30 @@ jobs:
             node scripts/update-sports-data.js
             node scripts/refresh-news-metadata.js
 
-          node - <<'NODE'
-          const fs = require('node:fs');
-          const sports = JSON.parse(fs.readFileSync('data/sports.json', 'utf8'));
-          if (!Array.isArray(sports.standings) || sports.standings.length < 10) {
-            throw new Error('La clasificación recibida está incompleta.');
-          }
-          const news = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
-          const items = Array.isArray(news) ? news : ['news', 'articles', 'items', 'posts'].map((key) => news?.[key]).find(Array.isArray);
-          if (!items) throw new Error('data/news.json no contiene una lista de noticias.');
-          if (items.some((item) => /demostración|artículo de ejemplo/i.test(`${item.category || ''} ${item.title || ''}`))) {
-            throw new Error('La noticia de demostración no se eliminó.');
-          }
-          console.log(`Validación correcta: ${sports.standings.length} equipos y ${items.length} noticias.`);
-          NODE
+            node - <<'NODE'
+            const fs = require('node:fs');
+            const sports = JSON.parse(fs.readFileSync('data/sports.json', 'utf8'));
+            if (!Array.isArray(sports.competitions?.laliga?.standings) || sports.competitions.laliga.standings.length < 10) {
+              throw new Error('La clasificación de LaLiga recibida o conservada está incompleta.');
+            }
+            for (const [key, competition] of Object.entries(sports.competitions || {})) {
+              if (competition.availability === 'available' && (!Array.isArray(competition.standings) || competition.standings.length < 4)) {
+                throw new Error(`La competición ${key} se marcó disponible con una tabla incompleta.`);
+              }
+            }
+            for (const [key, squad] of Object.entries(sports.squads || {})) {
+              if (squad.availability === 'available' && (!Array.isArray(squad.players) || squad.players.length < 10)) {
+                throw new Error(`La plantilla ${key} se marcó disponible con pocos jugadores.`);
+              }
+            }
+            const news = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+            const items = Array.isArray(news) ? news : ['news', 'articles', 'items', 'posts'].map((key) => news?.[key]).find(Array.isArray);
+            if (!items) throw new Error('data/news.json no contiene una lista de noticias.');
+            if (items.some((item) => /demostración|artículo de ejemplo/i.test(`${item.category || ''} ${item.title || ''}`))) {
+              throw new Error('La noticia de demostración no se eliminó.');
+            }
+            console.log(`Validación correcta: ${Object.keys(sports.competitions).length} competiciones, ${Object.keys(sports.squads).length} plantillas y ${items.length} noticias.`);
+            NODE
 
             git add -- data/sports.json data/news.json public/data/sports.json public/data/news.json
             if git diff --cached --quiet; then
@@ -83,7 +102,7 @@ jobs:
               exit 0
             fi
 
-            git commit -m "Actualizar portada, clasificación y resultados"
+            git commit -m "Actualizar competiciones y plantillas verificadas"
             if git push origin "HEAD:${DEFAULT_BRANCH}"; then
               echo "Datos del sitio actualizados correctamente."
               exit 0
