@@ -2,39 +2,49 @@ name: Pipeline editorial automático
 
 on:
   schedule:
-    # GitHub Actions usa UTC. Dos ejecuciones por hora, desplazadas para evitar picos.
+    # GitHub Actions usa UTC. Dos ejecuciones por hora, sin cambiar la cadencia existente.
     - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       mode:
-        description: Validar sin cambios o publicar en main
+        description: Validar sin cambios o ejecutar el ciclo completo en main
         required: true
         default: validate
         type: choice
         options:
           - validate
           - publish
+      draft_limit:
+        description: Máximo de artículos nuevos por ciclo
+        required: true
+        default: '4'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
 
 permissions:
   contents: write
 
-# Es el mismo grupo que usa la actualización deportiva: nunca se escriben los
-# JSON de noticias y deportes al mismo tiempo.
+# Se conserva el mismo bloqueo compartido con la actualización deportiva.
 concurrency:
   group: realhalamadrid-content-writer
   cancel-in-progress: false
 
 jobs:
   publicar-noticias:
+    # Las ejecuciones programadas publican sin aprobación cuando la variable ya activada vale true.
     if: github.event_name == 'workflow_dispatch' || vars.AUTO_PUBLISH_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      RUN_PIPELINE: ${{ github.event_name == 'schedule' || inputs.mode == 'publish' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
       EDITORIAL_FEEDS: ${{ vars.EDITORIAL_FEEDS }}
-      MAX_ARTICLES_PER_RUN: '4'
+      EDITORIAL_TRUSTED_DOMAINS: ${{ vars.EDITORIAL_TRUSTED_DOMAINS }}
+      MAX_ARTICLES_PER_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.draft_limit || '4' }}
       NEWS_LOOKBACK_HOURS: '72'
       MIN_SOURCE_TEXT: '500'
       MAX_STORED_ARTICLES: '160'
@@ -52,27 +62,23 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Validar motor editorial
+      - name: Validar corrección editorial
         shell: bash
         run: |
           set -euo pipefail
           node --check scripts/update-editorial-news.js
           node --test test/update-editorial-news.test.js
 
-      - name: Confirmar validacion sin publicar
-        if: env.RUN_PIPELINE != 'true'
-        run: echo "Pruebas completadas. No se ha publicado nada."
+      - name: Confirmar validación sin publicar
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'validate'
+        run: echo 'Validación completada; no se publican cambios.'
 
       - name: Buscar, verificar y publicar noticias
-        if: env.RUN_PIPELINE == 'true'
+        if: github.event_name == 'schedule' || inputs.mode == 'publish'
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$GITHUB_REF" != "refs/heads/${DEFAULT_BRANCH}" ]]; then
-            echo "::error::La publicacion solo puede ejecutarse en ${DEFAULT_BRANCH}."
-            exit 1
-          fi
-          test -n "$GEMINI_API_KEY" || { echo "::error::Falta GEMINI_API_KEY"; exit 1; }
+          test -n "$GEMINI_API_KEY" || { echo "::error::Falta el secreto GEMINI_API_KEY"; exit 1; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -83,25 +89,31 @@ jobs:
 
             node scripts/update-editorial-news.js
 
-            node -e '
-              const fs = require("node:fs");
-              const report = JSON.parse(fs.readFileSync("data/.editorial-run.json", "utf8"));
-              if (report.added < 0 || report.added > 4) throw new Error("Número de artículos fuera del límite 0-4.");
-              const raw = JSON.parse(fs.readFileSync("data/news.json", "utf8"));
-              const items = Array.isArray(raw) ? raw : ["news", "articles", "items", "posts"].map(k => raw?.[k]).find(Array.isArray);
-              if (!items) throw new Error("data/news.json no contiene una lista de noticias.");
-              const published = items.filter(item => item.status === "published");
-              const featured = published.filter(item => item.featured === true);
-              if (published.length && featured.length !== 1) throw new Error("Debe existir exactamente una noticia destacada.");
-              const addedIds = new Set(report.articles.map(item => item.id));
-              const addedItems = published.filter(item => addedIds.has(item.id));
-              if (addedItems.length !== report.added) throw new Error("No se localizaron todas las noticias nuevas en data/news.json.");
-              for (const item of addedItems) {
-                if (!item.sourceName || !/^https:\/\//.test(item.sourceUrl || "")) throw new Error(`Noticia sin fuente válida: ${item.title}`);
-                if (item.section === "fichajes" && !["rumor", "negotiation", "confirmed"].includes(item.transferStatus)) throw new Error(`Estado de fichaje inválido: ${item.title}`);
-              }
-              console.log(`Validación editorial correcta: ${report.added} nuevas, ${report.transferArticles} de fichajes.`);
-            '
+            node - <<'NODE'
+          const fs = require('node:fs');
+          const report = JSON.parse(fs.readFileSync('data/.editorial-run.json', 'utf8'));
+          if (report.added < 0 || report.added > 4) throw new Error('Número de artículos fuera del límite 0-4.');
+          const raw = JSON.parse(fs.readFileSync('data/news.json', 'utf8'));
+          const items = Array.isArray(raw) ? raw : ['news', 'articles', 'items', 'posts'].map(key => raw?.[key]).find(Array.isArray);
+          if (!items) throw new Error('data/news.json no contiene una lista de noticias.');
+          const published = items.filter(item => item.status === 'published');
+          const featured = published.filter(item => item.featured === true);
+          if (published.length && featured.length !== 1) throw new Error('Debe existir exactamente una noticia destacada.');
+          const addedIds = new Set(report.articles.map(item => item.id));
+          const addedItems = published.filter(item => addedIds.has(item.id));
+          if (addedItems.length !== report.added) throw new Error('No se localizaron todas las noticias nuevas en data/news.json.');
+          for (const item of addedItems) {
+            if (!item.sourceName || !/^https:\/\//.test(item.sourceUrl || '')) throw new Error(`Noticia sin fuente válida: ${item.title}`);
+            if (!Array.isArray(item.qualityFlags) || !item.qualityFlags.includes('current') || !item.qualityFlags.includes('not-stale-preview')) throw new Error(`Noticia sin control de actualidad: ${item.title}`);
+            if (item.image && (!/^https:\/\//.test(item.image) || item.imageSourceUrl !== item.sourceUrl || !item.qualityFlags.includes('related-image'))) throw new Error(`Imagen sin relación verificable: ${item.title}`);
+            if (item.section === 'fichajes') {
+              if (!['rumor', 'negotiation', 'confirmed'].includes(item.transferStatus)) throw new Error(`Estado de fichaje inválido: ${item.title}`);
+              if (!['incoming', 'outgoing', 'renewal', 'loan', 'unknown'].includes(item.transferDirection)) throw new Error(`Dirección de operación inválida: ${item.title}`);
+              if (item.transferStatus === 'confirmed' && !item.qualityFlags.includes('reliable-source')) throw new Error(`Operación confirmada sin fuente fiable: ${item.title}`);
+            }
+          }
+          console.log(`Validación editorial correcta: ${report.added} nuevas, ${report.transferArticles} de fichajes; ${report.stalePreviewsRejected} previas caducadas rechazadas.`);
+          NODE
 
             rm -f data/.editorial-run.json
             git add -- data/news.json public/data/news.json
@@ -110,7 +122,7 @@ jobs:
               exit 0
             fi
 
-            git commit -m "Publicar noticias verificadas y mercado de fichajes"
+            git commit -m "Afinar selección editorial de noticias y fichajes"
             if git push origin "HEAD:${DEFAULT_BRANCH}"; then
               echo "Noticias publicadas correctamente."
               exit 0
