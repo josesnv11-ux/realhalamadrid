@@ -3,134 +3,154 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
-  parseFeed, canonicalUrl, titleSimilarity, classifyTransfer, categoryFor,
-  extractArticle, isDuplicate, selectBalanced, buildArticle, chooseFeatured
-} = require('../scripts/update-editorial-news');
+  parseFeed, normalizeUrl, titleSimilarity, isDuplicate, extractArticle, validateImage,
+  sourceIsReliable, classifyTransfer, isStalePreview, evaluateCandidate, selectCandidates,
+  createArticle, ensureFeatured, flattenFixtures, unpackNews
+} = require('../scripts/update-editorial-news.js');
 
-test('parsea RSS, conserva fuente, fecha, enlace e imagen', () => {
-  const xml = `<?xml version="1.0"?><rss><channel><item>
-    <title><![CDATA[El Real Madrid prepara su próximo partido - MARCA]]></title>
-    <link>https://example.com/noticia?utm_source=rss</link>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-    <description><![CDATA[<p>Información sobre el Real Madrid.</p>]]></description>
-    <source url="https://www.marca.com">MARCA</source>
-    <media:content url="https://example.com/image.jpg" />
-  </item></channel></rss>`;
-  const items = parseFeed(xml, 'https://example.com/rss');
-  assert.equal(items.length, 1);
-  assert.equal(items[0].title, 'El Real Madrid prepara su próximo partido - MARCA');
-  assert.equal(items[0].url, 'https://example.com/noticia');
-  assert.equal(items[0].sourceName, 'MARCA');
-  assert.equal(items[0].image, 'https://example.com/image.jpg');
+const NOW = new Date('2026-12-07T08:00:00.000Z');
+const LONG_TEXT = `El Real Madrid analiza la operación con prudencia. ${'La información procede de fuentes identificadas y explica el contexto deportivo y contractual sin añadir hechos no publicados. '.repeat(7)}`;
+
+function base(overrides = {}) {
+  return {
+    title: 'El Real Madrid prepara su próximo movimiento deportivo',
+    description: LONG_TEXT,
+    articleBody: LONG_TEXT,
+    paragraphs: [LONG_TEXT],
+    sourceName: 'Marca',
+    sourceUrl: 'https://www.marca.com/futbol/real-madrid/noticia.html',
+    canonicalUrl: 'https://marca.com/futbol/real-madrid/noticia.html',
+    publishedAt: '2026-12-07T06:00:00.000Z',
+    image: 'https://e00-marca.uecdn.es/assets/multimedia/imagenes/real-madrid-entrenamiento.jpg',
+    imageEvidence: 'newsArticle',
+    imageAlt: 'Entrenamiento del Real Madrid',
+    ...overrides
+  };
+}
+
+test('parsea RSS y conserva fuente, fecha, enlace e imagen', () => {
+  const xml = `<?xml version="1.0"?><rss><channel><title>Marca</title><item><title><![CDATA[El Madrid negocia por un delantero]]></title><link>https://marca.com/a?utm_source=rss</link><pubDate>Sun, 07 Dec 2026 06:00:00 GMT</pubDate><description><![CDATA[<p>Información del Real Madrid</p><img src="https://e00-marca.uecdn.es/madrid.jpg">]]></description></item></channel></rss>`;
+  const [item] = parseFeed(xml, 'https://marca.com/feed.xml');
+  assert.equal(item.sourceName, 'Marca');
+  assert.equal(item.publishedAt, '2026-12-07T06:00:00.000Z');
+  assert.equal(item.feedImage, 'https://e00-marca.uecdn.es/madrid.jpg');
+  assert.match(item.sourceUrl, /marca\.com\/a/);
 });
 
-test('normaliza URL y elimina parámetros de seguimiento sin eliminar parámetros editoriales', () => {
-  assert.equal(
-    canonicalUrl('https://example.com/a?utm_campaign=x&id=42&fbclid=y#fragmento'),
-    'https://example.com/a?id=42'
-  );
+test('normaliza URL eliminando seguimiento pero conservando parámetros editoriales', () => {
+  assert.equal(normalizeUrl('https://www.marca.com/a/?id=7&utm_source=x&fbclid=y#top'), 'https://marca.com/a?id=7');
 });
 
 test('detecta títulos que cuentan la misma historia', () => {
-  assert.ok(titleSimilarity(
-    'El Real Madrid prepara una oferta por el jugador este verano',
-    'Real Madrid prepara oferta por el jugador para el verano'
-  ) >= 0.72);
-  assert.ok(titleSimilarity('Parte médico del delantero', 'El Castilla gana su partido') < 0.3);
+  assert.ok(titleSimilarity('El Real Madrid negocia el fichaje de Nico Paz', 'Nico Paz: el Madrid negocia su fichaje') >= 0.72);
+  assert.equal(isDuplicate({ title: 'El Real Madrid negocia el fichaje de Nico Paz', sourceUrl: 'https://as.com/nueva' }, [{ title: 'Nico Paz: el Madrid negocia su fichaje', sourceUrl: 'https://marca.com/otra' }]), true);
 });
 
-test('clasifica fichajes confirmados solo con respaldo oficial', () => {
-  assert.equal(classifyTransfer(
-    'Comunicado oficial: el Real Madrid anuncia el fichaje confirmado',
-    'Real Madrid', 'https://www.realmadrid.com/noticias/fichaje'
-  ), 'confirmed');
-  assert.equal(classifyTransfer(
-    'El Real Madrid negocia y prepara una oferta por el jugador',
-    'MARCA', 'https://marca.com/noticia'
-  ), 'negotiation');
-  assert.equal(classifyTransfer(
-    'Rumor de mercado: posible fichaje para el Real Madrid',
-    'AS', 'https://as.com/noticia'
-  ), 'rumor');
+test('clasifica como fichaje solo una operación explícita', () => {
+  assert.equal(classifyTransfer('El Real Madrid prepara el partido y publica su convocatoria', 'https://marca.com/a').isTransfer, false);
+  const transfer = classifyTransfer('El Real Madrid negocia una oferta para incorporar al delantero', 'https://marca.com/a');
+  assert.equal(transfer.isTransfer, true);
+  assert.equal(transfer.transferStatus, 'negotiation');
+  assert.equal(transfer.transferDirection, 'incoming');
 });
 
-test('no trata como confirmado un rumor de un medio no oficial', () => {
-  assert.equal(classifyTransfer(
-    'El medio da por confirmado el fichaje del Real Madrid',
-    'MARCA', 'https://marca.com/noticia'
-  ), 'rumor');
-  assert.equal(categoryFor('posible fichaje', 'rumor'), 'Fichajes · Rumor');
+test('diferencia incorporaciones y salidas', () => {
+  assert.equal(classifyTransfer('El Real Madrid estudia el fichaje de un refuerzo', 'https://as.com/a').transferDirection, 'incoming');
+  assert.equal(classifyTransfer('El Real Madrid negocia la salida y el traspaso del jugador', 'https://as.com/a').transferDirection, 'outgoing');
 });
 
-test('extrae articleBody, descripción, imagen y canonical del HTML', () => {
-  const html = `<html><head>
-    <meta property="og:description" content="Resumen fiable del artículo">
-    <meta property="og:image" content="https://cdn.example.com/a.jpg">
-    <link rel="canonical" href="https://example.com/noticia">
-    <script type="application/ld+json">{"@type":"NewsArticle","articleBody":"Texto principal suficientemente descriptivo sobre el Real Madrid."}</script>
-  </head><body><p>Texto alternativo.</p></body></html>`;
-  const article = extractArticle(html);
-  assert.match(article.text, /Texto principal/);
-  assert.equal(article.description, 'Resumen fiable del artículo');
-  assert.equal(article.image, 'https://cdn.example.com/a.jpg');
-  assert.equal(article.canonical, 'https://example.com/noticia');
+test('solo confirma una operación con respaldo oficial', () => {
+  const medio = classifyTransfer('Fichaje confirmado: el Real Madrid anuncia el fichaje', 'https://marca.com/a');
+  assert.notEqual(medio.transferStatus, 'confirmed');
+  const oficial = classifyTransfer('Comunicado oficial: el Real Madrid anuncia el fichaje y la firma', 'https://realmadrid.com/es-ES/noticias/a');
+  assert.equal(oficial.transferStatus, 'confirmed');
 });
 
-test('deduplica por URL canónica o similitud de titular', () => {
-  const existing = [{
-    title: 'El Real Madrid prepara una oferta por un defensa',
-    sourceUrl: 'https://example.com/a'
-  }];
-  assert.equal(isDuplicate({ title: 'Otra noticia', canonical: 'https://example.com/a' }, existing), true);
-  assert.equal(isDuplicate({ title: 'Real Madrid prepara oferta por un defensa', canonical: 'https://other.com/b' }, existing), true);
-  assert.equal(isDuplicate({ title: 'El Castilla gana en casa', canonical: 'https://other.com/c' }, existing), false);
+test('extrae cuerpo, descripción, imagen y canonical del HTML', () => {
+  const html = `<html><head><link rel="canonical" href="https://marca.com/canonica"><meta property="og:description" content="Descripción verificada"><meta property="og:image" content="https://e00-marca.uecdn.es/madrid.jpg"><script type="application/ld+json">{"@type":"NewsArticle","headline":"Titular","datePublished":"2026-12-07T06:00:00Z","articleBody":"${LONG_TEXT}","image":"https://e00-marca.uecdn.es/madrid.jpg"}</script></head><body><article><p>${LONG_TEXT}</p></article></body></html>`;
+  const item = extractArticle(html, 'https://marca.com/original');
+  assert.equal(item.canonicalUrl, 'https://marca.com/canonica');
+  assert.equal(item.imageEvidence, 'newsArticle');
+  assert.match(item.articleBody, /fuentes identificadas/);
 });
 
-test('selecciona hasta cuatro noticias con equilibrio entre actualidad y fichajes', () => {
-  const now = new Date('2026-12-06T16:00:00Z');
-  const base = { publishedAt: '2026-12-06T15:00:00Z', sourceName: 'MARCA', sourceUrl: 'https://marca.com/a', sourceText: '' };
+test('acepta una foto del artículo y rechaza logos, placeholders y hosts ajenos', () => {
+  assert.equal(validateImage({ url: 'https://e00-marca.uecdn.es/real-madrid.jpg', sourceUrl: 'https://marca.com/a', evidence: 'og', title: 'Real Madrid' }).valid, true);
+  assert.equal(validateImage({ url: 'https://marca.com/assets/logo.png', sourceUrl: 'https://marca.com/a', evidence: 'og', title: 'Real Madrid' }).valid, false);
+  assert.equal(validateImage({ url: 'https://random.example/photo.jpg', sourceUrl: 'https://marca.com/a', evidence: 'og', title: 'Real Madrid' }).valid, false);
+});
+
+test('rechaza una previa cuando el partido ya ha terminado', () => {
+  const candidate = base({ title: 'Previa: el Real Madrid visita al Athletic', eventStart: '2026-12-06T20:00:00Z' });
+  assert.equal(isStalePreview(candidate, NOW, []), true);
+});
+
+test('usa los resultados deportivos para bloquear una previa terminada', () => {
+  const candidate = base({ title: 'Previa: el Real Madrid visita al Athletic Club', publishedAt: '2026-12-07T05:00:00Z' });
+  const fixtures = [{ date: '2026-12-06T20:00:00Z', home: 'Athletic Club', away: 'Real Madrid', status: 'finished' }];
+  assert.equal(isStalePreview(candidate, NOW, fixtures), true);
+});
+
+test('evalúa actualidad, fuente fiable y texto suficiente', () => {
+  const ok = evaluateCandidate(base(), { now: NOW, minSourceText: 100, finishedFixtures: [] });
+  assert.equal(ok.accepted, true);
+  const stale = evaluateCandidate(base({ publishedAt: '2026-11-01T06:00:00Z' }), { now: NOW, minSourceText: 100, lookbackHours: 72 });
+  assert.equal(stale.accepted, false);
+  assert.equal(stale.reason, 'stale-or-invalid-date');
+  const unreliable = evaluateCandidate(base({ sourceUrl: 'https://rumores-sin-fuente.example/a' }), { now: NOW, minSourceText: 100 });
+  assert.equal(unreliable.reason, 'untrusted-source');
+});
+
+test('impide que una noticia deportiva normal entre en fichajes', () => {
+  const evaluated = evaluateCandidate(base({ title: 'El Real Madrid gana y prepara la próxima jornada', articleBody: LONG_TEXT }), { now: NOW, minSourceText: 100 });
+  assert.equal(evaluated.accepted, true);
+  assert.equal(evaluated.candidate.section, 'noticias');
+  assert.equal(evaluated.candidate.transferStatus, null);
+});
+
+test('selecciona hasta cuatro sin duplicados y con máximo dos fichajes', () => {
   const candidates = [
-    { ...base, title: 'Rumor uno', transferStatus: 'rumor' },
-    { ...base, title: 'Negociación dos', transferStatus: 'negotiation' },
-    { ...base, title: 'Actualidad uno', transferStatus: null },
-    { ...base, title: 'Actualidad dos', transferStatus: null },
-    { ...base, title: 'Actualidad tres', transferStatus: null }
+    base({ title: 'Negociación por A', sourceUrl: 'https://marca.com/a', canonicalUrl: 'https://marca.com/a', section: 'fichajes', transferStatus: 'negotiation', score: 50 }),
+    base({ title: 'Salida de B', sourceUrl: 'https://marca.com/b', canonicalUrl: 'https://marca.com/b', section: 'fichajes', transferStatus: 'rumor', score: 45 }),
+    base({ title: 'Fichaje de C', sourceUrl: 'https://marca.com/c', canonicalUrl: 'https://marca.com/c', section: 'fichajes', transferStatus: 'rumor', score: 40 }),
+    base({ title: 'Entrenamiento antes de la jornada', sourceUrl: 'https://marca.com/d', canonicalUrl: 'https://marca.com/d', section: 'noticias', transferStatus: null, score: 35 }),
+    base({ title: 'Declaraciones tras la victoria', sourceUrl: 'https://marca.com/e', canonicalUrl: 'https://marca.com/e', section: 'noticias', transferStatus: null, score: 30 })
   ];
-  const selected = selectBalanced(candidates, now);
+  const selected = selectCandidates(candidates, 4);
   assert.equal(selected.length, 4);
-  assert.equal(selected.filter((item) => item.transferStatus).length, 2);
-  assert.equal(selected.filter((item) => !item.transferStatus).length, 2);
+  assert.ok(selected.filter(item => item.section === 'fichajes').length <= 2);
 });
 
-test('crea un artículo compatible, atribuido y con estado de fichaje', () => {
-  const item = {
-    title: 'El Real Madrid negocia una incorporación',
-    sourceName: 'Cadena SER', sourceUrl: 'https://cadenaser.com/noticia',
-    sourceText: 'El Real Madrid negocia una incorporación.',
-    publishedAt: '2026-12-06T15:00:00Z', transferStatus: 'negotiation', image: 'https://example.com/a.jpg'
-  };
-  const generated = {
-    title: 'El Madrid mantiene conversaciones por una incorporación',
-    summary: 'Según Cadena SER, el club mantiene conversaciones abiertas.',
-    paragraphs: ['Párrafo de información contrastada número uno.', 'Párrafo de información contrastada número dos.', 'Párrafo de información contrastada número tres.', 'Párrafo de información contrastada número cuatro.'],
-    importance: 4
-  };
-  const article = buildArticle(item, generated, [], new Date('2026-12-06T16:00:00Z'));
+test('crea un artículo compatible, atribuido y con metadatos editoriales', () => {
+  const candidate = { ...base(), section: 'fichajes', transferStatus: 'negotiation', transferDirection: 'incoming', qualityFlags: ['reliable-source', 'current', 'related-image'] };
+  const article = createArticle(candidate, { title: 'El Madrid abre una negociación por un refuerzo', summary: 'La operación está abierta y no se presenta como cerrada.', paragraphs: [LONG_TEXT] }, NOW);
   assert.equal(article.status, 'published');
   assert.equal(article.section, 'fichajes');
   assert.equal(article.transferStatus, 'negotiation');
-  assert.equal(article.sourceName, 'Cadena SER');
-  assert.equal(article.paragraphs.length, 4);
-  assert.match(article.id, /^rhm-/);
+  assert.equal(article.imageSourceUrl, candidate.sourceUrl);
+  assert.match(article.sourceUrl, /^https:\/\//);
 });
 
-test('mantiene exactamente una noticia destacada y no prioriza un rumor débil', () => {
+test('mantiene exactamente una destacada y no prioriza un rumor débil', () => {
   const items = [
-    { id: 'rumor', status: 'published', importance: 3, section: 'fichajes', transferStatus: 'rumor', sourceName: 'MARCA', sourceUrl: 'https://marca.com/a', publishedAt: new Date().toISOString() },
-    { id: 'official', status: 'published', importance: 4, section: 'noticias', sourceName: 'Real Madrid', sourceUrl: 'https://www.realmadrid.com/a', publishedAt: new Date().toISOString() },
-    { id: 'draft', status: 'draft', featured: true }
+    { id: 'rumor', status: 'published', section: 'fichajes', transferStatus: 'rumor', publishedAt: '2026-12-07T07:00:00Z', featured: true },
+    { id: 'news', status: 'published', section: 'noticias', publishedAt: '2026-12-07T06:00:00Z', featured: false }
   ];
-  const output = chooseFeatured(items);
-  assert.equal(output.filter((item) => item.status === 'published' && item.featured).length, 1);
-  assert.equal(output.find((item) => item.featured).id, 'official');
+  ensureFeatured(items);
+  assert.equal(items.filter(item => item.featured).length, 1);
+  assert.equal(items.find(item => item.featured).id, 'news');
+});
+
+test('conserva la envoltura existente de news.json y detecta resultados finalizados', () => {
+  const raw = { updatedAt: 'old', news: [{ id: 1 }] };
+  const state = unpackNews(raw);
+  assert.deepEqual(state.items, [{ id: 1 }]);
+  assert.equal(state.wrap([{ id: 2 }]).news[0].id, 2);
+  const fixtures = flattenFixtures({ results: [{ status: 'FINISHED', utcDate: '2026-12-06T20:00:00Z', homeTeam: { name: 'Athletic Club' }, awayTeam: { name: 'Real Madrid' } }] });
+  assert.equal(fixtures.length, 1);
+});
+
+test('solo considera fiables los dominios editoriales permitidos', () => {
+  assert.equal(sourceIsReliable('https://as.com/futbol/real_madrid/noticia.html'), true);
+  assert.equal(sourceIsReliable('https://blog-anonimo.example/rumor'), false);
 });
