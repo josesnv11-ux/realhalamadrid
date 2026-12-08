@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T19:44:33.035Z",
+  "updatedAt": "2026-12-08T21:30:26.179Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T19:44:33.035Z",
+      "updatedAt": "2026-12-08T21:30:26.179Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T19:44:33.035Z"
+        "retrievedAt": "2026-12-08T21:30:26.179Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T19:44:33.035Z",
+        "attemptedAt": "2026-12-08T21:30:26.179Z",
         "errors": []
       }
     },
@@ -1480,15 +1480,31 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T19:44:33.035Z",
+      "updatedAt": "2026-12-08T21:30:26.179Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T19:44:33.035Z"
+        "retrievedAt": "2026-12-08T21:30:26.179Z"
       },
       "standings": [
         {
           "position": 1,
+          "teamId": "81",
+          "team": "FC Barcelona",
+          "shortName": "Barça",
+          "crest": "https://crests.football-data.org/81.png",
+          "played": 6,
+          "won": 5,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 19,
+          "goalsAgainst": 7,
+          "goalDifference": 12,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "position": 2,
           "teamId": "86",
           "team": "Real Madrid CF",
           "shortName": "Real Madrid",
@@ -1504,23 +1520,23 @@
           "form": ""
         },
         {
-          "position": 2,
+          "position": 3,
           "teamId": "524",
           "team": "Paris Saint-Germain FC",
           "shortName": "PSG",
           "crest": "https://crests.football-data.org/524.png",
-          "played": 5,
+          "played": 6,
           "won": 4,
           "drawn": 1,
-          "lost": 0,
+          "lost": 1,
           "goalsFor": 22,
-          "goalsAgainst": 7,
-          "goalDifference": 15,
+          "goalsAgainst": 8,
+          "goalDifference": 14,
           "points": 13,
           "form": ""
         },
         {
-          "position": 3,
+          "position": 4,
           "teamId": "7397",
           "team": "Como 1907",
           "shortName": "Como 1907",
@@ -1532,22 +1548,6 @@
           "goalsFor": 20,
           "goalsAgainst": 6,
           "goalDifference": 14,
-          "points": 12,
-          "form": ""
-        },
-        {
-          "position": 4,
-          "teamId": "81",
-          "team": "FC Barcelona",
-          "shortName": "Barça",
-          "crest": "https://crests.football-data.org/81.png",
-          "played": 5,
-          "won": 4,
-          "drawn": 0,
-          "lost": 1,
-          "goalsFor": 18,
-          "goalsAgainst": 7,
-          "goalDifference": 11,
           "points": 12,
           "form": ""
         },
@@ -1569,6 +1569,22 @@
         },
         {
           "position": 6,
+          "teamId": "58",
+          "team": "Aston Villa FC",
+          "shortName": "Aston Villa",
+          "crest": "https://crests.football-data.org/58.png",
+          "played": 6,
+          "won": 4,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 7,
+          "goalDifference": 6,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "position": 7,
           "teamId": "90",
           "team": "Real Betis Balompié",
           "shortName": "Real Betis",
@@ -1584,7 +1600,23 @@
           "form": ""
         },
         {
-          "position": 7,
+          "position": 8,
+          "teamId": "610",
+          "team": "Galatasaray SK",
+          "shortName": "Galatasaray",
+          "crest": "https://crests.football-data.org/610.png",
+          "played": 6,
+          "won": 4,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 11,
+          "goalsAgainst": 10,
+          "goalDifference": 1,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "position": 9,
           "teamId": "57",
           "team": "Arsenal FC",
           "shortName": "Arsenal",
@@ -1600,39 +1632,39 @@
           "form": ""
         },
         {
-          "position": 8,
-          "teamId": "65",
-          "team": "Manchester City FC",
-          "shortName": "Man City",
-          "crest": "https://crests.football-data.org/65.png",
-          "played": 5,
-          "won": 3,
-          "drawn": 1,
-          "lost": 1,
-          "goalsFor": 14,
-          "goalsAgainst": 9,
-          "goalDifference": 5,
-          "points": 10,
-          "form": ""
-        },
-        {
-          "position": 9,
+          "position": 10,
           "teamId": "498",
           "team": "Sporting Clube de Portugal",
           "shortName": "Sporting CP",
           "crest": "https://crests.football-data.org/498.png",
-          "played": 5,
+          "played": 6,
           "won": 3,
-          "drawn": 1,
+          "drawn": 2,
           "lost": 1,
           "goalsFor": 10,
           "goalsAgainst": 6,
+          "goalDifference": 4,
+          "points": 11,
+          "form": ""
+        },
+        {
+          "position": 11,
+          "teamId": "65",
+          "team": "Manchester City FC",
+          "shortName": "Man City",
+          "crest": "https://crests.football-data.org/65.png",
+          "played": 6,
+          "won": 3,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 14,
+          "goalsAgainst": 10,
           "goalDifference": 4,
           "points": 10,
           "form": ""
         },
         {
-          "position": 10,
+          "position": 12,
           "teamId": "4",
           "team": "Borussia Dortmund",
           "shortName": "Dortmund",
@@ -1648,23 +1680,23 @@
           "form": ""
         },
         {
-          "position": 11,
-          "teamId": "58",
-          "team": "Aston Villa FC",
-          "shortName": "Aston Villa",
-          "crest": "https://crests.football-data.org/58.png",
-          "played": 5,
+          "position": 13,
+          "teamId": "851",
+          "team": "Club Brugge KV",
+          "shortName": "Club Brugge",
+          "crest": "https://crests.football-data.org/851.png",
+          "played": 6,
           "won": 3,
-          "drawn": 0,
+          "drawn": 1,
           "lost": 2,
           "goalsFor": 12,
-          "goalsAgainst": 7,
-          "goalDifference": 5,
-          "points": 9,
+          "goalsAgainst": 11,
+          "goalDifference": 1,
+          "points": 10,
           "form": ""
         },
         {
-          "position": 12,
+          "position": 14,
           "teamId": "108",
           "team": "FC Internazionale Milano",
           "shortName": "Inter",
@@ -1680,38 +1712,6 @@
           "form": ""
         },
         {
-          "position": 13,
-          "teamId": "851",
-          "team": "Club Brugge KV",
-          "shortName": "Club Brugge",
-          "crest": "https://crests.football-data.org/851.png",
-          "played": 5,
-          "won": 3,
-          "drawn": 0,
-          "lost": 2,
-          "goalsFor": 11,
-          "goalsAgainst": 10,
-          "goalDifference": 1,
-          "points": 9,
-          "form": ""
-        },
-        {
-          "position": 14,
-          "teamId": "610",
-          "team": "Galatasaray SK",
-          "shortName": "Galatasaray",
-          "crest": "https://crests.football-data.org/610.png",
-          "played": 5,
-          "won": 3,
-          "drawn": 0,
-          "lost": 2,
-          "goalsFor": 9,
-          "goalsAgainst": 9,
-          "goalDifference": 0,
-          "points": 9,
-          "form": ""
-        },
-        {
           "position": 15,
           "teamId": "94",
           "team": "Villarreal CF",
@@ -1721,9 +1721,9 @@
           "won": 3,
           "drawn": 0,
           "lost": 3,
-          "goalsFor": 12,
+          "goalsFor": 13,
           "goalsAgainst": 16,
-          "goalDifference": -4,
+          "goalDifference": -3,
           "points": 9,
           "form": ""
         },
@@ -1733,18 +1733,34 @@
           "team": "FC Bayern München",
           "shortName": "Bayern",
           "crest": "https://crests.football-data.org/5.png",
-          "played": 5,
+          "played": 6,
           "won": 2,
           "drawn": 2,
-          "lost": 1,
-          "goalsFor": 13,
-          "goalsAgainst": 7,
-          "goalDifference": 6,
+          "lost": 2,
+          "goalsFor": 15,
+          "goalsAgainst": 11,
+          "goalDifference": 4,
           "points": 8,
           "form": ""
         },
         {
           "position": 17,
+          "teamId": "66",
+          "team": "Manchester United FC",
+          "shortName": "Man United",
+          "crest": "https://crests.football-data.org/66.png",
+          "played": 6,
+          "won": 2,
+          "drawn": 2,
+          "lost": 2,
+          "goalsFor": 11,
+          "goalsAgainst": 11,
+          "goalDifference": 0,
+          "points": 8,
+          "form": ""
+        },
+        {
+          "position": 18,
           "teamId": "613",
           "team": "Fenerbahçe SK",
           "shortName": "Fenerbahçe",
@@ -1760,7 +1776,7 @@
           "form": ""
         },
         {
-          "position": 18,
+          "position": 19,
           "teamId": "10",
           "team": "VfB Stuttgart",
           "shortName": "Stuttgart",
@@ -1776,7 +1792,7 @@
           "form": ""
         },
         {
-          "position": 19,
+          "position": 20,
           "teamId": "78",
           "team": "Club Atlético de Madrid",
           "shortName": "Atleti",
@@ -1792,23 +1808,39 @@
           "form": ""
         },
         {
-          "position": 20,
-          "teamId": "66",
-          "team": "Manchester United FC",
-          "shortName": "Man United",
-          "crest": "https://crests.football-data.org/66.png",
-          "played": 5,
+          "position": 21,
+          "teamId": "5720",
+          "team": "Viking FK",
+          "shortName": "Viking",
+          "crest": "https://crests.football-data.org/5720.png",
+          "played": 6,
           "won": 2,
           "drawn": 1,
-          "lost": 2,
-          "goalsFor": 10,
-          "goalsAgainst": 10,
-          "goalDifference": 0,
+          "lost": 3,
+          "goalsFor": 12,
+          "goalsAgainst": 14,
+          "goalDifference": -2,
           "points": 7,
           "form": ""
         },
         {
-          "position": 21,
+          "position": 22,
+          "teamId": "721",
+          "team": "RB Leipzig",
+          "shortName": "RB Leipzig",
+          "crest": "https://crests.football-data.org/721.png",
+          "played": 6,
+          "won": 2,
+          "drawn": 1,
+          "lost": 3,
+          "goalsFor": 9,
+          "goalsAgainst": 13,
+          "goalDifference": -4,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "position": 23,
           "teamId": "5721",
           "team": "FK Bodø/Glimt",
           "shortName": "Bodø/Glimt",
@@ -1824,7 +1856,23 @@
           "form": ""
         },
         {
-          "position": 22,
+          "position": 24,
+          "teamId": "100",
+          "team": "AS Roma",
+          "shortName": "Roma",
+          "crest": "https://crests.football-data.org/100.png",
+          "played": 6,
+          "won": 1,
+          "drawn": 3,
+          "lost": 2,
+          "goalsFor": 12,
+          "goalsAgainst": 10,
+          "goalDifference": 2,
+          "points": 6,
+          "form": ""
+        },
+        {
+          "position": 25,
           "teamId": "2016",
           "team": "LASK Linz",
           "shortName": "LASK",
@@ -1840,7 +1888,7 @@
           "form": ""
         },
         {
-          "position": 23,
+          "position": 26,
           "teamId": "503",
           "team": "FC Porto",
           "shortName": "Porto",
@@ -1856,55 +1904,23 @@
           "form": ""
         },
         {
-          "position": 24,
-          "teamId": "721",
-          "team": "RB Leipzig",
-          "shortName": "RB Leipzig",
-          "crest": "https://crests.football-data.org/721.png",
-          "played": 5,
-          "won": 2,
-          "drawn": 0,
-          "lost": 3,
-          "goalsFor": 8,
-          "goalsAgainst": 12,
-          "goalDifference": -4,
-          "points": 6,
-          "form": ""
-        },
-        {
-          "position": 25,
-          "teamId": "100",
-          "team": "AS Roma",
-          "shortName": "Roma",
-          "crest": "https://crests.football-data.org/100.png",
-          "played": 5,
-          "won": 1,
-          "drawn": 2,
-          "lost": 2,
-          "goalsFor": 12,
-          "goalsAgainst": 10,
-          "goalDifference": 2,
-          "points": 5,
-          "form": ""
-        },
-        {
-          "position": 26,
-          "teamId": "5720",
-          "team": "Viking FK",
-          "shortName": "Viking",
-          "crest": "https://crests.football-data.org/5720.png",
+          "position": 27,
+          "teamId": "113",
+          "team": "SSC Napoli",
+          "shortName": "Napoli",
+          "crest": "https://crests.football-data.org/113.png",
           "played": 6,
           "won": 1,
           "drawn": 2,
           "lost": 3,
-          "goalsFor": 12,
-          "goalsAgainst": 15,
-          "goalDifference": -3,
+          "goalsFor": 9,
+          "goalsAgainst": 14,
+          "goalDifference": -5,
           "points": 5,
           "form": ""
         },
         {
-          "position": 27,
+          "position": 28,
           "teamId": "1887",
           "team": "FK Shakhtar Donetsk",
           "shortName": "Shaktar",
@@ -1920,23 +1936,23 @@
           "form": ""
         },
         {
-          "position": 28,
-          "teamId": "113",
-          "team": "SSC Napoli",
-          "shortName": "Napoli",
-          "crest": "https://crests.football-data.org/113.png",
-          "played": 5,
+          "position": 29,
+          "teamId": "930",
+          "team": "SK Slavia Praha",
+          "shortName": "Slavia Praha",
+          "crest": "https://crests.football-data.org/930.png",
+          "played": 6,
           "won": 1,
           "drawn": 1,
-          "lost": 3,
-          "goalsFor": 8,
-          "goalsAgainst": 13,
-          "goalDifference": -5,
+          "lost": 4,
+          "goalsFor": 9,
+          "goalsAgainst": 12,
+          "goalDifference": -3,
           "points": 4,
           "form": ""
         },
         {
-          "position": 29,
+          "position": 30,
           "teamId": "521",
           "team": "Lille OSC",
           "shortName": "Lille",
@@ -1952,7 +1968,7 @@
           "form": ""
         },
         {
-          "position": 30,
+          "position": 31,
           "teamId": "674",
           "team": "PSV",
           "shortName": "PSV",
@@ -1968,39 +1984,39 @@
           "form": ""
         },
         {
-          "position": 31,
+          "position": 32,
+          "teamId": "1899",
+          "team": "PAE AEK",
+          "shortName": "PAE AEK",
+          "crest": "https://crests.football-data.org/1899.png",
+          "played": 6,
+          "won": 1,
+          "drawn": 0,
+          "lost": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 14,
+          "goalDifference": -8,
+          "points": 3,
+          "form": ""
+        },
+        {
+          "position": 33,
           "teamId": "675",
           "team": "Feyenoord Rotterdam",
           "shortName": "Feyenoord",
           "crest": "https://crests.football-data.org/675.png",
           "played": 6,
           "won": 1,
-          "drawn": 1,
-          "lost": 4,
-          "goalsFor": 7,
-          "goalsAgainst": 15,
-          "goalDifference": -8,
-          "points": 4,
-          "form": ""
-        },
-        {
-          "position": 32,
-          "teamId": "1899",
-          "team": "PAE AEK",
-          "shortName": "PAE AEK",
-          "crest": "https://crests.football-data.org/1899.png",
-          "played": 5,
-          "won": 1,
           "drawn": 0,
-          "lost": 4,
-          "goalsFor": 5,
-          "goalsAgainst": 12,
-          "goalDifference": -7,
+          "lost": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 15,
+          "goalDifference": -9,
           "points": 3,
           "form": ""
         },
         {
-          "position": 33,
+          "position": 34,
           "teamId": "10233",
           "team": "Sabah FK",
           "shortName": "Sabah FK",
@@ -2010,13 +2026,13 @@
           "drawn": 0,
           "lost": 5,
           "goalsFor": 7,
-          "goalsAgainst": 17,
-          "goalDifference": -10,
+          "goalsAgainst": 18,
+          "goalDifference": -11,
           "points": 3,
           "form": ""
         },
         {
-          "position": 34,
+          "position": 35,
           "teamId": "546",
           "team": "Racing Club de Lens",
           "shortName": "RC Lens",
@@ -2029,22 +2045,6 @@
           "goalsAgainst": 19,
           "goalDifference": -14,
           "points": 3,
-          "form": ""
-        },
-        {
-          "position": 35,
-          "teamId": "930",
-          "team": "SK Slavia Praha",
-          "shortName": "Slavia Praha",
-          "crest": "https://crests.football-data.org/930.png",
-          "played": 5,
-          "won": 0,
-          "drawn": 1,
-          "lost": 4,
-          "goalsFor": 5,
-          "goalsAgainst": 10,
-          "goalDifference": -5,
-          "points": 1,
           "form": ""
         },
         {
@@ -2065,6 +2065,40 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "575414",
+          "utcDate": "2026-12-08T17:45:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 6,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Viking FK",
+          "awayTeam": "Feyenoord Rotterdam",
+          "homeCrest": "https://crests.football-data.org/5720.png",
+          "awayCrest": "https://crests.football-data.org/675.png",
+          "homeScore": 3,
+          "awayScore": 2,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575413",
+          "utcDate": "2026-12-08T17:45:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 6,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Villarreal CF",
+          "awayTeam": "Sabah FK",
+          "homeCrest": "https://crests.football-data.org/94.png",
+          "awayCrest": "https://crests.football-data.org/10233.png",
+          "homeScore": 4,
+          "awayScore": 2,
+          "sourceUrl": "https://www.football-data.org/"
+        },
         {
           "id": "575412",
           "utcDate": "2026-11-25T20:00:00Z",
@@ -2540,162 +2574,9 @@
           "homeScore": 4,
           "awayScore": 0,
           "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575384",
-          "utcDate": "2026-11-03T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 4,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "FK Bodø/Glimt",
-          "awayTeam": "Lille OSC",
-          "homeCrest": "https://crests.football-data.org/5721.png",
-          "awayCrest": "https://crests.football-data.org/521.png",
-          "homeScore": 0,
-          "awayScore": 0,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575383",
-          "utcDate": "2026-11-03T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 4,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "Manchester United FC",
-          "awayTeam": "AS Roma",
-          "homeCrest": "https://crests.football-data.org/66.png",
-          "awayCrest": "https://crests.football-data.org/100.png",
-          "homeScore": 3,
-          "awayScore": 2,
-          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "upcomingMatches": [
-        {
-          "id": "575415",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "FC Barcelona",
-          "awayTeam": "Manchester City FC",
-          "homeCrest": "https://crests.football-data.org/81.png",
-          "awayCrest": "https://crests.football-data.org/65.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575416",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "Aston Villa FC",
-          "awayTeam": "Paris Saint-Germain FC",
-          "homeCrest": "https://crests.football-data.org/58.png",
-          "awayCrest": "https://crests.football-data.org/524.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575417",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "FC Bayern München",
-          "awayTeam": "SK Slavia Praha",
-          "homeCrest": "https://crests.football-data.org/5.png",
-          "awayCrest": "https://crests.football-data.org/930.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575418",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "SSC Napoli",
-          "awayTeam": "Club Brugge KV",
-          "homeCrest": "https://crests.football-data.org/113.png",
-          "awayCrest": "https://crests.football-data.org/851.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575419",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "AS Roma",
-          "awayTeam": "Sporting Clube de Portugal",
-          "homeCrest": "https://crests.football-data.org/100.png",
-          "awayCrest": "https://crests.football-data.org/498.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575420",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "Manchester United FC",
-          "awayTeam": "RB Leipzig",
-          "homeCrest": "https://crests.football-data.org/66.png",
-          "awayCrest": "https://crests.football-data.org/721.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575421",
-          "utcDate": "2026-12-08T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "PAE AEK",
-          "awayTeam": "Galatasaray SK",
-          "homeCrest": "https://crests.football-data.org/1899.png",
-          "awayCrest": "https://crests.football-data.org/610.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
         {
           "id": "575422",
           "utcDate": "2026-12-09T17:45:00Z",
@@ -3086,10 +2967,129 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575297",
+          "utcDate": "2027-01-20T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 7,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "Real Betis Balompié",
+          "awayTeam": "Arsenal FC",
+          "homeCrest": "https://crests.football-data.org/90.png",
+          "awayCrest": "https://crests.football-data.org/57.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575300",
+          "utcDate": "2027-01-20T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 7,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "Manchester United FC",
+          "awayTeam": "FC Bayern München",
+          "homeCrest": "https://crests.football-data.org/66.png",
+          "awayCrest": "https://crests.football-data.org/5.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575312",
+          "utcDate": "2027-01-20T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 7,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "Viking FK",
+          "awayTeam": "PSV",
+          "homeCrest": "https://crests.football-data.org/5720.png",
+          "awayCrest": "https://crests.football-data.org/674.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575313",
+          "utcDate": "2027-01-20T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 7,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "RB Leipzig",
+          "awayTeam": "FK Shakhtar Donetsk",
+          "homeCrest": "https://crests.football-data.org/721.png",
+          "awayCrest": "https://crests.football-data.org/1887.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575281",
+          "utcDate": "2027-01-27T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 8,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "FK Shakhtar Donetsk",
+          "awayTeam": "Real Madrid CF",
+          "homeCrest": "https://crests.football-data.org/1887.png",
+          "awayCrest": "https://crests.football-data.org/86.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575283",
+          "utcDate": "2027-01-27T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 8,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "Manchester City FC",
+          "awayTeam": "Sporting Clube de Portugal",
+          "homeCrest": "https://crests.football-data.org/65.png",
+          "awayCrest": "https://crests.football-data.org/498.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575287",
+          "utcDate": "2027-01-27T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 8,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "ŠK Slovan Bratislava",
+          "awayTeam": "FC Internazionale Milano",
+          "homeCrest": "https://crests.football-data.org/7509.png",
+          "awayCrest": "https://crests.football-data.org/108.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "realMadrid": {
-        "position": 1,
+        "position": 2,
         "teamId": "86",
         "team": "Real Madrid CF",
         "shortName": "Real Madrid",
@@ -3160,7 +3160,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T19:44:33.035Z",
+        "attemptedAt": "2026-12-08T21:30:26.179Z",
         "errors": []
       }
     },
@@ -3185,7 +3185,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T19:44:33.035Z",
+        "attemptedAt": "2026-12-08T21:30:26.179Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
@@ -3212,7 +3212,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T19:44:33.035Z",
+        "attemptedAt": "2026-12-08T21:30:26.179Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
@@ -3221,12 +3221,12 @@
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-08T19:44:33.035Z",
+      "updatedAt": "2026-12-08T21:30:26.179Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-08T19:44:33.035Z"
+        "retrievedAt": "2026-12-08T21:30:26.179Z"
       },
       "players": [
         {
@@ -3518,12 +3518,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-07T00:00:00.000Z",
-      "availability": "stale",
+      "updatedAt": "2026-12-08T21:30:26.179Z",
+      "availability": "available",
       "source": {
-        "name": "Real Madrid CF (instantánea oficial verificada)",
+        "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-07T00:00:00.000Z"
+        "retrievedAt": "2026-12-08T21:30:26.179Z"
       },
       "players": [
         {
@@ -3535,7 +3535,7 @@
           "age": 31,
           "dateOfBirth": "1995-01-28T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/281478.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-13",
@@ -3546,7 +3546,7 @@
           "age": 19,
           "dateOfBirth": "2007-01-29T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/340753.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-2",
@@ -3557,7 +3557,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-3",
@@ -3568,7 +3568,7 @@
           "age": 26,
           "dateOfBirth": "2000-10-30T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/309949.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-4",
@@ -3579,7 +3579,7 @@
           "age": 18,
           "dateOfBirth": "2008-05-01T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/386737.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-14",
@@ -3590,7 +3590,7 @@
           "age": 25,
           "dateOfBirth": "2001-04-10T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/335785.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-19",
@@ -3601,7 +3601,7 @@
           "age": 25,
           "dateOfBirth": "2001-01-27T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/288443.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-21",
@@ -3612,7 +3612,7 @@
           "age": 27,
           "dateOfBirth": "1999-01-28T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/287392.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-22",
@@ -3623,7 +3623,7 @@
           "age": 20,
           "dateOfBirth": "2006-07-12T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/392932.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-23",
@@ -3634,7 +3634,7 @@
           "age": 26,
           "dateOfBirth": "2000-05-27T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/347099.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-6",
@@ -3645,7 +3645,7 @@
           "age": 31,
           "dateOfBirth": "1995-07-13T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/248832.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-8",
@@ -3656,7 +3656,7 @@
           "age": 31,
           "dateOfBirth": "1995-02-15T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/219938.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-15",
@@ -3667,7 +3667,7 @@
           "age": 18,
           "dateOfBirth": "2008-03-22T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/386682.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-16",
@@ -3678,7 +3678,7 @@
           "age": 29,
           "dateOfBirth": "1997-07-14T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/285225.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-17",
@@ -3689,7 +3689,7 @@
           "age": 24,
           "dateOfBirth": "2002-06-08T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/320143.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-20",
@@ -3700,7 +3700,7 @@
           "age": 29,
           "dateOfBirth": "1997-10-01T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/377165.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-24",
@@ -3711,7 +3711,7 @@
           "age": 27,
           "dateOfBirth": "1999-11-06T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/311197.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-5",
@@ -3722,7 +3722,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-7",
@@ -3733,7 +3733,7 @@
           "age": 21,
           "dateOfBirth": "2005-09-25T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/369800.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-9",
@@ -3744,7 +3744,7 @@
           "age": 28,
           "dateOfBirth": "1998-04-06T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/264719.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-10",
@@ -3755,7 +3755,7 @@
           "age": 26,
           "dateOfBirth": "2000-10-24T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/320355.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-11",
@@ -3766,7 +3766,7 @@
           "age": 30,
           "dateOfBirth": "1996-10-11T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/246056.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-12",
@@ -3777,7 +3777,7 @@
           "age": 19,
           "dateOfBirth": "2007-04-13T07:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/374921.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-women-18",
@@ -3788,22 +3788,15 @@
           "age": 21,
           "dateOfBirth": "2005-02-22T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/298768.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         }
-      ],
-      "refresh": {
-        "status": "stale",
-        "attemptedAt": "2026-12-08T19:44:33.035Z",
-        "errors": [
-          "Real Madrid CF: This operation was aborted"
-        ]
-      }
+      ]
     }
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-08T19:44:33.035Z",
-    "freshParts": 3,
+    "attemptedAt": "2026-12-08T21:30:26.179Z",
+    "freshParts": 4,
     "totalParts": 6
   },
   "competition": {
@@ -3816,7 +3809,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-08T19:44:33.035Z"
+    "retrievedAt": "2026-12-08T21:30:26.179Z"
   },
   "standings": [
     {
