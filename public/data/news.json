@@ -1,5 +1,38 @@
 [
   {
+    "id": "editorial-1a72f55f54",
+    "slug": "la-amenaza-del-cometa-rice",
+    "title": "La amenaza del cometa Rice",
+    "summary": "El inglés castigó al Madrid con dos faltas memorables en el Emirates. Desde entonces, ha marcado siete goles, pero no ha vuelto a encontrar portería a balón parado",
+    "paragraphs": [
+      "El inglés castigó al Madrid con dos faltas memorables en el Emirates. Desde entonces, ha marcado siete goles, pero no ha vuelto a encontrar portería a balón parado",
+      "Hay fenómenos que tardan décadas, incluso siglos, en volver a contemplarse. El Real Madrid vivió uno de ellos el 8 de abril de 2025, cuando Declan Rice convirtió el Emirates en el escenario de una exhibición para la historia . Dos lanzamientos de falta directa, dos goles y una actuación que dejó sin respuesta a Thibaut Courtois . Casi veinte meses después, el inglés vuelve a cruzarse en el camino de los blancos, con el recuerdo de aquella noche todavía muy presente.",
+      "Lo extraordinario fue también la forma en la que llegó. Después de 338 partidos como profesional y de varios intentos sin éxito, Rice estrenó su cuenta goleadora de falta directa ante el Madrid . Y no se conformó con uno. En el minuto 58 dibujó una parábola imposible para encontrar la escuadra . Doce minutos después, aprovechó una acción ensayada para volver a batir al guardameta belga. Una doble aparición que parecía sacada de otro planeta y que terminó de tumbar la resistencia blanca.",
+      "Pero los cometas no pasan todos los días . Desde aquella exhibición, Rice ha marcado siete goles, aunque ninguno de falta directa . Los dos tantos ante el conjunto blanco siguen siendo los únicos que ha conseguido de esta manera en su carrera. Aquella noche también quedó marcada en la historia de la Champions, al protagonizar un doblete de faltas directas que no se veía en la competición desde Hakim Ziyech , con el Galatasaray ante el Manchester United.",
+      "Ahora, el destino vuelve a poner al Real Madrid frente al hombre que le hizo vivir una de sus noches más difíciles en Europa . Rice afronta el reencuentro después de recibir el mejor respaldo posible del Arsenal, que acaba de anunciar su renovación hasta 2031 , con opción a una temporada más. El club londinense blinda así a uno de los pilares del proyecto de Mikel Arteta y apuesta por su continuidad a largo plazo. Los blancos ya conocen la amenaza. La incógnita es si, después de casi veinte meses, el cometa volverá a dejarse ver ."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-08T14:59:22.000Z",
+    "publishedAt": "2026-12-08T14:59:22.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/amenaza-cometa-rice.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/amenaza-cometa-rice.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-3d29609db4",
     "slug": "lista-de-convocados-del-real-madrid-vs-arsenal-de-la-jornada-6-de-la-champions-e",
     "title": "Lista de convocados del Real Madrid vs Arsenal de la jornada 6 de la Champions: entran Mbappé, Rüdiger y Konaté",
@@ -17,7 +50,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-08T13:45:42.000Z",
     "publishedAt": "2026-12-08T13:45:42.000Z",
     "sourceName": "Real Madrid // marca",
