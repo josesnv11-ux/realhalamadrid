@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T15:44:04.040Z",
+  "updatedAt": "2026-12-08T16:23:25.573Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T15:44:04.040Z",
+      "updatedAt": "2026-12-08T16:23:25.573Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T15:44:04.040Z"
+        "retrievedAt": "2026-12-08T16:23:25.573Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T15:44:04.040Z",
+        "attemptedAt": "2026-12-08T16:23:25.573Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T15:44:04.040Z",
+      "updatedAt": "2026-12-08T16:23:25.573Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T15:44:04.040Z"
+        "retrievedAt": "2026-12-08T16:23:25.573Z"
       },
       "standings": [
         {
@@ -3160,7 +3160,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T15:44:04.040Z",
+        "attemptedAt": "2026-12-08T16:23:25.573Z",
         "errors": []
       }
     },
@@ -3185,9 +3185,9 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T15:44:04.040Z",
+        "attemptedAt": "2026-12-08T16:23:25.573Z",
         "errors": [
-          "ESPN: 400 Bad Request al consultar https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=20261024-20270221&limit=300"
+          "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
       }
     },
@@ -3212,822 +3212,605 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T15:44:04.040Z",
+        "attemptedAt": "2026-12-08T16:23:25.573Z",
         "errors": [
-          "ESPN: 400 Bad Request al consultar https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.wchampions/scoreboard?dates=20261024-20270221&limit=300"
+          "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-08T15:44:04.040Z",
-      "availability": "available",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "availability": "stale",
       "source": {
-        "name": "football-data.org + ESPN",
-        "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T15:44:04.040Z"
+        "name": "Real Madrid CF (instantánea oficial verificada)",
+        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+        "retrievedAt": "2026-12-07T00:00:00.000Z"
       },
       "players": [
         {
-          "id": "15863",
+          "id": "official-men-1",
+          "name": "Courtois",
+          "shirtNumber": "1",
+          "position": "Portero/a",
+          "nationality": "Belgium",
+          "age": "",
+          "dateOfBirth": "1992-05-11",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-13",
+          "name": "Lunin",
+          "shirtNumber": "13",
+          "position": "Portero/a",
+          "nationality": "Ukraine",
+          "age": "",
+          "dateOfBirth": "1999-02-11",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-2",
+          "name": "Asencio",
+          "shirtNumber": "2",
+          "position": "Defensa",
+          "nationality": "España",
+          "age": 23,
+          "dateOfBirth": "2003-02-13T08:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/388338.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-3",
+          "name": "E. Militão",
+          "shirtNumber": "3",
+          "position": "Defensa",
+          "nationality": "Brazil",
+          "age": "",
+          "dateOfBirth": "1998-01-18",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-4",
+          "name": "Huijsen",
+          "shirtNumber": "4",
+          "position": "Defensa",
+          "nationality": "Spain",
+          "age": "",
+          "dateOfBirth": "2005-04-14",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-12",
+          "name": "Trent",
+          "shirtNumber": "12",
+          "position": "Defensa",
+          "nationality": "England",
+          "age": "",
+          "dateOfBirth": "1998-10-07",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-16",
+          "name": "Konaté",
+          "shirtNumber": "16",
+          "position": "Defensa",
+          "nationality": "France",
+          "age": "",
+          "dateOfBirth": "1999-05-25",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-17",
           "name": "Cucurella",
-          "shirtNumber": "",
-          "position": "Defence",
+          "shirtNumber": "17",
+          "position": "Defensa",
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "1998-07-22",
           "photo": "",
-          "sourceId": "football-data"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "302640",
-          "name": "Ilya Voloshyn",
-          "shirtNumber": "",
-          "position": "",
-          "nationality": "Ukraine",
-          "age": "",
-          "dateOfBirth": "2007-01-15",
-          "photo": "",
-          "sourceId": "football-data"
-        },
-        {
-          "id": "272712",
-          "name": "Raúl",
-          "shirtNumber": "",
-          "position": "Defence",
+          "id": "official-men-18",
+          "name": "Á. Carreras",
+          "shirtNumber": "18",
+          "position": "Defensa",
           "nationality": "Spain",
           "age": "",
-          "dateOfBirth": "2003-02-13",
+          "dateOfBirth": "2003-03-23",
           "photo": "",
-          "sourceId": "football-data"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "134283",
-          "name": "Thibaut Courtois",
-          "shirtNumber": "1",
-          "position": "Arquero",
-          "nationality": "Bélgica",
-          "age": 34,
-          "dateOfBirth": "1992-05-11T07:00Z",
+          "id": "official-men-22",
+          "name": "Rüdiger",
+          "shirtNumber": "22",
+          "position": "Defensa",
+          "nationality": "Germany",
+          "age": "",
+          "dateOfBirth": "1993-03-03",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "388338",
-          "name": "Raúl Asencio",
-          "shirtNumber": "2",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 23,
-          "dateOfBirth": "2003-02-13T08:00Z",
+          "id": "official-men-23",
+          "name": "F. Mendy",
+          "shirtNumber": "23",
+          "position": "Defensa",
+          "nationality": "France",
+          "age": "",
+          "dateOfBirth": "1995-06-08",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "228402",
-          "name": "Éder Militão",
-          "shirtNumber": "3",
-          "position": "Defensor",
-          "nationality": "Brasil",
-          "age": 28,
-          "dateOfBirth": "1998-01-18T08:00Z",
+          "id": "official-men-24",
+          "name": "Dumfries",
+          "shirtNumber": "24",
+          "position": "Defensa",
+          "nationality": "Netherlands",
+          "age": "",
+          "dateOfBirth": "1996-04-18",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "356000",
-          "name": "Dean Huijsen",
-          "shirtNumber": "4",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 21,
-          "dateOfBirth": "2005-04-14T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "291281",
-          "name": "Jude Bellingham",
+          "id": "official-men-5",
+          "name": "Bellingham",
           "shirtNumber": "5",
-          "position": "Mediocampista",
-          "nationality": "Inglaterra",
-          "age": 23,
-          "dateOfBirth": "2003-06-29T07:00Z",
+          "position": "Centrocampista",
+          "nationality": "England",
+          "age": "",
+          "dateOfBirth": "2003-06-29",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "285150",
-          "name": "Eduardo Camavinga",
+          "id": "official-men-6",
+          "name": "Camavinga",
           "shirtNumber": "6",
-          "position": "Mediocampista",
-          "nationality": "Francia",
-          "age": 24,
-          "dateOfBirth": "2002-11-10T08:00Z",
+          "position": "Centrocampista",
+          "nationality": "France",
+          "age": "",
+          "dateOfBirth": "2002-11-10",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "252107",
-          "name": "Vinícius Júnior",
-          "shirtNumber": "7",
-          "position": "Atacante",
-          "nationality": "Brasil",
-          "age": 26,
-          "dateOfBirth": "2000-07-12T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "235818",
-          "name": "Federico Valverde",
+          "id": "official-men-8",
+          "name": "Valverde",
           "shirtNumber": "8",
-          "position": "Mediocampista",
+          "position": "Centrocampista",
           "nationality": "Uruguay",
-          "age": 28,
-          "dateOfBirth": "1998-07-22T07:00Z",
+          "age": "",
+          "dateOfBirth": "1998-07-22",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "346612",
-          "name": "Endrick",
-          "shirtNumber": "9",
-          "position": "Atacante",
-          "nationality": "Brasil",
-          "age": 20,
-          "dateOfBirth": "2006-07-21T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "231388",
-          "name": "Kylian Mbappé",
-          "shirtNumber": "10",
-          "position": "Atacante",
-          "nationality": "Francia",
-          "age": 27,
-          "dateOfBirth": "1998-12-20T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "267804",
-          "name": "Rodrygo",
-          "shirtNumber": "11",
-          "position": "Atacante",
-          "nationality": "Brasil",
-          "age": 25,
-          "dateOfBirth": "2001-01-09T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "223532",
-          "name": "Trent Alexander-Arnold",
-          "shirtNumber": "12",
-          "position": "Defensor",
-          "nationality": "Inglaterra",
-          "age": 28,
-          "dateOfBirth": "1998-10-07T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "257237",
-          "name": "Andriy Lunin",
-          "shirtNumber": "13",
-          "position": "Arquero",
-          "nationality": "Ucrania",
-          "age": 27,
-          "dateOfBirth": "1999-02-11T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "265919",
-          "name": "Aurélien Tchouaméni",
+          "id": "official-men-14",
+          "name": "Tchouameni",
           "shirtNumber": "14",
-          "position": "Mediocampista",
-          "nationality": "Francia",
-          "age": 26,
-          "dateOfBirth": "2000-01-27T08:00Z",
+          "position": "Centrocampista",
+          "nationality": "France",
+          "age": "",
+          "dateOfBirth": "2000-01-27",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "310452",
+          "id": "official-men-15",
           "name": "Arda Güler",
           "shirtNumber": "15",
-          "position": "Mediocampista",
-          "nationality": "Turquía",
-          "age": 21,
-          "dateOfBirth": "2005-02-25T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "251634",
-          "name": "Ibrahima Konaté",
-          "shirtNumber": "16",
-          "position": "Defensor",
-          "nationality": "Francia",
-          "age": 27,
-          "dateOfBirth": "1999-05-25T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "259910",
-          "name": "Marc Cucurella",
-          "shirtNumber": "17",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 28,
-          "dateOfBirth": "1998-07-22T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "310637",
-          "name": "Álvaro Carreras",
-          "shirtNumber": "18",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 23,
-          "dateOfBirth": "2003-03-23T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "380286",
-          "name": "Carlos Espí",
-          "shirtNumber": "19",
-          "position": "Atacante",
-          "nationality": "España",
-          "age": 21,
-          "dateOfBirth": "2005-07-24T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "199833",
-          "name": "Bernardo Silva",
-          "shirtNumber": "20",
-          "position": "Mediocampista",
-          "nationality": "Portugal",
-          "age": 32,
-          "dateOfBirth": "1994-08-10T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "246532",
-          "name": "Brahim Díaz",
-          "shirtNumber": "21",
-          "position": "Mediocampista",
-          "nationality": "Marruecos",
-          "age": 27,
-          "dateOfBirth": "1999-08-03T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "169438",
-          "name": "Antonio Rüdiger",
-          "shirtNumber": "22",
-          "position": "Defensor",
-          "nationality": "Alemania",
-          "age": 33,
-          "dateOfBirth": "1993-03-03T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "217475",
-          "name": "Ferland Mendy",
-          "shirtNumber": "23",
-          "position": "Defensor",
-          "nationality": "Francia",
-          "age": 31,
-          "dateOfBirth": "1995-06-08T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "213248",
-          "name": "Denzel Dumfries",
-          "shirtNumber": "24",
-          "position": "Defensor",
-          "nationality": "Holanda",
-          "age": 30,
-          "dateOfBirth": "1996-04-18T07:00Z",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/213248.png",
-          "sourceId": "espn"
-        },
-        {
-          "id": "402479",
-          "name": "Yan Diomande",
-          "shirtNumber": "25",
-          "position": "Atacante",
-          "nationality": "Costa de Marfil",
-          "age": 20,
-          "dateOfBirth": "2006-11-14T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "350351",
-          "name": "Sergio Mestre",
-          "shirtNumber": "26",
-          "position": "Arquero",
-          "nationality": "España",
-          "age": 21,
-          "dateOfBirth": "2005-02-13T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "409019",
-          "name": "Thiago Pitarch",
-          "shirtNumber": "27",
-          "position": "Mediocampista",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-08-03T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "405544",
-          "name": "Jesús Fortea",
-          "shirtNumber": "28",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-03-26T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "415478",
-          "name": "Jorge Cestero",
-          "shirtNumber": "29",
-          "position": "Mediocampista",
-          "nationality": "España",
-          "age": 20,
-          "dateOfBirth": "2006-03-24T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "388339",
-          "name": "Joan Martínez",
-          "shirtNumber": "30",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-08-20T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "84349",
-          "name": "Javier Navarro",
-          "shirtNumber": "31",
-          "position": "Arquero",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-01-25T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "330352",
-          "name": "Mario Rivas",
-          "shirtNumber": "33",
-          "position": "Atacante",
-          "nationality": "España",
-          "age": 26,
-          "dateOfBirth": "2000-03-27T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "376422",
-          "name": "Daniel Yañez",
-          "shirtNumber": "35",
-          "position": "Atacante",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-03-28T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "3117407",
-          "name": "Alexis Ciria",
-          "shirtNumber": "36",
-          "position": "Mediocampista",
-          "nationality": "",
+          "position": "Centrocampista",
+          "nationality": "Turkey",
           "age": "",
+          "dateOfBirth": "2005-02-25",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-20",
+          "name": "Bernardo",
+          "shirtNumber": "20",
+          "position": "Centrocampista",
+          "nationality": "Portugal",
+          "age": "",
+          "dateOfBirth": "1994-08-10",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-27",
+          "name": "Thiago",
+          "shirtNumber": "27",
+          "position": "Centrocampista",
+          "nationality": "Spain",
+          "age": "",
+          "dateOfBirth": "2007-08-03",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-7",
+          "name": "Vini Jr.",
+          "shirtNumber": "7",
+          "position": "Delantero/a",
+          "nationality": "",
+          "age": null,
           "dateOfBirth": "",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "409318",
-          "name": "Sergio Martínez",
-          "shirtNumber": "38",
-          "position": "Mediocampista",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-05-15T07:00Z",
+          "id": "official-men-9",
+          "name": "Endrick",
+          "shirtNumber": "9",
+          "position": "Delantero/a",
+          "nationality": "Brazil",
+          "age": "",
+          "dateOfBirth": "2006-07-21",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "405490",
-          "name": "Illia Voloshyn",
-          "shirtNumber": "39",
-          "position": "Arquero",
-          "nationality": "Ucrania",
-          "age": 19,
-          "dateOfBirth": "2007-01-15T08:00Z",
+          "id": "official-men-10",
+          "name": "Mbappé",
+          "shirtNumber": "10",
+          "position": "Delantero/a",
+          "nationality": "France",
+          "age": "",
+          "dateOfBirth": "1998-12-20",
           "photo": "",
-          "sourceId": "espn"
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-11",
+          "name": "Rodrygo",
+          "shirtNumber": "11",
+          "position": "Delantero/a",
+          "nationality": "Brazil",
+          "age": "",
+          "dateOfBirth": "2001-01-09",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-19",
+          "name": "C. Espí",
+          "shirtNumber": "19",
+          "position": "Delantero/a",
+          "nationality": "Spain",
+          "age": "",
+          "dateOfBirth": "2005-07-24",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-21",
+          "name": "Brahim",
+          "shirtNumber": "21",
+          "position": "Delantero/a",
+          "nationality": "France",
+          "age": "",
+          "dateOfBirth": "1999-05-25",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-men-25",
+          "name": "Yan Diomande",
+          "shirtNumber": "25",
+          "position": "Delantero/a",
+          "nationality": "Ivory Coast",
+          "age": "",
+          "dateOfBirth": "2006-11-14",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
         }
-      ]
+      ],
+      "refresh": {
+        "status": "stale",
+        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "errors": [
+          "Real Madrid CF: This operation was aborted"
+        ]
+      }
     },
     "women": {
-      "updatedAt": "2026-12-08T15:44:04.040Z",
-      "availability": "available",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "availability": "stale",
       "source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/team/squad/_/id/21128",
-        "retrievedAt": "2026-12-08T15:44:04.040Z"
+        "name": "Real Madrid CF (instantánea oficial verificada)",
+        "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
+        "retrievedAt": "2026-12-07T00:00:00.000Z"
       },
       "players": [
         {
-          "id": "281478",
-          "name": "Merle Frohms",
+          "id": "official-women-1",
+          "name": "Frohms",
           "shirtNumber": "1",
-          "position": "Arquero",
+          "position": "Portero/a",
           "nationality": "Alemania",
           "age": 31,
           "dateOfBirth": "1995-01-28T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/281478.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "391481",
-          "name": "Noemí Bejarano",
-          "shirtNumber": "2",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 20,
-          "dateOfBirth": "2006-06-27T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "309949",
-          "name": "Janou Levels",
-          "shirtNumber": "3",
-          "position": "Defensor",
-          "nationality": "Holanda",
-          "age": 26,
-          "dateOfBirth": "2000-10-30T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "386737",
-          "name": "Silvia Cristóbal",
-          "shirtNumber": "4",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 18,
-          "dateOfBirth": "2008-05-01T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "376534",
-          "name": "Paula Comendador",
-          "shirtNumber": "5",
-          "position": "Atacante",
-          "nationality": "España",
-          "age": 19,
-          "dateOfBirth": "2007-01-12T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "248832",
-          "name": "Sandie Toletti",
-          "shirtNumber": "6",
-          "position": "Mediocampista",
-          "nationality": "Francia",
-          "age": 31,
-          "dateOfBirth": "1995-07-13T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "369800",
-          "name": "Lotte Keukelaar",
-          "shirtNumber": "7",
-          "position": "Atacante",
-          "nationality": "Holanda",
-          "age": 21,
-          "dateOfBirth": "2005-09-25T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "219938",
-          "name": "Sara Däbritz",
-          "shirtNumber": "8",
-          "position": "Mediocampista",
-          "nationality": "Alemania",
-          "age": 31,
-          "dateOfBirth": "1995-02-15T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "264719",
-          "name": "Signe Bruun",
-          "shirtNumber": "9",
-          "position": "Atacante",
-          "nationality": "Dinamarca",
-          "age": 28,
-          "dateOfBirth": "1998-04-06T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "320355",
-          "name": "Athenea del Castillo",
-          "shirtNumber": "10",
-          "position": "Atacante",
-          "nationality": "España",
-          "age": 26,
-          "dateOfBirth": "2000-10-24T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "246056",
-          "name": "Lineth Beerensteyn",
-          "shirtNumber": "11",
-          "position": "Atacante",
-          "nationality": "Holanda",
-          "age": 30,
-          "dateOfBirth": "1996-10-11T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "374921",
-          "name": "Felicia Schröder",
-          "shirtNumber": "12",
-          "position": "Atacante",
-          "nationality": "Suecia",
-          "age": 19,
-          "dateOfBirth": "2007-04-13T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "340753",
-          "name": "Laia López De La Morena",
+          "id": "official-women-13",
+          "name": "Laia",
           "shirtNumber": "13",
-          "position": "Arquero",
+          "position": "Portero/a",
           "nationality": "España",
           "age": 19,
           "dateOfBirth": "2007-01-29T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/340753.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "335785",
-          "name": "María Méndez",
+          "id": "official-women-2",
+          "name": "Noe",
+          "shirtNumber": "2",
+          "position": "Defensa",
+          "nationality": "",
+          "age": null,
+          "dateOfBirth": "",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-3",
+          "name": "Levels",
+          "shirtNumber": "3",
+          "position": "Defensa",
+          "nationality": "Holanda",
+          "age": 26,
+          "dateOfBirth": "2000-10-30T08:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/309949.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-4",
+          "name": "S. Cristóbal",
+          "shirtNumber": "4",
+          "position": "Defensa",
+          "nationality": "España",
+          "age": 18,
+          "dateOfBirth": "2008-05-01T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/386737.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-14",
+          "name": "M. Méndez",
           "shirtNumber": "14",
-          "position": "Defensor",
+          "position": "Defensa",
           "nationality": "España",
           "age": 25,
           "dateOfBirth": "2001-04-10T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/335785.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "386682",
-          "name": "Irune Dorado",
-          "shirtNumber": "15",
-          "position": "Mediocampista",
-          "nationality": "España",
-          "age": 18,
-          "dateOfBirth": "2008-03-22T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "285225",
-          "name": "Filippa Angeldahl",
-          "shirtNumber": "16",
-          "position": "Mediocampista",
-          "nationality": "Suecia",
-          "age": 29,
-          "dateOfBirth": "1997-07-14T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "320143",
-          "name": "Andreia Jacinto",
-          "shirtNumber": "17",
-          "position": "Mediocampista",
-          "nationality": "Portugal",
-          "age": 24,
-          "dateOfBirth": "2002-06-08T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "298768",
-          "name": "Linda Caicedo",
-          "shirtNumber": "18",
-          "position": "Atacante",
-          "nationality": "Colombia",
-          "age": 21,
-          "dateOfBirth": "2005-02-22T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "288443",
+          "id": "official-women-19",
           "name": "Eva Navarro",
           "shirtNumber": "19",
-          "position": "Atacante",
+          "position": "Defensa",
           "nationality": "España",
           "age": 25,
           "dateOfBirth": "2001-01-27T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/288443.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "377165",
-          "name": "Elisa Senß",
-          "shirtNumber": "20",
-          "position": "Mediocampista",
-          "nationality": "Alemania",
-          "age": 29,
-          "dateOfBirth": "1997-10-01T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "287392",
-          "name": "Sara Holmgaard",
+          "id": "official-women-21",
+          "name": "Holmgaard",
           "shirtNumber": "21",
-          "position": "Defensor",
+          "position": "Defensa",
           "nationality": "Dinamarca",
           "age": 27,
           "dateOfBirth": "1999-01-28T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/287392.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "392932",
-          "name": "Bella Andersson",
+          "id": "official-women-22",
+          "name": "Andersson",
           "shirtNumber": "22",
-          "position": "Defensor",
+          "position": "Defensa",
           "nationality": "Suecia",
           "age": 20,
           "dateOfBirth": "2006-07-12T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/392932.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "347099",
-          "name": "Maëlle Lakrar",
+          "id": "official-women-23",
+          "name": "Lakrar",
           "shirtNumber": "23",
-          "position": "Defensor",
+          "position": "Defensa",
           "nationality": "Francia",
           "age": 26,
           "dateOfBirth": "2000-05-27T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/347099.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "311197",
-          "name": "Arianna Caruso",
+          "id": "official-women-6",
+          "name": "Toletti",
+          "shirtNumber": "6",
+          "position": "Centrocampista",
+          "nationality": "Francia",
+          "age": 31,
+          "dateOfBirth": "1995-07-13T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/248832.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-8",
+          "name": "Däbritz",
+          "shirtNumber": "8",
+          "position": "Centrocampista",
+          "nationality": "Alemania",
+          "age": 31,
+          "dateOfBirth": "1995-02-15T08:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/219938.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-15",
+          "name": "Irune",
+          "shirtNumber": "15",
+          "position": "Centrocampista",
+          "nationality": "España",
+          "age": 18,
+          "dateOfBirth": "2008-03-22T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/386682.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-16",
+          "name": "Angeldahl",
+          "shirtNumber": "16",
+          "position": "Centrocampista",
+          "nationality": "Suecia",
+          "age": 29,
+          "dateOfBirth": "1997-07-14T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/285225.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-17",
+          "name": "Andreia J. J.",
+          "shirtNumber": "17",
+          "position": "Centrocampista",
+          "nationality": "Portugal",
+          "age": 24,
+          "dateOfBirth": "2002-06-08T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/320143.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-20",
+          "name": "Elisa",
+          "shirtNumber": "20",
+          "position": "Centrocampista",
+          "nationality": "Alemania",
+          "age": 29,
+          "dateOfBirth": "1997-10-01T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/377165.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-24",
+          "name": "Caruso",
           "shirtNumber": "24",
-          "position": "Mediocampista",
+          "position": "Centrocampista",
           "nationality": "Italia",
           "age": 27,
           "dateOfBirth": "1999-11-06T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/311197.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "386735",
-          "name": "Claudia De La Cuerda",
-          "shirtNumber": "26",
-          "position": "Defensor",
+          "id": "official-women-5",
+          "name": "Pau C.",
+          "shirtNumber": "5",
+          "position": "Delantero/a",
+          "nationality": "",
+          "age": null,
+          "dateOfBirth": "",
+          "photo": "",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-7",
+          "name": "Keukelaar",
+          "shirtNumber": "7",
+          "position": "Delantero/a",
+          "nationality": "Holanda",
+          "age": 21,
+          "dateOfBirth": "2005-09-25T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/369800.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-9",
+          "name": "Bruun",
+          "shirtNumber": "9",
+          "position": "Delantero/a",
+          "nationality": "Dinamarca",
+          "age": 28,
+          "dateOfBirth": "1998-04-06T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/264719.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-10",
+          "name": "Athenea",
+          "shirtNumber": "10",
+          "position": "Delantero/a",
           "nationality": "España",
+          "age": 26,
+          "dateOfBirth": "2000-10-24T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/320355.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-11",
+          "name": "Beerensteyn",
+          "shirtNumber": "11",
+          "position": "Delantero/a",
+          "nationality": "Holanda",
+          "age": 30,
+          "dateOfBirth": "1996-10-11T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/246056.png",
+          "sourceId": "realmadrid-official-snapshot"
+        },
+        {
+          "id": "official-women-12",
+          "name": "Schröder",
+          "shirtNumber": "12",
+          "position": "Delantero/a",
+          "nationality": "Suecia",
           "age": 19,
-          "dateOfBirth": "2007-06-05T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "dateOfBirth": "2007-04-13T07:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/374921.png",
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
-          "id": "351974",
-          "name": "Yasmine Zouhir",
-          "shirtNumber": "27",
-          "position": "Atacante",
-          "nationality": "Marruecos",
+          "id": "official-women-18",
+          "name": "Linda C.",
+          "shirtNumber": "18",
+          "position": "Delantero/a",
+          "nationality": "Colombia",
           "age": 21,
-          "dateOfBirth": "2005-07-16T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "352172",
-          "name": "Noelia Llamas",
-          "shirtNumber": "29",
-          "position": "Defensor",
-          "nationality": "España",
-          "age": 22,
-          "dateOfBirth": "2004-11-11T08:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "3130166",
-          "name": "Cristina Águeda Losada",
-          "shirtNumber": "30",
-          "position": "Arquero",
-          "nationality": "",
-          "age": "",
-          "dateOfBirth": "",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "398967",
-          "name": "Oihane San Martín",
-          "shirtNumber": "31",
-          "position": "Mediocampista",
-          "nationality": "España",
-          "age": 21,
-          "dateOfBirth": "2005-06-15T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "376531",
-          "name": "Paula Rubio",
-          "shirtNumber": "35",
-          "position": "Mediocampista",
-          "nationality": "España",
-          "age": 21,
-          "dateOfBirth": "2005-08-28T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "3139516",
-          "name": "Bibiana Casquero Gómez",
-          "shirtNumber": "37",
-          "position": "Atacante",
-          "nationality": "",
-          "age": "",
-          "dateOfBirth": "",
-          "photo": "",
-          "sourceId": "espn"
-        },
-        {
-          "id": "405092",
-          "name": "Candela Rodríguez",
-          "shirtNumber": "47",
-          "position": "Atacante",
-          "nationality": "España",
-          "age": 17,
-          "dateOfBirth": "2009-04-19T07:00Z",
-          "photo": "",
-          "sourceId": "espn"
+          "dateOfBirth": "2005-02-22T08:00Z",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/298768.png",
+          "sourceId": "realmadrid-official-snapshot"
         }
-      ]
+      ],
+      "refresh": {
+        "status": "stale",
+        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "errors": [
+          "Real Madrid CF: This operation was aborted"
+        ]
+      }
     }
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-08T15:44:04.040Z",
-    "freshParts": 4,
+    "attemptedAt": "2026-12-08T16:23:25.573Z",
+    "freshParts": 2,
     "totalParts": 6
   },
   "competition": {
@@ -4040,7 +3823,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-08T15:44:04.040Z"
+    "retrievedAt": "2026-12-08T16:23:25.573Z"
   },
   "standings": [
     {
