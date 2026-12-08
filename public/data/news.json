@@ -1,5 +1,35 @@
 [
   {
+    "id": "editorial-d8aeb546d1",
+    "slug": "florentino-perez-operado-con-exito-del-tendon-de-aquiles",
+    "title": "Florentino Pérez, operado con éxito del tendón de Aquiles",
+    "summary": "El Real Madrid ha confirmado mediante un comunicado que su presidente, Florentino Pérez, ha sido intervenido satisfactoriamente de una rotura en el tendón de Aquiles y afronta ahora unas semanas de convalecencia en su domicilio.",
+    "paragraphs": [
+      "El Real Madrid ha emitido un comunicado oficial para confirmar que el presidente del club, Florentino Pérez, ha sido intervenido quirúrgicamente con éxito de una rotura en el tendón de Aquiles de la pierna derecha.",
+      "La operación se desarrolló de forma satisfactoria el pasado sábado y el presidente ya ha recibido el alta hospitalaria. A partir de ahora, Florentino Pérez iniciará un periodo de recuperación y convalecencia domiciliaria cuya duración estimada se calcula entre dos y tres semanas."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-08T11:02:20.000Z",
+    "publishedAt": "2026-12-08T11:02:20.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/florentino-perez-operado-exito-tendon-aquiles.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/florentino-perez-operado-exito-tendon-aquiles.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-978ea4c123",
     "slug": "rodri-avisa-al-manchester-city-antes-de-su-reencuentro-en-la-champions-league",
     "title": "Rodri avisa al Manchester City antes de su reencuentro en la Champions League",
@@ -14,7 +44,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-08T08:46:12.847Z",
     "publishedAt": "2026-12-08T08:46:12.847Z",
     "sourceName": "BBC Sport",
