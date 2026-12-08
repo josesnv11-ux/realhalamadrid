@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-978ea4c123",
+    "slug": "rodri-avisa-al-manchester-city-antes-de-su-reencuentro-en-la-champions-league",
+    "title": "Rodri avisa al Manchester City antes de su reencuentro en la Champions League",
+    "summary": "El centrocampista Rodri advierte a su exequipo, el Manchester City, antes del enfrentamiento de Champions League y destaca que el Barcelona no tiene límites en su mejora.",
+    "paragraphs": [
+      "Rodri se enfrenta a un reencuentro con su antiguo club, el Manchester City, en la Champions League este martes. De cara al encuentro, el centrocampista ha lanzado una advertencia señalando que no hay límite en cuanto a cuánto puede mejorar el Barcelona.",
+      "El centrocampista regresó a La Liga este verano tras su etapa en Inglaterra y actualmente forma parte de un Barcelona que lidera la clasificación liguera con una ventaja de ocho puntos sobre el Real Madrid, mientras busca su primer título de Champions League desde 2015.",
+      "En la previa del partido, Rodri destacó las cualidades del equipo azulgrana y analizó el reto de medirse a un Manchester City que atraviesa una campaña turbulenta y cuenta con un nuevo proyecto bajo la dirección del entrenador Enzo Maresca."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-08T08:46:12.847Z",
+    "publishedAt": "2026-12-08T08:46:12.847Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cm20vddz7qp8o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-4180f16241",
     "slug": "el-real-madrid-afronta-un-reto-historico-en-laliga-tras-el-tropiezo-en-san-mames",
     "title": "El Real Madrid afronta un reto histórico en LaLiga tras el tropiezo en San Mamés",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-08T06:45:09.000Z",
     "publishedAt": "2026-12-08T06:45:09.000Z",
     "sourceName": "Real Madrid // marca",
