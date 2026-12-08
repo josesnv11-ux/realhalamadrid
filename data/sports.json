@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T16:23:25.573Z",
+  "updatedAt": "2026-12-08T16:50:55.722Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T16:23:25.573Z",
+      "updatedAt": "2026-12-08T16:50:55.722Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T16:23:25.573Z"
+        "retrievedAt": "2026-12-08T16:50:55.722Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "attemptedAt": "2026-12-08T16:50:55.722Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T16:23:25.573Z",
+      "updatedAt": "2026-12-08T16:50:55.722Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T16:23:25.573Z"
+        "retrievedAt": "2026-12-08T16:50:55.722Z"
       },
       "standings": [
         {
@@ -3160,7 +3160,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "attemptedAt": "2026-12-08T16:50:55.722Z",
         "errors": []
       }
     },
@@ -3185,7 +3185,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "attemptedAt": "2026-12-08T16:50:55.722Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
@@ -3212,7 +3212,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "attemptedAt": "2026-12-08T16:50:55.722Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
@@ -3518,9 +3518,9 @@
       ],
       "refresh": {
         "status": "stale",
-        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "attemptedAt": "2026-12-08T16:50:55.722Z",
         "errors": [
-          "Real Madrid CF: This operation was aborted"
+          "Real Madrid CF: la web oficial no devolvió una plantilla completa"
         ]
       }
     },
@@ -3800,7 +3800,7 @@
       ],
       "refresh": {
         "status": "stale",
-        "attemptedAt": "2026-12-08T16:23:25.573Z",
+        "attemptedAt": "2026-12-08T16:50:55.722Z",
         "errors": [
           "Real Madrid CF: This operation was aborted"
         ]
@@ -3809,7 +3809,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-08T16:23:25.573Z",
+    "attemptedAt": "2026-12-08T16:50:55.722Z",
     "freshParts": 2,
     "totalParts": 6
   },
@@ -3823,7 +3823,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-08T16:23:25.573Z"
+    "retrievedAt": "2026-12-08T16:50:55.722Z"
   },
   "standings": [
     {
