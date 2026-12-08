@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T16:50:55.722Z",
+  "updatedAt": "2026-12-08T17:35:06.753Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T16:50:55.722Z",
+      "updatedAt": "2026-12-08T17:35:06.753Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T16:50:55.722Z"
+        "retrievedAt": "2026-12-08T17:35:06.753Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T16:50:55.722Z",
+        "attemptedAt": "2026-12-08T17:35:06.753Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T16:50:55.722Z",
+      "updatedAt": "2026-12-08T17:35:06.753Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T16:50:55.722Z"
+        "retrievedAt": "2026-12-08T17:35:06.753Z"
       },
       "standings": [
         {
@@ -3160,7 +3160,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T16:50:55.722Z",
+        "attemptedAt": "2026-12-08T17:35:06.753Z",
         "errors": []
       }
     },
@@ -3185,7 +3185,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T16:50:55.722Z",
+        "attemptedAt": "2026-12-08T17:35:06.753Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
@@ -3212,7 +3212,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T16:50:55.722Z",
+        "attemptedAt": "2026-12-08T17:35:06.753Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
@@ -3221,12 +3221,12 @@
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-07T00:00:00.000Z",
-      "availability": "stale",
+      "updatedAt": "2026-12-08T17:35:06.753Z",
+      "availability": "available",
       "source": {
-        "name": "Real Madrid CF (instantánea oficial verificada)",
+        "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-07T00:00:00.000Z"
+        "retrievedAt": "2026-12-08T17:35:06.753Z"
       },
       "players": [
         {
@@ -3238,7 +3238,7 @@
           "age": "",
           "dateOfBirth": "1992-05-11",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-13",
@@ -3249,7 +3249,7 @@
           "age": "",
           "dateOfBirth": "1999-02-11",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-2",
@@ -3260,7 +3260,7 @@
           "age": 23,
           "dateOfBirth": "2003-02-13T08:00Z",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/388338.png",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-3",
@@ -3271,7 +3271,7 @@
           "age": "",
           "dateOfBirth": "1998-01-18",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-4",
@@ -3282,7 +3282,7 @@
           "age": "",
           "dateOfBirth": "2005-04-14",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-12",
@@ -3293,7 +3293,7 @@
           "age": "",
           "dateOfBirth": "1998-10-07",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-16",
@@ -3304,7 +3304,7 @@
           "age": "",
           "dateOfBirth": "1999-05-25",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-17",
@@ -3315,7 +3315,7 @@
           "age": "",
           "dateOfBirth": "1998-07-22",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-18",
@@ -3326,7 +3326,7 @@
           "age": "",
           "dateOfBirth": "2003-03-23",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-22",
@@ -3337,7 +3337,7 @@
           "age": "",
           "dateOfBirth": "1993-03-03",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-23",
@@ -3348,7 +3348,7 @@
           "age": "",
           "dateOfBirth": "1995-06-08",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-24",
@@ -3359,7 +3359,7 @@
           "age": "",
           "dateOfBirth": "1996-04-18",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-5",
@@ -3370,7 +3370,7 @@
           "age": "",
           "dateOfBirth": "2003-06-29",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-6",
@@ -3381,7 +3381,7 @@
           "age": "",
           "dateOfBirth": "2002-11-10",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-8",
@@ -3392,7 +3392,7 @@
           "age": "",
           "dateOfBirth": "1998-07-22",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-14",
@@ -3403,7 +3403,7 @@
           "age": "",
           "dateOfBirth": "2000-01-27",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-15",
@@ -3414,7 +3414,7 @@
           "age": "",
           "dateOfBirth": "2005-02-25",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-20",
@@ -3425,7 +3425,7 @@
           "age": "",
           "dateOfBirth": "1994-08-10",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-27",
@@ -3436,7 +3436,7 @@
           "age": "",
           "dateOfBirth": "2007-08-03",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-7",
@@ -3447,7 +3447,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-9",
@@ -3458,7 +3458,7 @@
           "age": "",
           "dateOfBirth": "2006-07-21",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-10",
@@ -3469,7 +3469,7 @@
           "age": "",
           "dateOfBirth": "1998-12-20",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-11",
@@ -3480,7 +3480,7 @@
           "age": "",
           "dateOfBirth": "2001-01-09",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-19",
@@ -3491,7 +3491,7 @@
           "age": "",
           "dateOfBirth": "2005-07-24",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-21",
@@ -3502,7 +3502,7 @@
           "age": "",
           "dateOfBirth": "1999-05-25",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-25",
@@ -3513,16 +3513,9 @@
           "age": "",
           "dateOfBirth": "2006-11-14",
           "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official"
         }
-      ],
-      "refresh": {
-        "status": "stale",
-        "attemptedAt": "2026-12-08T16:50:55.722Z",
-        "errors": [
-          "Real Madrid CF: la web oficial no devolvió una plantilla completa"
-        ]
-      }
+      ]
     },
     "women": {
       "updatedAt": "2026-12-07T00:00:00.000Z",
@@ -3800,17 +3793,17 @@
       ],
       "refresh": {
         "status": "stale",
-        "attemptedAt": "2026-12-08T16:50:55.722Z",
+        "attemptedAt": "2026-12-08T17:35:06.753Z",
         "errors": [
-          "Real Madrid CF: This operation was aborted"
+          "Real Madrid CF: la web oficial no devolvió una plantilla completa"
         ]
       }
     }
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-08T16:50:55.722Z",
-    "freshParts": 2,
+    "attemptedAt": "2026-12-08T17:35:06.753Z",
+    "freshParts": 3,
     "totalParts": 6
   },
   "competition": {
@@ -3823,7 +3816,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-08T16:50:55.722Z"
+    "retrievedAt": "2026-12-08T17:35:06.753Z"
   },
   "standings": [
     {
