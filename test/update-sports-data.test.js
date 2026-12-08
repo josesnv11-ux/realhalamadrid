@@ -9,21 +9,37 @@ const {
   COMPETITIONS,
   buildCompetitionPayload,
   buildPayload,
+  canonicalPosition,
   collectAthleteNodes,
   currentSeasonStart,
+  espnDateWindows,
   isCompletedMatch,
   isRealMadrid,
+  loadCompetitionFromEspn,
   main,
   mapEspnAthlete,
   mapEspnEvent,
   mapFootballDataStanding,
+  mergeOfficialPlayers,
   mergePlayers,
+  parseOfficialSquad,
+  snapshotPlayers,
   splitMatches
 } = require("../scripts/update-sports-data");
 
 test("calcula la temporada europea sin fijar un año en el código", () => {
   assert.equal(currentSeasonStart(new Date("2026-08-01T00:00:00Z")), 2026);
   assert.equal(currentSeasonStart(new Date("2027-03-01T00:00:00Z")), 2026);
+});
+
+test("divide el calendario de ESPN en ventanas cortas para evitar respuestas 400", () => {
+  const windows = espnDateWindows(new Date("2026-12-07T12:00:00Z"));
+  assert.ok(windows.length >= 4);
+  for (const [from, to] of windows) {
+    const start = new Date(`${from.slice(0, 4)}-${from.slice(4, 6)}-${from.slice(6, 8)}T00:00:00Z`);
+    const end = new Date(`${to.slice(0, 4)}-${to.slice(4, 6)}-${to.slice(6, 8)}T00:00:00Z`);
+    assert.ok((end - start) / 86_400_000 <= 27);
+  }
 });
 
 test("normaliza una fila de football-data.org", () => {
@@ -96,6 +112,37 @@ test("construye de forma genérica las cuatro competiciones sin mezclar sus nomb
   assert.equal(result.availability, "available");
 });
 
+test("consulta ESPN por ventanas y construye Liga F sin un rango largo", async () => {
+  const urls = [];
+  const entries = Array.from({ length: 16 }, (_, index) => ({
+    team: { id: String(index + 1), displayName: index === 2 ? "Real Madrid" : `Equipo ${index + 1}` },
+    stats: [
+      { name: "rank", value: index + 1 }, { name: "gamesPlayed", value: 10 },
+      { name: "wins", value: 6 }, { name: "ties", value: 2 }, { name: "losses", value: 2 },
+      { name: "points", value: 20 }
+    ]
+  }));
+  const event = {
+    id: "women-match-1", date: "2026-12-12T18:00:00Z",
+    status: { type: { completed: false, name: "STATUS_SCHEDULED" } },
+    competitions: [{ competitors: [
+      { homeAway: "home", team: { displayName: "Real Madrid" } },
+      { homeAway: "away", team: { displayName: "Equipo 4" } }
+    ] }]
+  };
+  const customFetch = async (url) => {
+    urls.push(String(url));
+    const body = String(url).includes("/standings") ? { children: [{ entries }] } : { events: [event] };
+    return { ok: true, status: 200, statusText: "OK", json: async () => body };
+  };
+  const payload = await loadCompetitionFromEspn({ config: COMPETITIONS.ligaF, now: new Date("2026-12-07T12:00:00Z"), fetch: customFetch });
+  const scoreboardUrls = urls.filter((url) => url.includes("/scoreboard?dates="));
+  assert.ok(scoreboardUrls.length >= 4);
+  assert.equal(urls.some((url) => /dates=\d{8}-\d{8}/.test(url)), true);
+  assert.equal(payload.standings.length, 16);
+  assert.equal(payload.upcomingMatches[0].id, "women-match-1");
+});
+
 test("extrae jugadoras de una respuesta agrupada y conserva dorsal, posición y foto", () => {
   const response = {
     groups: [{ athletes: [{
@@ -112,6 +159,32 @@ test("extrae jugadoras de una respuesta agrupada y conserva dorsal, posición y 
   assert.equal(player.shirtNumber, "10");
   assert.equal(player.position, "Centrocampista");
   assert.equal(player.photo, "https://example.test/p1.png");
+});
+
+test("normaliza posiciones e incorpora foto ESPN predecible si falta headshot", () => {
+  const player = mapEspnAthlete({ id: "123", fullName: "Nombre Verificado", jersey: "4", position: { displayName: "Defence" } });
+  assert.equal(player.position, "Defensa");
+  assert.equal(player.photo, "https://a.espncdn.com/i/headshots/soccer/players/full/123.png");
+  assert.equal(canonicalPosition("Forward"), "Delantero/a");
+});
+
+test("extrae únicamente futbolistas de la plantilla oficial y excluye el cuerpo técnico", () => {
+  const html = `<main>Porteras 1 Frohms Portera 13 Laia Portera Defensas 2 Noe Defensa 3 Levels Defensa 4 S. Cristóbal Defensa 14 M. Méndez Defensa 19 Eva Navarro Defensa 21 Holmgaard Defensa 22 Andersson Defensa 23 Lakrar Defensa Centrocampistas 6 Toletti Centrocampista 8 Däbritz Centrocampista 15 Irune Centrocampista 16 Angeldahl Centrocampista 17 Andreia J. J. Centrocampista 20 Elisa Centrocampista 24 Caruso Centrocampista Delanteras 5 Pau C. Delantera 7 Keukelaar Delantera 9 Bruun Delantera 10 Athenea Delantera 11 Beerensteyn Delantera 12 Schröder Delantera 18 Linda C. Delantera Cuerpo técnico Pau Quesada Entrenador</main>`;
+  const players = parseOfficialSquad(html, "women");
+  assert.equal(players.length, 24);
+  assert.equal(players.some((player) => player.name === "Pau Quesada"), false);
+  assert.equal(players.find((player) => player.name === "Frohms").shirtNumber, "1");
+});
+
+test("la instantánea oficial filtra nombres ajenos y completa fotos por nombre o dorsal", () => {
+  const official = snapshotPlayers("men");
+  const merged = mergeOfficialPlayers(official, [
+    { name: "Thibaut Courtois", shirtNumber: "1", position: "Goalkeeper", photo: "https://example.test/courtois.png", nationality: "Bélgica" },
+    { name: "Jugador ajeno", shirtNumber: "99", position: "Defensa", photo: "https://example.test/ajeno.png" }
+  ]);
+  assert.equal(merged.length, official.length);
+  assert.equal(merged.some((player) => player.name === "Jugador ajeno"), false);
+  assert.equal(merged.find((player) => player.name === "Courtois").photo, "https://example.test/courtois.png");
 });
 
 test("fusiona fuentes de plantilla sin duplicar personas y completa la fotografía", () => {
