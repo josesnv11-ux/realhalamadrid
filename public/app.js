@@ -366,12 +366,33 @@
     return clean(name).split(" ").filter(Boolean).slice(0, 2).map((part) => part[0]).join("").toUpperCase() || "RM";
   }
 
+  function displayPosition(value) {
+    const position = normalizeText(value);
+    if (/goalkeeper|keeper|portero|portera|arquero|arquera/.test(position)) return "Portero/a";
+    if (/defender|defence|defensa|back/.test(position)) return "Defensa";
+    if (/midfielder|midfield|centrocampista|medio/.test(position)) return "Centrocampista";
+    if (/forward|attacker|striker|delantero|delantera|ataque/.test(position)) return "Delantero/a";
+    return clean(value) || "Posición no facilitada";
+  }
+
+  function displayNationality(value) {
+    const countries = {
+      spain: "España", spanish: "España", belgium: "Bélgica", belgian: "Bélgica",
+      germany: "Alemania", german: "Alemania", ukraine: "Ucrania", ukrainian: "Ucrania",
+      netherlands: "Países Bajos", dutch: "Países Bajos", france: "Francia", french: "Francia",
+      brazil: "Brasil", brazilian: "Brasil", portugal: "Portugal", portuguese: "Portugal",
+      england: "Inglaterra", english: "Inglaterra", sweden: "Suecia", swedish: "Suecia",
+      denmark: "Dinamarca", danish: "Dinamarca", scotland: "Escocia", scottish: "Escocia"
+    };
+    return countries[normalizeText(value)] || clean(value);
+  }
+
   function playerCard(player) {
     const name = clean(player.name || player.displayName);
     const photo = safeUrl(player.photo || player.headshot || player.image);
     const shirt = clean(player.shirtNumber || player.jersey || player.number);
-    const position = clean(player.position || "Posición no facilitada");
-    const details = [clean(player.nationality), clean(player.age ? `${player.age} años` : "")].filter(Boolean).join(" · ");
+    const position = displayPosition(player.position);
+    const details = [displayNationality(player.nationality), clean(player.age ? `${player.age} años` : "")].filter(Boolean).join(" · ");
     return `<article class="player-card"><div class="player-photo">${photo ? `<img src="${escapeHtml(photo)}" alt="${escapeHtml(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.innerHTML='<span>${escapeHtml(playerInitials(name))}</span>'">` : `<span>${escapeHtml(playerInitials(name))}</span>`}${shirt ? `<b aria-label="Dorsal ${escapeHtml(shirt)}">${escapeHtml(shirt)}</b>` : ""}</div><div class="player-info"><p>${escapeHtml(position)}</p><h3>${escapeHtml(name)}</h3>${details ? `<small>${escapeHtml(details)}</small>` : ""}</div></article>`;
   }
 
@@ -391,10 +412,6 @@
   function renderSquads() {
     const squad = state.sports?.squads?.[state.activeSquad] || {};
     renderSquadInto($("#squad-grid"), squad);
-    renderSquadInto($("#women-squad-inline"), state.sports?.squads?.women || {}, true);
-    const inlineSource = $("#women-squad-inline").previousElementSibling;
-    if (!inlineSource?.classList.contains("source-line")) $("#women-squad-inline").insertAdjacentHTML("beforebegin", `<p class="source-line">${squadSourceLine(state.sports?.squads?.women || {})}</p>`);
-    else inlineSource.innerHTML = squadSourceLine(state.sports?.squads?.women || {});
   }
 
   function renderArticle(slug) {
