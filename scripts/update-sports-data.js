@@ -10,6 +10,41 @@ const FOOTBALL_DATA_BASE = "https://api.football-data.org/v4";
 const ESPN_BASE = "https://site.api.espn.com/apis";
 const REQUEST_TIMEOUT_MS = 20_000;
 const REAL_MADRID_ESPN_ID = "86";
+const OFFICIAL_SQUAD_URLS = {
+  men: "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
+  women: "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla"
+};
+
+// Respaldo verificado contra las páginas oficiales el 7 de diciembre de 2026.
+// Solo se usa si la web oficial no responde; la siguiente ejecución vuelve a
+// intentar la lectura en vivo para que este bloque no sustituya la automatización.
+const OFFICIAL_SQUAD_SNAPSHOTS = {
+  men: [
+    [1, "Courtois", "Portero"], [13, "Lunin", "Portero"],
+    [2, "Asencio", "Defensa"], [3, "E. Militão", "Defensa"], [4, "Huijsen", "Defensa"],
+    [12, "Trent", "Defensa"], [16, "Konaté", "Defensa"], [17, "Cucurella", "Defensa"],
+    [18, "Á. Carreras", "Defensa"], [22, "Rüdiger", "Defensa"], [23, "F. Mendy", "Defensa"],
+    [24, "Dumfries", "Defensa"], [5, "Bellingham", "Centrocampista"],
+    [6, "Camavinga", "Centrocampista"], [8, "Valverde", "Centrocampista"],
+    [14, "Tchouameni", "Centrocampista"], [15, "Arda Güler", "Centrocampista"],
+    [20, "Bernardo", "Centrocampista"], [27, "Thiago", "Centrocampista"],
+    [7, "Vini Jr.", "Delantero"], [9, "Endrick", "Delantero"], [10, "Mbappé", "Delantero"],
+    [11, "Rodrygo", "Delantero"], [19, "C. Espí", "Delantero"], [21, "Brahim", "Delantero"],
+    [25, "Yan Diomande", "Delantero"]
+  ],
+  women: [
+    [1, "Frohms", "Portera"], [13, "Laia", "Portera"],
+    [2, "Noe", "Defensa"], [3, "Levels", "Defensa"], [4, "S. Cristóbal", "Defensa"],
+    [14, "M. Méndez", "Defensa"], [19, "Eva Navarro", "Defensa"], [21, "Holmgaard", "Defensa"],
+    [22, "Andersson", "Defensa"], [23, "Lakrar", "Defensa"], [6, "Toletti", "Centrocampista"],
+    [8, "Däbritz", "Centrocampista"], [15, "Irune", "Centrocampista"],
+    [16, "Angeldahl", "Centrocampista"], [17, "Andreia J. J.", "Centrocampista"],
+    [20, "Elisa", "Centrocampista"], [24, "Caruso", "Centrocampista"],
+    [5, "Pau C.", "Delantera"], [7, "Keukelaar", "Delantera"], [9, "Bruun", "Delantera"],
+    [10, "Athenea", "Delantera"], [11, "Beerensteyn", "Delantera"],
+    [12, "Schröder", "Delantera"], [18, "Linda C.", "Delantera"]
+  ]
+};
 
 const COMPETITIONS = {
   laliga: { key: "laliga", code: "PD", name: "LaLiga", country: "España", espnLeague: "esp.1", minTeams: 10, gender: "men" },
@@ -94,6 +129,25 @@ async function fetchJson(url, options = {}) {
     });
     if (!response.ok) throw new Error(`${response.status} ${response.statusText} al consultar ${url}`);
     return await response.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function fetchText(url, options = {}) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), options.timeoutMs || REQUEST_TIMEOUT_MS);
+  try {
+    const response = await (options.fetch || fetch)(url, {
+      headers: {
+        accept: "text/html,application/xhtml+xml",
+        "user-agent": "Mozilla/5.0 (compatible; RealHalaMadrid/2.1; +verified-sports-data)",
+        ...(options.headers || {})
+      },
+      signal: controller.signal
+    });
+    if (!response.ok) throw new Error(`${response.status} ${response.statusText} al consultar ${url}`);
+    return await response.text();
   } finally {
     clearTimeout(timer);
   }
@@ -331,18 +385,46 @@ async function loadCompetitionFromFootballData({ config, token, now = new Date()
 
 async function loadCompetitionFromEspn({ config, now = new Date(), fetch: customFetch }) {
   const season = currentSeasonStart(now);
-  const from = compactDate(addDays(now, -45));
-  const to = compactDate(addDays(now, 75));
   const standingsUrl = `${ESPN_BASE}/v2/sports/soccer/${config.espnLeague}/standings?region=es&lang=es&contentorigin=espn&isqualified=true&level=2&sort=rank:asc`;
-  const scoreboardUrl = `${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/scoreboard?dates=${from}-${to}&limit=300`;
-  const [standingBody, scoreboardBody] = await Promise.all([
-    fetchJson(standingsUrl, { fetch: customFetch }),
-    fetchJson(scoreboardUrl, { fetch: customFetch })
-  ]);
+  const standingBody = await fetchJson(standingsUrl, { fetch: customFetch });
+  const scoreboardBody = await loadEspnScoreboards({ config, now, fetch: customFetch });
   const standings = flattenStandingEntries(standingBody).map(mapEspnStanding);
   const matches = (scoreboardBody.events || []).map((event) => mapEspnEvent(event, config.name));
   if (standings.length < config.minTeams) throw new Error(`ESPN no devolvió una clasificación completa de ${config.name}`);
   return buildCompetitionPayload({ config, standings, matches, source: "ESPN", sourceUrl: `https://www.espn.com/soccer/league/_/name/${config.espnLeague}`, now, seasonStart: season });
+}
+
+function espnDateWindows(now = new Date(), daysBack = 45, daysAhead = 75, windowDays = 28) {
+  const windows = [];
+  let start = addDays(now, -daysBack);
+  const end = addDays(now, daysAhead);
+  while (start <= end) {
+    const windowEnd = new Date(Math.min(addDays(start, windowDays - 1).getTime(), end.getTime()));
+    windows.push([compactDate(start), compactDate(windowEnd)]);
+    start = addDays(windowEnd, 1);
+  }
+  return windows;
+}
+
+async function loadEspnScoreboards({ config, now = new Date(), fetch: customFetch }) {
+  const base = `${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/scoreboard`;
+  const results = await Promise.all(espnDateWindows(now).map(async ([from, to]) => {
+    try {
+      return await fetchJson(`${base}?dates=${from}-${to}&limit=100`, { fetch: customFetch });
+    } catch (error) {
+      return { events: [], error };
+    }
+  }));
+  const events = uniqueMatches(results.flatMap((body) => body.events || []).map((event) => ({
+    ...event,
+    utcDate: event.date,
+    homeTeam: event.competitions?.[0]?.competitors?.find((item) => item.homeAway === "home")?.team?.displayName,
+    awayTeam: event.competitions?.[0]?.competitors?.find((item) => item.homeAway === "away")?.team?.displayName
+  }))).map(({ utcDate, homeTeam, awayTeam, ...event }) => event);
+  if (events.length) return { events };
+  // ESPN rechaza en algunas ligas rangos largos o ventanas futuras. La llamada
+  // sin fechas sigue ofreciendo la jornada actual y evita dejar el bloque vacío.
+  return fetchJson(`${base}?limit=100`, { fetch: customFetch });
 }
 
 async function loadFromFootballData({ token, now = new Date(), fetch: customFetch } = {}) {
@@ -375,20 +457,128 @@ function collectAthleteNodes(node, result = [], seen = new Set()) {
 
 function mapEspnAthlete(athlete) {
   const nationality = athlete.citizenship || athlete.nationality || athlete.birthPlace?.country || {};
+  const id = clean(athlete.id);
   return {
-    id: clean(athlete.id), name: clean(athlete.fullName || athlete.displayName || athlete.shortName),
-    shirtNumber: clean(athlete.jersey || athlete.number), position: clean(athlete.position?.displayName || athlete.position?.name || athlete.position?.abbreviation),
+    id, name: clean(athlete.fullName || athlete.displayName || athlete.shortName),
+    shirtNumber: clean(athlete.jersey || athlete.number), position: canonicalPosition(athlete.position?.displayName || athlete.position?.name || athlete.position?.abbreviation),
     nationality: clean(typeof nationality === "string" ? nationality : nationality.displayName || nationality.name),
     age: toNumber(athlete.age, null), dateOfBirth: clean(athlete.dateOfBirth),
-    photo: clean(athlete.headshot?.href || athlete.headshot || athlete.image?.href),
+    photo: clean(athlete.headshot?.href || athlete.headshot || athlete.image?.href || (id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${id}.png` : "")),
     sourceId: "espn"
   };
 }
 
 function mapFootballDataPlayer(player) {
   return {
-    id: clean(player.id), name: clean(player.name), shirtNumber: clean(player.shirtNumber), position: clean(player.position),
+    id: clean(player.id), name: clean(player.name), shirtNumber: clean(player.shirtNumber), position: canonicalPosition(player.position),
     nationality: clean(player.nationality), age: null, dateOfBirth: clean(player.dateOfBirth), photo: "", sourceId: "football-data"
+  };
+}
+
+function canonicalPosition(value) {
+  const position = normalize(value);
+  if (/goalkeeper|keeper|portero|portera|arquero|arquera/.test(position)) return "Portero/a";
+  if (/defender|defence|defensa|back/.test(position)) return "Defensa";
+  if (/midfielder|midfield|centrocampista|medio/.test(position)) return "Centrocampista";
+  if (/forward|attacker|striker|delantero|delantera|ataque/.test(position)) return "Delantero/a";
+  return clean(value);
+}
+
+function decodeHtml(value) {
+  const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+  return String(value || "")
+    .replace(/&#(x?[0-9a-f]+);/gi, (_, code) => String.fromCodePoint(code[0].toLowerCase() === "x" ? parseInt(code.slice(1), 16) : parseInt(code, 10)))
+    .replace(/&([a-z]+);/gi, (match, name) => named[name.toLowerCase()] ?? match);
+}
+
+function visibleText(html) {
+  return clean(decodeHtml(String(html || "")
+    .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")));
+}
+
+function snapshotPlayers(gender) {
+  return OFFICIAL_SQUAD_SNAPSHOTS[gender].map(([shirtNumber, name, position]) => ({
+    id: `official-${gender}-${shirtNumber}`,
+    name,
+    shirtNumber: String(shirtNumber),
+    position: canonicalPosition(position),
+    nationality: "",
+    age: null,
+    dateOfBirth: "",
+    photo: "",
+    sourceId: "realmadrid-official-snapshot"
+  }));
+}
+
+function parseOfficialSquad(html, gender) {
+  const text = visibleText(html);
+  const headings = gender === "women"
+    ? [["Porteras", "Defensas", "Portera"], ["Defensas", "Centrocampistas", "Defensa"], ["Centrocampistas", "Delanteras", "Centrocampista"], ["Delanteras", "Cuerpo técnico", "Delantera"]]
+    : [["Porteros", "Defensas", "Portero"], ["Defensas", "Centrocampistas", "Defensa"], ["Centrocampistas", "Delanteros", "Centrocampista"], ["Delanteros", "Cuerpo técnico", "Delantero"]];
+  const players = [];
+  for (const [startLabel, endLabel, position] of headings) {
+    const start = text.indexOf(startLabel);
+    const end = text.indexOf(endLabel, start + startLabel.length);
+    if (start < 0 || end < 0) continue;
+    const block = text.slice(start + startLabel.length, end).trim();
+    const pattern = new RegExp(`(\\d{1,2})\\s+(.+?)\\s+${position}(?=\\s+\\d{1,2}\\s+|$)`, "g");
+    for (const match of block.matchAll(pattern)) {
+      players.push({
+        id: `official-${gender}-${match[1]}`,
+        name: clean(match[2]),
+        shirtNumber: match[1],
+        position: canonicalPosition(position),
+        nationality: "",
+        age: null,
+        dateOfBirth: "",
+        photo: "",
+        sourceId: "realmadrid-official"
+      });
+    }
+  }
+  return mergePlayers(players);
+}
+
+function namesMatch(official, candidate) {
+  const a = normalize(official.name).replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+  const b = normalize(candidate.name).replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+  if (!a.length || !b.length) return false;
+  const aa = a.join(" ");
+  const bb = b.join(" ");
+  if (aa === bb || (aa.length >= 5 && bb.includes(aa)) || (bb.length >= 5 && aa.includes(bb))) return true;
+  const shared = a.filter((token) => token.length >= 4 && b.includes(token));
+  return shared.length > 0;
+}
+
+function mergeOfficialPlayers(officialPlayers, ...supportingLists) {
+  const supporting = supportingLists.flat().filter(Boolean);
+  return officialPlayers.map((official) => {
+    const match = supporting.find((candidate) => namesMatch(official, candidate))
+      || supporting.find((candidate) => clean(candidate.shirtNumber) === clean(official.shirtNumber)
+        && canonicalPosition(candidate.position) === canonicalPosition(official.position));
+    return {
+      ...(match || {}),
+      ...official,
+      nationality: clean(match?.nationality),
+      age: match?.age ?? null,
+      dateOfBirth: clean(match?.dateOfBirth),
+      photo: clean(match?.photo)
+    };
+  });
+}
+
+async function loadOfficialSquad({ gender, now = new Date(), fetch: customFetch }) {
+  const url = OFFICIAL_SQUAD_URLS[gender];
+  const html = await fetchText(url, { fetch: customFetch });
+  const players = parseOfficialSquad(html, gender);
+  if (players.length < 20) throw new Error("la web oficial no devolvió una plantilla completa");
+  return {
+    updatedAt: now.toISOString(),
+    availability: "available",
+    source: { name: "Real Madrid CF", url, retrievedAt: now.toISOString() },
+    players
   };
 }
 
@@ -400,7 +590,7 @@ function mergePlayers(...lists) {
     const existing = merged.get(key) || {};
     merged.set(key, Object.fromEntries(Object.entries({ ...existing, ...player }).map(([field, value]) => [field, value || existing[field] || ""])));
   }
-  const positionOrder = { goalkeeper: 1, portero: 1, defender: 2, defensa: 2, midfielder: 3, centrocampista: 3, midfield: 3, attacker: 4, delantero: 4, forward: 4 };
+  const positionOrder = { goalkeeper: 1, portero: 1, "portero/a": 1, defender: 2, defence: 2, defensa: 2, midfielder: 3, centrocampista: 3, midfield: 3, attacker: 4, delantero: 4, delantera: 4, "delantero/a": 4, forward: 4 };
   return [...merged.values()].sort((a, b) => (positionOrder[normalize(a.position)] || 9) - (positionOrder[normalize(b.position)] || 9) || toNumber(a.shirtNumber, 999) - toNumber(b.shirtNumber, 999) || a.name.localeCompare(b.name, "es"));
 }
 
@@ -415,7 +605,8 @@ async function findEspnRealMadridTeamId(config, customFetch) {
 async function loadEspnSquad({ config, now = new Date(), fetch: customFetch }) {
   const teamId = await findEspnRealMadridTeamId(config, customFetch);
   const body = await fetchJson(`${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/teams/${teamId}/roster?region=es&lang=es`, { fetch: customFetch });
-  const players = mergePlayers(collectAthleteNodes(body).map(mapEspnAthlete));
+  const players = mergePlayers(collectAthleteNodes(body).map(mapEspnAthlete))
+    .filter((player) => canonicalPosition(player.position) && clean(player.name).length >= 3);
   if (players.length < 10) throw new Error(`ESPN no devolvió una plantilla completa para ${config.gender === "women" ? "el femenino" : "el masculino"}`);
   return { updatedAt: now.toISOString(), availability: "available", source: { name: "ESPN", url: `https://www.espn.com/soccer/team/squad/_/id/${teamId}`, retrievedAt: now.toISOString() }, players };
 }
@@ -499,14 +690,34 @@ async function updateSquad(gender, { existing, competition, token, now, fetch: c
     try { footballDataSquad = await loadFootballDataSquad({ competition, token, now, fetch: customFetch }); }
     catch (error) { errors.push(`football-data.org: ${error.message}`); }
   }
+  let espnSquad = null;
+  try { espnSquad = await loadEspnSquad({ config: gender === "women" ? COMPETITIONS.ligaF : COMPETITIONS.laliga, now, fetch: customFetch }); }
+  catch (error) { errors.push(`ESPN: ${error.message}`); }
+
   try {
-    const espnSquad = await loadEspnSquad({ config: gender === "women" ? COMPETITIONS.ligaF : COMPETITIONS.laliga, now, fetch: customFetch });
-    if (footballDataSquad) {
-      return { ...espnSquad, source: { name: "football-data.org + ESPN", url: "https://www.football-data.org/", retrievedAt: now.toISOString() }, players: mergePlayers(footballDataSquad.players, espnSquad.players) };
-    }
-    return espnSquad;
-  } catch (error) { errors.push(`ESPN: ${error.message}`); }
+    const official = await loadOfficialSquad({ gender, now, fetch: customFetch });
+    return {
+      ...official,
+      source: { ...official.source, name: `Real Madrid CF${footballDataSquad || espnSquad ? " + datos biográficos de proveedores deportivos" : ""}` },
+      players: mergeOfficialPlayers(official.players, footballDataSquad?.players || [], espnSquad?.players || [])
+    };
+  } catch (error) { errors.push(`Real Madrid CF: ${error.message}`); }
+
+  // La lista oficial verificada evita mostrar futbolistas de filiales, cuerpos
+  // técnicos o plantillas antiguas si un proveedor devuelve nodos mezclados.
+  const snapshot = snapshotPlayers(gender);
+  if (snapshot.length >= 20) {
+    console.warn(`Plantilla ${gender}: se usa la instantánea oficial verificada. ${errors.join(" | ")}`);
+    return {
+      updatedAt: "2026-12-07T00:00:00.000Z",
+      availability: "stale",
+      source: { name: "Real Madrid CF (instantánea oficial verificada)", url: OFFICIAL_SQUAD_URLS[gender], retrievedAt: "2026-12-07T00:00:00.000Z" },
+      players: mergeOfficialPlayers(snapshot, footballDataSquad?.players || [], espnSquad?.players || []),
+      refresh: { status: "stale", attemptedAt: now.toISOString(), errors }
+    };
+  }
   if (footballDataSquad) return footballDataSquad;
+  if (espnSquad) return espnSquad;
   console.warn(`Plantilla ${gender}: se conserva la última instantánea válida. ${errors.join(" | ")}`);
   return staleCopy(existing, now, errors);
 }
@@ -569,7 +780,9 @@ module.exports = {
   buildPayload,
   collectAthleteNodes,
   collectTeamNodes,
+  canonicalPosition,
   currentSeasonStart,
+  espnDateWindows,
   flattenStandingEntries,
   isCompletedMatch,
   isRealMadrid,
@@ -584,6 +797,9 @@ module.exports = {
   mapFootballDataMatch,
   mapFootballDataPlayer,
   mapFootballDataStanding,
+  mergeOfficialPlayers,
   mergePlayers,
+  parseOfficialSquad,
+  snapshotPlayers,
   splitMatches
 };
