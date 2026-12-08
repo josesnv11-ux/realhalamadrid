@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T01:59:52.527Z",
+  "updatedAt": "2026-12-08T02:07:52.097Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T01:59:52.527Z",
+      "updatedAt": "2026-12-08T02:07:52.097Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T01:59:52.527Z"
+        "retrievedAt": "2026-12-08T02:07:52.097Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T01:59:52.527Z",
+        "attemptedAt": "2026-12-08T02:07:52.097Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-08T01:59:52.527Z",
+      "updatedAt": "2026-12-08T02:07:52.097Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T01:59:52.527Z"
+        "retrievedAt": "2026-12-08T02:07:52.097Z"
       },
       "standings": [
         {
@@ -3160,7 +3160,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-08T01:59:52.527Z",
+        "attemptedAt": "2026-12-08T02:07:52.097Z",
         "errors": []
       }
     },
@@ -3185,7 +3185,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T01:59:52.527Z",
+        "attemptedAt": "2026-12-08T02:07:52.097Z",
         "errors": [
           "ESPN: 400 Bad Request al consultar https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=20261024-20270221&limit=300"
         ]
@@ -3212,7 +3212,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-08T01:59:52.527Z",
+        "attemptedAt": "2026-12-08T02:07:52.097Z",
         "errors": [
           "ESPN: 400 Bad Request al consultar https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.wchampions/scoreboard?dates=20261024-20270221&limit=300"
         ]
@@ -3221,12 +3221,12 @@
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-08T01:59:52.527Z",
+      "updatedAt": "2026-12-08T02:07:52.097Z",
       "availability": "available",
       "source": {
         "name": "football-data.org + ESPN",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-08T01:59:52.527Z"
+        "retrievedAt": "2026-12-08T02:07:52.097Z"
       },
       "players": [
         {
@@ -3661,12 +3661,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-08T01:59:52.527Z",
+      "updatedAt": "2026-12-08T02:07:52.097Z",
       "availability": "available",
       "source": {
         "name": "ESPN",
         "url": "https://www.espn.com/soccer/team/squad/_/id/21128",
-        "retrievedAt": "2026-12-08T01:59:52.527Z"
+        "retrievedAt": "2026-12-08T02:07:52.097Z"
       },
       "players": [
         {
@@ -4026,7 +4026,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-08T01:59:52.527Z",
+    "attemptedAt": "2026-12-08T02:07:52.097Z",
     "freshParts": 4,
     "totalParts": 6
   },
@@ -4040,7 +4040,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-08T01:59:52.527Z"
+    "retrievedAt": "2026-12-08T02:07:52.097Z"
   },
   "standings": [
     {
