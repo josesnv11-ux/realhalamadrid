@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-4180f16241",
+    "slug": "el-real-madrid-afronta-un-reto-historico-en-laliga-tras-el-tropiezo-en-san-mames",
+    "title": "El Real Madrid afronta un reto histórico en LaLiga tras el tropiezo en San Mamés",
+    "summary": "El Real Madrid se encuentra a ocho puntos del líder tras 16 partidos, una distancia que ningún equipo ha remontado en la historia de LaLiga a estas alturas del campeonato.",
+    "paragraphs": [
+      "El tropiezo del Real Madrid ante el Athletic en San Mamés deja al equipo dirigido por Mourinho ante una situación inédita en la historia de LaLiga. Ningún conjunto ha logrado ganar el campeonato tras verse a ocho puntos o más del líder después de haber disputado 16 partidos.",
+      "A falta de 22 encuentros para el final, el conjunto blanco necesita mejorar sus resultados y esperar que el líder ceda puntos. En lo que va de siglo, el Madrid se ha encontrado en esta misma situación en cuatro ocasiones, finalizando segundo en las temporadas 2005/06, 2008/09 y 2012/13, y tercero en la 2017/18, con el Barcelona como campeón en todas ellas.",
+      "El margen de la distancia actual se complica debido a la dinámica del Barcelona, que prácticamente cuenta sus partidos por victorias y solo ha perdido un encuentro en todo el campeonato ante el Real Madrid. Para los blancos, el objetivo inmediato es empezar a recortar puntos en los partidos que le quedan hasta final de año frente a Osasuna y Deportivo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-08T06:45:09.000Z",
+    "publishedAt": "2026-12-08T06:45:09.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/real-madrid-remontada-imposible.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/real-madrid-remontada-imposible.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-896efc7297",
+    "slug": "el-real-madrid-busca-la-estabilidad-tras-las-dudas-en-las-alineaciones",
+    "title": "El Real Madrid busca la estabilidad tras las dudas en las alineaciones",
+    "summary": "El equipo blanco atraviesa un periodo de dudas tácticas tras la derrota ante el Alavés y el empate en San Mamés, con cambios en el once inicial que han afectado el protagonismo de jugadores como Bernardo Silva y Yan Diomande.",
+    "paragraphs": [
+      "El Real Madrid recuperó la confianza tras vencer en el Camp Nou y encadenar diez triunfos consecutivos, una racha que se cortó con la derrota frente al Alavés y el posterior empate en San Mamés contra el Athletic.",
+      "Jugadores como Bernardo Silva y Yan Diomande habían ganado peso y se habían asentado en el once tras la remontada en Roma, pero en los últimos encuentros han perdido protagonismo debido a las rotaciones y decisiones tácticas del técnico, que en San Mamés optó por alinear a Camavinga y Tchouaméni en el centro del campo.",
+      "Por su parte, Arda Güler se ha ganado un puesto en los planes del entrenador y ha mostrado mayor influencia jugando como organizador, mientras que Yan Diomande ha tenido que adaptarse a la banda derecha tras la vuelta de Vinicius, después de brillar previamente en el costado izquierdo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-08T06:27:23.000Z",
+    "publishedAt": "2026-12-08T06:27:23.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/madrid-jugones-dejo-escapar-mourinho.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/madrid-jugones-dejo-escapar-mourinho.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-3e50db269f",
     "slug": "analizan-la-situacion-de-vinicius-y-su-impacto-en-el-real-madrid",
     "title": "Analizan la situación de Vinicius y su impacto en el Real Madrid",
@@ -14,7 +76,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-07T21:57:51.000Z",
     "publishedAt": "2026-12-07T21:57:51.000Z",
     "sourceName": "Real Madrid // marca",
