@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T18:00:44.136Z",
+  "updatedAt": "2026-12-09T19:49:00.764Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-09T18:00:44.136Z",
+      "updatedAt": "2026-12-09T19:49:00.764Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-09T18:00:44.136Z"
+        "retrievedAt": "2026-12-09T19:49:00.764Z"
       },
       "standings": [
         {
@@ -99,6 +99,22 @@
         },
         {
           "position": 6,
+          "teamId": "77",
+          "team": "Athletic Club",
+          "shortName": "Athletic",
+          "crest": "https://crests.football-data.org/77.png",
+          "played": 15,
+          "won": 6,
+          "drawn": 5,
+          "lost": 4,
+          "goalsFor": 22,
+          "goalsAgainst": 16,
+          "goalDifference": 6,
+          "points": 23,
+          "form": ""
+        },
+        {
+          "position": 7,
           "teamId": "92",
           "team": "Real Sociedad de Fútbol",
           "shortName": "Real Sociedad",
@@ -114,7 +130,7 @@
           "form": ""
         },
         {
-          "position": 7,
+          "position": 8,
           "teamId": "94",
           "team": "Villarreal CF",
           "shortName": "Villarreal",
@@ -127,22 +143,6 @@
           "goalsAgainst": 20,
           "goalDifference": 4,
           "points": 21,
-          "form": ""
-        },
-        {
-          "position": 8,
-          "teamId": "77",
-          "team": "Athletic Club",
-          "shortName": "Athletic",
-          "crest": "https://crests.football-data.org/77.png",
-          "played": 14,
-          "won": 5,
-          "drawn": 5,
-          "lost": 4,
-          "goalsFor": 20,
-          "goalsAgainst": 16,
-          "goalDifference": 4,
-          "points": 20,
           "form": ""
         },
         {
@@ -215,13 +215,13 @@
           "team": "Rayo Vallecano de Madrid",
           "shortName": "Rayo Vallecano",
           "crest": "https://crests.football-data.org/87.png",
-          "played": 14,
+          "played": 15,
           "won": 5,
           "drawn": 3,
-          "lost": 6,
+          "lost": 7,
           "goalsFor": 18,
-          "goalsAgainst": 23,
-          "goalDifference": -5,
+          "goalsAgainst": 25,
+          "goalDifference": -7,
           "points": 18,
           "form": ""
         },
@@ -858,7 +858,7 @@
           "matchday": 8,
           "stage": "REGULAR_SEASON",
           "venue": "",
-          "status": "CANCELLED",
+          "status": "IN_PLAY",
           "completed": false,
           "homeTeam": "Rayo Vallecano de Madrid",
           "awayTeam": "Athletic Club",
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-09T18:00:44.136Z",
+        "attemptedAt": "2026-12-09T19:49:00.764Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-09T18:00:44.136Z",
+      "updatedAt": "2026-12-09T19:49:00.764Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-09T18:00:44.136Z"
+        "retrievedAt": "2026-12-09T19:49:00.764Z"
       },
       "standings": [
         {
@@ -1541,34 +1541,18 @@
           "team": "Como 1907",
           "shortName": "Como 1907",
           "crest": "https://crests.football-data.org/7397.png",
-          "played": 6,
+          "played": 5,
           "won": 4,
-          "drawn": 1,
+          "drawn": 0,
           "lost": 1,
           "goalsFor": 20,
           "goalsAgainst": 6,
           "goalDifference": 14,
-          "points": 13,
+          "points": 12,
           "form": ""
         },
         {
           "position": 5,
-          "teamId": "90",
-          "team": "Real Betis Balompié",
-          "shortName": "Real Betis",
-          "crest": "https://crests.football-data.org/90.png",
-          "played": 6,
-          "won": 4,
-          "drawn": 1,
-          "lost": 1,
-          "goalsFor": 10,
-          "goalsAgainst": 6,
-          "goalDifference": 4,
-          "points": 13,
-          "form": ""
-        },
-        {
-          "position": 6,
           "teamId": "64",
           "team": "Liverpool FC",
           "shortName": "Liverpool",
@@ -1580,6 +1564,22 @@
           "goalsFor": 17,
           "goalsAgainst": 10,
           "goalDifference": 7,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "position": 6,
+          "teamId": "90",
+          "team": "Real Betis Balompié",
+          "shortName": "Real Betis",
+          "crest": "https://crests.football-data.org/90.png",
+          "played": 5,
+          "won": 4,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "goalDifference": 4,
           "points": 12,
           "form": ""
         },
@@ -1809,22 +1809,6 @@
         },
         {
           "position": 21,
-          "teamId": "1887",
-          "team": "FK Shakhtar Donetsk",
-          "shortName": "Shaktar",
-          "crest": "https://crests.football-data.org/1887.png",
-          "played": 6,
-          "won": 2,
-          "drawn": 1,
-          "lost": 3,
-          "goalsFor": 5,
-          "goalsAgainst": 5,
-          "goalDifference": 0,
-          "points": 7,
-          "form": ""
-        },
-        {
-          "position": 22,
           "teamId": "5720",
           "team": "Viking FK",
           "shortName": "Viking",
@@ -1840,7 +1824,7 @@
           "form": ""
         },
         {
-          "position": 23,
+          "position": 22,
           "teamId": "113",
           "team": "SSC Napoli",
           "shortName": "Napoli",
@@ -1856,7 +1840,7 @@
           "form": ""
         },
         {
-          "position": 24,
+          "position": 23,
           "teamId": "721",
           "team": "RB Leipzig",
           "shortName": "RB Leipzig",
@@ -1872,7 +1856,7 @@
           "form": ""
         },
         {
-          "position": 25,
+          "position": 24,
           "teamId": "5721",
           "team": "FK Bodø/Glimt",
           "shortName": "Bodø/Glimt",
@@ -1888,7 +1872,7 @@
           "form": ""
         },
         {
-          "position": 26,
+          "position": 25,
           "teamId": "100",
           "team": "AS Roma",
           "shortName": "Roma",
@@ -1904,7 +1888,7 @@
           "form": ""
         },
         {
-          "position": 27,
+          "position": 26,
           "teamId": "2016",
           "team": "LASK Linz",
           "shortName": "LASK",
@@ -1920,7 +1904,7 @@
           "form": ""
         },
         {
-          "position": 28,
+          "position": 27,
           "teamId": "503",
           "team": "FC Porto",
           "shortName": "Porto",
@@ -1933,6 +1917,22 @@
           "goalsAgainst": 7,
           "goalDifference": 0,
           "points": 6,
+          "form": ""
+        },
+        {
+          "position": 28,
+          "teamId": "1887",
+          "team": "FK Shakhtar Donetsk",
+          "shortName": "Shaktar",
+          "crest": "https://crests.football-data.org/1887.png",
+          "played": 5,
+          "won": 1,
+          "drawn": 1,
+          "lost": 3,
+          "goalsFor": 4,
+          "goalsAgainst": 5,
+          "goalDifference": -1,
+          "points": 4,
           "form": ""
         },
         {
@@ -2053,18 +2053,52 @@
           "team": "ŠK Slovan Bratislava",
           "shortName": "Sl. Bratislava",
           "crest": "https://crests.football-data.org/7509.png",
-          "played": 6,
+          "played": 5,
           "won": 0,
           "drawn": 0,
-          "lost": 6,
+          "lost": 5,
           "goalsFor": 1,
-          "goalsAgainst": 20,
-          "goalDifference": -19,
+          "goalsAgainst": 19,
+          "goalDifference": -18,
           "points": 0,
           "form": ""
         }
       ],
       "recentResults": [
+        {
+          "id": "575423",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 6,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "ŠK Slovan Bratislava",
+          "awayTeam": "FK Shakhtar Donetsk",
+          "homeCrest": "https://crests.football-data.org/7509.png",
+          "awayCrest": "https://crests.football-data.org/1887.png",
+          "homeScore": 0,
+          "awayScore": 3,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575422",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 6,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Real Betis Balompié",
+          "awayTeam": "Como 1907",
+          "homeCrest": "https://crests.football-data.org/90.png",
+          "awayCrest": "https://crests.football-data.org/7397.png",
+          "homeScore": 0,
+          "awayScore": 0,
+          "sourceUrl": "https://www.football-data.org/"
+        },
         {
           "id": "575421",
           "utcDate": "2026-12-08T20:00:00Z",
@@ -2540,77 +2574,9 @@
           "homeScore": 4,
           "awayScore": 1,
           "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575393",
-          "utcDate": "2026-11-04T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 4,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "Racing Club de Lens",
-          "awayTeam": "Como 1907",
-          "homeCrest": "https://crests.football-data.org/546.png",
-          "awayCrest": "https://crests.football-data.org/7397.png",
-          "homeScore": 1,
-          "awayScore": 9,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575392",
-          "utcDate": "2026-11-04T20:00:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 4,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "FC Porto",
-          "awayTeam": "SSC Napoli",
-          "homeCrest": "https://crests.football-data.org/503.png",
-          "awayCrest": "https://crests.football-data.org/113.png",
-          "homeScore": 4,
-          "awayScore": 1,
-          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "upcomingMatches": [
-        {
-          "id": "575422",
-          "utcDate": "2026-12-09T17:45:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "Real Betis Balompié",
-          "awayTeam": "Como 1907",
-          "homeCrest": "https://crests.football-data.org/90.png",
-          "awayCrest": "https://crests.football-data.org/7397.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "575423",
-          "utcDate": "2026-12-09T17:45:00Z",
-          "competition": "UEFA Champions League",
-          "matchday": 6,
-          "stage": "LEAGUE_STAGE",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "ŠK Slovan Bratislava",
-          "awayTeam": "FK Shakhtar Donetsk",
-          "homeCrest": "https://crests.football-data.org/7509.png",
-          "awayCrest": "https://crests.football-data.org/1887.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
         {
           "id": "575280",
           "utcDate": "2026-12-09T20:00:00Z",
@@ -3086,6 +3052,40 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575289",
+          "utcDate": "2027-01-27T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 8,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "FC Barcelona",
+          "awayTeam": "Como 1907",
+          "homeCrest": "https://crests.football-data.org/81.png",
+          "awayCrest": "https://crests.football-data.org/7397.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "575291",
+          "utcDate": "2027-01-27T20:00:00Z",
+          "competition": "UEFA Champions League",
+          "matchday": 8,
+          "stage": "LEAGUE_STAGE",
+          "venue": "",
+          "status": "TIMED",
+          "completed": false,
+          "homeTeam": "Club Atlético de Madrid",
+          "awayTeam": "Fenerbahçe SK",
+          "homeCrest": "https://crests.football-data.org/78.png",
+          "awayCrest": "https://crests.football-data.org/613.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "realMadrid": {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-09T18:00:44.136Z",
+        "attemptedAt": "2026-12-09T19:49:00.764Z",
         "errors": []
       }
     },
@@ -3168,7 +3168,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-09T18:00:44.136Z",
+        "attemptedAt": "2026-12-09T19:49:00.764Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
@@ -3195,7 +3195,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-09T18:00:44.136Z",
+        "attemptedAt": "2026-12-09T19:49:00.764Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
@@ -3204,12 +3204,12 @@
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-09T18:00:44.136Z",
+      "updatedAt": "2026-12-09T19:49:00.764Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-09T18:00:44.136Z"
+        "retrievedAt": "2026-12-09T19:49:00.764Z"
       },
       "players": [
         {
@@ -3501,12 +3501,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-09T18:00:44.136Z",
+      "updatedAt": "2026-12-09T19:49:00.764Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-09T18:00:44.136Z"
+        "retrievedAt": "2026-12-09T19:49:00.764Z"
       },
       "players": [
         {
@@ -3778,7 +3778,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-09T18:00:44.136Z",
+    "attemptedAt": "2026-12-09T19:49:00.764Z",
     "freshParts": 4,
     "totalParts": 6
   },
@@ -3792,7 +3792,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-09T18:00:44.136Z"
+    "retrievedAt": "2026-12-09T19:49:00.764Z"
   },
   "standings": [
     {
@@ -3877,6 +3877,22 @@
     },
     {
       "position": 6,
+      "teamId": "77",
+      "team": "Athletic Club",
+      "shortName": "Athletic",
+      "crest": "https://crests.football-data.org/77.png",
+      "played": 15,
+      "won": 6,
+      "drawn": 5,
+      "lost": 4,
+      "goalsFor": 22,
+      "goalsAgainst": 16,
+      "goalDifference": 6,
+      "points": 23,
+      "form": ""
+    },
+    {
+      "position": 7,
       "teamId": "92",
       "team": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
@@ -3892,7 +3908,7 @@
       "form": ""
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "94",
       "team": "Villarreal CF",
       "shortName": "Villarreal",
@@ -3905,22 +3921,6 @@
       "goalsAgainst": 20,
       "goalDifference": 4,
       "points": 21,
-      "form": ""
-    },
-    {
-      "position": 8,
-      "teamId": "77",
-      "team": "Athletic Club",
-      "shortName": "Athletic",
-      "crest": "https://crests.football-data.org/77.png",
-      "played": 14,
-      "won": 5,
-      "drawn": 5,
-      "lost": 4,
-      "goalsFor": 20,
-      "goalsAgainst": 16,
-      "goalDifference": 4,
-      "points": 20,
       "form": ""
     },
     {
@@ -3993,13 +3993,13 @@
       "team": "Rayo Vallecano de Madrid",
       "shortName": "Rayo Vallecano",
       "crest": "https://crests.football-data.org/87.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 3,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 18,
-      "goalsAgainst": 23,
-      "goalDifference": -5,
+      "goalsAgainst": 25,
+      "goalDifference": -7,
       "points": 18,
       "form": ""
     },
@@ -4636,7 +4636,7 @@
       "matchday": 8,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "CANCELLED",
+      "status": "IN_PLAY",
       "completed": false,
       "homeTeam": "Rayo Vallecano de Madrid",
       "awayTeam": "Athletic Club",
