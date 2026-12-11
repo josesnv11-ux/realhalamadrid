@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T20:03:11.748Z",
+  "updatedAt": "2026-12-11T21:43:43.105Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-11T20:03:11.748Z",
+      "updatedAt": "2026-12-11T21:43:43.105Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-11T20:03:11.748Z"
+        "retrievedAt": "2026-12-11T21:43:43.105Z"
       },
       "standings": [
         {
@@ -852,23 +852,6 @@
       ],
       "upcomingMatches": [
         {
-          "id": "564783",
-          "utcDate": "2026-12-11T20:00:00Z",
-          "competition": "Primera Division",
-          "matchday": 16,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "Elche CF",
-          "awayTeam": "Sevilla FC",
-          "homeCrest": "https://crests.football-data.org/285.png",
-          "awayCrest": "https://crests.football-data.org/559.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
           "id": "564782",
           "utcDate": "2026-12-12T13:00:00Z",
           "competition": "Primera Division",
@@ -1360,6 +1343,23 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564808",
+          "utcDate": "2027-01-10T00:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 19,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Athletic Club",
+          "awayTeam": "Villarreal CF",
+          "homeCrest": "https://crests.football-data.org/77.png",
+          "awayCrest": "https://crests.football-data.org/94.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "realMadrid": {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-11T20:03:11.748Z",
+        "attemptedAt": "2026-12-11T21:43:43.105Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-11T20:03:11.748Z",
+      "updatedAt": "2026-12-11T21:43:43.105Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-11T20:03:11.748Z"
+        "retrievedAt": "2026-12-11T21:43:43.105Z"
       },
       "standings": [
         {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-11T20:03:11.748Z",
+        "attemptedAt": "2026-12-11T21:43:43.105Z",
         "errors": []
       }
     },
@@ -3168,7 +3168,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-11T20:03:11.748Z",
+        "attemptedAt": "2026-12-11T21:43:43.105Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
@@ -3195,7 +3195,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-11T20:03:11.748Z",
+        "attemptedAt": "2026-12-11T21:43:43.105Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
@@ -3204,12 +3204,12 @@
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-11T20:03:11.748Z",
+      "updatedAt": "2026-12-11T21:43:43.105Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-11T20:03:11.748Z"
+        "retrievedAt": "2026-12-11T21:43:43.105Z"
       },
       "players": [
         {
@@ -3501,12 +3501,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-11T20:03:11.748Z",
+      "updatedAt": "2026-12-11T21:43:43.105Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-11T20:03:11.748Z"
+        "retrievedAt": "2026-12-11T21:43:43.105Z"
       },
       "players": [
         {
@@ -3778,7 +3778,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-11T20:03:11.748Z",
+    "attemptedAt": "2026-12-11T21:43:43.105Z",
     "freshParts": 4,
     "totalParts": 6
   },
@@ -3792,7 +3792,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-11T20:03:11.748Z"
+    "retrievedAt": "2026-12-11T21:43:43.105Z"
   },
   "standings": [
     {
@@ -4630,23 +4630,6 @@
   ],
   "upcomingMatches": [
     {
-      "id": "564783",
-      "utcDate": "2026-12-11T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "TIMED",
-      "completed": false,
-      "homeTeam": "Elche CF",
-      "awayTeam": "Sevilla FC",
-      "homeCrest": "https://crests.football-data.org/285.png",
-      "awayCrest": "https://crests.football-data.org/559.png",
-      "homeScore": null,
-      "awayScore": null,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
       "id": "564782",
       "utcDate": "2026-12-12T13:00:00Z",
       "competition": "Primera Division",
@@ -5135,6 +5118,23 @@
       "awayTeam": "Deportivo Alavés",
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/263.png",
+      "homeScore": null,
+      "awayScore": null,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564808",
+      "utcDate": "2027-01-10T00:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "SCHEDULED",
+      "completed": false,
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Villarreal CF",
+      "homeCrest": "https://crests.football-data.org/77.png",
+      "awayCrest": "https://crests.football-data.org/94.png",
       "homeScore": null,
       "awayScore": null,
       "sourceUrl": "https://www.football-data.org/"
