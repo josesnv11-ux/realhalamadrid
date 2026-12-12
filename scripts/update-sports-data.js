@@ -502,15 +502,54 @@ async function goalLeagueId({ config, headers, fetch: customFetch }) {
 }
 function goalStanding(row) {
   return {
-    position: toNumber(row.overallLeaguePosition), teamId: clean(row.team?.id),
-    team: clean(row.team?.name), shortName: clean(row.team?.shortName || row.team?.name),
-    crest: clean(row.team?.logo || row.team?.logoUrl || row.team?.crest),
+    position: toNumber(row.overallLeaguePosition), teamId: clean(row.team?.id ?? row.teamId),
+    team: clean(row.team?.name ?? row.teamName), shortName: clean(row.team?.shortName ?? row.teamShortName ?? row.team?.name ?? row.teamName),
+    crest: clean(row.team?.logo || row.team?.logoUrl || row.team?.crest || row.teamLogo || row.teamLogoUrl),
     played: toNumber(row.overallLeaguePlayed), won: toNumber(row.overallLeagueW),
     drawn: toNumber(row.overallLeagueD), lost: toNumber(row.overallLeagueL),
     goalsFor: toNumber(row.overallLeagueGF), goalsAgainst: toNumber(row.overallLeagueGA),
     goalDifference: toNumber(row.overallLeagueGF) - toNumber(row.overallLeagueGA),
     points: toNumber(row.overallLeaguePTS), form: clean(typeof row.formGuide === "string" ? row.formGuide : "")
   };
+}
+// GOAL devuelve varias fases en un mismo array (p. ej. 36 filas). La tabla
+// general de Champions femenina debe proceder de UNA sola fase de liga.
+// sfkStageKey identifica la fase con mayor precisión que el nombre visible.
+function selectGoalWomenChampionsStandings(raw, required) {
+  const groups = new Map();
+  for (const row of raw) {
+    const key = clean(row.sfkStageKey);
+    const name = normalize(row.stageName);
+    if (!key && !name) throw new Error("GOAL API: registro de Champions femenina sin fase");
+    const groupId = key ? `key:${key}` : `name:${name}`;
+    if (!groups.has(groupId)) groups.set(groupId, []);
+    groups.get(groupId).push(row);
+  }
+
+  const stageIsLeague = (row) => {
+    const stage = normalize(row.stageName).replace(/[-_]/g, " ");
+    return /\b(league phase|league stage|fase de liga|fase liga|liga|regular season|ligaphase)\b/.test(stage) &&
+      !/\b(qualif|qualifying|qualification|preliminar|preliminary|playoff|play off|group|grupo|knockout|eliminator)\b/.test(stage);
+  };
+  const partialStage = (row) => /\b(qualif\w*|preliminar\w*|preliminary|playoff|play off|group\w*|grupo\w*|knockout|eliminator\w*|quarter\w*|semi\w*|final\w*|round of)\b/.test(normalize(row.stageName).replace(/[-_]/g, " "));
+  const validTable = (rows) => {
+    if (rows.length !== required) return false;
+    const mapped = rows.map(goalStanding);
+    return new Set(mapped.map((row) => row.teamId)).size === required &&
+      new Set(mapped.map((row) => row.position)).size === required &&
+      mapped.every((row) => row.team && row.teamId && row.position >= 1 && row.position <= required);
+  };
+  // Si el proveedor no etiqueta expresamente «fase de liga», solo aceptar una
+  // fase completa inequívoca; jamás sumar grupos ni elegir el primero a ciegas.
+  const candidates = [...groups.values()].filter(validTable);
+  const hasExplicitLeaguePhase = raw.some(stageIsLeague);
+  const namedLeaguePhases = candidates.filter((rows) => rows.every(stageIsLeague));
+  const selected = hasExplicitLeaguePhase ? namedLeaguePhases
+    : candidates.filter((rows) => rows.every((row) => !partialStage(row)));
+  if (selected.length !== 1) {
+    throw new Error(`GOAL API: no se pudo identificar una única fase de liga completa de Champions femenina (${raw.length} registros, ${groups.size} fases)`);
+  }
+  return selected[0];
 }
 function goalFixture(item, competitionName) {
   const status = clean(item.matchStatus || item.status);
@@ -555,7 +594,9 @@ async function loadCompetitionFromGoalApi({ config, now = new Date(), fetch: cus
   ]);
   const raw = goalData(standingBody, "clasificación");
   const required = config.key === "ligaF" ? 16 : currentSeasonStart(now) >= 2025 ? 18 : config.minTeams;
-  const standings = raw.map(goalStanding);
+  const selectedRows = config.key === "womenChampions"
+    ? selectGoalWomenChampionsStandings(raw, required) : raw;
+  const standings = selectedRows.map(goalStanding);
   const positions = new Set(standings.map((row) => row.position));
   const teams = new Set(standings.map((row) => row.teamId || normalize(row.team)));
   // Rechazar una fase de grupos, equipos repetidos o estadísticas ausentes:
@@ -563,7 +604,7 @@ async function loadCompetitionFromGoalApi({ config, now = new Date(), fetch: cus
   if (standings.length !== required || teams.size !== required || positions.size !== required ||
       standings.some((row) => !row.team || !row.teamId || row.position < 1 || row.position > required ||
         row.played < 0 || row.points < 0 || row.goalsFor < 0 || row.goalsAgainst < 0) ||
-      raw.some((row) => ["overallLeaguePosition", "overallLeaguePlayed", "overallLeagueW", "overallLeagueD",
+      selectedRows.some((row) => ["overallLeaguePosition", "overallLeaguePlayed", "overallLeagueW", "overallLeagueD",
         "overallLeagueL", "overallLeagueGF", "overallLeagueGA", "overallLeaguePTS"].some((field) =>
           row[field] === null || row[field] === undefined || row[field] === "" || !Number.isFinite(Number(row[field]))))) {
     throw new Error(`GOAL API no devolvió una clasificación general completa de ${config.name}`);
