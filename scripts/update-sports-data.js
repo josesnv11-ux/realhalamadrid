@@ -841,7 +841,8 @@ function mapEspnAthlete(athlete) {
     shirtNumber: clean(athlete.jersey || athlete.number), position: canonicalPosition(athlete.position?.displayName || athlete.position?.name || athlete.position?.abbreviation),
     nationality: clean(typeof nationality === "string" ? nationality : nationality.displayName || nationality.name),
     age: toNumber(athlete.age, null), dateOfBirth: clean(athlete.dateOfBirth),
-    photo: clean(athlete.headshot?.href || athlete.headshot || athlete.image?.href || (id ? `https://a.espncdn.com/i/headshots/soccer/players/full/${id}.png` : "")),
+    // No deducir la foto a partir del ID: puede ser un 404 o un marcador genérico.
+    photo: verifiedPlayerPhoto(athlete.headshot?.href || athlete.headshot || athlete.image?.href || ""),
     sourceId: "espn"
   };
 }
@@ -884,8 +885,58 @@ function snapshotPlayers(gender) {
     sourceId: "realmadrid-official-snapshot"
   }));
 }
+function verifiedPlayerPhoto(value) {
+  const image = clean(value);
+  if (!image) return "";
+  try {
+    const url = new URL(image);
+    const host = url.hostname.toLowerCase();
+    if (url.protocol !== "https:" || !["realmadrid.com", "espncdn.com"].some((domain) => host === domain || host.endsWith(`.${domain}`))) return "";
+    if (/\b(logo|crest|avatar|placeholder|default|generic|badge|escudo)\b/i.test(url.pathname)) return "";
+    return url.href;
+  } catch { return ""; }
+}
+function imageAttribute(tag, key) {
+  return decodeHtml(tag.match(new RegExp(`\\b${key}=["']([^"']+)["']`, 'i'))?.[1] || "");
+}
+function officialPhotoFromHtml(block, url, requireMatch = false) {
+  const tags = [...String(block).matchAll(/<img\b[^>]*>/gi)];
+  const slugTokens = normalize(new URL(url).pathname.split('/').at(-1)).split(/[-\s]+/).filter(token => token.length >= 4);
+  for (const match of tags) {
+    const tag = match[0];
+    const context = normalize([imageAttribute(tag, 'alt'), imageAttribute(tag, 'title'), imageAttribute(tag, 'data-name')].join(' '));
+    const sources = [imageAttribute(tag, 'data-src'), imageAttribute(tag, 'src'), imageAttribute(tag, 'srcset').split(',')[0]?.trim().split(/\s/)[0]].filter(Boolean);
+    for (const source of sources) {
+      try {
+        const candidate = new URL(source, url).href;
+        const verified = verifiedPlayerPhoto(candidate);
+        const evidence = `${context} ${normalize(new URL(verified).pathname)}`;
+        if (verified && (!requireMatch || slugTokens.some(token => evidence.includes(token)))) return verified;
+      } catch { /* next candidate */ }
+    }
+  }
+  return "";
+}
+function officialPhotoLinks(html, gender) {
+  const base = OFFICIAL_SQUAD_URLS[gender];
+  const result = new Map();
+  // Enlaces de fichas del club: no cruzar imágenes entre jugadores ni equipos.
+  const links = [...String(html).matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)];
+  for (const match of links) {
+    const href = imageAttribute(match[1], 'href');
+    let profileUrl;
+    try { profileUrl = new URL(href, base); } catch { continue; }
+    if (profileUrl.origin !== 'https://www.realmadrid.com' || !profileUrl.pathname.startsWith(new URL(base).pathname + '/')) continue;
+    const label = visibleText(match[2]);
+    const shirt = label.match(/(?:^|\s)(\d{1,2})\s/);
+    if (!shirt) continue;
+    result.set(shirt[1], { profileUrl: profileUrl.href, photo: officialPhotoFromHtml(match[2], base) });
+  }
+  return result;
+}
 function parseOfficialSquad(html, gender) {
   const text = visibleText(html);
+  const photoLinks = officialPhotoLinks(html, gender);
   const headings = gender === "women"
     ? [["Porteras", "Defensas", "Portera"], ["Defensas", "Centrocampistas", "Defensa"], ["Centrocampistas", "Delanteras", "Centrocampista"], ["Delanteras", "Cuerpo técnico", "Delantera"]]
     : [["Porteros", "Defensas", "Portero"], ["Defensas", "Centrocampistas", "Defensa"], ["Centrocampistas", "Delanteros", "Centrocampista"], ["Delanteros", "Cuerpo técnico", "Delantero"]];
@@ -905,7 +956,8 @@ function parseOfficialSquad(html, gender) {
         nationality: "",
         age: null,
         dateOfBirth: "",
-        photo: "",
+        photo: photoLinks.get(match[1])?.photo || "",
+        profileUrl: photoLinks.get(match[1])?.profileUrl || "",
         sourceId: "realmadrid-official"
       });
     }
@@ -919,8 +971,11 @@ function namesMatch(official, candidate) {
   const aa = a.join(" ");
   const bb = b.join(" ");
   if (aa === bb || (aa.length >= 5 && bb.includes(aa)) || (bb.length >= 5 && aa.includes(bb))) return true;
-  const shared = a.filter((token) => token.length >= 4 && b.includes(token));
-  return shared.length > 0;
+  // Apellidos inequívocos solo cuando uno de los nombres es una abreviatura
+  // reconocible. Evita emparejar jugadores distintos por una palabra común.
+  const compact = a.length <= b.length ? a : b;
+  const extended = a.length <= b.length ? b : a;
+  return compact.length === 1 && compact[0].length >= 5 && extended.includes(compact[0]);
 }
 function mergeOfficialPlayers(officialPlayers, ...supportingLists) {
   const supporting = supportingLists.flat().filter(Boolean);
@@ -934,7 +989,9 @@ function mergeOfficialPlayers(officialPlayers, ...supportingLists) {
       nationality: clean(match?.nationality),
       age: match?.age ?? null,
       dateOfBirth: clean(match?.dateOfBirth),
-      photo: clean(match?.photo)
+      // Un dorsal compartido no verifica una identidad. Las fotos se unen
+      // exclusivamente si coincide el nombre, o proceden de la ficha oficial.
+      photo: verifiedPlayerPhoto(official.photo) || (namesMatch(official, match || {}) ? verifiedPlayerPhoto(match?.photo) : "")
     };
   });
 }
@@ -949,6 +1006,23 @@ async function loadOfficialSquad({ gender, now = new Date(), fetch: customFetch 
     source: { name: "Real Madrid CF", url, retrievedAt: now.toISOString() },
     players
   };
+}
+async function fillOfficialPhotos(players, customFetch, previousPlayers = []) {
+  // Conservar una foto ya contrastada evita pedirla otra vez en cada ciclo.
+  const known = new Map(previousPlayers.filter(player => verifiedPlayerPhoto(player.photo)).map(player => [normalize(player.name), verifiedPlayerPhoto(player.photo)]));
+  const enriched = players.map(player => ({ ...player, photo: verifiedPlayerPhoto(player.photo) || known.get(normalize(player.name)) || "" }));
+  const missing = enriched.filter(player => !player.photo && player.profileUrl);
+  // Máximo cuatro solicitudes simultáneas, sin bloquear las actualizaciones
+  // de competiciones si falla una página de ficha individual.
+  let index = 0;
+  await Promise.all(Array.from({ length: Math.min(4, missing.length) }, async () => {
+    while (index < missing.length) {
+      const player = missing[index++];
+      try { player.photo = officialPhotoFromHtml(await fetchText(player.profileUrl, { fetch: customFetch, timeoutMs: 8000 }), player.profileUrl, true); }
+      catch { /* conservar las iniciales */ }
+    }
+  }));
+  return enriched;
 }
 function mergePlayers(...lists) {
   const merged = new Map();
@@ -1070,7 +1144,7 @@ async function updateSquad(gender, { existing, competition, token, now, fetch: c
     return {
       ...official,
       source: { ...official.source, name: `Real Madrid CF${footballDataSquad || espnSquad ? " + datos biográficos de proveedores deportivos" : ""}` },
-      players: mergeOfficialPlayers(official.players, footballDataSquad?.players || [], espnSquad?.players || [])
+      players: await fillOfficialPhotos(mergeOfficialPlayers(official.players, footballDataSquad?.players || [], espnSquad?.players || []), customFetch, existing?.players || [])
     };
   } catch (error) { errors.push(`Real Madrid CF: ${error.message}`); }
   // La lista oficial verificada evita mostrar futbolistas de filiales, cuerpos
@@ -1082,7 +1156,7 @@ async function updateSquad(gender, { existing, competition, token, now, fetch: c
       updatedAt: "2026-12-07T00:00:00.000Z",
       availability: "stale",
       source: { name: "Real Madrid CF (instantánea oficial verificada)", url: OFFICIAL_SQUAD_URLS[gender], retrievedAt: "2026-12-07T00:00:00.000Z" },
-      players: mergeOfficialPlayers(snapshot, footballDataSquad?.players || [], espnSquad?.players || []),
+      players: await fillOfficialPhotos(mergeOfficialPlayers(snapshot, footballDataSquad?.players || [], espnSquad?.players || []), customFetch, existing?.players || []),
       refresh: { status: "stale", attemptedAt: now.toISOString(), errors }
     };
   }
@@ -1162,6 +1236,9 @@ module.exports = {
   mapFootballDataPlayer,
   mapFootballDataStanding,
   mergeOfficialPlayers,
+  verifiedPlayerPhoto,
+  officialPhotoLinks,
+  fillOfficialPhotos,
   mergePlayers,
   parseOfficialSquad,
   snapshotPlayers,

@@ -23,6 +23,16 @@ const DEFAULT_TRANSFER_FEEDS = [
   'https://www.espn.com/espn/rss/soccer/news'
 ];
 
+// Fuente separada de Real Madrid femenino: no altera los canales masculinos.
+// El nombre de la fuente identifica inequívocamente al equipo; los artículos
+// siguen pasando por las mismas comprobaciones de fecha, texto y procedencia.
+const DEFAULT_WOMEN_FEEDS = [
+  'https://e00-marca.uecdn.es/rss/futbol/futbol-femenino/primera-division/real-madrid-femenino.xml'
+];
+const DEFAULT_WOMEN_TRANSFER_FEEDS = [
+  'https://e00-marca.uecdn.es/rss/googlenews/futbol/futbol-femenino/primera-division.xml'
+];
+
 const DEFAULT_TRUSTED_DOMAINS = [
   'realmadrid.com', 'uefa.com', 'laliga.com', 'rfef.es', 'fifa.com',
   'reuters.com', 'efe.com', 'bbc.com', 'bbc.co.uk', 'espn.com',
@@ -36,6 +46,8 @@ const GENERIC_IMAGE = /(logo|brand|avatar|placeholder|default|fallback|sprite|ic
 const PREVIEW_RE = /\b(previa|prÃ³ximo partido|proximo partido|se mide|visita a|recibe a|horario y (?:dÃ³nde|donde) ver|alineaciones probables|posible once|convocatoria para|antes del partido|jornada.*(?:horario|canal))\b/i;
 const POST_MATCH_RE = /\b(final|resultado|crÃ³nica|cronica|ganÃ³|gano|empatÃ³|empato|perdiÃ³|perdio|goleada|victoria|derrota|resumen)\b/i;
 const REAL_MADRID_RE = /\b(real madrid|madridista|los blancos|bernab[eÃ©]u|valdebebas)\b/i;
+const WOMEN_CONTEXT_RE = /\b(real madrid femenin[oa]|equipo femenin[oa]|futbol femenin[oa]|fútbol femenin[oa]|liga f\b|champions femenina|women'?s champions|uwcl|primera divisi[oó]n femenina|real madrid women|madrid women)\b/i;
+const WOMEN_MADRID_RE = /\b(real madrid femenin[oa]|real madrid women|madrid women)\b/i;
 const TRANSFER_CORE_RE = /\b(fichaj|traspas|transfer|incorpor|refuerzo|salida|venta|cesi[oÃ³]n|cedid|pr[eÃ©]stamo|loan|oferta|offer|negocia|talks?|contactos|acuerdo|deal|firma|sign(?:ing)?|renovaci[oÃ³]n|renew|contrato|contract|cl[aÃ¡]usula|clause|inter[eÃ©]s por|interested in|objetivo de mercado|buy-?back|recompra)\w*/i;
 const TRANSFER_EXCLUDE_RE = /\b(mercado de valores|transferencia bancaria|firma de aut[oÃ³]grafos|salida al campo|once titular|convocatoria|parte m[eÃ©]dico)\b/i;
 const LOAN_RE = /\b(cesi[oÃ³]n|cedid[oa]|ceder|pr[eÃ©]stamo|loan(?:ed)?|on loan)\b/i;
@@ -199,6 +211,10 @@ function isDuplicate(candidate, existing) {
   return existing.some(item => {
     const itemUrl = normalizeUrl(item.canonicalUrl || item.sourceUrl || item.url);
     if (url && itemUrl && url === itemUrl) return true;
+    // Un titular similar del masculino no debe ocultar la noticia femenina.
+    const femaleCandidate = candidate.womenDiscovery === true || candidate.team === 'women' || WOMEN_CONTEXT_RE.test(`${candidate.title || ''} ${candidate.description || ''}`);
+    const femaleExisting = item.team === 'women' || (item.team !== 'men' && WOMEN_CONTEXT_RE.test(`${item.title || ''} ${item.summary || item.description || ''}`));
+    if (femaleCandidate !== femaleExisting) return false;
     if (titleSimilarity(candidate.title, item.title || '') >= 0.72) return true;
     if (transferKey && transferKey === transferDuplicateKey(item)) {
       const itemDate = parseDate(item.publishedAt || item.date);
@@ -362,12 +378,17 @@ function evaluateCandidate(candidate, options = {}) {
   const minSourceText = Number(options.minSourceText || process.env.MIN_SOURCE_TEXT || 500);
   const mergedText = `${candidate.title || ''} ${candidate.description || ''} ${candidate.articleBody || ''}`;
   if (!sourceIsReliable(candidate.sourceUrl, options.trustedDomains)) return { accepted: false, reason: 'untrusted-source' };
-  if (!REAL_MADRID_RE.test(mergedText)) return { accepted: false, reason: 'not-real-madrid' };
+  if (!REAL_MADRID_RE.test(mergedText) && !candidate.womenDiscovery) return { accepted: false, reason: 'not-real-madrid' };
+  // Una noticia de la sección femenina debe proceder del RSS específico o
+  // contener una referencia explícita al equipo; no inferir género del nombre.
+  const womensStory = candidate.womenDiscovery === true || WOMEN_CONTEXT_RE.test(`${candidate.title || ''} ${candidate.description || ''}`);
+  if (candidate.womenDiscovery && ![...parseWomenFeedConfig(), ...parseWomenTransferFeedConfig()].includes(candidate.feedUrl)) return { accepted: false, reason: 'untrusted-women-feed' };
+  if (candidate.womenGeneralFeed && !(REAL_MADRID_RE.test(mergedText) && WOMEN_CONTEXT_RE.test(mergedText))) return { accepted: false, reason: 'not-real-madrid-women' };
   const published = parseDate(candidate.publishedAt);
   if (!published || published > new Date(now.getTime() + 2 * 36e5)) return { accepted: false, reason: 'stale-or-invalid-date' };
   if (stripTags(`${candidate.description || ''} ${candidate.articleBody || ''}`).length < minSourceText) return { accepted: false, reason: 'insufficient-source-text' };
   if (isStalePreview(candidate, now, options.finishedFixtures || [])) return { accepted: false, reason: 'finished-match-preview' };
-  const transfer = classifyTransfer(candidate, candidate.sourceUrl);
+  const transfer = womensStory ? classifyWomenTransfer(candidate) : classifyTransfer(candidate, candidate.sourceUrl);
   if (candidate.transferDiscovery && !transfer.isTransfer) return { accepted: false, reason: 'not-transfer' };
   const ageHours = Math.max(0, (now.getTime() - published.getTime()) / 36e5);
   if (transfer.isTransfer) {
@@ -387,6 +408,7 @@ function evaluateCandidate(candidate, options = {}) {
     imageAlt: imageCheck.valid ? candidate.imageAlt || candidate.title : '',
     imageReason: imageCheck.reason,
     section: transfer.isTransfer ? 'fichajes' : 'noticias',
+    ...(womensStory ? { team: 'women' } : {}),
     transferStatus: transfer.transferStatus,
     transferDirection: transfer.transferDirection,
     transferStrength: transfer.strength,
@@ -394,6 +416,23 @@ function evaluateCandidate(candidate, options = {}) {
   };
   evaluated.score = candidateScore(evaluated);
   return { accepted: true, candidate: evaluated };
+}
+
+function classifyWomenTransfer(candidate) {
+  const text = `${candidate.title || ''} ${candidate.description || ''}`;
+  const base = classifyTransfer(candidate, candidate.sourceUrl);
+  if (base.isTransfer) return base;
+  const folded = foldText(text);
+  // Mantener una distinción explícita entre rumores, negociaciones y anuncios.
+  const renewal = /\b(renueva|renovacion|amplia contrato)\b/.test(folded);
+  const loan = /\b(cedida|cesion|prestamo)\b/.test(folded);
+  const incoming = /\b(ficha|ficho|fichaje|incorpora|incorporacion|refuerzo|llega al real madrid)\b/.test(folded);
+  const outgoing = /\b(sale del real madrid|abandona el real madrid|deja el real madrid|traspaso|salida)\b/.test(folded);
+  const direction = renewal ? 'renewal' : loan ? 'loan' : incoming ? 'incoming' : outgoing ? 'outgoing' : null;
+  if (!direction) return base;
+  const status = sourceIsOfficial(candidate.sourceUrl) && /\b(oficial|comunicado|anuncia|confirma)\b/.test(folded)
+    ? 'confirmed' : /\b(negocia|negociacion|oferta|contactos)\b/.test(folded) ? 'negotiation' : 'rumor';
+  return { isTransfer: true, transferStatus: status, transferDirection: direction, strength: status === 'confirmed' ? 3 : 1.5 };
 }
 
 function selectCandidates(candidates, limit = 4) {
@@ -406,6 +445,18 @@ function selectCandidates(candidates, limit = 4) {
   const selected = [...transfers, ...news.slice(0, Math.max(0, limit - transfers.length))];
   if (selected.length < limit) selected.push(...unique.filter(item => !selected.includes(item)).slice(0, limit - selected.length));
   return selected.sort((a, b) => candidateScore(b) - candidateScore(a));
+}
+
+function selectCandidatesWithWomen(candidates, limit = 4) {
+  // La selección masculina permanece exactamente igual si no existen noticias
+  // femeninas contrastadas. Reservamos como máximo una plaza cuando sí existen.
+  if (!candidates.some(item => item.team === 'women') || limit <= 0) return selectCandidates(candidates, limit);
+  const female = candidates.filter(item => item.team === 'women');
+  const femaleNews = selectCandidates(female.filter(item => item.section !== 'fichajes'), 1);
+  const femaleTransfers = selectCandidates(female.filter(item => item.section === 'fichajes'), 1);
+  const women = selectCandidates([...femaleNews, ...femaleTransfers], Math.min(2, limit));
+  const other = selectCandidates(candidates.filter(item => item.team !== 'women'), limit - women.length);
+  return [...women, ...other].sort((a, b) => candidateScore(b) - candidateScore(a));
 }
 
 function slugify(value) {
@@ -454,6 +505,7 @@ function createArticle(candidate, draft, now = new Date()) {
     slug, title: clean.title, summary: clean.summary, paragraphs: clean.paragraphs,
     category: candidate.section === 'fichajes' ? 'Fichajes' : 'Noticias',
     section: candidate.section,
+    ...(candidate.team === 'women' ? { team: 'women' } : {}),
     transferStatus: candidate.section === 'fichajes' ? candidate.transferStatus : null,
     transferDirection: candidate.section === 'fichajes' ? candidate.transferDirection : null,
     status: 'published', featured: false,
@@ -505,6 +557,19 @@ function parseTransferFeedConfig() {
   return raw.split(/[\n,;]+/).map(value => value.trim()).filter(Boolean);
 }
 
+function parseWomenFeedConfig() {
+  const raw = String(process.env.EDITORIAL_WOMEN_FEEDS || '').trim();
+  if (!raw) return DEFAULT_WOMEN_FEEDS;
+  try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.filter(Boolean); } catch { /* lista simple */ }
+  return raw.split(/[\n,;]+/).map(value => value.trim()).filter(Boolean);
+}
+function parseWomenTransferFeedConfig() {
+  const raw = String(process.env.EDITORIAL_WOMEN_TRANSFER_FEEDS || '').trim();
+  if (!raw) return DEFAULT_WOMEN_TRANSFER_FEEDS;
+  try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.filter(Boolean); } catch { /* lista simple */ }
+  return raw.split(/[\n,;]+/).map(value => value.trim()).filter(Boolean);
+}
+
 async function fetchText(url, fetchImpl = global.fetch, timeoutMs = 15000) {
   const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -547,18 +612,27 @@ async function hydrateFeedItems(feedItems, fetchImpl, limit = 80, extra = {}) {
 }
 
 async function collectCandidates(fetchImpl = global.fetch) {
-  const [feedResults, transferFeedResults] = await Promise.all([
+  const [feedResults, transferFeedResults, womenFeedResults, womenTransferFeedResults] = await Promise.all([
     mapLimited(parseFeedConfig(), 4, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl)),
-    mapLimited(parseTransferFeedConfig(), 3, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl))
+    mapLimited(parseTransferFeedConfig(), 3, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl)),
+    mapLimited(parseWomenFeedConfig(), 2, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl)),
+    mapLimited(parseWomenTransferFeedConfig(), 2, async feedUrl => parseFeed(await fetchText(feedUrl, fetchImpl), feedUrl))
   ]);
   const feedItems = feedResults.flatMap(result => Array.isArray(result) ? result : []);
   const transferFeedItems = transferFeedResults.flatMap(result => Array.isArray(result) ? result : [])
     .filter(item => TRANSFER_CORE_RE.test(`${item.title || ''} ${item.description || ''}`) || priorityPlayerMention(`${item.title || ''} ${item.description || ''}`));
-  const [generalPages, transferPages] = await Promise.all([
+  const womenFeedItems = womenFeedResults.flatMap(result => Array.isArray(result) ? result : []);
+  const womenTransferFeedItems = womenTransferFeedResults.flatMap(result => Array.isArray(result) ? result : [])
+    .filter(item => WOMEN_CONTEXT_RE.test(`${item.title || ''} ${item.description || ''}`) && TRANSFER_CORE_RE.test(`${item.title || ''} ${item.description || ''}`));
+  const [generalPages, transferPages, womenPages] = await Promise.all([
     hydrateFeedItems(feedItems, fetchImpl, 80),
-    hydrateFeedItems(transferFeedItems, fetchImpl, 80, { transferDiscovery: true })
+    hydrateFeedItems(transferFeedItems, fetchImpl, 80, { transferDiscovery: true }),
+    hydrateFeedItems([...womenFeedItems, ...womenTransferFeedItems], fetchImpl, 80, { womenDiscovery: true })
   ]);
-  return [...new Map([...generalPages, ...transferPages].map(item => [normalizeUrl(item.canonicalUrl || item.sourceUrl), item])).values()];
+  // Un RSS general de Liga F sólo se admite si el artículo menciona al Madrid femenino.
+  for (const item of womenPages) if (parseWomenTransferFeedConfig().includes(item.feedUrl)) item.womenGeneralFeed = true;
+  // Si aparece en ambos canales, conservar la atribución explícita femenina.
+  return [...new Map([...generalPages, ...transferPages, ...womenPages].map(item => [normalizeUrl(item.canonicalUrl || item.sourceUrl), item])).values()];
 }
 
 async function main() {
@@ -574,7 +648,7 @@ async function main() {
     if (!result.accepted) { rejected[result.reason] = (rejected[result.reason] || 0) + 1; continue; }
     accepted.push(result.candidate);
   }
-  const selected = selectCandidates(accepted, maxArticles);
+  const selected = selectCandidatesWithWomen(accepted, maxArticles);
   const additions = [];
   for (const candidate of selected) additions.push(createArticle(candidate, await generateDraft(candidate), startedAt));
   const maxStored = Math.max(20, Number(process.env.MAX_STORED_ARTICLES || 160));
@@ -586,8 +660,9 @@ async function main() {
   const report = {
     startedAt: startedAt.toISOString(), candidates: rawCandidates.length, verified: accepted.length,
     added: additions.length, transferArticles: additions.filter(item => item.section === 'fichajes').length,
+    womenArticles: additions.filter(item => item.team === 'women').length,
     stalePreviewsRejected: rejected['finished-match-preview'] || 0, unsafeImagesRemoved: accepted.filter(item => !item.image).length,
-    rejected, articles: additions.map(item => ({ id: item.id, title: item.title, section: item.section, transferStatus: item.transferStatus, sourceUrl: item.sourceUrl }))
+    rejected, articles: additions.map(item => ({ id: item.id, title: item.title, section: item.section, team: item.team || 'men', transferStatus: item.transferStatus, sourceUrl: item.sourceUrl }))
   };
   fs.mkdirSync(path.dirname(REPORT_FILE), { recursive: true });
   fs.writeFileSync(REPORT_FILE, `${JSON.stringify(report, null, 2)}\n`);
@@ -598,7 +673,8 @@ module.exports = {
   parseFeed, normalizeUrl, titleSimilarity, isDuplicate, extractArticle, validateImage,
   sourceIsReliable, classifyTransfer, isActiveTransferStory, isStalePreview, evaluateCandidate, selectCandidates,
   createArticle, ensureFeatured, flattenFixtures, unpackNews, cleanDraft,
-  getPriorityTransferPlayers, priorityPlayerMention, transferDuplicateKey
+  getPriorityTransferPlayers, priorityPlayerMention, transferDuplicateKey,
+  selectCandidatesWithWomen, classifyWomenTransfer, collectCandidates, parseWomenFeedConfig, parseWomenTransferFeedConfig
 };
 
 if (require.main === module) main().catch(error => { console.error(error); process.exitCode = 1; });
