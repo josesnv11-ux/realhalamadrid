@@ -59,3 +59,4 @@ jobs:
           })().catch((error) => { console.error(error.message); process.exitCode = 1; });
           NODE
           # Solo consultas GET: ningún git add, commit, push ni publicación.
+
