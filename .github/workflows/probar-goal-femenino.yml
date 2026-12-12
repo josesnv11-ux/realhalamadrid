@@ -1,0 +1,61 @@
+name: Probar GOAL API femenino sin publicar
+
+on:
+  push:
+    branches:
+      - femenino-api
+    paths:
+      - 'scripts/update-sports-data.js'
+      - 'test/womens-goal-api.test.js'
+      - '.github/workflows/probar-goal-femenino.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar-goal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GOAL_API_KEY: ${{ secrets.GOAL_API_KEY }}
+      LIGA_F_GOAL_LEAGUE_ID: ${{ vars.LIGA_F_GOAL_LEAGUE_ID }}
+      WOMEN_CHAMPIONS_GOAL_LEAGUE_ID: ${{ vars.WOMEN_CHAMPIONS_GOAL_LEAGUE_ID }}
+    steps:
+      - name: Descargar rama actual sin acceso de escritura
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Probar estructura y datos simulados
+        run: |
+          node --check scripts/update-sports-data.js
+          node --test test/womens-goal-api.test.js
+      - name: Comprobar acceso REAL a clasificaciones y partidos femeninos
+        shell: bash
+        env:
+          GOAL_API_KEY: ${{ secrets.GOAL_API_KEY }}
+          LIGA_F_GOAL_LEAGUE_ID: ${{ vars.LIGA_F_GOAL_LEAGUE_ID }}
+          WOMEN_CHAMPIONS_GOAL_LEAGUE_ID: ${{ vars.WOMEN_CHAMPIONS_GOAL_LEAGUE_ID }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$GOAL_API_KEY" ]]; then
+            echo '::error::GOAL_API_KEY no está disponible como secreto de GitHub Actions.'
+            exit 1
+          fi
+          node - <<'NODE'
+          const { COMPETITIONS, loadCompetitionFromGoalApi } = require('./scripts/update-sports-data.js');
+          (async () => {
+            for (const key of ['ligaF', 'womenChampions']) {
+              const result = await loadCompetitionFromGoalApi({ config: COMPETITIONS[key] });
+              if (result.availability !== 'available' || !result.recentResults.length && !result.upcomingMatches.length) {
+                throw new Error(`${key}: datos insuficientes`);
+              }
+              console.log(`${result.competition.name}: ${result.standings.length} equipos, ` +
+                `${result.recentResults.length} resultados y ${result.upcomingMatches.length} próximos partidos. ` +
+                `Fuente: ${result.source.name}.`);
+            }
+          })().catch((error) => { console.error(error.message); process.exitCode = 1; });
+          NODE
+          # Solo consultas GET: ningún git add, commit, push ni publicación.

@@ -1,4 +1,5 @@
 name: Actualizar competiciones y plantillas
+
 on:
   schedule:
     - cron: '43 */2 * * *'
@@ -6,63 +7,73 @@ on:
   workflow_run:
     workflows: ["Pipeline editorial automático"]
     types: [completed]
+
 permissions:
   contents: write
-# Comparte el grupo con el pipeline editorial para impedir que dos procesos
-# escriban los JSON del sitio al mismo tiempo.
+
+# Comparte el grupo con el pipeline editorial estabilizado: nunca se escriben
+# los JSON de noticias y deportes al mismo tiempo.
 concurrency:
   group: realhalamadrid-content-writer
   cancel-in-progress: false
+
 jobs:
   update-site:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # Nunca ejecutar la escritura a main desde workflow_dispatch en femenino-api.
+    if: (github.ref_name == github.event.repository.default_branch) && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
       FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
-      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-      # Se conservan las fuentes personalizadas anteriores.
+      GOAL_API_KEY: ${{ secrets.GOAL_API_KEY }}
+      # Fuentes JSON opcionales. Solo se usan si su dominio pertenece a la lista
+      # fiable del script y si entregan un bloque completo y coherente.
       LALIGA_DATA_URL: ${{ vars.LALIGA_DATA_URL }}
       CHAMPIONS_DATA_URL: ${{ vars.CHAMPIONS_DATA_URL }}
       LIGA_F_DATA_URL: ${{ vars.LIGA_F_DATA_URL }}
       WOMEN_CHAMPIONS_DATA_URL: ${{ vars.WOMEN_CHAMPIONS_DATA_URL }}
-      LIGA_F_API_FOOTBALL_LEAGUE_ID: ${{ vars.LIGA_F_API_FOOTBALL_LEAGUE_ID }}
-      WOMEN_CHAMPIONS_API_FOOTBALL_LEAGUE_ID: ${{ vars.WOMEN_CHAMPIONS_API_FOOTBALL_LEAGUE_ID }}
       MEN_SQUAD_URL: ${{ vars.MEN_SQUAD_URL }}
       WOMEN_SQUAD_URL: ${{ vars.WOMEN_SQUAD_URL }}
       SPORTS_TRUSTED_DOMAINS: ${{ vars.SPORTS_TRUSTED_DOMAINS }}
       IMAGE_REFRESH_LIMIT: '12'
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       MAX_PUSH_ATTEMPTS: '3'
+
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
       - name: Configurar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+
       - name: Validar scripts y pruebas
         shell: bash
         run: |
           set -euo pipefail
           node --check scripts/update-sports-data.js
           node --check scripts/refresh-news-metadata.js
-          node --test test/update-sports-data.test.js test/refresh-news-metadata.test.js test/womens-alternative.test.js
+          node --test test/update-sports-data.test.js test/refresh-news-metadata.test.js
+
       - name: Actualizar datos sin sobrescribir cambios remotos
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           for attempt in $(seq 1 "$MAX_PUSH_ATTEMPTS"); do
             echo "Intento ${attempt}/${MAX_PUSH_ATTEMPTS}"
             git fetch --no-tags origin "$DEFAULT_BRANCH"
             git reset --hard "origin/${DEFAULT_BRANCH}"
+
             node scripts/update-sports-data.js
             node scripts/refresh-news-metadata.js
-            node - <<'NODE'
+
+          node - <<'NODE'
           const fs = require('node:fs');
           const sports = JSON.parse(fs.readFileSync('data/sports.json', 'utf8'));
           if (!Array.isArray(sports.competitions?.laliga?.standings) || sports.competitions.laliga.standings.length < 10) {
@@ -86,18 +97,22 @@ jobs:
           }
           console.log(`Validación correcta: ${Object.keys(sports.competitions).length} competiciones, ${Object.keys(sports.squads || {}).length} plantillas y ${items.length} noticias.`);
           NODE
+
             git add -- data/sports.json data/news.json public/data/sports.json public/data/news.json
             if git diff --cached --quiet; then
               echo "Los datos ya estaban actualizados."
               exit 0
             fi
+
             git commit -m "Actualizar competiciones y plantillas verificadas"
             if git push origin "HEAD:${DEFAULT_BRANCH}"; then
               echo "Datos del sitio actualizados correctamente."
               exit 0
             fi
+
             echo "El repositorio cambió durante la actualización; se recalculará."
             sleep $((attempt * 4))
           done
+
           echo "::error::No se pudo guardar la actualización sin sobrescribir cambios remotos."
           exit 1
