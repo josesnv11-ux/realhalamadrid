@@ -505,13 +505,102 @@ function goalStanding(row) {
   return {
     position: toNumber(row.overallLeaguePosition), teamId: clean(row.team?.id ?? row.teamId),
     team: clean(row.team?.name ?? row.teamName), shortName: clean(row.team?.shortName ?? row.teamShortName ?? row.team?.name ?? row.teamName),
-    crest: clean(row.team?.logo || row.team?.logoUrl || row.team?.crest || row.teamLogo || row.teamLogoUrl),
+    crest: goalImage(row.team?.logo || row.team?.logoUrl || row.team?.crest || row.teamLogo || row.teamLogoUrl),
     played: toNumber(row.overallLeaguePlayed), won: toNumber(row.overallLeagueW),
     drawn: toNumber(row.overallLeagueD), lost: toNumber(row.overallLeagueL),
     goalsFor: toNumber(row.overallLeagueGF), goalsAgainst: toNumber(row.overallLeagueGA),
     goalDifference: toNumber(row.overallLeagueGF) - toNumber(row.overallLeagueGA),
     points: toNumber(row.overallLeaguePTS), form: clean(typeof row.formGuide === "string" ? row.formGuide : "")
   };
+}
+// GOAL no incluye necesariamente imágenes en /standings ni en /fixtures.
+// Solo se conservan URLs reales HTTPS recibidas de un proveedor; nunca se
+// construye una URL ficticia a partir del ID interno del equipo.
+function goalImage(value) {
+  const image = typeof value === "string" ? value : value?.url || value?.href || value?.src || "";
+  try {
+    const url = new URL(image);
+    return url.protocol === "https:" ? url.href : "";
+  } catch { return ""; }
+}
+function goalTeamName(team) {
+  return clean(typeof team === "string" ? team : team?.name || team?.teamName || team?.displayName);
+}
+function goalTeamId(team) {
+  return clean(team?.id || team?.teamId);
+}
+function normalizedWomenTeam(name) {
+  return normalize(name).replace(/\b(women|woman|femenino|femenina|ladies|w)\b/g, "")
+    .replace(/\b(fc|cf|club de futbol|football club|de|del)\b/g, "")
+    .replace(/[^a-z0-9]/g, "").trim();
+}
+function goalTeamRecord(value) {
+  const team = value?.team || value;
+  return {
+    id: goalTeamId(team) || clean(value?.teamId),
+    name: goalTeamName(team) || clean(value?.teamName),
+    crest: goalImage(team?.logo || team?.logoUrl || team?.crest || team?.badge || team?.image || value?.teamLogo || value?.teamLogoUrl)
+  };
+}
+function goalTeamImages(rows) {
+  const byId = new Map();
+  const byName = new Map();
+  for (const value of rows) {
+    const team = goalTeamRecord(value);
+    if (!team.crest) continue;
+    if (team.id) byId.set(team.id, team.crest);
+    if (team.name) byName.set(normalizedWomenTeam(team.name), team.crest);
+  }
+  return { byId, byName };
+}
+function applyWomenTeamImages(standings, matches, sources) {
+  const byId = new Map();
+  const byName = new Map();
+  // Primero GOAL, después ESPN de la competición femenina (nunca masculina).
+  for (const source of sources) {
+    for (const [id, image] of source.byId) if (!byId.has(id)) byId.set(id, image);
+    for (const [name, image] of source.byName) if (!byName.has(name)) byName.set(name, image);
+  }
+  for (const row of standings) {
+    row.crest ||= byId.get(row.teamId) || byName.get(normalizedWomenTeam(row.team)) || "";
+    if (row.crest) byName.set(normalizedWomenTeam(row.team), row.crest);
+  }
+  for (const match of matches) {
+    match.homeCrest ||= byName.get(normalizedWomenTeam(match.homeTeam)) || "";
+    match.awayCrest ||= byName.get(normalizedWomenTeam(match.awayTeam)) || "";
+  }
+}
+function mergeGoalWomenMatches(results, fixtures) {
+  // Un resultado siempre sustituye su copia «SCHEDULED»; evita mantener un
+  // partido finalizado entre los próximos, conservando la cronología original.
+  const seen = new Set();
+  return [...results, ...fixtures].filter((match) => {
+    const key = [match.utcDate, normalizedWomenTeam(match.homeTeam), normalizedWomenTeam(match.awayTeam)].join("|");
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+async function goalWomenImages({ config, leagueId, headers, fetch: customFetch }) {
+  const sources = [];
+  // Una consulta por liga obtiene las imágenes oficiales si GOAL las ofrece.
+  try {
+    const teams = goalData(await fetchJson(`${GOAL_API_BASE}/leagues/${leagueId}/teams?limit=100`,
+      { headers, fetch: customFetch }), "equipos");
+    sources.push(goalTeamImages(teams));
+  } catch (error) { console.warn(`${config.name}: imágenes GOAL no disponibles: ${error.message}`); }
+  // Respaldo gratuito y exclusivamente femenino; no altera clasificaciones ni
+  // resultados de GOAL. Si ESPN no reconoce el equipo, no se inventa el escudo.
+  try {
+    const body = await fetchJson(`${ESPN_BASE}/site/v2/sports/soccer/${config.espnLeague}/teams?limit=200`,
+      { fetch: customFetch });
+    const teams = collectTeamNodes(body).map((team) => ({
+      name: clean(team.displayName || team.name || team.shortDisplayName),
+      logo: team.logo || team.logos?.[0]?.href
+    }));
+    sources.push(goalTeamImages(teams));
+  } catch (error) { console.warn(`${config.name}: imágenes ESPN no disponibles: ${error.message}`); }
+  return sources;
 }
 // GOAL devuelve varias fases en un mismo array (p. ej. 36 filas). La tabla
 // general de Champions femenina debe proceder de UNA sola fase de liga.
@@ -559,20 +648,58 @@ function selectGoalWomenChampionsStandings(raw, required) {
   }
   return selected[0];
 }
-function goalFixture(item, competitionName) {
+function goalFixture(item, competitionName, fromResults = false, now = new Date()) {
   const status = clean(item.matchStatus || item.status);
   const final = /^(FT|AET|PEN|AWD|WO|FINISHED|MATCH[_ -]?FINISHED|FULL[_ -]?TIME|FINAL|COMPLETED|AFTER[_ -]?EXTRA[_ -]?TIME|AFTER[_ -]?PENALTIES)$/i.test(status);
+  const scores = item.score || item.scores || {};
+  const score = (value) => {
+    const numeric = value?.value ?? value?.score ?? value;
+    return numeric !== null && numeric !== undefined && numeric !== "" &&
+      Number.isInteger(Number(numeric)) && Number(numeric) >= 0 ? Number(numeric) : null;
+  };
+  const homeScore = score(item.homeScore ?? scores.home ?? scores.homeScore);
+  const awayScore = score(item.awayScore ?? scores.away ?? scores.awayScore);
+  const hasScore = homeScore !== null && awayScore !== null;
+  const notFinal = /^(SCHEDULED|TIMED|NOT[_ -]?STARTED|NS|POSTPONED|CANCELLED|CANCELED|HT|HALF[_ -]?TIME|LIVE|IN[_ -]?PLAY|IN[_ -]?PROGRESS|1H|2H)$/i.test(status);
+  const completed = hasScore && !notFinal && (final || item.completed === true || fromResults &&
+    Number.isFinite(Date.parse(item.kickoffUtc || item.utcDate)) && Date.parse(item.kickoffUtc || item.utcDate) <= now.getTime());
   return {
-    id: clean(item.id), utcDate: item.kickoffUtc || null, competition: competitionName,
+    id: clean(item.id), utcDate: item.kickoffUtc || item.utcDate || null, competition: competitionName,
     matchday: item.round ?? item.matchday ?? null, stage: clean(item.stage || item.round),
-    venue: clean(item.venue?.name || item.venue), status, completed: final,
-    homeTeam: clean(item.homeTeam?.name), awayTeam: clean(item.awayTeam?.name),
-    homeCrest: clean(item.homeTeam?.logo || item.homeTeam?.logoUrl),
-    awayCrest: clean(item.awayTeam?.logo || item.awayTeam?.logoUrl),
-    homeScore: final ? item.homeScore ?? null : null,
-    awayScore: final ? item.awayScore ?? null : null,
+    venue: clean(item.venue?.name || item.venue), status, completed,
+    homeTeam: goalTeamName(item.homeTeam), awayTeam: goalTeamName(item.awayTeam),
+    homeCrest: goalImage(item.homeTeam?.logo || item.homeTeam?.logoUrl),
+    awayCrest: goalImage(item.awayTeam?.logo || item.awayTeam?.logoUrl),
+    homeScore: completed ? homeScore : null,
+    awayScore: completed ? awayScore : null,
     sourceUrl: "https://goal-api.com/"
   };
+}
+// /leagues/:id/fixtures puede devolver solo encuentros futuros aunque se
+// envíe `from`. Los resultados finalizados tienen su propio endpoint GOAL.
+async function goalResults({ leagueId, headers, now, fetch: customFetch }) {
+  const result = [];
+  let offset = 0;
+  const from = isoDate(addDays(now, -120));
+  const to = isoDate(now);
+  for (let page = 0; page < 10; page++) {
+    const url = `${GOAL_API_BASE}/leagues/${leagueId}/results?from=${from}&to=${to}&limit=100&offset=${offset}`;
+    const body = await fetchJson(url, { headers, fetch: customFetch });
+    const items = goalData(body, "resultados");
+    result.push(...items);
+    if (!body.pagination?.hasMore) return result;
+    if (!items.length) throw new Error("GOAL API: paginación de resultados vacía");
+    offset += items.length;
+  }
+  throw new Error("GOAL API: límite de paginación de resultados excedido");
+}
+async function espnWomenRecentResults({ config, now, fetch: customFetch }) {
+  // ESPN es solo respaldo para partidos ya jugados de la MISMA competición.
+  const body = await loadEspnScoreboards({ config, now, fetch: customFetch });
+  return (body.events || []).map((event) => mapEspnEvent(event, config.name))
+    .filter((match) => match.utcDate && Number.isFinite(Date.parse(match.utcDate)) &&
+      Date.parse(match.utcDate) <= now.getTime() && match.homeTeam && match.awayTeam &&
+      isCompletedMatch(match, now) && hasFinalScore(match));
 }
 async function goalFixtures({ leagueId, headers, now, fetch: customFetch }) {
   const from = isoDate(addDays(now, -45));
@@ -596,9 +723,12 @@ async function loadCompetitionFromGoalApi({ config, now = new Date(), fetch: cus
   if (!key) throw new Error("GOAL_API_KEY no configurada");
   const headers = { Authorization: `Bearer ${key}` };
   const leagueId = await goalLeagueId({ config, headers, fetch: customFetch });
-  const [standingBody, fixtures] = await Promise.all([
+  const [standingBody, fixtures, resultResponse, imageSources] = await Promise.all([
     fetchJson(`${GOAL_API_BASE}/leagues/${leagueId}/standings`, { headers, fetch: customFetch }),
-    goalFixtures({ leagueId, headers, now, fetch: customFetch })
+    goalFixtures({ leagueId, headers, now, fetch: customFetch }),
+    goalResults({ leagueId, headers, now, fetch: customFetch })
+      .catch((error) => { console.warn(`${config.name}: resultados GOAL no disponibles: ${error.message}`); return []; }),
+    goalWomenImages({ config, leagueId, headers, fetch: customFetch })
   ]);
   const raw = goalData(standingBody, "clasificación");
   const required = config.key === "ligaF" ? 16 : currentSeasonStart(now) >= 2025 ? 18 : config.minTeams;
@@ -617,11 +747,25 @@ async function loadCompetitionFromGoalApi({ config, now = new Date(), fetch: cus
           row[field] === null || row[field] === undefined || row[field] === "" || !Number.isFinite(Number(row[field]))))) {
     throw new Error(`GOAL API no devolvió una clasificación general completa de ${config.name}`);
   }
-  const matches = fixtures.map((item) => goalFixture(item, config.name))
+  // Prioridad para /results ante duplicados: /fixtures puede conservar una
+  // versión antigua «SCHEDULED» del mismo encuentro ya finalizado.
+  const matches = mergeGoalWomenMatches(resultResponse.map((item) => goalFixture(item, config.name, true, now)),
+    fixtures.map((item) => goalFixture(item, config.name)))
     .filter((item) => item.utcDate && Number.isFinite(Date.parse(item.utcDate)) && item.homeTeam && item.awayTeam)
-    .filter((item) => !item.completed || hasFinalScore(item));
+    .filter((item) => !/^(FT|AET|PEN|AWD|WO|FINISHED|MATCH[_ -]?FINISHED|FULL[_ -]?TIME|FINAL|COMPLETED|AFTER[_ -]?EXTRA[_ -]?TIME|AFTER[_ -]?PENALTIES)$/i.test(item.status) || hasFinalScore(item));
+  let usedEspnResults = false;
+  if (!matches.some((item) => isCompletedMatch(item, now) && hasFinalScore(item))) {
+    try {
+      const fallback = await espnWomenRecentResults({ config, now, fetch: customFetch });
+      if (fallback.length) {
+        matches.push(...fallback);
+        usedEspnResults = true;
+      }
+    } catch (error) { console.warn(`${config.name}: resultados ESPN no disponibles: ${error.message}`); }
+  }
   if (!matches.length) throw new Error(`GOAL API no devolvió partidos verificables de ${config.name}`);
-  return buildCompetitionPayload({ config, standings, matches, source: "GOAL API",
+  applyWomenTeamImages(standings, matches, imageSources);
+  return buildCompetitionPayload({ config, standings, matches, source: usedEspnResults ? "GOAL API + ESPN (resultados)" : "GOAL API",
     sourceUrl: "https://goal-api.com/", now });
 }
 async function loadCompetitionFromEspn({ config, now = new Date(), fetch: customFetch }) {
