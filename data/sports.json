@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T11:44:06.920Z",
+  "updatedAt": "2026-12-12T13:59:47.986Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-12T11:44:06.920Z",
+      "updatedAt": "2026-12-12T13:59:47.986Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-12T11:44:06.920Z"
+        "retrievedAt": "2026-12-12T13:59:47.986Z"
       },
       "standings": [
         {
@@ -151,13 +151,13 @@
           "team": "Deportivo Alavés",
           "shortName": "Alavés",
           "crest": "https://crests.football-data.org/263.png",
-          "played": 15,
+          "played": 16,
           "won": 5,
           "drawn": 5,
-          "lost": 5,
+          "lost": 6,
           "goalsFor": 22,
-          "goalsAgainst": 21,
-          "goalDifference": 1,
+          "goalsAgainst": 23,
+          "goalDifference": -1,
           "points": 20,
           "form": ""
         },
@@ -259,6 +259,22 @@
         },
         {
           "position": 16,
+          "teamId": "88",
+          "team": "Levante UD",
+          "shortName": "Levante",
+          "crest": "https://crests.football-data.org/88.png",
+          "played": 16,
+          "won": 3,
+          "drawn": 6,
+          "lost": 7,
+          "goalsFor": 21,
+          "goalsAgainst": 27,
+          "goalDifference": -6,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "position": 17,
           "teamId": "558",
           "team": "RC Celta de Vigo",
           "shortName": "Celta",
@@ -274,7 +290,7 @@
           "form": ""
         },
         {
-          "position": 17,
+          "position": 18,
           "teamId": "82",
           "team": "Getafe CF",
           "shortName": "Getafe",
@@ -287,22 +303,6 @@
           "goalsAgainst": 24,
           "goalDifference": -16,
           "points": 13,
-          "form": ""
-        },
-        {
-          "position": 18,
-          "teamId": "88",
-          "team": "Levante UD",
-          "shortName": "Levante",
-          "crest": "https://crests.football-data.org/88.png",
-          "played": 15,
-          "won": 2,
-          "drawn": 6,
-          "lost": 7,
-          "goalsFor": 19,
-          "goalsAgainst": 27,
-          "goalDifference": -8,
-          "points": 12,
           "form": ""
         },
         {
@@ -858,7 +858,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "venue": "",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "completed": false,
           "homeTeam": "Levante UD",
           "awayTeam": "Deportivo Alavés",
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-12T11:44:06.920Z",
+        "attemptedAt": "2026-12-12T13:59:47.986Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-12T11:44:06.920Z",
+      "updatedAt": "2026-12-12T13:59:47.986Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-12T11:44:06.920Z"
+        "retrievedAt": "2026-12-12T13:59:47.986Z"
       },
       "standings": [
         {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-12T11:44:06.920Z",
+        "attemptedAt": "2026-12-12T13:59:47.986Z",
         "errors": []
       }
     },
@@ -3168,7 +3168,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-12T11:44:06.920Z",
+        "attemptedAt": "2026-12-12T13:59:47.986Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Liga F"
         ]
@@ -3195,7 +3195,7 @@
       },
       "refresh": {
         "status": "unavailable",
-        "attemptedAt": "2026-12-12T11:44:06.920Z",
+        "attemptedAt": "2026-12-12T13:59:47.986Z",
         "errors": [
           "ESPN: ESPN no devolvió una clasificación completa de Champions femenina"
         ]
@@ -3204,12 +3204,12 @@
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-12T11:44:06.920Z",
+      "updatedAt": "2026-12-12T13:59:47.986Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-12T11:44:06.920Z"
+        "retrievedAt": "2026-12-12T13:59:47.986Z"
       },
       "players": [
         {
@@ -3501,12 +3501,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-12T11:44:06.920Z",
+      "updatedAt": "2026-12-12T13:59:47.986Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-12T11:44:06.920Z"
+        "retrievedAt": "2026-12-12T13:59:47.986Z"
       },
       "players": [
         {
@@ -3778,7 +3778,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-12T11:44:06.920Z",
+    "attemptedAt": "2026-12-12T13:59:47.986Z",
     "freshParts": 4,
     "totalParts": 6
   },
@@ -3792,7 +3792,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-12T11:44:06.920Z"
+    "retrievedAt": "2026-12-12T13:59:47.986Z"
   },
   "standings": [
     {
@@ -3929,13 +3929,13 @@
       "team": "Deportivo Alavés",
       "shortName": "Alavés",
       "crest": "https://crests.football-data.org/263.png",
-      "played": 15,
+      "played": 16,
       "won": 5,
       "drawn": 5,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 22,
-      "goalsAgainst": 21,
-      "goalDifference": 1,
+      "goalsAgainst": 23,
+      "goalDifference": -1,
       "points": 20,
       "form": ""
     },
@@ -4037,6 +4037,22 @@
     },
     {
       "position": 16,
+      "teamId": "88",
+      "team": "Levante UD",
+      "shortName": "Levante",
+      "crest": "https://crests.football-data.org/88.png",
+      "played": 16,
+      "won": 3,
+      "drawn": 6,
+      "lost": 7,
+      "goalsFor": 21,
+      "goalsAgainst": 27,
+      "goalDifference": -6,
+      "points": 15,
+      "form": ""
+    },
+    {
+      "position": 17,
       "teamId": "558",
       "team": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -4052,7 +4068,7 @@
       "form": ""
     },
     {
-      "position": 17,
+      "position": 18,
       "teamId": "82",
       "team": "Getafe CF",
       "shortName": "Getafe",
@@ -4065,22 +4081,6 @@
       "goalsAgainst": 24,
       "goalDifference": -16,
       "points": 13,
-      "form": ""
-    },
-    {
-      "position": 18,
-      "teamId": "88",
-      "team": "Levante UD",
-      "shortName": "Levante",
-      "crest": "https://crests.football-data.org/88.png",
-      "played": 15,
-      "won": 2,
-      "drawn": 6,
-      "lost": 7,
-      "goalsFor": 19,
-      "goalsAgainst": 27,
-      "goalDifference": -8,
-      "points": 12,
       "form": ""
     },
     {
@@ -4636,7 +4636,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "completed": false,
       "homeTeam": "Levante UD",
       "awayTeam": "Deportivo Alavés",
