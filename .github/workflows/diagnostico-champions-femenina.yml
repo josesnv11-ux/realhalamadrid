@@ -1,0 +1,49 @@
+name: Diagnostico Champions femenina GOAL API
+
+on:
+  push:
+    branches:
+      - femenino-api
+    paths:
+      - '.github/workflows/diagnostico-champions-femenina.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Consultar estructura de standings sin exponer datos ni clave
+        env:
+          GOAL_API_KEY: ${{ secrets.GOAL_API_KEY }}
+          GOAL_LEAGUE_ID: ${{ vars.WOMEN_CHAMPIONS_GOAL_LEAGUE_ID }}
+        shell: bash
+        run: |
+          node <<'NODE'
+          const key = process.env.GOAL_API_KEY;
+          const id = process.env.GOAL_LEAGUE_ID;
+          if (!key || !id) {
+            console.error('Falta GOAL_API_KEY o WOMEN_CHAMPIONS_GOAL_LEAGUE_ID');
+            process.exitCode = 1;
+          } else {
+            const url = `https://api.goal-api.com/v1/standings/${encodeURIComponent(id)}`;
+            const summarize = (value, depth = 0) => {
+              if (Array.isArray(value)) return { type: 'array', count: value.length, firstItemShape: value.length && depth < 3 ? summarize(value[0], depth + 1) : null };
+              if (value && typeof value === 'object') return { type: 'object', fields: Object.fromEntries(Object.entries(value).slice(0, 30).map(([k,v]) => [k, depth < 3 ? summarize(v, depth + 1) : Array.isArray(v) ? `array(${v.length})` : typeof v])) };
+              return { type: value === null ? 'null' : typeof value };
+            };
+            (async () => {
+              const response = await fetch(url, { headers: { Authorization: `Bearer ${key}`, Accept: 'application/json' }, signal: AbortSignal.timeout(20000) });
+              console.log('HTTP status:', response.status);
+              const body = await response.text();
+              let parsed;
+              try { parsed = JSON.parse(body); } catch { console.log('Respuesta no JSON; longitud:', body.length); process.exitCode = 1; return; }
+              console.log('Estructura de respuesta (solo nombres de campos, tipos y cantidades):');
+              console.log(JSON.stringify(summarize(parsed), null, 2));
+              if (!response.ok) process.exitCode = 1;
+            })().catch(error => { console.error('Fallo de consulta:', error.name); process.exitCode = 1; });
+          }
+          NODE
