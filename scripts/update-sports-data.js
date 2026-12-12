@@ -448,6 +448,15 @@ const GOAL_SEARCHES = {
   ligaF: ["Primera División Femenina", "Liga F"],
   womenChampions: ["UEFA Women's Champions League", "Women's Champions League"]
 };
+// GOAL API valida search con caracteres ASCII (letras, números, espacios,
+// guion, apóstrofo y punto). Una búsqueda con «División» provoca HTTP 400.
+function goalSearchQuery(term) {
+  const search = clean(term).normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  if (!/^[A-Za-z0-9 .'-]{2,100}$/.test(search)) {
+    throw new Error("GOAL API: término de búsqueda no admitido");
+  }
+  return encodeURIComponent(search);
+}
 function goalData(body, label, array = true) {
   if (!body || body.success !== true || !body.data ||
       (array ? !Array.isArray(body.data) : Array.isArray(body.data) || typeof body.data !== "object")) {
@@ -468,14 +477,16 @@ function goalLeagueMatches(league, config) {
 async function goalLeagueId({ config, headers, fetch: customFetch }) {
   const variable = config.key === "ligaF" ? "LIGA_F_GOAL_LEAGUE_ID" : "WOMEN_CHAMPIONS_GOAL_LEAGUE_ID";
   const fixed = clean(process.env[variable]);
-  if (fixed && !/^\d+$/.test(fixed)) throw new Error(`${variable} no es un ID numérico válido`);
+  // Los IDs de GOAL API son cadenas alfanuméricas (p. ej. cmr77...), no enteros.
+  // No permitir separadores de ruta ni parámetros inyectados desde GitHub vars.
+  if (fixed && !/^[A-Za-z0-9_-]+$/.test(fixed)) throw new Error(`${variable} no es un ID válido`);
   if (fixed) {
     const league = goalData(await fetchJson(`${GOAL_API_BASE}/leagues/${fixed}`, { headers, fetch: customFetch }), "liga", false);
     if (!goalLeagueMatches(league, config)) throw new Error(`${variable} no corresponde a ${config.name}`);
     return String(league.id);
   }
   for (const search of GOAL_SEARCHES[config.key]) {
-    const url = `${GOAL_API_BASE}/leagues?search=${encodeURIComponent(search)}&limit=100`;
+    const url = `${GOAL_API_BASE}/leagues?search=${goalSearchQuery(search)}&limit=100`;
     let offset = 0;
     for (let page = 0; page < 10; page++) {
       const response = await fetchJson(`${url}&offset=${offset}`, { headers, fetch: customFetch });
