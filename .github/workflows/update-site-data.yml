@@ -26,6 +26,7 @@ jobs:
     env:
       FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
       GOAL_API_KEY: ${{ secrets.GOAL_API_KEY }}
+      WOMEN_CHAMPIONS_GOAL_LEAGUE_ID: ${{ vars.WOMEN_CHAMPIONS_GOAL_LEAGUE_ID }}
       # Fuentes JSON opcionales. Solo se usan si su dominio pertenece a la lista
       # fiable del script y si entregan un bloque completo y coherente.
       LALIGA_DATA_URL: ${{ vars.LALIGA_DATA_URL }}
@@ -56,7 +57,7 @@ jobs:
           set -euo pipefail
           node --check scripts/update-sports-data.js
           node --check scripts/refresh-news-metadata.js
-          node --test test/update-sports-data.test.js test/refresh-news-metadata.test.js
+          node --test test/update-sports-data.test.js test/refresh-news-metadata.test.js test/womens-goal-api.test.js
 
       - name: Actualizar datos sin sobrescribir cambios remotos
         shell: bash
