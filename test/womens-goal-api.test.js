@@ -40,7 +40,8 @@ function fixture(id, status, timestamp, homeScore, awayScore) {
 function mockApi(config, opts = {}) {
   const seen = [];
   const id = config.key === "ligaF" ? leagues[0].id : leagues[1].id;
-  const standings = opts.standings || table(config.key === "ligaF" ? 16 : 18);
+  const standings = opts.standings || table(config.key === "ligaF" ? 16 : 18).map((row) =>
+    config.key === "womenChampions" ? { ...row, stageName: "League Phase", sfkStageKey: "league-phase-2026" } : row);
   const page1 = opts.page1 || [
     fixture(1, "FINISHED", "2026-12-08T19:00:00Z", 3, 1),
     fixture(2, "SCHEDULED", "2026-12-20T19:00:00Z", null, null)
@@ -134,8 +135,8 @@ test("does not call GOAL API for men's competitions", async () => {
 });
 
 test("rejects partial women's tables instead of publishing a group as a full table", async () => {
-  const mock = mockApi(COMPETITIONS.womenChampions, { standings: table(4) });
-  await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch }), /clasificación general completa/);
+  const mock = mockApi(COMPETITIONS.womenChampions, { standings: table(4).map((row) => ({ ...row, stageName: "League Phase", sfkStageKey: "league-phase-2026" })) });
+  await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch }), /única fase de liga completa/);
 });
 
 test("rejects missing required statistics", async () => {
@@ -172,4 +173,60 @@ test("requires GOAL_API_KEY but never adds it to URLs", async () => {
     await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.ligaF, now, fetch: mock.fetch }), /GOAL_API_KEY no configurada/);
     assert.equal(mock.seen.length, 0);
   } finally { process.env.GOAL_API_KEY = "fake-test-secret"; }
+});
+
+// Captura del diagnóstico GOAL: 36 filas con teamId/teamName y métricas planas;
+// stageName y sfkStageKey identifican a qué fase pertenece cada fila.
+function flatStage(size, stageName, stageKey, prefix) {
+  return Array.from({ length: size }, (_, i) => ({
+    teamId: `${prefix}-club-${i + 1}`, teamName: i === 6 && prefix === "liga" ? "Real Madrid" : `${prefix} Club ${i + 1}`,
+    sfkStageKey: stageKey, stageName,
+    overallLeaguePosition: String(i + 1), overallLeaguePlayed: "6",
+    overallLeagueW: "3", overallLeagueD: "2", overallLeagueL: "1",
+    overallLeagueGF: "12", overallLeagueGA: "5", overallLeaguePTS: "11"
+  }));
+}
+
+test("36 registros planos: solo muestra la fase de liga con sus 18 posiciones y goles", async () => {
+  const rows = [
+    ...flatStage(18, "Qualifying Round", "qualification", "qualifier"),
+    ...flatStage(18, "League Phase", "league", "liga")
+  ];
+  const mock = mockApi(COMPETITIONS.womenChampions, { standings: rows });
+  const result = await loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch });
+  assert.equal(result.standings.length, 18);
+  assert.equal(result.realMadrid.position, 7);
+  assert.deepEqual(result.standings.map((r) => r.position), Array.from({ length: 18 }, (_, i) => i + 1));
+  assert.ok(result.standings.every((r) => r.teamId.startsWith("liga-")));
+  assert.deepEqual(result.standings[0], {
+    position: 1, teamId: "liga-club-1", team: "liga Club 1", shortName: "liga Club 1", crest: "",
+    played: 6, won: 3, drawn: 2, lost: 1, goalsFor: 12, goalsAgainst: 5,
+    goalDifference: 7, points: 11, form: ""
+  });
+});
+
+test("fase de liga de 17 equipos es incompleta aunque otras fases sumen más de 18", async () => {
+  const rows = [...flatStage(17, "League Stage", "league", "liga"), ...flatStage(19, "Knockout", "knockout", "other")];
+  const mock = mockApi(COMPETITIONS.womenChampions, { standings: rows });
+  await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch }), /única fase de liga completa/);
+});
+
+test("no mezcla grupos y no elige arbitrariamente entre fases ambiguas", async () => {
+  const rows = [...flatStage(18, "Stage A", "stageA", "one"), ...flatStage(18, "Stage B", "stageB", "two")];
+  const mock = mockApi(COMPETITIONS.womenChampions, { standings: rows });
+  await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch }), /única fase de liga completa/);
+});
+
+test("no combina duplicados aunque sumen 18 posiciones", async () => {
+  const rows = [...flatStage(18, "Fase de Liga", "league", "liga")];
+  rows[1].teamId = rows[0].teamId;
+  const mock = mockApi(COMPETITIONS.womenChampions, { standings: rows });
+  await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch }), /única fase de liga completa/);
+});
+
+test("fase correcta con punto faltante no se publica", async () => {
+  const rows = [...flatStage(18, "Fase de Liga", "league", "liga")];
+  delete rows[0].overallLeaguePTS;
+  const mock = mockApi(COMPETITIONS.womenChampions, { standings: rows });
+  await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch }), /clasificación general completa/);
 });
