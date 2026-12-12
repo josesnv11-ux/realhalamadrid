@@ -1,9 +1,11 @@
 name: Probar ampliacion deportiva
 
 on:
-  push:
+   push:
     branches:
       - ampliacion-champions-femenino
+      - femenino-api
+
   pull_request:
     branches:
       - main
