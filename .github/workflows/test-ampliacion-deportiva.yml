@@ -33,4 +33,4 @@ jobs:
           node --check public/app.js
 
       - name: Ejecutar pruebas deportivas
-      run: node --test test/update-sports-data.test.js test/womens-alternative.test.js
+        run: node --test test/update-sports-data.test.js test/womens-alternative.test.js
