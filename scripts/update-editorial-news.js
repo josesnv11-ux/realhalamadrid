@@ -390,7 +390,7 @@ function evaluateCandidate(candidate, options = {}) {
     transferStatus: transfer.transferStatus,
     transferDirection: transfer.transferDirection,
     transferStrength: transfer.strength,
-    qualityFlags: ['reliable-source', transfer.isTransfer ? 'transfer-window-verified' : 'current', 'not-stale-preview', imageCheck.valid ? 'related-image' : 'no-safe-image']
+    qualityFlags: ['reliable-source', 'current', ...(transfer.isTransfer ? ['transfer-window-verified'] : []), 'not-stale-preview', imageCheck.valid ? 'related-image' : 'no-safe-image']
   };
   evaluated.score = candidateScore(evaluated);
   return { accepted: true, candidate: evaluated };
