@@ -441,6 +441,129 @@ async function loadCompetitionFromApiFootball({ config, now = new Date(), fetch:
   return buildCompetitionPayload({ config, standings, matches, source: "API-Football",
     sourceUrl: "https://www.api-football.com/", now, seasonStart: season });
 }
+// GOAL API: fuente principal para Liga F y Champions femenina. No se consulta
+// para LaLiga/Champions masculinas ni para las plantillas o noticias.
+const GOAL_API_BASE = "https://api.goal-api.com/v1";
+const GOAL_SEARCHES = {
+  ligaF: ["Primera División Femenina", "Liga F"],
+  womenChampions: ["UEFA Women's Champions League", "Women's Champions League"]
+};
+function goalData(body, label, array = true) {
+  if (!body || body.success !== true || !body.data ||
+      (array ? !Array.isArray(body.data) : Array.isArray(body.data) || typeof body.data !== "object")) {
+    throw new Error(`GOAL API: respuesta no válida de ${label}`);
+  }
+  return body.data;
+}
+function goalLeagueMatches(league, config) {
+  const name = normalize(league?.name);
+  const country = normalize(typeof league?.country === "string" ? league.country : league?.country?.name);
+  if (config.key === "ligaF") {
+    return /primera.*(femenin|women)|liga f\b|division.*(femenin|women)/.test(name) &&
+      /^(spain|espana|esp)$/.test(country);
+  }
+  return /champions/.test(name) && /women|femenin|femeni/.test(name) &&
+    (/uefa/.test(name) || (/^women.s champions league$/.test(name) && /europe|international|world/.test(country)));
+}
+async function goalLeagueId({ config, headers, fetch: customFetch }) {
+  const variable = config.key === "ligaF" ? "LIGA_F_GOAL_LEAGUE_ID" : "WOMEN_CHAMPIONS_GOAL_LEAGUE_ID";
+  const fixed = clean(process.env[variable]);
+  if (fixed && !/^\d+$/.test(fixed)) throw new Error(`${variable} no es un ID numérico válido`);
+  if (fixed) {
+    const league = goalData(await fetchJson(`${GOAL_API_BASE}/leagues/${fixed}`, { headers, fetch: customFetch }), "liga", false);
+    if (!goalLeagueMatches(league, config)) throw new Error(`${variable} no corresponde a ${config.name}`);
+    return String(league.id);
+  }
+  for (const search of GOAL_SEARCHES[config.key]) {
+    const url = `${GOAL_API_BASE}/leagues?search=${encodeURIComponent(search)}&limit=100`;
+    let offset = 0;
+    for (let page = 0; page < 10; page++) {
+      const response = await fetchJson(`${url}&offset=${offset}`, { headers, fetch: customFetch });
+      const leagues = goalData(response, "búsqueda de liga");
+      const found = leagues.find((league) => goalLeagueMatches(league, config));
+      if (found?.id) return String(found.id);
+      if (!response.pagination?.hasMore) break;
+      if (!leagues.length) throw new Error("GOAL API: paginación de ligas vacía");
+      offset += leagues.length;
+    }
+  }
+  throw new Error(`GOAL API: no se identificó ${config.name} (puedes fijar ${variable} como variable de GitHub)`);
+}
+function goalStanding(row) {
+  return {
+    position: toNumber(row.overallLeaguePosition), teamId: clean(row.team?.id),
+    team: clean(row.team?.name), shortName: clean(row.team?.shortName || row.team?.name),
+    crest: clean(row.team?.logo || row.team?.logoUrl || row.team?.crest),
+    played: toNumber(row.overallLeaguePlayed), won: toNumber(row.overallLeagueW),
+    drawn: toNumber(row.overallLeagueD), lost: toNumber(row.overallLeagueL),
+    goalsFor: toNumber(row.overallLeagueGF), goalsAgainst: toNumber(row.overallLeagueGA),
+    goalDifference: toNumber(row.overallLeagueGF) - toNumber(row.overallLeagueGA),
+    points: toNumber(row.overallLeaguePTS), form: clean(typeof row.formGuide === "string" ? row.formGuide : "")
+  };
+}
+function goalFixture(item, competitionName) {
+  const status = clean(item.matchStatus || item.status);
+  const final = /^(FT|AET|PEN|AWD|WO|FINISHED|MATCH[_ -]?FINISHED|FULL[_ -]?TIME|FINAL|COMPLETED|AFTER[_ -]?EXTRA[_ -]?TIME|AFTER[_ -]?PENALTIES)$/i.test(status);
+  return {
+    id: clean(item.id), utcDate: item.kickoffUtc || null, competition: competitionName,
+    matchday: item.round ?? item.matchday ?? null, stage: clean(item.stage || item.round),
+    venue: clean(item.venue?.name || item.venue), status, completed: final,
+    homeTeam: clean(item.homeTeam?.name), awayTeam: clean(item.awayTeam?.name),
+    homeCrest: clean(item.homeTeam?.logo || item.homeTeam?.logoUrl),
+    awayCrest: clean(item.awayTeam?.logo || item.awayTeam?.logoUrl),
+    homeScore: final ? item.homeScore ?? null : null,
+    awayScore: final ? item.awayScore ?? null : null,
+    sourceUrl: "https://goal-api.com/"
+  };
+}
+async function goalFixtures({ leagueId, headers, now, fetch: customFetch }) {
+  const from = isoDate(addDays(now, -45));
+  const to = isoDate(addDays(now, 75));
+  const result = [];
+  let offset = 0;
+  for (let page = 0; page < 30; page++) {
+    const url = `${GOAL_API_BASE}/leagues/${leagueId}/fixtures?from=${from}&to=${to}&limit=100&offset=${offset}`;
+    const body = await fetchJson(url, { headers, fetch: customFetch });
+    const items = goalData(body, "partidos");
+    result.push(...items);
+    if (!body.pagination?.hasMore) return result;
+    if (!items.length) throw new Error("GOAL API: paginación de partidos vacía");
+    offset += items.length;
+  }
+  throw new Error("GOAL API: límite de paginación excedido");
+}
+async function loadCompetitionFromGoalApi({ config, now = new Date(), fetch: customFetch }) {
+  if (config.gender !== "women") throw new Error("GOAL API solo se utiliza para competiciones femeninas");
+  const key = clean(process.env.GOAL_API_KEY);
+  if (!key) throw new Error("GOAL_API_KEY no configurada");
+  const headers = { Authorization: `Bearer ${key}` };
+  const leagueId = await goalLeagueId({ config, headers, fetch: customFetch });
+  const [standingBody, fixtures] = await Promise.all([
+    fetchJson(`${GOAL_API_BASE}/leagues/${leagueId}/standings`, { headers, fetch: customFetch }),
+    goalFixtures({ leagueId, headers, now, fetch: customFetch })
+  ]);
+  const raw = goalData(standingBody, "clasificación");
+  const required = config.key === "ligaF" ? 16 : currentSeasonStart(now) >= 2025 ? 18 : config.minTeams;
+  const standings = raw.map(goalStanding);
+  const positions = new Set(standings.map((row) => row.position));
+  const teams = new Set(standings.map((row) => row.teamId || normalize(row.team)));
+  // Rechazar una fase de grupos, equipos repetidos o estadísticas ausentes:
+  // nunca presentar una tabla parcial como clasificación general de 16/18 equipos.
+  if (standings.length !== required || teams.size !== required || positions.size !== required ||
+      standings.some((row) => !row.team || !row.teamId || row.position < 1 || row.position > required ||
+        row.played < 0 || row.points < 0 || row.goalsFor < 0 || row.goalsAgainst < 0) ||
+      raw.some((row) => ["overallLeaguePosition", "overallLeaguePlayed", "overallLeagueW", "overallLeagueD",
+        "overallLeagueL", "overallLeagueGF", "overallLeagueGA", "overallLeaguePTS"].some((field) =>
+          row[field] === null || row[field] === undefined || row[field] === "" || !Number.isFinite(Number(row[field]))))) {
+    throw new Error(`GOAL API no devolvió una clasificación general completa de ${config.name}`);
+  }
+  const matches = fixtures.map((item) => goalFixture(item, config.name))
+    .filter((item) => item.utcDate && Number.isFinite(Date.parse(item.utcDate)) && item.homeTeam && item.awayTeam)
+    .filter((item) => !item.completed || hasFinalScore(item));
+  if (!matches.length) throw new Error(`GOAL API no devolvió partidos verificables de ${config.name}`);
+  return buildCompetitionPayload({ config, standings, matches, source: "GOAL API",
+    sourceUrl: "https://goal-api.com/", now });
+}
 async function loadCompetitionFromEspn({ config, now = new Date(), fetch: customFetch }) {  
   const season = currentSeasonStart(now);  
   const standingsUrl = `${ESPN_BASE}/v2/sports/soccer/${config.espnLeague}/standings?region=es&lang=es&contentorigin=espn&isqualified=true&level=2&sort=rank:asc`;  
@@ -696,6 +819,12 @@ function existingCompetitions(existing) {
 }  
 async function updateCompetition(config, { existing, token, now, fetch: customFetch }) {  
   const errors = [];  
+  // Las dos competiciones femeninas prueban primero GOAL API. Las fuentes
+  // personalizadas anteriores siguen disponibles si este proveedor falla.
+  if (config.gender === "women") {
+    try { return await loadCompetitionFromGoalApi({ config, now, fetch: customFetch }); }
+    catch (error) { errors.push(`GOAL API: ${error.message}`); }
+  }
   const customUrl = process.env[CUSTOM_URL_ENV[config.key]];  
   if (customUrl) {  
     try { return await loadCustomCompetition({ config, url: customUrl, now, fetch: customFetch }); }  
@@ -706,8 +835,11 @@ async function updateCompetition(config, { existing, token, now, fetch: customFe
     catch (error) { errors.push(`football-data.org: ${error.message}`); }  
   }  
   if (config.gender === "women") {
-    try { return await loadCompetitionFromApiFootball({ config, now, fetch: customFetch }); }
-    catch (error) { errors.push(`API-Football: ${error.message}`); }
+    // Mantiene la alternativa antigua, sin exigir otra clave ni suscripción.
+    if (process.env.API_FOOTBALL_KEY) {
+      try { return await loadCompetitionFromApiFootball({ config, now, fetch: customFetch }); }
+      catch (error) { errors.push(`API-Football: ${error.message}`); }
+    }
   }
   try { return await loadCompetitionFromEspn({ config, now, fetch: customFetch }); }  
   catch (error) { errors.push(`ESPN: ${error.message}`); }  
@@ -815,6 +947,7 @@ module.exports = {
   loadCompetitionFromEspn,  
   loadCompetitionFromFootballData,  
   loadCompetitionFromApiFootball,
+  loadCompetitionFromGoalApi,
   loadFromEspn,  
   loadFromFootballData,  
   main,  
