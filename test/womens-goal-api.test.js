@@ -17,10 +17,10 @@ process.on("exit", () => {
 });
 
 const leagues = [
-  { id: 10, name: "Primera División Femenina", country: { name: "Spain" } },
-  { id: 20, name: "UEFA Women's Champions League", country: { name: "International" } },
-  { id: 30, name: "UEFA Champions League", country: { name: "International" } },
-  { id: 40, name: "La Liga", country: { name: "Spain" } }
+  { id: "cmr-ligaf-10", name: "Primera División Femenina", country: { name: "Spain" } },
+  { id: "cmr-uwcl-20", name: "UEFA Women's Champions League", country: { name: "International" } },
+  { id: "cmr-mens-30", name: "UEFA Champions League", country: { name: "International" } },
+  { id: "cmr-laliga-40", name: "La Liga", country: { name: "Spain" } }
 ];
 function table(size) {
   return Array.from({ length: size }, (_, i) => ({
@@ -39,7 +39,7 @@ function fixture(id, status, timestamp, homeScore, awayScore) {
 }
 function mockApi(config, opts = {}) {
   const seen = [];
-  const id = config.key === "ligaF" ? 10 : 20;
+  const id = config.key === "ligaF" ? leagues[0].id : leagues[1].id;
   const standings = opts.standings || table(config.key === "ligaF" ? 16 : 18);
   const page1 = opts.page1 || [
     fixture(1, "FINISHED", "2026-12-08T19:00:00Z", 3, 1),
@@ -48,9 +48,15 @@ function mockApi(config, opts = {}) {
   const fetch = async (url, options) => {
     assert.equal(options.headers.Authorization, "Bearer fake-test-secret");
     seen.push(url);
+    const parsed = new URL(url);
     let data;
     let pagination;
-    if (url.includes("/leagues?search=")) data = [leagues[2], ...leagues.filter((l) => l.id === id)];
+    if (parsed.pathname === "/v1/leagues") {
+      assert.match(parsed.searchParams.get("search"), /^[A-Za-z0-9 .'-]{2,100}$/);
+      data = opts.emptyFirstSearch && parsed.searchParams.get("search").startsWith("Primera Division")
+        ? [] : [leagues[2], ...leagues.filter((l) => l.id === id)];
+    }
+    else if (parsed.pathname === `/v1/leagues/${id}`) data = leagues.find((league) => league.id === id);
     else if (url.includes(`/leagues/${id}/standings`)) data = standings;
     else if (url.includes(`/leagues/${id}/fixtures`)) {
       const offset = Number(new URL(url).searchParams.get("offset"));
@@ -74,6 +80,9 @@ test("Liga F GOAL API matches canonical schema, splits results and upcoming, use
   assert.equal(data.upcomingMatches.length, 1);
   assert.equal(data.upcomingMatches[0].homeScore, null);
   assert.ok(mock.seen.every((url) => url.startsWith("https://api.goal-api.com/v1/")));
+  assert.ok(mock.seen.some((url) => url.includes("search=Primera%20Division%20Femenina")));
+  assert.ok(mock.seen.some((url) => url.includes("/leagues/cmr-ligaf-10/standings")));
+  assert.ok(mock.seen.some((url) => url.includes("/leagues/cmr-ligaf-10/fixtures?from=2026-10-28&to=2027-02-25")));
 });
 
 test("UWCL resolves Women's competition, not men's, and loads all standings", async () => {
@@ -81,7 +90,42 @@ test("UWCL resolves Women's competition, not men's, and loads all standings", as
   const data = await loadCompetitionFromGoalApi({ config: COMPETITIONS.womenChampions, now, fetch: mock.fetch });
   assert.equal(data.competition.gender, "women");
   assert.equal(data.standings.length, 18);
-  assert.ok(mock.seen.some((url) => url.includes("/leagues/20/standings")));
+  assert.ok(mock.seen.some((url) => url.includes("/leagues/cmr-uwcl-20/standings")));
+  assert.ok(mock.seen.some((url) => url.includes("/leagues/cmr-uwcl-20/fixtures")));
+});
+
+test("when one league alias is absent, tries the next valid GOAL search term", async () => {
+  const mock = mockApi(COMPETITIONS.ligaF, { emptyFirstSearch: true });
+  const data = await loadCompetitionFromGoalApi({ config: COMPETITIONS.ligaF, now, fetch: mock.fetch });
+  assert.equal(data.standings.length, 16);
+  const searches = mock.seen.filter((url) => new URL(url).pathname === "/v1/leagues");
+  assert.equal(searches.length, 2);
+  assert.equal(new URL(searches[1]).searchParams.get("search"), "Liga F");
+});
+
+test("configured alphanumeric GOAL league IDs are verified by league detail", async () => {
+  process.env.LIGA_F_GOAL_LEAGUE_ID = "cmr-ligaf-10";
+  try {
+    const mock = mockApi(COMPETITIONS.ligaF);
+    const data = await loadCompetitionFromGoalApi({ config: COMPETITIONS.ligaF, now, fetch: mock.fetch });
+    assert.equal(data.standings.length, 16);
+    assert.ok(mock.seen.some((url) => url.endsWith("/leagues/cmr-ligaf-10")));
+    assert.ok(!mock.seen.some((url) => url.includes("/leagues?search=")));
+  } finally { delete process.env.LIGA_F_GOAL_LEAGUE_ID; }
+});
+
+test("rejects injected and wrong-competition fixed league IDs", async () => {
+  process.env.LIGA_F_GOAL_LEAGUE_ID = "10?leagueId=99";
+  try {
+    const mock = mockApi(COMPETITIONS.ligaF);
+    await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.ligaF, now, fetch: mock.fetch }), /ID válido/);
+    assert.equal(mock.seen.length, 0);
+  } finally { delete process.env.LIGA_F_GOAL_LEAGUE_ID; }
+  process.env.LIGA_F_GOAL_LEAGUE_ID = "cmr-uwcl-20";
+  try {
+    const mock = mockApi(COMPETITIONS.womenChampions);
+    await assert.rejects(loadCompetitionFromGoalApi({ config: COMPETITIONS.ligaF, now, fetch: mock.fetch }), /no corresponde a Liga F/);
+  } finally { delete process.env.LIGA_F_GOAL_LEAGUE_ID; }
 });
 
 test("does not call GOAL API for men's competitions", async () => {
