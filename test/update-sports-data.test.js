@@ -149,7 +149,7 @@ test("extrae jugadoras de una respuesta agrupada y conserva dorsal, posición y 
       id: "p1", fullName: "Jugadora Verificada", jersey: "10", age: 24,
       position: { displayName: "Centrocampista" },
       citizenship: { displayName: "España" },
-      headshot: { href: "https://example.test/p1.png" }
+      headshot: { href: "https://a.espncdn.com/i/headshots/soccer/players/full/p1.png" }
     }] }]
   };
   const nodes = collectAthleteNodes(response);
@@ -158,13 +158,13 @@ test("extrae jugadoras de una respuesta agrupada y conserva dorsal, posición y 
   assert.equal(player.name, "Jugadora Verificada");
   assert.equal(player.shirtNumber, "10");
   assert.equal(player.position, "Centrocampista");
-  assert.equal(player.photo, "https://example.test/p1.png");
+  assert.equal(player.photo, "https://a.espncdn.com/i/headshots/soccer/players/full/p1.png");
 });
 
-test("normaliza posiciones e incorpora foto ESPN predecible si falta headshot", () => {
+test("normaliza posiciones sin inventar foto ESPN cuando falta headshot", () => {
   const player = mapEspnAthlete({ id: "123", fullName: "Nombre Verificado", jersey: "4", position: { displayName: "Defence" } });
   assert.equal(player.position, "Defensa");
-  assert.equal(player.photo, "https://a.espncdn.com/i/headshots/soccer/players/full/123.png");
+  assert.equal(player.photo, ""); // No inventar URLs de fotos sin headshot verificado.
   assert.equal(canonicalPosition("Forward"), "Delantero/a");
 });
 
@@ -179,12 +179,12 @@ test("extrae únicamente futbolistas de la plantilla oficial y excluye el cuerpo
 test("la instantánea oficial filtra nombres ajenos y completa fotos por nombre o dorsal", () => {
   const official = snapshotPlayers("men");
   const merged = mergeOfficialPlayers(official, [
-    { name: "Thibaut Courtois", shirtNumber: "1", position: "Goalkeeper", photo: "https://example.test/courtois.png", nationality: "Bélgica" },
+    { name: "Thibaut Courtois", shirtNumber: "1", position: "Goalkeeper", photo: "https://www.realmadrid.com/courtois.png", nationality: "Bélgica" },
     { name: "Jugador ajeno", shirtNumber: "99", position: "Defensa", photo: "https://example.test/ajeno.png" }
   ]);
   assert.equal(merged.length, official.length);
   assert.equal(merged.some((player) => player.name === "Jugador ajeno"), false);
-  assert.equal(merged.find((player) => player.name === "Courtois").photo, "https://example.test/courtois.png");
+  assert.equal(merged.find((player) => player.name === "Courtois").photo, "https://www.realmadrid.com/courtois.png");
 });
 
 test("fusiona fuentes de plantilla sin duplicar personas y completa la fotografía", () => {
