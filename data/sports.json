@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T15:27:49.348Z",
+  "updatedAt": "2026-12-13T15:44:06.445Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-13T15:27:49.348Z",
+      "updatedAt": "2026-12-13T15:44:06.445Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-13T15:27:49.348Z"
+        "retrievedAt": "2026-12-13T15:44:06.445Z"
       },
       "standings": [
         {
@@ -99,22 +99,6 @@
         },
         {
           "position": 6,
-          "teamId": "77",
-          "team": "Athletic Club",
-          "shortName": "Athletic",
-          "crest": "https://crests.football-data.org/77.png",
-          "played": 16,
-          "won": 6,
-          "drawn": 6,
-          "lost": 4,
-          "goalsFor": 25,
-          "goalsAgainst": 16,
-          "goalDifference": 9,
-          "points": 24,
-          "form": ""
-        },
-        {
-          "position": 7,
           "teamId": "94",
           "team": "Villarreal CF",
           "shortName": "Villarreal",
@@ -127,6 +111,22 @@
           "goalsAgainst": 20,
           "goalDifference": 6,
           "points": 24,
+          "form": ""
+        },
+        {
+          "position": 7,
+          "teamId": "77",
+          "team": "Athletic Club",
+          "shortName": "Athletic",
+          "crest": "https://crests.football-data.org/77.png",
+          "played": 16,
+          "won": 6,
+          "drawn": 5,
+          "lost": 5,
+          "goalsFor": 25,
+          "goalsAgainst": 17,
+          "goalDifference": 8,
+          "points": 23,
           "form": ""
         },
         {
@@ -163,6 +163,22 @@
         },
         {
           "position": 10,
+          "teamId": "560",
+          "team": "RC Deportivo La Coruña",
+          "shortName": "Deportivo",
+          "crest": "https://crests.football-data.org/560.png",
+          "played": 16,
+          "won": 5,
+          "drawn": 6,
+          "lost": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 23,
+          "goalDifference": -3,
+          "points": 21,
+          "form": ""
+        },
+        {
+          "position": 11,
           "teamId": "5335",
           "team": "Real Racing Club de Santander",
           "shortName": "Santander",
@@ -175,22 +191,6 @@
           "goalsAgainst": 36,
           "goalDifference": -11,
           "points": 21,
-          "form": ""
-        },
-        {
-          "position": 11,
-          "teamId": "560",
-          "team": "RC Deportivo La Coruña",
-          "shortName": "Deportivo",
-          "crest": "https://crests.football-data.org/560.png",
-          "played": 16,
-          "won": 4,
-          "drawn": 7,
-          "lost": 5,
-          "goalsFor": 19,
-          "goalsAgainst": 23,
-          "goalDifference": -4,
-          "points": 19,
           "form": ""
         },
         {
@@ -1451,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T15:27:49.348Z",
+        "attemptedAt": "2026-12-13T15:44:06.445Z",
         "errors": []
       }
     },
@@ -1463,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-13T15:27:49.348Z",
+      "updatedAt": "2026-12-13T15:44:06.445Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-13T15:27:49.348Z"
+        "retrievedAt": "2026-12-13T15:44:06.445Z"
       },
       "standings": [
         {
@@ -3126,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T15:27:49.348Z",
+        "attemptedAt": "2026-12-13T15:44:06.445Z",
         "errors": []
       }
     },
@@ -3138,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-13T15:27:49.348Z",
+      "updatedAt": "2026-12-13T15:44:06.445Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-13T15:27:49.348Z"
+        "retrievedAt": "2026-12-13T15:44:06.445Z"
       },
       "standings": [
         {
@@ -3987,7 +3987,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T15:27:49.348Z",
+        "attemptedAt": "2026-12-13T15:44:06.445Z",
         "errors": []
       }
     },
@@ -3999,11 +3999,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-13T15:27:49.348Z",
+      "updatedAt": "2026-12-13T15:44:06.445Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-13T15:27:49.348Z"
+        "retrievedAt": "2026-12-13T15:44:06.445Z"
       },
       "standings": [
         {
@@ -4488,19 +4488,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T15:27:49.348Z",
+        "attemptedAt": "2026-12-13T15:44:06.445Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-13T15:27:49.348Z",
+      "updatedAt": "2026-12-13T15:44:06.445Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-13T15:27:49.348Z"
+        "retrievedAt": "2026-12-13T15:44:06.445Z"
       },
       "players": [
         {
@@ -4818,12 +4818,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-13T15:27:49.348Z",
+      "updatedAt": "2026-12-13T15:44:06.445Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-13T15:27:49.348Z"
+        "retrievedAt": "2026-12-13T15:44:06.445Z"
       },
       "players": [
         {
@@ -5119,7 +5119,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-13T15:27:49.348Z",
+    "attemptedAt": "2026-12-13T15:44:06.445Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5133,7 +5133,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-13T15:27:49.348Z"
+    "retrievedAt": "2026-12-13T15:44:06.445Z"
   },
   "standings": [
     {
@@ -5218,22 +5218,6 @@
     },
     {
       "position": 6,
-      "teamId": "77",
-      "team": "Athletic Club",
-      "shortName": "Athletic",
-      "crest": "https://crests.football-data.org/77.png",
-      "played": 16,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "goalsFor": 25,
-      "goalsAgainst": 16,
-      "goalDifference": 9,
-      "points": 24,
-      "form": ""
-    },
-    {
-      "position": 7,
       "teamId": "94",
       "team": "Villarreal CF",
       "shortName": "Villarreal",
@@ -5246,6 +5230,22 @@
       "goalsAgainst": 20,
       "goalDifference": 6,
       "points": 24,
+      "form": ""
+    },
+    {
+      "position": 7,
+      "teamId": "77",
+      "team": "Athletic Club",
+      "shortName": "Athletic",
+      "crest": "https://crests.football-data.org/77.png",
+      "played": 16,
+      "won": 6,
+      "drawn": 5,
+      "lost": 5,
+      "goalsFor": 25,
+      "goalsAgainst": 17,
+      "goalDifference": 8,
+      "points": 23,
       "form": ""
     },
     {
@@ -5282,6 +5282,22 @@
     },
     {
       "position": 10,
+      "teamId": "560",
+      "team": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "crest": "https://crests.football-data.org/560.png",
+      "played": 16,
+      "won": 5,
+      "drawn": 6,
+      "lost": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 23,
+      "goalDifference": -3,
+      "points": 21,
+      "form": ""
+    },
+    {
+      "position": 11,
       "teamId": "5335",
       "team": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -5294,22 +5310,6 @@
       "goalsAgainst": 36,
       "goalDifference": -11,
       "points": 21,
-      "form": ""
-    },
-    {
-      "position": 11,
-      "teamId": "560",
-      "team": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "crest": "https://crests.football-data.org/560.png",
-      "played": 16,
-      "won": 4,
-      "drawn": 7,
-      "lost": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 23,
-      "goalDifference": -4,
-      "points": 19,
       "form": ""
     },
     {
