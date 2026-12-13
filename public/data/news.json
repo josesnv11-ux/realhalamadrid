@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-0dbe49a302",
+    "slug": "analisis-arbitral-sobre-la-accion-de-mbappe-en-el-bernabeu",
+    "title": "Análisis arbitral sobre la acción de Mbappé en el Bernabéu",
+    "summary": "El analista arbitral González Fuertes valoró la jugada en la que Mbappé reclamó penalti tras notar unos brazos en su espalda, calificando el contacto de \"poquita cosa\".",
+    "paragraphs": [
+      "González Fuertes analizó la decisión de Alejandro Quintero González en el Santiago Bernabéu respecto a una acción protagonizada por Kylian Mbappé.",
+      "\"Le pone los brazos en la espalda, pero me parece poquita cosa para pitar penalti\", comentó el analista arbitral de Radio MARCA, añadiendo que no se trata de la típica acción de empuje con los dos brazos que incomoda al jugador antes de golpear el balón.",
+      "González Fuertes señaló que se trata de un jugador de espaldas a portería que nota unos brazos y va al suelo: \"Sinceramente, me cuesta mucho pensar que un contacto así pueda hacer caer a un jugador de la talla de Mbappé, o de cualquier otro. Me cuesta mucho\"."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-13T20:29:32.000Z",
+    "publishedAt": "2026-12-13T20:29:32.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-a279267ca6",
     "slug": "mourinho-introduce-rotaciones-y-piernas-frescas-en-el-once-ante-osasuna",
     "title": "Mourinho introduce rotaciones y piernas frescas en el once ante Osasuna",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-13T19:15:19.000Z",
     "publishedAt": "2026-12-13T19:15:19.000Z",
     "sourceName": "Real Madrid // marca",
