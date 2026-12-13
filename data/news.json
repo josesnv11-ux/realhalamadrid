@@ -324,6 +324,36 @@
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1baad384752.jpeg"
   },
   {
+    "id": "editorial-6a182a538b",
+    "slug": "david-sanchez-desea-una-final-de-champions-entre-el-real-madrid-y-el-barcelona",
+    "title": "David Sánchez desea una final de Champions entre el Real Madrid y el Barcelona",
+    "summary": "El periodista David Sánchez ha analizado en Radio MARCA una hipotética final de la Liga de Campeones entre el Real Madrid y el Barcelona, señalando que el conjunto azulgrana tendría mucho más que ganar en un duelo de estas características.",
+    "paragraphs": [
+      "David Sánchez ha analizado en La Tribu de Radio MARCA la posibilidad de que Real Madrid y Barcelona se enfrenten en una hipotética final de la Liga de Campeones. El periodista considera que el conjunto azulgrana tendría mucho más que ganar que el madridista en un duelo por el título europeo.",
+      "Durante su intervención, Sánchez reconoció que el Real Madrid sería su rival preferido para una final de la máxima competición continental, argumentando que ganarle al conjunto blanco aportaría al Barcelona un impacto y una trascendencia mucho mayores en la rivalidad entre ambos clubes en comparación a derrotar a otros grandes candidatos como el Bayern de Múnich o el PSG."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-11T06:41:34.000Z",
+    "publishedAt": "2026-12-11T06:41:34.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/11/david-sanchez-desea-final-champions-barcelona-real-madrid-anulas-15-madrid.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/11/david-sanchez-desea-final-champions-barcelona-real-madrid-anulas-15-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-15a61ee094",
     "slug": "carragher-senala-al-responsable-tactico-del-arsenal-tras-el-doblete-de-mbappe-co",
     "title": "Carragher señala al responsable táctico del Arsenal tras el doblete de Mbappé con el Real Madrid",
@@ -452,6 +482,37 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/6b1a6edb71421.jpeg"
+  },
+  {
+    "id": "editorial-24af2122a3",
+    "slug": "el-real-madrid-supera-el-test-de-ruido-y-se-acerca-al-regreso-de-los-conciertos",
+    "title": "El Real Madrid supera el test de ruido y se acerca al regreso de los conciertos",
+    "summary": "Las medidas de insonorización del Real Madrid en el Santiago Bernabéu cumplen con la legalidad en las mediciones de la Policía Municipal durante el evento de la NFL.",
+    "paragraphs": [
+      "El Real Madrid empieza a ver la luz al final del túnel en su objetivo de recuperar los conciertos en el Santiago Bernabéu. Las medidas de insonorización acometidas por el club blanco, con una inversión superior a los 15 millones de euros desde 2025, han dado sus primeros frutos, según reflejan las mediciones realizadas por la Policía Municipal durante el espectáculo musical que acompañó al partido de la NFL el pasado 8 de noviembre.",
+      "De acuerdo con la información, los registros de los sonómetros del Ayuntamiento de Madrid se situaron dentro de los límites legales, sin que se detectaran excesos de ruido susceptibles de sanción. Para la cita, el Ayuntamiento estableció un límite de emisión sonora de 105 dBA en el interior del estadio y de 75 dBA en las fachadas de las viviendas, los cuales no fueron superados según las actas de la Policía Municipal.",
+      "El resultado avala la eficacia de las obras de aislamiento acústico llevadas a cabo por el club, que ha recurrido a las ingenierías Arup y Vanguardia para diseñar soluciones arquitectónicas como mamparas fonoabsorbentes, cortinas acústicas, paneles fijos y puertas. Esto contrasta con la situación de 2024, cuando las quejas vecinales y las sanciones llevaron a suspender la programación musical."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-10T09:30:06.000Z",
+    "publishedAt": "2026-12-10T09:30:06.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/10/madrid-supera-test-ruido-durante-actuacion-nfl-acerca-regreso-conciertos.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/10/madrid-supera-test-ruido-durante-actuacion-nfl-acerca-regreso-conciertos.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "editorial-50b2b120bc",
@@ -585,6 +646,68 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/hg6yQ1h6aOxrCnB1U.jpeg"
+  },
+  {
+    "id": "editorial-eb158c3332",
+    "slug": "mbappe-rompe-un-record-de-messi-e-iguala-una-marca-de-cristiano-con-el-real-madr",
+    "title": "Mbappé rompe un récord de Messi e iguala una marca de Cristiano con el Real Madrid",
+    "summary": "El delantero francés Kylian Mbappé anotó dos goles ante el Arsenal, superando los 77 goles en Champions League que tenía Leo Messi antes de los 28 años e igualando los ocho partidos consecutivos marcando que logró Cristiano Ronaldo con el Real Madrid.",
+    "paragraphs": [
+      "Con sus dos goles ante el Arsenal, el delantero francés Kylian Mbappé rompió un récord de Leo Messi en la Champions League y una marca de Cristiano Ronaldo en el Real Madrid. Mbappé suma 78 goles en la competición, la mayor cifra alcanzada por cualquier jugador antes de cumplir los 28 años, superando los 77 tantos que ostentaba el argentino.",
+      "Además, Mbappé sumó ocho partidos consecutivos marcando en la Champions League, una cifra que sólo había conseguido Cristiano Ronaldo con la camiseta del Real Madrid. El francés marcó dos goles en los cuartos ante el Bayern de Múnich, y continuó su racha frente a Inter de Milán, Roma, Leipzig, AEK de Atenas, PSV Eindhoven y Arsenal.",
+      "Tras el encuentro, Aurélien Tchouaméni comentó en Movistar Plus+: \"No me sorprende, porque Mbappé es el mejor del mundo, y cuando juega a ese nivel es increíble\". Por su parte, Mbappé habló en CBS Sports sobre las críticas que recibe y sobre el Balón de Oro, señalando que Harry Kane se lo merecía y que, aunque estuvo triste la noche siguiente, irá a por el siguiente."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-10T05:11:16.000Z",
+    "publishedAt": "2026-12-10T05:11:16.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html",
+    "canonicalUrl": "https://marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-8e79164350",
+    "slug": "courtois-destaca-el-golpe-en-la-mesa-del-real-madrid-ante-el-arsenal-y-compara-e",
+    "title": "Courtois destaca el \"golpe en la mesa\" del Real Madrid ante el Arsenal y compara el arbitraje",
+    "summary": "Thibaut Courtois analizó la victoria del Real Madrid frente al Arsenal en Champions League, valoró la situación del equipo en ambas competiciones y se refirió a la suplencia de Vinicius.",
+    "paragraphs": [
+      "Thibaut Courtois, portero del Real Madrid, analizó el triunfo del equipo blanco por 2-4 ante el Arsenal en la Champions League, destacando \"el golpe en la mesa\" que han dado los jugadores en la zona mixta del Emirates Stadium. El guardameta afirmó que están \"muy felices de ganar aquí\" y señaló que, aunque están en una buena posición, querían ganar por orgullo.",
+      "El guardameta belga comparó el arbitraje europeo con el nacional al declarar que \"en la Champions League se cumple todo a rajatabla. Cada norma. Se cumple lo que los árbitros nos han explicado y es verdad que en España no siempre pasa eso\". Asimismo, hizo autocrítica sobre LaLiga, mencionando que han perdido puntos tontos y que el Barcelona tiene una regularidad enorme.",
+      "Courtois también descartó que existieran dudas en el vestuario tras la derrota contra el Alavés y el empate en San Mamés, asegurando que \"la duda la creáis vosotros\". Respecto a la suplencia de Vinicius, el guardameta subrayó que \"la temporada es muy larga, son decisiones del míster\" y que todos pasan por baches en una carrera larga, añadiendo que el brasileño \"encontrará ese momento\"."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-10T04:44:08.000Z",
+    "publishedAt": "2026-12-10T04:44:08.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/10/golpe-mesa-courtois-champions-cumplen-normas-rajatabla-espana-pasa.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/10/golpe-mesa-courtois-champions-cumplen-normas-rajatabla-espana-pasa.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
   },
   {
     "id": "editorial-6d87a3e31e",
