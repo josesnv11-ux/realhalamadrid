@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T17:48:38.682Z",
+  "updatedAt": "2026-12-13T19:30:32.914Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-13T17:48:38.682Z",
+      "updatedAt": "2026-12-13T19:30:32.914Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-13T17:48:38.682Z"
+        "retrievedAt": "2026-12-13T19:30:32.914Z"
       },
       "standings": [
         {
@@ -99,6 +99,22 @@
         },
         {
           "position": 6,
+          "teamId": "92",
+          "team": "Real Sociedad de Fútbol",
+          "shortName": "Real Sociedad",
+          "crest": "https://crests.football-data.org/92.png",
+          "played": 17,
+          "won": 8,
+          "drawn": 1,
+          "lost": 8,
+          "goalsFor": 28,
+          "goalsAgainst": 34,
+          "goalDifference": -6,
+          "points": 25,
+          "form": ""
+        },
+        {
+          "position": 7,
           "teamId": "77",
           "team": "Athletic Club",
           "shortName": "Athletic",
@@ -114,7 +130,7 @@
           "form": ""
         },
         {
-          "position": 7,
+          "position": 8,
           "teamId": "94",
           "team": "Villarreal CF",
           "shortName": "Villarreal",
@@ -127,22 +143,6 @@
           "goalsAgainst": 20,
           "goalDifference": 6,
           "points": 24,
-          "form": ""
-        },
-        {
-          "position": 8,
-          "teamId": "92",
-          "team": "Real Sociedad de Fútbol",
-          "shortName": "Real Sociedad",
-          "crest": "https://crests.football-data.org/92.png",
-          "played": 17,
-          "won": 7,
-          "drawn": 2,
-          "lost": 8,
-          "goalsFor": 26,
-          "goalsAgainst": 34,
-          "goalDifference": -8,
-          "points": 23,
           "form": ""
         },
         {
@@ -259,22 +259,6 @@
         },
         {
           "position": 16,
-          "teamId": "82",
-          "team": "Getafe CF",
-          "shortName": "Getafe",
-          "crest": "https://crests.football-data.org/82.png",
-          "played": 16,
-          "won": 3,
-          "drawn": 5,
-          "lost": 8,
-          "goalsFor": 8,
-          "goalsAgainst": 24,
-          "goalDifference": -16,
-          "points": 14,
-          "form": ""
-        },
-        {
-          "position": 17,
           "teamId": "558",
           "team": "RC Celta de Vigo",
           "shortName": "Celta",
@@ -290,7 +274,7 @@
           "form": ""
         },
         {
-          "position": 18,
+          "position": 17,
           "teamId": "88",
           "team": "Levante UD",
           "shortName": "Levante",
@@ -302,6 +286,22 @@
           "goalsFor": 22,
           "goalsAgainst": 30,
           "goalDifference": -8,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "position": 18,
+          "teamId": "82",
+          "team": "Getafe CF",
+          "shortName": "Getafe",
+          "crest": "https://crests.football-data.org/82.png",
+          "played": 16,
+          "won": 3,
+          "drawn": 4,
+          "lost": 9,
+          "goalsFor": 8,
+          "goalsAgainst": 26,
+          "goalDifference": -18,
           "points": 13,
           "form": ""
         },
@@ -852,23 +852,6 @@
       ],
       "upcomingMatches": [
         {
-          "id": "564786",
-          "utcDate": "2026-12-13T17:30:00Z",
-          "competition": "Primera Division",
-          "matchday": 16,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "IN_PLAY",
-          "completed": false,
-          "homeTeam": "Real Sociedad de Fútbol",
-          "awayTeam": "Getafe CF",
-          "homeCrest": "https://crests.football-data.org/92.png",
-          "awayCrest": "https://crests.football-data.org/82.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
           "id": "564780",
           "utcDate": "2026-12-13T20:00:00Z",
           "competition": "Primera Division",
@@ -1360,6 +1343,23 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564815",
+          "utcDate": "2027-01-10T00:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 19,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Sevilla FC",
+          "awayTeam": "RC Celta de Vigo",
+          "homeCrest": "https://crests.football-data.org/559.png",
+          "awayCrest": "https://crests.football-data.org/558.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "realMadrid": {
@@ -1451,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T17:48:38.682Z",
+        "attemptedAt": "2026-12-13T19:30:32.914Z",
         "errors": []
       }
     },
@@ -1463,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-13T17:48:38.682Z",
+      "updatedAt": "2026-12-13T19:30:32.914Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-13T17:48:38.682Z"
+        "retrievedAt": "2026-12-13T19:30:32.914Z"
       },
       "standings": [
         {
@@ -3126,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T17:48:38.682Z",
+        "attemptedAt": "2026-12-13T19:30:32.914Z",
         "errors": []
       }
     },
@@ -3138,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-13T17:48:38.682Z",
+      "updatedAt": "2026-12-13T19:30:32.914Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-13T17:48:38.682Z"
+        "retrievedAt": "2026-12-13T19:30:32.914Z"
       },
       "standings": [
         {
@@ -3183,18 +3183,34 @@
           "team": "Atlético Madrid W",
           "shortName": "Atlético Madrid W",
           "crest": "https://media.goal-api.com/badges/37_atletico-madrid-w.jpg",
-          "played": 13,
+          "played": 14,
           "won": 9,
-          "drawn": 1,
+          "drawn": 2,
           "lost": 3,
           "goalsFor": 28,
           "goalsAgainst": 14,
           "goalDifference": 14,
-          "points": 28,
+          "points": 29,
           "form": ""
         },
         {
           "position": 4,
+          "teamId": "cmr7m5q0p5lz7rx06og589ean",
+          "team": "Athletic Club W",
+          "shortName": "Athletic Club W",
+          "crest": "https://media.goal-api.com/badges/491_athletic-club-w.jpg",
+          "played": 14,
+          "won": 6,
+          "drawn": 5,
+          "lost": 3,
+          "goalsFor": 21,
+          "goalsAgainst": 20,
+          "goalDifference": 1,
+          "points": 23,
+          "form": ""
+        },
+        {
+          "position": 5,
           "teamId": "cmr7m5q015lyzrx068pvdgduz",
           "team": "Madrid W",
           "shortName": "Madrid W",
@@ -3207,22 +3223,6 @@
           "goalsAgainst": 33,
           "goalDifference": -11,
           "points": 21,
-          "form": ""
-        },
-        {
-          "position": 5,
-          "teamId": "cmr7m5q0p5lz7rx06og589ean",
-          "team": "Athletic Club W",
-          "shortName": "Athletic Club W",
-          "crest": "https://media.goal-api.com/badges/491_athletic-club-w.jpg",
-          "played": 13,
-          "won": 5,
-          "drawn": 5,
-          "lost": 3,
-          "goalsFor": 19,
-          "goalsAgainst": 20,
-          "goalDifference": -1,
-          "points": 20,
           "form": ""
         },
         {
@@ -3259,6 +3259,22 @@
         },
         {
           "position": 8,
+          "teamId": "cmr7m5q055lz1rx06stdynf7n",
+          "team": "Real Sociedad W",
+          "shortName": "Real Sociedad W",
+          "crest": "https://media.goal-api.com/badges/488_real-sociedad-w.jpg",
+          "played": 14,
+          "won": 4,
+          "drawn": 6,
+          "lost": 4,
+          "goalsFor": 17,
+          "goalsAgainst": 21,
+          "goalDifference": -4,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "position": 9,
           "teamId": "cmr7m5q0v5lz8rx068t95h93u",
           "team": "Tenerife W",
           "shortName": "Tenerife W",
@@ -3270,22 +3286,6 @@
           "goalsFor": 17,
           "goalsAgainst": 19,
           "goalDifference": -2,
-          "points": 17,
-          "form": ""
-        },
-        {
-          "position": 9,
-          "teamId": "cmr7m5q055lz1rx06stdynf7n",
-          "team": "Real Sociedad W",
-          "shortName": "Real Sociedad W",
-          "crest": "https://media.goal-api.com/badges/488_real-sociedad-w.jpg",
-          "played": 13,
-          "won": 4,
-          "drawn": 5,
-          "lost": 4,
-          "goalsFor": 17,
-          "goalsAgainst": 21,
-          "goalDifference": -4,
           "points": 17,
           "form": ""
         },
@@ -3375,13 +3375,13 @@
           "team": "Granada W",
           "shortName": "Granada W",
           "crest": "https://media.goal-api.com/badges/32527_granada-w.jpg",
-          "played": 13,
+          "played": 14,
           "won": 3,
           "drawn": 3,
-          "lost": 7,
+          "lost": 8,
           "goalsFor": 10,
-          "goalsAgainst": 22,
-          "goalDifference": -12,
+          "goalsAgainst": 24,
+          "goalDifference": -14,
           "points": 12,
           "form": ""
         },
@@ -3403,6 +3403,40 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "401882434",
+          "utcDate": "2026-12-13T17:30Z",
+          "competition": "Liga F",
+          "matchday": 14353,
+          "stage": "",
+          "venue": "Las Gaunas",
+          "status": "STATUS_FULL_TIME",
+          "completed": true,
+          "homeTeam": "Dux Logroño",
+          "awayTeam": "Deportivo",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21145.png",
+          "homeScore": 2,
+          "awayScore": 2,
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882434/deportivo-dux-logrono"
+        },
+        {
+          "id": "401882435",
+          "utcDate": "2026-12-13T16:30Z",
+          "competition": "Liga F",
+          "matchday": 14353,
+          "stage": "",
+          "venue": "Estadio Heliodoro Rodríguez López",
+          "status": "STATUS_FULL_TIME",
+          "completed": true,
+          "homeTeam": "Tenerife",
+          "awayTeam": "Eibar",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21376.png",
+          "homeScore": 0,
+          "awayScore": 0,
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882435/eibar-tenerife"
+        },
         {
           "id": "401882433",
           "utcDate": "2026-12-13T15:00Z",
@@ -3456,23 +3490,6 @@
         }
       ],
       "upcomingMatches": [
-        {
-          "id": "cmu74kdgnpci6qu070z5ceh12",
-          "utcDate": "2026-12-13T17:30:00.000Z",
-          "competition": "Liga F",
-          "matchday": null,
-          "stage": "",
-          "venue": "",
-          "status": "LIVE",
-          "completed": false,
-          "homeTeam": "Logroño W",
-          "awayTeam": "Deportivo La Coruña W",
-          "homeCrest": "https://media.goal-api.com/badges/497_logrono-w.jpg",
-          "awayCrest": "https://media.goal-api.com/badges/499_deportivo-la-coruna-w.jpg",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://goal-api.com/"
-        },
         {
           "id": "cmu74hmowohhrqu0756vz9136",
           "utcDate": "2026-12-16T19:00:00.000Z",
@@ -3965,6 +3982,23 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmu75l8yk4tzakm08fzmhp102",
+          "utcDate": "2027-01-31T16:00:00.000Z",
+          "competition": "Liga F",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Espanyol W",
+          "awayTeam": "Granada W",
+          "homeCrest": "https://media.goal-api.com/badges/496_espanyol-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/32527_granada-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
         }
       ],
       "realMadrid": {
@@ -4004,7 +4038,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T17:48:38.682Z",
+        "attemptedAt": "2026-12-13T19:30:32.914Z",
         "errors": []
       }
     },
@@ -4016,11 +4050,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-13T17:48:38.682Z",
+      "updatedAt": "2026-12-13T19:30:32.914Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-13T17:48:38.682Z"
+        "retrievedAt": "2026-12-13T19:30:32.914Z"
       },
       "standings": [
         {
@@ -4505,19 +4539,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T17:48:38.682Z",
+        "attemptedAt": "2026-12-13T19:30:32.914Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-13T17:48:38.682Z",
+      "updatedAt": "2026-12-13T19:30:32.914Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-13T17:48:38.682Z"
+        "retrievedAt": "2026-12-13T19:30:32.914Z"
       },
       "players": [
         {
@@ -4835,12 +4869,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-13T17:48:38.682Z",
+      "updatedAt": "2026-12-13T19:30:32.914Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-13T17:48:38.682Z"
+        "retrievedAt": "2026-12-13T19:30:32.914Z"
       },
       "players": [
         {
@@ -5136,7 +5170,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-13T17:48:38.682Z",
+    "attemptedAt": "2026-12-13T19:30:32.914Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5150,7 +5184,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-13T17:48:38.682Z"
+    "retrievedAt": "2026-12-13T19:30:32.914Z"
   },
   "standings": [
     {
@@ -5235,6 +5269,22 @@
     },
     {
       "position": 6,
+      "teamId": "92",
+      "team": "Real Sociedad de Fútbol",
+      "shortName": "Real Sociedad",
+      "crest": "https://crests.football-data.org/92.png",
+      "played": 17,
+      "won": 8,
+      "drawn": 1,
+      "lost": 8,
+      "goalsFor": 28,
+      "goalsAgainst": 34,
+      "goalDifference": -6,
+      "points": 25,
+      "form": ""
+    },
+    {
+      "position": 7,
       "teamId": "77",
       "team": "Athletic Club",
       "shortName": "Athletic",
@@ -5250,7 +5300,7 @@
       "form": ""
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "94",
       "team": "Villarreal CF",
       "shortName": "Villarreal",
@@ -5263,22 +5313,6 @@
       "goalsAgainst": 20,
       "goalDifference": 6,
       "points": 24,
-      "form": ""
-    },
-    {
-      "position": 8,
-      "teamId": "92",
-      "team": "Real Sociedad de Fútbol",
-      "shortName": "Real Sociedad",
-      "crest": "https://crests.football-data.org/92.png",
-      "played": 17,
-      "won": 7,
-      "drawn": 2,
-      "lost": 8,
-      "goalsFor": 26,
-      "goalsAgainst": 34,
-      "goalDifference": -8,
-      "points": 23,
       "form": ""
     },
     {
@@ -5395,22 +5429,6 @@
     },
     {
       "position": 16,
-      "teamId": "82",
-      "team": "Getafe CF",
-      "shortName": "Getafe",
-      "crest": "https://crests.football-data.org/82.png",
-      "played": 16,
-      "won": 3,
-      "drawn": 5,
-      "lost": 8,
-      "goalsFor": 8,
-      "goalsAgainst": 24,
-      "goalDifference": -16,
-      "points": 14,
-      "form": ""
-    },
-    {
-      "position": 17,
       "teamId": "558",
       "team": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -5426,7 +5444,7 @@
       "form": ""
     },
     {
-      "position": 18,
+      "position": 17,
       "teamId": "88",
       "team": "Levante UD",
       "shortName": "Levante",
@@ -5438,6 +5456,22 @@
       "goalsFor": 22,
       "goalsAgainst": 30,
       "goalDifference": -8,
+      "points": 13,
+      "form": ""
+    },
+    {
+      "position": 18,
+      "teamId": "82",
+      "team": "Getafe CF",
+      "shortName": "Getafe",
+      "crest": "https://crests.football-data.org/82.png",
+      "played": 16,
+      "won": 3,
+      "drawn": 4,
+      "lost": 9,
+      "goalsFor": 8,
+      "goalsAgainst": 26,
+      "goalDifference": -18,
       "points": 13,
       "form": ""
     },
@@ -5988,23 +6022,6 @@
   ],
   "upcomingMatches": [
     {
-      "id": "564786",
-      "utcDate": "2026-12-13T17:30:00Z",
-      "competition": "Primera Division",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "IN_PLAY",
-      "completed": false,
-      "homeTeam": "Real Sociedad de Fútbol",
-      "awayTeam": "Getafe CF",
-      "homeCrest": "https://crests.football-data.org/92.png",
-      "awayCrest": "https://crests.football-data.org/82.png",
-      "homeScore": null,
-      "awayScore": null,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
       "id": "564780",
       "utcDate": "2026-12-13T20:00:00Z",
       "competition": "Primera Division",
@@ -6493,6 +6510,23 @@
       "awayTeam": "Real Sociedad de Fútbol",
       "homeCrest": "https://crests.football-data.org/263.png",
       "awayCrest": "https://crests.football-data.org/92.png",
+      "homeScore": null,
+      "awayScore": null,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564815",
+      "utcDate": "2027-01-10T00:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "SCHEDULED",
+      "completed": false,
+      "homeTeam": "Sevilla FC",
+      "awayTeam": "RC Celta de Vigo",
+      "homeCrest": "https://crests.football-data.org/559.png",
+      "awayCrest": "https://crests.football-data.org/558.png",
       "homeScore": null,
       "awayScore": null,
       "sourceUrl": "https://www.football-data.org/"
