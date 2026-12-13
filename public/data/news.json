@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-aac234d63b",
+    "slug": "fernando-sanz-responde-a-moncayola-no-se-puede-caer-siempre-en-ese-victimismo",
+    "title": "Fernando Sanz responde a Moncayola: \"No se puede caer siempre en ese victimismo\"",
+    "summary": "El exfutbolista del Real Madrid Fernando Sanz criticó duramente las declaraciones de Moncayola sobre el arbitraje durante el descanso del partido frente al conjunto navarro, que terminó con victoria blanca por 5-0.",
+    "paragraphs": [
+      "Durante el descanso del encuentro, Moncayola hizo declaraciones a DAZN sobre una jugada de penalti señalada, afirmando: \"Que es un empujón, ya sabemos dónde estamos y sabemos los penaltis que le pitan al Madrid y no podemos hacer nada\". Estas palabras parecieron encender al vestuario del Real Madrid, que acabó arrollando al conjunto navarro.",
+      "En ‘Marcador’, el exfutbolista blanco Fernando Sanz respondió al defensa de Osasuna y calificó sus declaraciones de desafortunadas. Sanz señaló que el compañero de Moncayola fue quien estuvo desacertado al meter las manos donde no debía, y añadió que incluso tuvieron suerte de que no se señalara un segundo penalti sobre Bellingham en la primera mitad por una acción similar.",
+      "Sanz también criticó la postura del jugador de Osasuna y recordó que otros futbolistas, como Comesaña, han hecho alusión a supuestas ayudas arbitrales. \"Creo que no se puede caer siempre en ese victimismo cada vez que alguien viene al Bernabéu y reclama un penalti\", afirmó, concluyendo que la acción sí era merecedora de pena máxima. El encuentro finalizó con un contundente 5-0 antes de que el equipo pusiera rumbo a Ávila para la Copa del Rey."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-13T22:02:53.000Z",
+    "publishedAt": "2026-12-13T22:02:53.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/13/fernando-sanz-carga-duramente-moncayola-siempre-ese-victimismo.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/13/fernando-sanz-carga-duramente-moncayola-siempre-ese-victimismo.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0dbe49a302",
     "slug": "analisis-arbitral-sobre-la-accion-de-mbappe-en-el-bernabeu",
     "title": "Análisis arbitral sobre la acción de Mbappé en el Bernabéu",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-13T20:29:32.000Z",
     "publishedAt": "2026-12-13T20:29:32.000Z",
     "sourceName": "Real Madrid // marca",
