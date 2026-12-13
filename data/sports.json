@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T16:46:59.399Z",
+  "updatedAt": "2026-12-13T17:40:11.243Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-13T16:46:59.399Z",
+      "updatedAt": "2026-12-13T17:40:11.243Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-13T16:46:59.399Z"
+        "retrievedAt": "2026-12-13T17:40:11.243Z"
       },
       "standings": [
         {
@@ -99,6 +99,22 @@
         },
         {
           "position": 6,
+          "teamId": "77",
+          "team": "Athletic Club",
+          "shortName": "Athletic",
+          "crest": "https://crests.football-data.org/77.png",
+          "played": 16,
+          "won": 6,
+          "drawn": 6,
+          "lost": 4,
+          "goalsFor": 26,
+          "goalsAgainst": 17,
+          "goalDifference": 9,
+          "points": 24,
+          "form": ""
+        },
+        {
+          "position": 7,
           "teamId": "94",
           "team": "Villarreal CF",
           "shortName": "Villarreal",
@@ -114,35 +130,19 @@
           "form": ""
         },
         {
-          "position": 7,
-          "teamId": "77",
-          "team": "Athletic Club",
-          "shortName": "Athletic",
-          "crest": "https://crests.football-data.org/77.png",
-          "played": 16,
-          "won": 6,
-          "drawn": 5,
-          "lost": 5,
-          "goalsFor": 25,
-          "goalsAgainst": 17,
-          "goalDifference": 8,
-          "points": 23,
-          "form": ""
-        },
-        {
           "position": 8,
           "teamId": "92",
           "team": "Real Sociedad de Fútbol",
           "shortName": "Real Sociedad",
           "crest": "https://crests.football-data.org/92.png",
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "drawn": 1,
+          "drawn": 2,
           "lost": 8,
           "goalsFor": 26,
           "goalsAgainst": 34,
           "goalDifference": -8,
-          "points": 22,
+          "points": 23,
           "form": ""
         },
         {
@@ -163,22 +163,6 @@
         },
         {
           "position": 10,
-          "teamId": "560",
-          "team": "RC Deportivo La Coruña",
-          "shortName": "Deportivo",
-          "crest": "https://crests.football-data.org/560.png",
-          "played": 16,
-          "won": 5,
-          "drawn": 6,
-          "lost": 5,
-          "goalsFor": 20,
-          "goalsAgainst": 23,
-          "goalDifference": -3,
-          "points": 21,
-          "form": ""
-        },
-        {
-          "position": 11,
           "teamId": "5335",
           "team": "Real Racing Club de Santander",
           "shortName": "Santander",
@@ -191,6 +175,22 @@
           "goalsAgainst": 36,
           "goalDifference": -11,
           "points": 21,
+          "form": ""
+        },
+        {
+          "position": 11,
+          "teamId": "560",
+          "team": "RC Deportivo La Coruña",
+          "shortName": "Deportivo",
+          "crest": "https://crests.football-data.org/560.png",
+          "played": 16,
+          "won": 4,
+          "drawn": 7,
+          "lost": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 24,
+          "goalDifference": -4,
+          "points": 19,
           "form": ""
         },
         {
@@ -259,6 +259,22 @@
         },
         {
           "position": 16,
+          "teamId": "82",
+          "team": "Getafe CF",
+          "shortName": "Getafe",
+          "crest": "https://crests.football-data.org/82.png",
+          "played": 16,
+          "won": 3,
+          "drawn": 5,
+          "lost": 8,
+          "goalsFor": 8,
+          "goalsAgainst": 24,
+          "goalDifference": -16,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "position": 17,
           "teamId": "558",
           "team": "RC Celta de Vigo",
           "shortName": "Celta",
@@ -274,7 +290,7 @@
           "form": ""
         },
         {
-          "position": 17,
+          "position": 18,
           "teamId": "88",
           "team": "Levante UD",
           "shortName": "Levante",
@@ -286,22 +302,6 @@
           "goalsFor": 22,
           "goalsAgainst": 30,
           "goalDifference": -8,
-          "points": 13,
-          "form": ""
-        },
-        {
-          "position": 18,
-          "teamId": "82",
-          "team": "Getafe CF",
-          "shortName": "Getafe",
-          "crest": "https://crests.football-data.org/82.png",
-          "played": 15,
-          "won": 3,
-          "drawn": 4,
-          "lost": 8,
-          "goalsFor": 8,
-          "goalsAgainst": 24,
-          "goalDifference": -16,
           "points": 13,
           "form": ""
         },
@@ -340,6 +340,23 @@
       ],
       "recentResults": [
         {
+          "id": "564781",
+          "utcDate": "2026-12-13T15:15:00Z",
+          "competition": "Primera Division",
+          "matchday": 16,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "RC Deportivo La Coruña",
+          "awayTeam": "Athletic Club",
+          "homeCrest": "https://crests.football-data.org/560.png",
+          "awayCrest": "https://crests.football-data.org/77.png",
+          "homeScore": 1,
+          "awayScore": 1,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
           "id": "564787",
           "utcDate": "2026-12-13T13:00:00Z",
           "competition": "Primera Division",
@@ -354,6 +371,91 @@
           "awayCrest": "https://crests.football-data.org/95.png",
           "homeScore": 2,
           "awayScore": 2,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564785",
+          "utcDate": "2026-12-12T20:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 16,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Real Betis Balompié",
+          "awayTeam": "Real Racing Club de Santander",
+          "homeCrest": "https://crests.football-data.org/90.png",
+          "awayCrest": "https://crests.football-data.org/5335.png",
+          "homeScore": 1,
+          "awayScore": 1,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564779",
+          "utcDate": "2026-12-12T17:30:00Z",
+          "competition": "Primera Division",
+          "matchday": 16,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Málaga CF",
+          "awayTeam": "FC Barcelona",
+          "homeCrest": "https://crests.football-data.org/84.png",
+          "awayCrest": "https://crests.football-data.org/81.png",
+          "homeScore": 0,
+          "awayScore": 6,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564784",
+          "utcDate": "2026-12-12T15:15:00Z",
+          "competition": "Primera Division",
+          "matchday": 16,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Villarreal CF",
+          "awayTeam": "Rayo Vallecano de Madrid",
+          "homeCrest": "https://crests.football-data.org/94.png",
+          "awayCrest": "https://crests.football-data.org/87.png",
+          "homeScore": 2,
+          "awayScore": 0,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564782",
+          "utcDate": "2026-12-12T13:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 16,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Levante UD",
+          "awayTeam": "Deportivo Alavés",
+          "homeCrest": "https://crests.football-data.org/88.png",
+          "awayCrest": "https://crests.football-data.org/263.png",
+          "homeScore": 3,
+          "awayScore": 3,
+          "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564783",
+          "utcDate": "2026-12-11T20:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 16,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "Elche CF",
+          "awayTeam": "Sevilla FC",
+          "homeCrest": "https://crests.football-data.org/285.png",
+          "awayCrest": "https://crests.football-data.org/559.png",
+          "homeScore": 0,
+          "awayScore": 0,
           "sourceUrl": "https://www.football-data.org/"
         },
         {
@@ -746,108 +848,6 @@
           "homeScore": 1,
           "awayScore": 3,
           "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564757",
-          "utcDate": "2026-11-23T20:00:00Z",
-          "competition": "Primera Division",
-          "matchday": 13,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "Levante UD",
-          "awayTeam": "Elche CF",
-          "homeCrest": "https://crests.football-data.org/88.png",
-          "awayCrest": "https://crests.football-data.org/285.png",
-          "homeScore": 1,
-          "awayScore": 1,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564753",
-          "utcDate": "2026-11-22T20:00:00Z",
-          "competition": "Primera Division",
-          "matchday": 13,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "Getafe CF",
-          "awayTeam": "Club Atlético de Madrid",
-          "homeCrest": "https://crests.football-data.org/82.png",
-          "awayCrest": "https://crests.football-data.org/78.png",
-          "homeScore": 0,
-          "awayScore": 3,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564752",
-          "utcDate": "2026-11-22T17:30:00Z",
-          "competition": "Primera Division",
-          "matchday": 13,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "CA Osasuna",
-          "awayTeam": "Málaga CF",
-          "homeCrest": "https://crests.football-data.org/79.png",
-          "awayCrest": "https://crests.football-data.org/84.png",
-          "homeScore": 1,
-          "awayScore": 0,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564750",
-          "utcDate": "2026-11-22T15:15:00Z",
-          "competition": "Primera Division",
-          "matchday": 13,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "Real Racing Club de Santander",
-          "awayTeam": "Real Sociedad de Fútbol",
-          "homeCrest": "https://crests.football-data.org/5335.png",
-          "awayCrest": "https://crests.football-data.org/92.png",
-          "homeScore": 3,
-          "awayScore": 2,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564749",
-          "utcDate": "2026-11-22T13:00:00Z",
-          "competition": "Primera Division",
-          "matchday": 13,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "FC Barcelona",
-          "awayTeam": "Villarreal CF",
-          "homeCrest": "https://crests.football-data.org/81.png",
-          "awayCrest": "https://crests.football-data.org/94.png",
-          "homeScore": 3,
-          "awayScore": 2,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564754",
-          "utcDate": "2026-11-21T20:00:00Z",
-          "competition": "Primera Division",
-          "matchday": 13,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "Real Madrid CF",
-          "awayTeam": "RC Celta de Vigo",
-          "homeCrest": "https://crests.football-data.org/86.png",
-          "awayCrest": "https://crests.football-data.org/558.png",
-          "homeScore": 2,
-          "awayScore": 1,
-          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "upcomingMatches": [
@@ -858,7 +858,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "venue": "",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "completed": false,
           "homeTeam": "Real Sociedad de Fútbol",
           "awayTeam": "Getafe CF",
@@ -1428,23 +1428,6 @@
             "homeScore": 1,
             "awayScore": 2,
             "sourceUrl": "https://www.football-data.org/"
-          },
-          {
-            "id": "564754",
-            "utcDate": "2026-11-21T20:00:00Z",
-            "competition": "Primera Division",
-            "matchday": 13,
-            "stage": "REGULAR_SEASON",
-            "venue": "",
-            "status": "FINISHED",
-            "completed": true,
-            "homeTeam": "Real Madrid CF",
-            "awayTeam": "RC Celta de Vigo",
-            "homeCrest": "https://crests.football-data.org/86.png",
-            "awayCrest": "https://crests.football-data.org/558.png",
-            "homeScore": 2,
-            "awayScore": 1,
-            "sourceUrl": "https://www.football-data.org/"
           }
         ],
         "nextMatch": {
@@ -1468,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T16:46:59.399Z",
+        "attemptedAt": "2026-12-13T17:40:11.243Z",
         "errors": []
       }
     },
@@ -1480,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-13T16:46:59.399Z",
+      "updatedAt": "2026-12-13T17:40:11.243Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-13T16:46:59.399Z"
+        "retrievedAt": "2026-12-13T17:40:11.243Z"
       },
       "standings": [
         {
@@ -3143,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T16:46:59.399Z",
+        "attemptedAt": "2026-12-13T17:40:11.243Z",
         "errors": []
       }
     },
@@ -3155,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-13T16:46:59.399Z",
+      "updatedAt": "2026-12-13T17:40:11.243Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-13T16:46:59.399Z"
+        "retrievedAt": "2026-12-13T17:40:11.243Z"
       },
       "standings": [
         {
@@ -3421,6 +3404,23 @@
       ],
       "recentResults": [
         {
+          "id": "401882433",
+          "utcDate": "2026-12-13T15:00Z",
+          "competition": "Liga F",
+          "matchday": 14353,
+          "stage": "",
+          "venue": "Ciutat Esportiva Dani Jarque",
+          "status": "STATUS_FULL_TIME",
+          "completed": true,
+          "homeTeam": "Espanyol",
+          "awayTeam": "Sevilla",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21154.png",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21424.png",
+          "homeScore": 2,
+          "awayScore": 0,
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882433/sevilla-espanyol"
+        },
+        {
           "id": "401882430",
           "utcDate": "2026-12-13T11:00Z",
           "competition": "Liga F",
@@ -3457,30 +3457,13 @@
       ],
       "upcomingMatches": [
         {
-          "id": "cmu74kdgkpci4qu074xgs7fau",
-          "utcDate": "2026-12-13T16:30:00.000Z",
-          "competition": "Liga F",
-          "matchday": null,
-          "stage": "",
-          "venue": "",
-          "status": "LIVE",
-          "completed": false,
-          "homeTeam": "Tenerife W",
-          "awayTeam": "Eibar W",
-          "homeCrest": "https://media.goal-api.com/badges/37261_tenerife-w.jpg",
-          "awayCrest": "https://media.goal-api.com/badges/494_eibar-w.jpg",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://goal-api.com/"
-        },
-        {
           "id": "cmu74kdgnpci6qu070z5ceh12",
           "utcDate": "2026-12-13T17:30:00.000Z",
           "competition": "Liga F",
           "matchday": null,
           "stage": "",
           "venue": "",
-          "status": "SCHEDULED",
+          "status": "LIVE",
           "completed": false,
           "homeTeam": "Logroño W",
           "awayTeam": "Deportivo La Coruña W",
@@ -3965,6 +3948,23 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmu75l8yg4tz8km084m47jafk",
+          "utcDate": "2027-01-31T16:00:00.000Z",
+          "competition": "Liga F",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Deportivo La Coruña W",
+          "awayTeam": "Madrid W",
+          "homeCrest": "https://media.goal-api.com/badges/499_deportivo-la-coruna-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/487_madrid-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
         }
       ],
       "realMadrid": {
@@ -4004,7 +4004,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T16:46:59.399Z",
+        "attemptedAt": "2026-12-13T17:40:11.243Z",
         "errors": []
       }
     },
@@ -4016,11 +4016,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-13T16:46:59.399Z",
+      "updatedAt": "2026-12-13T17:40:11.243Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-13T16:46:59.399Z"
+        "retrievedAt": "2026-12-13T17:40:11.243Z"
       },
       "standings": [
         {
@@ -4505,19 +4505,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-13T16:46:59.399Z",
+        "attemptedAt": "2026-12-13T17:40:11.243Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-13T16:46:59.399Z",
+      "updatedAt": "2026-12-13T17:40:11.243Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-13T16:46:59.399Z"
+        "retrievedAt": "2026-12-13T17:40:11.243Z"
       },
       "players": [
         {
@@ -4835,12 +4835,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-13T16:46:59.399Z",
+      "updatedAt": "2026-12-13T17:40:11.243Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-13T16:46:59.399Z"
+        "retrievedAt": "2026-12-13T17:40:11.243Z"
       },
       "players": [
         {
@@ -4851,7 +4851,7 @@
           "nationality": "Alemania",
           "age": 31,
           "dateOfBirth": "1995-01-28T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/FROHMS_1500X2000-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/FROHMS_1500X2000-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/merle-frohms"
         },
@@ -4863,7 +4863,7 @@
           "nationality": "España",
           "age": 19,
           "dateOfBirth": "2007-01-29T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAIA_1500X2000%20%E2%80%93%203-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAIA_1500X2000%20%E2%80%93%203-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/laia-lopez-de-la-morena"
         },
@@ -4875,7 +4875,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/NOE_1500X2000%20%E2%80%93%206-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/NOE_1500X2000%20%E2%80%93%206-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/noemi-bejarano-beltran",
           "sourceId": "realmadrid-official"
         },
@@ -4887,7 +4887,7 @@
           "nationality": "Holanda",
           "age": 26,
           "dateOfBirth": "2000-10-30T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LEVELS_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LEVELS_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/janou-johanna-theodora-levels"
         },
@@ -4899,7 +4899,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SILVIA%20CRISTOBAL_1500X2000%20%E2%80%93%207?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SILVIA%20CRISTOBAL_1500X2000%20%E2%80%93%207?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/silvia-cristobal-fernandez",
           "sourceId": "realmadrid-official"
         },
@@ -4911,7 +4911,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MARIA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MARIA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/maria-mendez",
           "sourceId": "realmadrid-official"
         },
@@ -4923,7 +4923,7 @@
           "nationality": "España",
           "age": 25,
           "dateOfBirth": "2001-01-27T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/EVA%20NAVARRO_1500X2000%20%E2%80%93%204?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/EVA%20NAVARRO_1500X2000%20%E2%80%93%204?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/eva-navarro"
         },
@@ -4935,7 +4935,7 @@
           "nationality": "Dinamarca",
           "age": 27,
           "dateOfBirth": "1999-01-28T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HOLMGAARD_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HOLMGAARD_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sara-rosted-holmgaard"
         },
@@ -4947,7 +4947,7 @@
           "nationality": "Suecia",
           "age": 20,
           "dateOfBirth": "2006-07-12T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDERSSON_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDERSSON_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/bella-astrid-christina-andersson"
         },
@@ -4959,7 +4959,7 @@
           "nationality": "Francia",
           "age": 26,
           "dateOfBirth": "2000-05-27T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAKRAR_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAKRAR_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/maelle-lakrar"
         },
@@ -4971,7 +4971,7 @@
           "nationality": "Francia",
           "age": 31,
           "dateOfBirth": "1995-07-13T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TOLETTI_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TOLETTI_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sandie-toletti"
         },
@@ -4983,7 +4983,7 @@
           "nationality": "Alemania",
           "age": 31,
           "dateOfBirth": "1995-02-15T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DABRITZ_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DABRITZ_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sara-dabritz"
         },
@@ -4995,7 +4995,7 @@
           "nationality": "España",
           "age": 18,
           "dateOfBirth": "2008-03-22T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/IRUNE_1500X2000%20%E2%80%93%205?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/IRUNE_1500X2000%20%E2%80%93%205?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/irune-dorado-alosete"
         },
@@ -5007,7 +5007,7 @@
           "nationality": "Suecia",
           "age": 29,
           "dateOfBirth": "1997-07-14T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANGELDAHL_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANGELDAHL_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/ingrid-filippa-angeldahl"
         },
@@ -5019,7 +5019,7 @@
           "nationality": "Portugal",
           "age": 24,
           "dateOfBirth": "2002-06-08T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDREIA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDREIA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/andreia-jacinto"
         },
@@ -5031,7 +5031,7 @@
           "nationality": "Alemania",
           "age": 29,
           "dateOfBirth": "1997-10-01T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ELISA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ELISA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/elisa-sen"
         },
@@ -5043,7 +5043,7 @@
           "nationality": "Italia",
           "age": 27,
           "dateOfBirth": "1999-11-06T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARUSO_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARUSO_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/arianna-caruso"
         },
@@ -5055,7 +5055,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/pau?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/pau?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/paula-comendador-prado",
           "sourceId": "realmadrid-official"
         },
@@ -5067,7 +5067,7 @@
           "nationality": "Holanda",
           "age": 21,
           "dateOfBirth": "2005-09-25T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KEUKELAAR_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KEUKELAAR_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/lotte-jasmijn-keukelaar"
         },
@@ -5079,7 +5079,7 @@
           "nationality": "Dinamarca",
           "age": 28,
           "dateOfBirth": "1998-04-06T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRUUN_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRUUN_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/signe-bruun"
         },
@@ -5091,7 +5091,7 @@
           "nationality": "España",
           "age": 26,
           "dateOfBirth": "2000-10-24T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ATHENEA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ATHENEA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/athenea-del-castillo-beivide"
         },
@@ -5103,7 +5103,7 @@
           "nationality": "Holanda",
           "age": 30,
           "dateOfBirth": "1996-10-11T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BEERENSTEYN_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BEERENSTEYN_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/lineth-beerensteyn"
         },
@@ -5115,7 +5115,7 @@
           "nationality": "Suecia",
           "age": 19,
           "dateOfBirth": "2007-04-13T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SCHRODER_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SCHRODER_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/felicia-schroder"
         },
@@ -5127,7 +5127,7 @@
           "nationality": "Colombia",
           "age": 21,
           "dateOfBirth": "2005-02-22T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LINDA_1500X2000-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LINDA_1500X2000-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/linda-caicedo-alegria"
         }
@@ -5136,7 +5136,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-13T16:46:59.399Z",
+    "attemptedAt": "2026-12-13T17:40:11.243Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5150,7 +5150,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-13T16:46:59.399Z"
+    "retrievedAt": "2026-12-13T17:40:11.243Z"
   },
   "standings": [
     {
@@ -5235,6 +5235,22 @@
     },
     {
       "position": 6,
+      "teamId": "77",
+      "team": "Athletic Club",
+      "shortName": "Athletic",
+      "crest": "https://crests.football-data.org/77.png",
+      "played": 16,
+      "won": 6,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 26,
+      "goalsAgainst": 17,
+      "goalDifference": 9,
+      "points": 24,
+      "form": ""
+    },
+    {
+      "position": 7,
       "teamId": "94",
       "team": "Villarreal CF",
       "shortName": "Villarreal",
@@ -5250,35 +5266,19 @@
       "form": ""
     },
     {
-      "position": 7,
-      "teamId": "77",
-      "team": "Athletic Club",
-      "shortName": "Athletic",
-      "crest": "https://crests.football-data.org/77.png",
-      "played": 16,
-      "won": 6,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": 25,
-      "goalsAgainst": 17,
-      "goalDifference": 8,
-      "points": 23,
-      "form": ""
-    },
-    {
       "position": 8,
       "teamId": "92",
       "team": "Real Sociedad de Fútbol",
       "shortName": "Real Sociedad",
       "crest": "https://crests.football-data.org/92.png",
-      "played": 16,
+      "played": 17,
       "won": 7,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 8,
       "goalsFor": 26,
       "goalsAgainst": 34,
       "goalDifference": -8,
-      "points": 22,
+      "points": 23,
       "form": ""
     },
     {
@@ -5299,22 +5299,6 @@
     },
     {
       "position": 10,
-      "teamId": "560",
-      "team": "RC Deportivo La Coruña",
-      "shortName": "Deportivo",
-      "crest": "https://crests.football-data.org/560.png",
-      "played": 16,
-      "won": 5,
-      "drawn": 6,
-      "lost": 5,
-      "goalsFor": 20,
-      "goalsAgainst": 23,
-      "goalDifference": -3,
-      "points": 21,
-      "form": ""
-    },
-    {
-      "position": 11,
       "teamId": "5335",
       "team": "Real Racing Club de Santander",
       "shortName": "Santander",
@@ -5327,6 +5311,22 @@
       "goalsAgainst": 36,
       "goalDifference": -11,
       "points": 21,
+      "form": ""
+    },
+    {
+      "position": 11,
+      "teamId": "560",
+      "team": "RC Deportivo La Coruña",
+      "shortName": "Deportivo",
+      "crest": "https://crests.football-data.org/560.png",
+      "played": 16,
+      "won": 4,
+      "drawn": 7,
+      "lost": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 24,
+      "goalDifference": -4,
+      "points": 19,
       "form": ""
     },
     {
@@ -5395,6 +5395,22 @@
     },
     {
       "position": 16,
+      "teamId": "82",
+      "team": "Getafe CF",
+      "shortName": "Getafe",
+      "crest": "https://crests.football-data.org/82.png",
+      "played": 16,
+      "won": 3,
+      "drawn": 5,
+      "lost": 8,
+      "goalsFor": 8,
+      "goalsAgainst": 24,
+      "goalDifference": -16,
+      "points": 14,
+      "form": ""
+    },
+    {
+      "position": 17,
       "teamId": "558",
       "team": "RC Celta de Vigo",
       "shortName": "Celta",
@@ -5410,7 +5426,7 @@
       "form": ""
     },
     {
-      "position": 17,
+      "position": 18,
       "teamId": "88",
       "team": "Levante UD",
       "shortName": "Levante",
@@ -5422,22 +5438,6 @@
       "goalsFor": 22,
       "goalsAgainst": 30,
       "goalDifference": -8,
-      "points": 13,
-      "form": ""
-    },
-    {
-      "position": 18,
-      "teamId": "82",
-      "team": "Getafe CF",
-      "shortName": "Getafe",
-      "crest": "https://crests.football-data.org/82.png",
-      "played": 15,
-      "won": 3,
-      "drawn": 4,
-      "lost": 8,
-      "goalsFor": 8,
-      "goalsAgainst": 24,
-      "goalDifference": -16,
       "points": 13,
       "form": ""
     },
@@ -5476,6 +5476,23 @@
   ],
   "recentResults": [
     {
+      "id": "564781",
+      "utcDate": "2026-12-13T15:15:00Z",
+      "competition": "Primera Division",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "RC Deportivo La Coruña",
+      "awayTeam": "Athletic Club",
+      "homeCrest": "https://crests.football-data.org/560.png",
+      "awayCrest": "https://crests.football-data.org/77.png",
+      "homeScore": 1,
+      "awayScore": 1,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
       "id": "564787",
       "utcDate": "2026-12-13T13:00:00Z",
       "competition": "Primera Division",
@@ -5490,6 +5507,91 @@
       "awayCrest": "https://crests.football-data.org/95.png",
       "homeScore": 2,
       "awayScore": 2,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564785",
+      "utcDate": "2026-12-12T20:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Real Betis Balompié",
+      "awayTeam": "Real Racing Club de Santander",
+      "homeCrest": "https://crests.football-data.org/90.png",
+      "awayCrest": "https://crests.football-data.org/5335.png",
+      "homeScore": 1,
+      "awayScore": 1,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564779",
+      "utcDate": "2026-12-12T17:30:00Z",
+      "competition": "Primera Division",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Málaga CF",
+      "awayTeam": "FC Barcelona",
+      "homeCrest": "https://crests.football-data.org/84.png",
+      "awayCrest": "https://crests.football-data.org/81.png",
+      "homeScore": 0,
+      "awayScore": 6,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564784",
+      "utcDate": "2026-12-12T15:15:00Z",
+      "competition": "Primera Division",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Villarreal CF",
+      "awayTeam": "Rayo Vallecano de Madrid",
+      "homeCrest": "https://crests.football-data.org/94.png",
+      "awayCrest": "https://crests.football-data.org/87.png",
+      "homeScore": 2,
+      "awayScore": 0,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564782",
+      "utcDate": "2026-12-12T13:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Levante UD",
+      "awayTeam": "Deportivo Alavés",
+      "homeCrest": "https://crests.football-data.org/88.png",
+      "awayCrest": "https://crests.football-data.org/263.png",
+      "homeScore": 3,
+      "awayScore": 3,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564783",
+      "utcDate": "2026-12-11T20:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "Elche CF",
+      "awayTeam": "Sevilla FC",
+      "homeCrest": "https://crests.football-data.org/285.png",
+      "awayCrest": "https://crests.football-data.org/559.png",
+      "homeScore": 0,
+      "awayScore": 0,
       "sourceUrl": "https://www.football-data.org/"
     },
     {
@@ -5882,108 +5984,6 @@
       "homeScore": 1,
       "awayScore": 3,
       "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564757",
-      "utcDate": "2026-11-23T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Levante UD",
-      "awayTeam": "Elche CF",
-      "homeCrest": "https://crests.football-data.org/88.png",
-      "awayCrest": "https://crests.football-data.org/285.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564753",
-      "utcDate": "2026-11-22T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Getafe CF",
-      "awayTeam": "Club Atlético de Madrid",
-      "homeCrest": "https://crests.football-data.org/82.png",
-      "awayCrest": "https://crests.football-data.org/78.png",
-      "homeScore": 0,
-      "awayScore": 3,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564752",
-      "utcDate": "2026-11-22T17:30:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "CA Osasuna",
-      "awayTeam": "Málaga CF",
-      "homeCrest": "https://crests.football-data.org/79.png",
-      "awayCrest": "https://crests.football-data.org/84.png",
-      "homeScore": 1,
-      "awayScore": 0,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564750",
-      "utcDate": "2026-11-22T15:15:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Real Racing Club de Santander",
-      "awayTeam": "Real Sociedad de Fútbol",
-      "homeCrest": "https://crests.football-data.org/5335.png",
-      "awayCrest": "https://crests.football-data.org/92.png",
-      "homeScore": 3,
-      "awayScore": 2,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564749",
-      "utcDate": "2026-11-22T13:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "FC Barcelona",
-      "awayTeam": "Villarreal CF",
-      "homeCrest": "https://crests.football-data.org/81.png",
-      "awayCrest": "https://crests.football-data.org/94.png",
-      "homeScore": 3,
-      "awayScore": 2,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564754",
-      "utcDate": "2026-11-21T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "Real Madrid CF",
-      "awayTeam": "RC Celta de Vigo",
-      "homeCrest": "https://crests.football-data.org/86.png",
-      "awayCrest": "https://crests.football-data.org/558.png",
-      "homeScore": 2,
-      "awayScore": 1,
-      "sourceUrl": "https://www.football-data.org/"
     }
   ],
   "upcomingMatches": [
@@ -5994,7 +5994,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "venue": "",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "completed": false,
       "homeTeam": "Real Sociedad de Fútbol",
       "awayTeam": "Getafe CF",
@@ -6563,23 +6563,6 @@
         "awayCrest": "https://crests.football-data.org/263.png",
         "homeScore": 1,
         "awayScore": 2,
-        "sourceUrl": "https://www.football-data.org/"
-      },
-      {
-        "id": "564754",
-        "utcDate": "2026-11-21T20:00:00Z",
-        "competition": "Primera Division",
-        "matchday": 13,
-        "stage": "REGULAR_SEASON",
-        "venue": "",
-        "status": "FINISHED",
-        "completed": true,
-        "homeTeam": "Real Madrid CF",
-        "awayTeam": "RC Celta de Vigo",
-        "homeCrest": "https://crests.football-data.org/86.png",
-        "awayCrest": "https://crests.football-data.org/558.png",
-        "homeScore": 2,
-        "awayScore": 1,
         "sourceUrl": "https://www.football-data.org/"
       }
     ],
