@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-a279267ca6",
+    "slug": "mourinho-introduce-rotaciones-y-piernas-frescas-en-el-once-ante-osasuna",
+    "title": "Mourinho introduce rotaciones y piernas frescas en el once ante Osasuna",
+    "summary": "El Real Madrid presenta un equipo con novedades frente a Osasuna tras el partido en el Emirates, con las entradas de Rüdiger, Carreras, Bernardo Silva y Vinicius, y las ausencias de Konaté, Cucurella, Tchouaméni y Diomande.",
+    "paragraphs": [
+      "Mourinho ha decidido mover el once y meter piernas frescas para recibir a Osasuna tras la exigente 'batalla' del Emirates.",
+      "Para este encuentro descansan Konaté, Cucurella, Tchouaméni, este último obligado por sanción, y Diomande. En su lugar entran Rüdiger, Carreras, Bernardo Silva y Vinicius, conformando un once de garantías para afrontar la primera 'final' liguera de las 22 que restan en la lucha por pelear la Liga al Barcelona.",
+      "La alineación titular está formada por Courtois, Valverde, Rüdiger, Huijsen, Carreras, Camavinga, Bernardo Silva, Bellingham, Güler, Vinicius y Mbappé, bajo la dirección de Mourinho."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-13T19:15:19.000Z",
+    "publishedAt": "2026-12-13T19:15:19.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/13/real-madrid-osasuna-valoracion-comentarios.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/13/real-madrid-osasuna-valoracion-comentarios.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-4907a7e181",
+    "slug": "harry-kane-gana-el-premio-a-la-personalidad-deportiva-del-ano-2026-de-la-bbc",
+    "title": "Harry Kane gana el premio a la Personalidad Deportiva del Año 2026 de la BBC",
+    "summary": "El delantero inglés del Bayern Múnich, Harry Kane, ha sido galardonado con el premio BBC Sports Personality of the Year 2026 tras un año destacado con su club y su selección.",
+    "paragraphs": [
+      "El capitán de la selección de Inglaterra, Harry Kane, ha sido nombrado BBC Sports Personality of the Year 2026. A sus 33 años, el delantero también se convirtió en octubre en el cuarto inglés de la historia en ganar el Balón de Oro como mejor jugador del mundo.",
+      "Durante el año, Kane lideró a Inglaterra hacia el tercer puesto en el Mundial celebrado en verano en Estados Unidos, anotando seis goles, y ayudó a su equipo a liderar su grupo de la Nations League. Además, a principios de la misma gala, fue nombrado Futbolista Masculino del Año de la BBC, superando en la votación a otros jugadores como Jude Bellingham y Kylian Mbappé.",
+      "A nivel de clubes, el atacante marcó 61 goles en 51 partidos con el Bayern Múnich la temporada pasada, igualando el récord goleador de Cristiano Ronaldo con el Real Madrid en la campaña 2014-15, y conquistó el doblete alemán. Actualmente, Kane se encuentra de baja por varios meses tras someterse a una operación por la rotura de los ligamentos del tobillo sufrida en noviembre."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-13T19:02:25.571Z",
+    "publishedAt": "2026-12-13T19:02:25.571Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cwg7lm9924kyo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-1f80c438d9",
     "slug": "el-real-madrid-recibe-a-osasuna-en-el-bernabeu-en-busca-de-la-victoria",
     "title": "El Real Madrid recibe a Osasuna en el Bernabéu en busca de la victoria",
@@ -15,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-13T10:30:13.000Z",
     "publishedAt": "2026-12-13T10:30:13.000Z",
     "sourceName": "Real Madrid // marca",
