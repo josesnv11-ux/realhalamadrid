@@ -1,5 +1,68 @@
 [
   {
+    "id": "editorial-1f80c438d9",
+    "slug": "el-real-madrid-recibe-a-osasuna-en-el-bernabeu-en-busca-de-la-victoria",
+    "title": "El Real Madrid recibe a Osasuna en el Bernabéu en busca de la victoria",
+    "summary": "El Real Madrid se enfrenta esta noche a Osasuna en el Santiago Bernabéu en la jornada 16 de LaLiga EA Sports, con la necesidad de sumar tres puntos para recortar distancias en el liderato tras su empate en San Mamés.",
+    "paragraphs": [
+      "El Estadio Santiago Bernabéu acoge esta noche el último compromiso del año como local del Real Madrid en LaLiga EA Sports. El conjunto blanco recibe a Osasuna con la exigencia de sumar los tres puntos tras la goleada del Barcelona en Málaga y su reciente empate liguero en San Mamés.",
+      "El equipo dirigido por José Mourinho ocupa la segunda posición con 37 puntos, fruto de 12 victorias, 1 empate y 3 derrotas, y necesita el triunfo para recortar distancias respecto al liderato. Pese al tropiezo en Bilbao, el vestuario madridista llega con la moral alta tras imponerse por 2-4 al Arsenal en el Emirates.",
+      "Por su parte, Osasuna entrenado por Jagoba Arrasate aterriza en Chamartín asentado en la undécima plaza con 19 puntos en 15 partidos, reforzado tras derrotar al Elche en su último compromiso liguero.",
+      "El encuentro de la jornada 16 de LaLiga EA Sports se disputa hoy domingo 13 de diciembre a las 21:00 horas y se podrá ver en directo a través de DAZN, además de seguirse mediante la narración de Radio MARCA y los comentarios en directo de MARCA.com."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-13T10:30:13.000Z",
+    "publishedAt": "2026-12-13T10:30:13.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/primera-division/2026/12/13/real-madrid-osasuna-horario-donde-ver-hoy-tv-partido-jornada-16-laliga-ea-sports.html",
+    "canonicalUrl": "https://marca.com/futbol/primera-division/2026/12/13/real-madrid-osasuna-horario-donde-ver-hoy-tv-partido-jornada-16-laliga-ea-sports.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-0ea33cf895",
+    "slug": "jokin-aperribay-impulsa-una-propuesta-sobre-el-modelo-de-laliga-y-una-nueva-comp",
+    "title": "Jokin Aperribay impulsa una propuesta sobre el modelo de LaLiga y una nueva competición europea",
+    "summary": "El presidente de la Real Sociedad, Jokin Aperribay, ha expuesto a presidentes de Primera División una idea para estructurar LaLiga en dos grupos —uno selecto de 8 equipos sin descensos y otro de 12— y crear una nueva Liga Europea de tres categorías. Además, ha convocado por video",
+    "paragraphs": [
+      "El presidente de la Real Sociedad, Jokin Aperribay, ha planteado a algún presidente de Primera División una propuesta general para dividir LaLiga de 20 equipos en dos divisiones: una inicial de 8 equipos que aportan mayor valor y generan el grueso de los derechos de televisión —sin descensos y con reparto exclusivo de ingresos entre ellos— y otra de 12 equipos con ascensos a la división principal.",
+      "Junto a esta división de la competición nacional, Aperribay expuso la creación de una nueva Liga Europea estructurada en tres categorías fijas de las que los ocho equipos españoles formarían parte de manera permanente sin salir de la competición continental. Según fuentes consultadas en la Presidencia de la EFC y en el Comité Ejecutivo de UEFA, no se ha hablado ni existe acuerdo sobre dicha Liga Europea de tres divisiones.",
+      "En paralelo, Aperribay ha convocado a una reunión por videoconferencia a 15 presidentes de clubes de Primera División adscritos a la EFC, excluyendo a cinco equipos de LaLiga integrados en la UEC. El objetivo de la convocatoria es firmar una carta dirigida a Javier Tebas para solicitar que cese la ayuda económica de 300.000 euros otorgada a la Unión Europea de Clubes y se devuelva dicha cantidad."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-13T09:39:53.000Z",
+    "publishedAt": "2026-12-13T09:39:53.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/primera-division/opinion/2026/12/13/superliga-espanola-ocho-equipos-aperribay-florentino.html",
+    "canonicalUrl": "https://marca.com/futbol/primera-division/opinion/2026/12/13/superliga-espanola-ocho-equipos-aperribay-florentino.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-e197c7cb9c",
     "slug": "el-entorno-de-vinicius-valora-una-salida-del-real-madrid-ante-su-perdida-de-prot",
     "title": "El entorno de Vinicius valora una salida del Real Madrid ante su pérdida de protagonismo",
@@ -14,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-12T22:10:45.000Z",
     "publishedAt": "2026-12-12T22:10:45.000Z",
     "sourceName": "Real Madrid // marca",
