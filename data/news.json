@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-43ed35f7e6",
+    "slug": "el-real-madrid-llevara-a-cabo-el-31-de-diciembre-el-tradicional-entrenamiento-a-",
+    "title": "El Real Madrid llevará a cabo el 31 de diciembre el tradicional entrenamiento a puerta abierta",
+    "summary": "La sesión tendrá lugar a las 10.30 horas en el Di Stéfano. Sólo pueden asistir los socios y el plazo de solicitud de entradas concluye el jueves, 17 de diciembre, a las 16.00 horas",
+    "paragraphs": [
+      "La sesión tendrá lugar a las 10.30 horas en el Di Stéfano. Sólo pueden asistir los socios y el plazo de solicitud de entradas concluye el jueves, 17 de diciembre, a las 16.00 horas",
+      "El Real Madrid, tal y como ha informado en sus canales oficiales, llevará a cabo el jueves 31 de diciembre el tradicional entrenamiento a puerta abierta del primer equipo , sólo para los socios. Una sesión que dará comienzo a las 10.30 horas y que se realizará, como viene siendo habitual, en el estadio Alfredo Di Stéfano , que se llenará hasta la bandera como todos los años en una exitosa iniciativa del club que se ha consolidado.",
+      "Los socios interesados en presenciar la sesión podrán solicitar su entrada en la Oficina online de Atención al socio. Las entradas serán gratuitas y sólo los socios del Real Madrid podrán solicitarlas , con un máximo de seis socios en una misma solicitud. Podrán ser cabeceras de una solicitud los socios que a fecha de 17 de diciembre de 2026 sean mayores de edad. Las entradas son intransferibles y de uso exclusivo del socio titular.",
+      "El plazo de solicitud de entradas ha comenzado hoy y concluirá el jueves, 16 de diciembre, a las 16.00 horas . El sistema asignará automáticamente un número de referencia a cada solicitud. En caso de existir más solicitudes que entradas destinadas a socios, el Real Madrid procederá a realizar un sorteo ante notario entre las solicitudes presentadas para determinar qué socios serán adjudicatarios de localidades."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T19:53:14.000Z",
+    "publishedAt": "2026-12-14T19:53:14.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/14/real-madrid-llevara-cabo-31-diciembre-tradicional-entrenamiento-puerta-abierta.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/14/real-madrid-llevara-cabo-31-diciembre-tradicional-entrenamiento-puerta-abierta.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-4b1a3c6477",
     "slug": "otra-temporada-sin-el-poker-mas-dificil-del-futbol-espanol-y-van-87-anos",
     "title": "Otra temporada sin el 'póker' más difícil del fútbol español y van... 87 años",
@@ -17,7 +49,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T13:55:58.000Z",
     "publishedAt": "2026-12-14T13:55:58.000Z",
     "sourceName": "Real Madrid // marca",
