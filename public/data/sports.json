@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T20:00:32.624Z",
+  "updatedAt": "2026-12-14T21:24:58.475Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-14T20:00:32.624Z",
+      "updatedAt": "2026-12-14T21:24:58.475Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-14T20:00:32.624Z"
+        "retrievedAt": "2026-12-14T21:24:58.475Z"
       },
       "standings": [
         {
@@ -179,6 +179,22 @@
         },
         {
           "position": 11,
+          "teamId": "80",
+          "team": "RCD Espanyol de Barcelona",
+          "shortName": "Espanyol",
+          "crest": "https://crests.football-data.org/80.png",
+          "played": 16,
+          "won": 5,
+          "drawn": 5,
+          "lost": 6,
+          "goalsFor": 17,
+          "goalsAgainst": 16,
+          "goalDifference": 1,
+          "points": 20,
+          "form": ""
+        },
+        {
+          "position": 12,
           "teamId": "560",
           "team": "RC Deportivo La Coruña",
           "shortName": "Deportivo",
@@ -194,7 +210,7 @@
           "form": ""
         },
         {
-          "position": 12,
+          "position": 13,
           "teamId": "79",
           "team": "CA Osasuna",
           "shortName": "Osasuna",
@@ -210,7 +226,7 @@
           "form": ""
         },
         {
-          "position": 13,
+          "position": 14,
           "teamId": "87",
           "team": "Rayo Vallecano de Madrid",
           "shortName": "Rayo Vallecano",
@@ -223,22 +239,6 @@
           "goalsAgainst": 30,
           "goalDifference": -12,
           "points": 18,
-          "form": ""
-        },
-        {
-          "position": 14,
-          "teamId": "80",
-          "team": "RCD Espanyol de Barcelona",
-          "shortName": "Espanyol",
-          "crest": "https://crests.football-data.org/80.png",
-          "played": 15,
-          "won": 4,
-          "drawn": 5,
-          "lost": 6,
-          "goalsFor": 16,
-          "goalsAgainst": 16,
-          "goalDifference": 0,
-          "points": 17,
           "form": ""
         },
         {
@@ -263,13 +263,13 @@
           "team": "RC Celta de Vigo",
           "shortName": "Celta",
           "crest": "https://crests.football-data.org/558.png",
-          "played": 15,
+          "played": 16,
           "won": 2,
           "drawn": 7,
-          "lost": 6,
+          "lost": 7,
           "goalsFor": 13,
-          "goalsAgainst": 18,
-          "goalDifference": -5,
+          "goalsAgainst": 19,
+          "goalDifference": -6,
           "points": 13,
           "form": ""
         },
@@ -852,23 +852,6 @@
       ],
       "upcomingMatches": [
         {
-          "id": "564778",
-          "utcDate": "2026-12-14T20:00:00Z",
-          "competition": "Primera Division",
-          "matchday": 16,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "TIMED",
-          "completed": false,
-          "homeTeam": "RCD Espanyol de Barcelona",
-          "awayTeam": "RC Celta de Vigo",
-          "homeCrest": "https://crests.football-data.org/80.png",
-          "awayCrest": "https://crests.football-data.org/558.png",
-          "homeScore": null,
-          "awayScore": null,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
           "id": "564797",
           "utcDate": "2026-12-19T13:00:00Z",
           "competition": "Primera Division",
@@ -1360,6 +1343,23 @@
           "homeScore": null,
           "awayScore": null,
           "sourceUrl": "https://www.football-data.org/"
+        },
+        {
+          "id": "564817",
+          "utcDate": "2027-01-10T00:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 19,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Valencia CF",
+          "awayTeam": "Málaga CF",
+          "homeCrest": "https://crests.football-data.org/95.png",
+          "awayCrest": "https://crests.football-data.org/84.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://www.football-data.org/"
         }
       ],
       "realMadrid": {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T20:00:32.624Z",
+        "attemptedAt": "2026-12-14T21:24:58.475Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-14T20:00:32.624Z",
+      "updatedAt": "2026-12-14T21:24:58.475Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-14T20:00:32.624Z"
+        "retrievedAt": "2026-12-14T21:24:58.475Z"
       },
       "standings": [
         {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T20:00:32.624Z",
+        "attemptedAt": "2026-12-14T21:24:58.475Z",
         "errors": []
       }
     },
@@ -3155,11 +3155,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-14T20:00:32.624Z",
+      "updatedAt": "2026-12-14T21:24:58.475Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-14T20:00:32.624Z"
+        "retrievedAt": "2026-12-14T21:24:58.475Z"
       },
       "standings": [
         {
@@ -3969,7 +3969,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T20:00:32.624Z",
+        "attemptedAt": "2026-12-14T21:24:58.475Z",
         "errors": []
       }
     },
@@ -3981,11 +3981,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-14T20:00:32.624Z",
+      "updatedAt": "2026-12-14T21:24:58.475Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-14T20:00:32.624Z"
+        "retrievedAt": "2026-12-14T21:24:58.475Z"
       },
       "standings": [
         {
@@ -4470,19 +4470,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T20:00:32.624Z",
+        "attemptedAt": "2026-12-14T21:24:58.475Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-14T20:00:32.624Z",
+      "updatedAt": "2026-12-14T21:24:58.475Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-14T20:00:32.624Z"
+        "retrievedAt": "2026-12-14T21:24:58.475Z"
       },
       "players": [
         {
@@ -4800,12 +4800,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-14T20:00:32.624Z",
+      "updatedAt": "2026-12-14T21:24:58.475Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-14T20:00:32.624Z"
+        "retrievedAt": "2026-12-14T21:24:58.475Z"
       },
       "players": [
         {
@@ -5101,7 +5101,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-14T20:00:32.624Z",
+    "attemptedAt": "2026-12-14T21:24:58.475Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5115,7 +5115,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-14T20:00:32.624Z"
+    "retrievedAt": "2026-12-14T21:24:58.475Z"
   },
   "standings": [
     {
@@ -5280,6 +5280,22 @@
     },
     {
       "position": 11,
+      "teamId": "80",
+      "team": "RCD Espanyol de Barcelona",
+      "shortName": "Espanyol",
+      "crest": "https://crests.football-data.org/80.png",
+      "played": 16,
+      "won": 5,
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 16,
+      "goalDifference": 1,
+      "points": 20,
+      "form": ""
+    },
+    {
+      "position": 12,
       "teamId": "560",
       "team": "RC Deportivo La Coruña",
       "shortName": "Deportivo",
@@ -5295,7 +5311,7 @@
       "form": ""
     },
     {
-      "position": 12,
+      "position": 13,
       "teamId": "79",
       "team": "CA Osasuna",
       "shortName": "Osasuna",
@@ -5311,7 +5327,7 @@
       "form": ""
     },
     {
-      "position": 13,
+      "position": 14,
       "teamId": "87",
       "team": "Rayo Vallecano de Madrid",
       "shortName": "Rayo Vallecano",
@@ -5324,22 +5340,6 @@
       "goalsAgainst": 30,
       "goalDifference": -12,
       "points": 18,
-      "form": ""
-    },
-    {
-      "position": 14,
-      "teamId": "80",
-      "team": "RCD Espanyol de Barcelona",
-      "shortName": "Espanyol",
-      "crest": "https://crests.football-data.org/80.png",
-      "played": 15,
-      "won": 4,
-      "drawn": 5,
-      "lost": 6,
-      "goalsFor": 16,
-      "goalsAgainst": 16,
-      "goalDifference": 0,
-      "points": 17,
       "form": ""
     },
     {
@@ -5364,13 +5364,13 @@
       "team": "RC Celta de Vigo",
       "shortName": "Celta",
       "crest": "https://crests.football-data.org/558.png",
-      "played": 15,
+      "played": 16,
       "won": 2,
       "drawn": 7,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 13,
-      "goalsAgainst": 18,
-      "goalDifference": -5,
+      "goalsAgainst": 19,
+      "goalDifference": -6,
       "points": 13,
       "form": ""
     },
@@ -5953,23 +5953,6 @@
   ],
   "upcomingMatches": [
     {
-      "id": "564778",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "competition": "Primera Division",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "TIMED",
-      "completed": false,
-      "homeTeam": "RCD Espanyol de Barcelona",
-      "awayTeam": "RC Celta de Vigo",
-      "homeCrest": "https://crests.football-data.org/80.png",
-      "awayCrest": "https://crests.football-data.org/558.png",
-      "homeScore": null,
-      "awayScore": null,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
       "id": "564797",
       "utcDate": "2026-12-19T13:00:00Z",
       "competition": "Primera Division",
@@ -6458,6 +6441,23 @@
       "awayTeam": "Real Betis Balompié",
       "homeCrest": "https://crests.football-data.org/80.png",
       "awayCrest": "https://crests.football-data.org/90.png",
+      "homeScore": null,
+      "awayScore": null,
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "564817",
+      "utcDate": "2027-01-10T00:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "SCHEDULED",
+      "completed": false,
+      "homeTeam": "Valencia CF",
+      "awayTeam": "Málaga CF",
+      "homeCrest": "https://crests.football-data.org/95.png",
+      "awayCrest": "https://crests.football-data.org/84.png",
       "homeScore": null,
       "awayScore": null,
       "sourceUrl": "https://www.football-data.org/"
