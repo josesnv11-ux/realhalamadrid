@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-475cce2f62",
+    "slug": "destacan-la-evolucion-y-el-sentido-colectivo-del-real-madrid-de-jose-mourinho",
+    "title": "Destacan la evolución y el sentido colectivo del Real Madrid de José Mourinho",
+    "summary": "Miguel Ruiz defendió en 'La Pizarra de Quintana' el proyecto del entrenador portugués, destacando la estabilidad colectiva, la recuperación de jugadores como Vinicius y Camavinga, y una planificación a medio y largo plazo.",
+    "paragraphs": [
+      "El Real Madrid de José Mourinho muestra una evolución que va más allá de los resultados inmediatos, según defendió Miguel Ruiz en 'La Pizarra de Quintana'. El periodista destacó la importancia de construir un proyecto competitivo desde una perspectiva de medio y largo plazo.",
+      "Ruiz señaló que el conjunto blanco ha experimentado un cambio importante en los últimos dos años, encontrando una estabilidad colectiva y una capacidad para competir que no dependa exclusivamente de las individualidades, incluso cuando los jugadores más determinantes no tienen su mejor día.",
+      "Durante su análisis, el periodista también valoró la recuperación de varios futbolistas y la labor de Mourinho para dar oportunidades a quienes atravesaban momentos complicados, poniendo como ejemplos los casos de Vinicius y Eduardo Camavinga, a quien considera recuperado a muy buen nivel.",
+      "Para finalizar, Ruiz indicó que el técnico está \"refundando el Real Madrid\" con una planificación que no está condicionada únicamente por las urgencias del corto plazo, aportando un modelo y un proyecto del que el club carecía desde hace tiempo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T11:54:25.000Z",
+    "publishedAt": "2026-12-14T11:54:25.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/14/mourinho-refundando-real-madrid.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/14/mourinho-refundando-real-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-722f6277f7",
     "slug": "la-progresion-de-sergio-castellon-caste-en-la-cantera-del-real-madrid",
     "title": "La progresión de Sergio Castellón 'Caste' en la cantera del Real Madrid",
@@ -14,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T10:24:22.000Z",
     "publishedAt": "2026-12-14T10:24:22.000Z",
     "sourceName": "Real Madrid // marca",
