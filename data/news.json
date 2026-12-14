@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-722f6277f7",
+    "slug": "la-progresion-de-sergio-castellon-caste-en-la-cantera-del-real-madrid",
+    "title": "La progresión de Sergio Castellón 'Caste' en la cantera del Real Madrid",
+    "summary": "Sergio Castellón 'Caste', jugador del Juvenil A del Real Madrid, ha protagonizado un fin de semana destacado tras debutar con el Castilla y mantener su crecimiento goleador y futbolístico en la cantera blanca.",
+    "paragraphs": [
+      "Sergio Castellón del Campo, conocido en Valdebebas como Caste, se ha convertido en uno de los nombres destacados de la cantera del Real Madrid. Nacido en Madrid en 2008, llegó al club blanco tras rechazar propuestas del Barcelona y el interés de varios equipos de la Premier League y la Serie A, motivado por su vinculación familiar e histórica con el madridismo.",
+      "Zurdo y con capacidad para actuar en ambas bandas o como falso nueve, el jugador ha ido ganando protagonismo en el Juvenil A dirigido por Álvaro López. Esta temporada suma seis goles entre División de Honor y la UEFA Youth League, destacando por su regate, imaginación y potente golpeo.",
+      "Su evolución tuvo un hito significativo el pasado fin de semana, cuando debutó con el Castilla disputando los últimos ocho minutos ante el Zaragoza el sábado, mientras que el domingo regresó al Juvenil A como titular y anotó un gol, completando dos experiencias en 24 horas que refuerzan su progresión en Valdebebas."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T10:24:22.000Z",
+    "publishedAt": "2026-12-14T10:24:22.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-55e086f99c",
     "slug": "roberto-gomez-califica-en-la-tribu-de-politico-el-penalti-senalado-al-real-madri",
     "title": "Roberto Gómez califica en 'La Tribu' de 'político' el penalti señalado al Real Madrid ante Osasuna",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T08:43:59.000Z",
     "publishedAt": "2026-12-14T08:43:59.000Z",
     "sourceName": "Real Madrid // marca",
