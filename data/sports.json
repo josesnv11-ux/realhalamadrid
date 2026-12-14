@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T06:09:56.051Z",
+  "updatedAt": "2026-12-14T06:44:53.208Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-14T06:09:56.051Z",
+      "updatedAt": "2026-12-14T06:44:53.208Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-14T06:09:56.051Z"
+        "retrievedAt": "2026-12-14T06:44:53.208Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T06:09:56.051Z",
+        "attemptedAt": "2026-12-14T06:44:53.208Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-14T06:09:56.051Z",
+      "updatedAt": "2026-12-14T06:44:53.208Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-14T06:09:56.051Z"
+        "retrievedAt": "2026-12-14T06:44:53.208Z"
       },
       "standings": [
         {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T06:09:56.051Z",
+        "attemptedAt": "2026-12-14T06:44:53.208Z",
         "errors": []
       }
     },
@@ -3155,11 +3155,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-14T06:09:56.051Z",
+      "updatedAt": "2026-12-14T06:44:53.208Z",
       "source": {
-        "name": "GOAL API + ESPN (resultados)",
+        "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-14T06:09:56.051Z"
+        "retrievedAt": "2026-12-14T06:44:53.208Z"
       },
       "standings": [
         {
@@ -3419,93 +3419,7 @@
           "form": ""
         }
       ],
-      "recentResults": [
-        {
-          "id": "401882434",
-          "utcDate": "2026-12-13T17:30Z",
-          "competition": "Liga F",
-          "matchday": 14353,
-          "stage": "",
-          "venue": "Las Gaunas",
-          "status": "STATUS_FULL_TIME",
-          "completed": true,
-          "homeTeam": "Dux Logroño",
-          "awayTeam": "Deportivo",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21145.png",
-          "homeScore": 2,
-          "awayScore": 2,
-          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882434/deportivo-dux-logrono"
-        },
-        {
-          "id": "401882435",
-          "utcDate": "2026-12-13T16:30Z",
-          "competition": "Liga F",
-          "matchday": 14353,
-          "stage": "",
-          "venue": "Estadio Heliodoro Rodríguez López",
-          "status": "STATUS_FULL_TIME",
-          "completed": true,
-          "homeTeam": "Tenerife",
-          "awayTeam": "Eibar",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21376.png",
-          "homeScore": 0,
-          "awayScore": 0,
-          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882435/eibar-tenerife"
-        },
-        {
-          "id": "401882433",
-          "utcDate": "2026-12-13T15:00Z",
-          "competition": "Liga F",
-          "matchday": 14353,
-          "stage": "",
-          "venue": "Ciutat Esportiva Dani Jarque",
-          "status": "STATUS_FULL_TIME",
-          "completed": true,
-          "homeTeam": "Espanyol",
-          "awayTeam": "Sevilla",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21154.png",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21424.png",
-          "homeScore": 2,
-          "awayScore": 0,
-          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882433/sevilla-espanyol"
-        },
-        {
-          "id": "401882430",
-          "utcDate": "2026-12-13T11:00Z",
-          "competition": "Liga F",
-          "matchday": 14353,
-          "stage": "",
-          "venue": "Instalaciones de Zubieta",
-          "status": "STATUS_FULL_TIME",
-          "completed": true,
-          "homeTeam": "Real Sociedad",
-          "awayTeam": "Atlético Madrid",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21428.png",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/20093.png",
-          "homeScore": 0,
-          "awayScore": 0,
-          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882430/atletico-madrid-real-sociedad"
-        },
-        {
-          "id": "401882432",
-          "utcDate": "2026-12-13T11:00Z",
-          "competition": "Liga F",
-          "matchday": 14353,
-          "stage": "",
-          "venue": "Ciudad Deportiva del Granada CF",
-          "status": "STATUS_FULL_TIME",
-          "completed": true,
-          "homeTeam": "Granada",
-          "awayTeam": "Athletic Club",
-          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21140.png",
-          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/21372.png",
-          "homeScore": 0,
-          "awayScore": 2,
-          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401882432/athletic-club-granada"
-        }
-      ],
+      "recentResults": [],
       "upcomingMatches": [
         {
           "id": "cmu74hmowohhrqu0756vz9136",
@@ -4055,7 +3969,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T06:09:56.051Z",
+        "attemptedAt": "2026-12-14T06:44:53.208Z",
         "errors": []
       }
     },
@@ -4067,11 +3981,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-14T06:09:56.051Z",
+      "updatedAt": "2026-12-14T06:44:53.208Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-14T06:09:56.051Z"
+        "retrievedAt": "2026-12-14T06:44:53.208Z"
       },
       "standings": [
         {
@@ -4556,19 +4470,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-14T06:09:56.051Z",
+        "attemptedAt": "2026-12-14T06:44:53.208Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-14T06:09:56.051Z",
+      "updatedAt": "2026-12-14T06:44:53.208Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-14T06:09:56.051Z"
+        "retrievedAt": "2026-12-14T06:44:53.208Z"
       },
       "players": [
         {
@@ -4886,12 +4800,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-14T06:09:56.051Z",
+      "updatedAt": "2026-12-14T06:44:53.208Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-14T06:09:56.051Z"
+        "retrievedAt": "2026-12-14T06:44:53.208Z"
       },
       "players": [
         {
@@ -5187,7 +5101,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-14T06:09:56.051Z",
+    "attemptedAt": "2026-12-14T06:44:53.208Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5201,7 +5115,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-14T06:09:56.051Z"
+    "retrievedAt": "2026-12-14T06:44:53.208Z"
   },
   "standings": [
     {
