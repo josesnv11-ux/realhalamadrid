@@ -1,5 +1,39 @@
 [
   {
+    "id": "editorial-4b1a3c6477",
+    "slug": "otra-temporada-sin-el-poker-mas-dificil-del-futbol-espanol-y-van-87-anos",
+    "title": "Otra temporada sin el 'póker' más difícil del fútbol español y van... 87 años",
+    "summary": "Sólo dos equipos han ganado los cuatro partidos ligueros a Real Madrid y Barcelona en la misma campaña",
+    "paragraphs": [
+      "Sólo dos equipos han ganado los cuatro partidos ligueros a Real Madrid y Barcelona en la misma campaña",
+      "Tras la clara derrota de Osasuna en el Santiago Bernabéu este domingo se confirma que ningún equipo ganará los dos partidos ante Real Madrid y Barcelona en esta primera vuelta liguera. De hecho, los azulgranas sólo han perdido (1-2) contra los merengues en estas primeras 16 jornadas mientras que éstos sólo cedieron ante Betis (1-0) y Atlético de Madrid (2-1) en sus respectivos estadios y frente al Alavés (1-2) en Chamartín, rivales que fueron parte de las 15 'víctimas' del líder en lo que llevamos de torneo. En el caso de los rojiblancos, además, por partida doble al adelantarse el choque de la segunda vuelta por la Supercopa de España.",
+      "En realidad, nada nuevo bajo el sol porque ganar un solo encuentro a los dos gigantes de nuestro campeonato se ha convertido en toda una proeza . Por eso, cada vez es más descabellada la posibilidad de que un mismo equipo le gane los cuatro duelos ligueros a Madrid y Barcelona en una misma temporada. Un 'póker' tan inverosímil que sólo se ha cumplido dos veces...",
+      "El primero en lograrlo fue... el Racing de Santander en la campaña 35/36 . Liderado por históricos del club cántabro como Enrique Larrinaga , aún su máximo goleador en Primera; y Antonio Chas , autor de 15 dianas ese curso, los montañeses vencieron por 4-0 al Barça y 4-3 al Madrid en el Viejo Sardinero y asaltaron el Camp de Les Corts (2-3) y Chamartín (2-4). Pese a ello, acabaron cuartos en un torneo ganado por el Athletic.",
+      "En la siguiente temporada, la 39/40 -el campeonato se interrumpió tres años por la Guerra Civil-, el Sevilla Fútbol Club tomaría el testigo repitiendo una gesta que hoy parece sencillamente imposible. A lomos de su famosa delantera, los 'Stukas', los rojiblancos derrotaron por 2-1 a los culés y 3-2 a los blancos en Nervión, cerrando el círculo con sus triunfos por 1-2 y 1-3 en Barcelona y Madrid respectivamente.",
+      "Los hispalenses no pudieron rematar la machada con el título liguero tras empatar a tres en el campo del Hércules en la última jornada, lo que dejó en bandeja el alirón al Athletic-Aviación (Atlético de Madrid)."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T13:55:58.000Z",
+    "publishedAt": "2026-12-14T13:55:58.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/primera-division/2026/12/14/temporada-poker-dificil-futbol-espanol-87-anos.html",
+    "canonicalUrl": "https://marca.com/futbol/primera-division/2026/12/14/temporada-poker-dificil-futbol-espanol-87-anos.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-475cce2f62",
     "slug": "destacan-la-evolucion-y-el-sentido-colectivo-del-real-madrid-de-jose-mourinho",
     "title": "Destacan la evolución y el sentido colectivo del Real Madrid de José Mourinho",
@@ -15,7 +49,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T11:54:25.000Z",
     "publishedAt": "2026-12-14T11:54:25.000Z",
     "sourceName": "Real Madrid // marca",
