@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-0cf2cc7c8a",
+    "slug": "carvajal-cestero-y-naasei-se-entrenan-con-el-primer-equipo-preparando-el-debut-c",
+    "title": "Carvajal, Cestero y Naasei se entrenan con el primer equipo preparando el debut copero",
+    "summary": "El Real Madrid regresa a los entrenamientos en Valdebebas para preparar el partido de Copa del Rey contra el Real Ávila, contando con la participación de los castillistas Carvajal, Cestero y Naasei en la sesión de trabajo bajo las órdenes de Mourinho.",
+    "paragraphs": [
+      "El Real Madrid regresa este martes a los entrenamientos a partir de las 10.30 horas en Valdebebas para preparar su debut en la Copa del Rey del próximo jueves contra el Real Ávila, fijado para las 21.00 horas.",
+      "Para esta primera sesión con vistas al torneo copero, Mourinho ha elegido a los castillistas Carvajal, Cestero y Naasei. Su presencia en este entrenamiento no supone aún una garantía de estar en los planes del técnico para la Copa, pero constituye un primer paso para poder completar la convocatoria.",
+      "Se prevé que la presencia de canteranos en el torneo sea reducida, ya que el técnico apenas cuenta con bajas y le salen las cuentas para formar un once con los menos habituales. No obstante, Mourinho podría dar descanso y evitar que viajen 'titularísimos' como Courtois, Valverde, Mbappé, Camavinga o Bellingham.",
+      "En caso de confirmarse su presencia en la lista, Cestero volvería a una competición en la que debutó con el primer equipo la temporada pasada con Xabi Alonso, mientras que Naasei y Carvajal se estrenarían en partido oficial. Asimismo, Mestre viajará para ejercer de segundo de Lunin, quien será el titular en la Copa."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T20:47:50.000Z",
+    "publishedAt": "2026-12-14T20:47:50.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/14/carvajal-cestero-naasei-castillistas-elegidos-mou-primera-sesion-vistas-copa.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/14/carvajal-cestero-naasei-castillistas-elegidos-mou-primera-sesion-vistas-copa.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-43ed35f7e6",
     "slug": "el-real-madrid-llevara-a-cabo-el-31-de-diciembre-el-tradicional-entrenamiento-a-",
     "title": "El Real Madrid llevará a cabo el 31 de diciembre el tradicional entrenamiento a puerta abierta",
@@ -15,7 +47,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T19:53:14.000Z",
     "publishedAt": "2026-12-14T19:53:14.000Z",
     "sourceName": "Real Madrid // marca",
