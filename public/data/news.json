@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-55e086f99c",
+    "slug": "roberto-gomez-califica-en-la-tribu-de-politico-el-penalti-senalado-al-real-madri",
+    "title": "Roberto Gómez califica en 'La Tribu' de 'político' el penalti señalado al Real Madrid ante Osasuna",
+    "summary": "El periodista analiza la polémica arbitral del partido del Real Madrid y define la acción desde el Santiago Bernabéu como un penalti para 'callar bocas', cuestionando la intensidad del contacto.",
+    "paragraphs": [
+      "Roberto Gómez ha analizado junto a Raúl Varela en La Tribu la polémica arbitral surgida tras la victoria del Real Madrid frente a Osasuna, cuestionando de manera directa el penalti señalado a favor del conjunto blanco en el Santiago Bernabéu.",
+      "Durante el debate, el periodista ha calificado la decisión del colegiado como un 'penalti político' y ha afirmado de forma contundente que el árbitro lo pitó para 'callar bocas', rechazando a su vez que se utilicen jugadas de jornadas anteriores para justificar la acción.",
+      "Asimismo, Gómez ha reconocido la existencia de contacto entre los futbolistas, aunque ha puesto el foco en la intensidad del mismo al definirlo como 'un empujoncito', señalando que cada jugada es diferente."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T08:43:59.000Z",
+    "publishedAt": "2026-12-14T08:43:59.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-20a3285731",
+    "slug": "analisis-en-radio-marca-sobre-la-victoria-del-real-madrid-y-la-polemica-arbitral",
+    "title": "Análisis en Radio MARCA sobre la victoria del Real Madrid y la polémica arbitral",
+    "summary": "El periodista David Sánchez analiza en Radio MARCA el triunfo del Real Madrid, la polémica por el penalti señalado a favor de los blancos y la superioridad del Barcelona en la Liga.",
+    "paragraphs": [
+      "David Sánchez ha analizado en La Tribu de Radio MARCA la victoria del Real Madrid y la polémica arbitral generada por el penalti señalado a favor del conjunto blanco, mostrando su postura crítica con los arbitrajes que recibe el equipo dirigido por José Mourinho.",
+      "Durante su intervención, el periodista ha señalado que la situación con los penaltis refleja lo que ocurre en el estadio Santiago Bernabéu y ha relacionado estas decisiones con las críticas del club blanco al estamento arbitral durante las últimas semanas.",
+      "Por último, Sánchez ha restado importancia al triunfo madridista en la lucha por el campeonato y ha destacado la superioridad del Barcelona de Hansi Flick, al que considera el gran favorito y el mejor equipo de la competición."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-14T07:14:44.000Z",
+    "publishedAt": "2026-12-14T07:14:44.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-251b4293d9",
     "slug": "gran-partido-del-real-madrid-para-despedir-el-ano-en-el-bernabeu",
     "title": "Gran partido del Real Madrid para despedir el año en el Bernabéu",
@@ -15,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-13T23:02:20.000Z",
     "publishedAt": "2026-12-13T23:02:20.000Z",
     "sourceName": "Real Madrid // marca",
