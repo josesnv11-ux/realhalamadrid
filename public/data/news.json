@@ -1,5 +1,70 @@
 [
   {
+    "id": "editorial-251b4293d9",
+    "slug": "gran-partido-del-real-madrid-para-despedir-el-ano-en-el-bernabeu",
+    "title": "Gran partido del Real Madrid para despedir el año en el Bernabéu",
+    "summary": "El Real Madrid despide el año en el Bernabéu con una gran actuación, destacando las actuaciones de Vinícius, Arda Güler, Camavinga y Carlos Espí.",
+    "paragraphs": [
+      "El Real Madrid despidió el año en el Bernabéu con un gran partido, calmando a una afición que estaba mosqueada tras la derrota ante el Alavés y recordando el reciente recital en Londres ante el Arsenal.",
+      "Mourinho introdujo cambios como dejar en el banquillo a Diomande para reforzar el centro del campo y mantener a Vinícius hasta el final, quien anotó un golazo desde fuera del área para poner el 4-0.",
+      "Arda Güler también dejó resuelto el encuentro con otro golazo desde el borde del área que superó a Sergio Herrera. Por su parte, Camavinga sigue consolidando su gran rendimiento con una notable ocupación de espacios y entrega defensiva, sumando aportaciones ofensivas destacadas.",
+      "Finalmente, Carlos Espí continúa manteniendo un promedio de goles por minuto inigualable tanto en el Real Madrid como posiblemente en el fútbol español."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-13T23:02:20.000Z",
+    "publishedAt": "2026-12-13T23:02:20.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-7841302afa",
+    "slug": "mourinho-le-cierra-la-puerta-a-thiago-pitarch-si-viene-a-hablar-conmigo-le-digo-",
+    "title": "Mourinho le cierra la puerta a Thiago Pitarch: \"Si viene a hablar conmigo, le digo que no\"",
+    "summary": "El entrenador descarta la salida del canterano en enero",
+    "paragraphs": [
+      "El entrenador descarta la salida del canterano en enero",
+      "Thiago Pitarch volvió a jugar en el Real Madrid por segunda vez esta temporada. Entró a falta de un cuarto de hora y dejó buenas sensaciones. Y, lógicamente, las dudas sobre su futuro empezaron a flotar en el ambiente. Porque es un proyecto de grandísimo futbolista que apenas juega. Pero Mou pide calma. Y tiene claro que si llama a su puerta para pedir una salida, la respuesta es \"no\". Mou quiere a Thiago, para que se siga formando y por lo que pueda pasar esta temporada con las lesiones.",
+      "\"Tengo cuatro jugadores de centro del campo, cuatro. Tchouaméni, Camavinga, Bernardo y Thiago. Tengo cuatro, cuatro. Nadie pregunta a Arteta si Dowman, este chico supertalentoso, se va a ir cedido para jugar más minutos. Dowman es un gran talento y también joven. Aquí si no juega Endrick tiene que marcharse, si no juega Pitarch tiene que marcharse. Aquí en el Madrid es siempre así. Ya en mi tiempo, en mi primer periodo aquí era algo muy parecido. Si Thiago viene a hablar conmigo, no. No. Se está muy bien aquí\" , reflexionó Mou, que lo tiene claro con Mou... y parece que también con Endrick.",
+      "Para el entrenador portugués, la situación de Thiago está dentro de la normalidad: \"Tiene que tener paciencia y hacerlo como lo hace. ¿Camavinga está jugando mal? ¿Bernardo? ¿Bellingham? No ¿Están lesionados? No. ¿Qué le está faltando? Nada, tiene calidad, ilusión\"."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-13T22:51:40.000Z",
+    "publishedAt": "2026-12-13T22:51:40.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/13/mourinho-le-cierra-puerta-thiago-pitarch-viene-hablar-le-digo.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/13/mourinho-le-cierra-puerta-thiago-pitarch-viene-hablar-le-digo.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-aac234d63b",
     "slug": "fernando-sanz-responde-a-moncayola-no-se-puede-caer-siempre-en-ese-victimismo",
     "title": "Fernando Sanz responde a Moncayola: \"No se puede caer siempre en ese victimismo\"",
@@ -14,7 +79,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-13T22:02:53.000Z",
     "publishedAt": "2026-12-13T22:02:53.000Z",
     "sourceName": "Real Madrid // marca",
