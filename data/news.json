@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-de227c3194",
+    "slug": "representantes-del-real-madrid-viajan-a-hong-kong-y-pekin-para-abordar-la-crisis",
+    "title": "Representantes del Real Madrid viajan a Hong Kong y Pekín para abordar la crisis comercial por el caso Mbappé",
+    "summary": "El Real Madrid desplaza representantes a Hong Kong y Pekín para mantener reuniones y rebajar la tensión generada en China tras la emisión de un anuncio antiguo de Kylian Mbappé.",
+    "paragraphs": [
+      "Representantes del Real Madrid se han desplazado hasta Hong Kong para mantener diferentes reuniones comerciales con representantes de empresas chinas y del Gobierno de Pekín. Al margen de contratos y acuerdos, sobre la mesa se ha puesto lo ocurrido a raíz de que el pasado mes de octubre saltara el caso Mbappé-Mao.",
+      "En estas reuniones se han acercado posturas, eliminado tensiones y rebajado el enfado generado en China tras recuperarse un anuncio grabado un año atrás para The Bridge en el que Kylian Mbappé bromeaba sobre un meme que lo comparaba con Mao Zedong y se refería a él como 'un dictador chino', lo que provocó una furibunda reacción desde Pekín con consecuencias comerciales.",
+      "El enfado del Gobierno de Pekín tuvo consecuencias inmediatas, como el cese de la cooperación comercial con el futbolista por parte de varias empresas chinas, entre ellas el grupo de bebidas Dongpeng y las compañías lácteas Mengniu y Milkground, afectando también al club. Además, plataformas y foros promovieron rechazo a productos del jugador, y el principal canal estatal de televisión suspendió la emisión de los partidos de LaLiga.",
+      "Tras una intensa labor diplomática y los comunicados en tono de disculpa emitidos previamente por el club, el jugador y LaLiga, estas explicaciones se han trasladado cara a cara en Hong Kong. Desde el lado chino se mostró la indignación inicial y la reacción contundente del club ante los ataques racistas a Vinicius, pero se ha rebajado el tono hasta el punto de que desde el Madrid se da la crisis por superada o muy rebajada."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-15T18:30:09.000Z",
+    "publishedAt": "2026-12-15T18:30:09.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/real-madrid-viaja-china-cerrar-caso-mbappe.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/real-madrid-viaja-china-cerrar-caso-mbappe.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-7118e495a1",
     "slug": "el-barca-supera-en-ingresos-audiovisuales-al-madrid",
     "title": "El Barça supera en ingresos audiovisuales al Madrid",
@@ -16,7 +48,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-15T18:15:14.000Z",
     "publishedAt": "2026-12-15T18:15:14.000Z",
     "sourceName": "Real Madrid // marca",
