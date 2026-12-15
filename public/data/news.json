@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-b7f5d4e779",
+    "slug": "la-explosion-de-arda-guler-de-la-mano-de-jose-mourinho-en-el-real-madrid",
+    "title": "La explosión de Arda Güler de la mano de José Mourinho en el Real Madrid",
+    "summary": "La versión de Arda Güler en el Real Madrid evoluciona bajo la dirección de José Mourinho, quien le otorga libertad posicional, confianza y responsabilidad para potenciar su rendimiento y protagonismo en el equipo.",
+    "paragraphs": [
+      "La mejor versión de Arda Güler empieza a tomar forma de la mano de José Mourinho. Desde los primeros entrenamientos, el técnico portugués entendió que tenía entre manos a un jugador especial y asumió la misión de encontrar la manera de explotar todo su potencial.",
+      "La clave ha sido no ponerle límites ni encorsetarlo en una posición rígida. Mourinho lo utiliza como mediapunta, partiendo desde la derecha o en zonas más retrasadas, permitiéndole intercambiar posiciones con Valverde, Bellingham y el mediocentro posicional con total libertad para participar en la construcción y el ataque.",
+      "Además de la libertad posicional, Mourinho le ha otorgado confianza y responsabilidad. Güler es uno de los futbolistas más utilizados de la plantilla, ocupando el octavo mayor registro de minutos, con permiso para arriesgar y asumir el protagonismo, pero con la exigencia de convertir su talento en rendimiento.",
+      "Los resultados empiezan a reflejarse en las estadísticas. El centrocampista turco ya ha igualado los seis goles conseguidos en sus tres temporadas anteriores en el Real Madrid y acumula 18 contribuciones de gol en la actual campaña, apuntando a superar las 20 de la pasada temporada."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-14T23:00:36.000Z",
+    "publishedAt": "2026-12-14T23:00:36.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/explosion-gueler-limites.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/explosion-gueler-limites.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0cf2cc7c8a",
     "slug": "carvajal-cestero-y-naasei-se-entrenan-con-el-primer-equipo-preparando-el-debut-c",
     "title": "Carvajal, Cestero y Naasei se entrenan con el primer equipo preparando el debut copero",
@@ -15,7 +47,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T20:47:50.000Z",
     "publishedAt": "2026-12-14T20:47:50.000Z",
     "sourceName": "Real Madrid // marca",
