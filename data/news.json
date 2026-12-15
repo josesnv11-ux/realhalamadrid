@@ -1,5 +1,71 @@
 [
   {
+    "id": "editorial-1dde96f2ee",
+    "slug": "asencio-esta-de-vuelta",
+    "title": "Asencio está de vuelta",
+    "summary": "El canterano, que aún no ha podido debutar con Mourinho, ha vuelto a entrenarse hoy con el grupo",
+    "paragraphs": [
+      "El canterano, que aún no ha podido debutar con Mourinho, ha vuelto a entrenarse hoy con el grupo",
+      "El Real Madrid se estrena en la Copa mañana en Ávila a partir de las 21:00 horas. Mourinho ha podido contar ya con Raúl Asencio, que esta mañana se ha entrenado con el resto de sus compañeros pero que en principio no va a entrar en la lista ya que lleva todo lo que va de campaña en blanco después de pasar por el quirófano el pasado 1 de octubre. La idea es que el central debute con Mou esta campaña ya en el mes de enero.",
+      "El entrenador del Real Madrid ha tirado del Castilla y podría haber más novedades ya que más de uno de los titulares habituales va a descansar en este partido. Solo queda ya Rodrygo en la enfermería, aunque la idea es que tenga también el alta con el arranque de 2027.",
+      "Con la Copa a la vuelta de la esquina, el central tenía previsto estar en condiciones de volver y dar carpetazo a la fractura de tibia pero una periostitis tibial (una inflamación del periostio, la membrana que recubre y protege el hueso de la tibia) le obligó a frenar el mes pasado y su regreso no será ya hasta el 2027."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-15T12:02:45.000Z",
+    "publishedAt": "2026-12-15T12:02:45.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/asencio-vuelta.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/asencio-vuelta.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-fa5477d71d",
+    "slug": "el-presidente-del-como-todo-puede-pasar-con-nico-paz",
+    "title": "El presidente del Como: \"Todo puede pasar con Nico Paz\"",
+    "summary": "Mirwan Suwarso admite que el Real Madrid y el propio jugador tienen la última palabra",
+    "paragraphs": [
+      "Mirwan Suwarso admite que el Real Madrid y el propio jugador tienen la última palabra",
+      "El presidente del Como Mirwan Suwarso ha hablado de la situación de Nico Paz durante la gala del Golden Boy que se celebró anoche en Turín y admitió que el futuro del futbolista depende del Real Madrid, si decide ejecutar en un futuro la cláusula de recompra, y de la voluntad del propio futbolista.",
+      "\"Todos sabemos lo mismo. El Real Madrid tiene el derecho a recomprarlo. Lo que ocurra dependerá de si quiere recuperarlo y de lo que decida Nico. Solo él, José Ángel Sánchez (director general del Real Madrid) y quizá su representante lo saben\", apuntó Suwarso.",
+      "\"Nosotros lo compramos por seis millones cuando lo incorporamos por primera vez. Creo que hicimos un buen negocio al pasar de seis a 80. Puede pasar de todo\", añadió.",
+      "La cláusula de recompra actual del sobre Nico Paz del Real Madrid asciende a 80 millones de euros y solo puede ejecutarse en una ventana estricta durante el mes de julio de 2027 tras el acuerdo alcanzado entre ambos clubes el pasado mes de junio por el que el club italiano se hacía con los derechos del jugador por 60 millones de euros. El Real Madrid conserva una opción preferencial para igualar cualquier oferta que otro club presente al Como por el futbolista."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-15T11:05:44.000Z",
+    "publishedAt": "2026-12-15T11:05:44.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-983d8f3f39",
     "slug": "el-real-madrid-busca-en-roma-un-milagro-para-alcanzar-el-top-4-de-la-champions",
     "title": "El Real Madrid busca en Roma un milagro para alcanzar el top 4 de la Champions",
@@ -15,7 +81,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-15T10:11:14.000Z",
     "publishedAt": "2026-12-15T10:11:14.000Z",
     "sourceName": "Real Madrid femenino // marca",
