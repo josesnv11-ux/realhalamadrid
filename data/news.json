@@ -1,5 +1,68 @@
 [
   {
+    "id": "editorial-8c3286c770",
+    "slug": "debate-sobre-los-penaltis-y-la-tendencia-de-los-jugadores-del-real-madrid",
+    "title": "Debate sobre los penaltis y la tendencia de los jugadores del Real Madrid",
+    "summary": "Analistas y futbolistas discuten sobre los penaltis señalados al Real Madrid, con declaraciones cruzadas entre Gerard López, Jorge Valdano, Jon Moncayola y Mourinho.",
+    "paragraphs": [
+      "Gerard López, analista futbolístico y exjugador, comentó en 'La Casa del Fútbol' de Movistar Plus Deportes sobre el penalti reclamado a Mbappé en el partido disputado en el Santiago Bernabéu entre el Real Madrid y Osasuna. López señaló que, aunque el defensa se equivoca, \"por norma los jugadores del Real Madrid tienen tendencia a poder tirarse fácilmente cuando notan un contacto\", añadiendo que esto no es nuevo esta temporada con Mbappé, Vinicius ni Bellingham.",
+      "Jorge Valdano replicó a Gerard López afirmando que \"al Real Madrid no le pitan los suficientes penaltis para tener esa premisa de tirarse\", a lo que López contestó que \"sólo faltaría que al Madrid le pitaran todos los contactos que hay en el área\".",
+      "Por su parte, el jugador de Osasuna Jon Moncayola ya se había quejado tras la conclusión del encuentro, que terminó con victoria del Real Madrid por 5-0, manifestando que \"ya sabemos donde estamos, sabemos los penaltis que le pitan al Madrid y, bueno, no podemos hacer nada\". En rueda de prensa, Mourinho respondió con ironía a Moncayola recordando otra jugada con un empujón a Jude Bellingham y señalando que ese tipo de quejas pertenecen a un casete antiguo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-15T05:13:10.000Z",
+    "publishedAt": "2026-12-15T05:13:10.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-0d76a21f54",
+    "slug": "la-situacion-de-rachad-fettal-en-el-castilla-genera-dudas-de-cara-a-enero-segun-",
+    "title": "La situación de Rachad Fettal en el Castilla genera dudas de cara a enero según Real Madrid // marca",
+    "summary": "El delantero Rachad Fettal ha perdido protagonismo en el Castilla tras acumular suplencias y quedarse sin jugar en el último encuentro, una situación que lo sitúa como un asunto a tratar en el mercado invernal según Real Madrid // marca.",
+    "paragraphs": [
+      "Durante el partido en el que el Castilla perdía por 0-2 ante el Zaragoza, el técnico Julián López de Lerma ordenó calentar a varios suplentes, entre ellos Rachad Fettal. Sin embargo, el delantero no llegó a saltar al terreno de juego, ya que el entrenador apostó por dar entrada a otros jugadores como Izan Regueira, De Llanos y el juvenil Sergio Castellón. Esta suplencia sin minutos ocurre por segunda vez en los cuatro últimos partidos del filial, tramo en el que el equipo no ha conseguido anotar ningún gol.",
+      "El protagonismo de Rachad ha disminuido tras encadenar 12 partidos consecutivos sin ser titular. La fuente señala que el club pagó 900.000 euros la pasada temporada por su fichaje para el proyecto de Arbeloa. Tras un curso anterior condicionado por las lesiones, el delantero comenzó esta campaña como titular, pero perdió el puesto tras los primeros cuatro encuentros, un periodo en el que falló dos penaltis y posteriormente se sometió a un tratamiento por molestias en una rodilla.",
+      "Ante este escenario y sus apariciones testimoniales en los últimos dos meses y medio, la situación del jugador se perfila para ser abordada en el próximo mercado invernal en busca de una solución, recordando que el delantero ya coqueteó con el mercado al final del verano."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-15T05:12:14.000Z",
+    "publishedAt": "2026-12-15T05:12:14.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-b7f5d4e779",
     "slug": "la-explosion-de-arda-guler-de-la-mano-de-jose-mourinho-en-el-real-madrid",
     "title": "La explosión de Arda Güler de la mano de José Mourinho en el Real Madrid",
@@ -15,7 +78,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-14T23:00:36.000Z",
     "publishedAt": "2026-12-14T23:00:36.000Z",
     "sourceName": "Real Madrid // marca",
