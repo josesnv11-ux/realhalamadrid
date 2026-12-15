@@ -1,5 +1,39 @@
 [
   {
+    "id": "editorial-8b7f308966",
+    "slug": "el-alcalde-de-avila-declarado-cule-vaticina-una-derrota-2-1-del-madrid",
+    "title": "El alcalde de Ávila, declarado culé, vaticina una derrota 2-1 del Madrid",
+    "summary": "Jesús Manuel Sánchez Cabrera: \"Hará mucho frío y les ganaremos en el último minuto\"",
+    "paragraphs": [
+      "Jesús Manuel Sánchez Cabrera: \"Hará mucho frío y les ganaremos en el último minuto\"",
+      "El alcalde de Ávila, Jesús Manuel Sánchez Cabrera, declarado culé, pronosticó que el Real Ávila Club de Fútbol se impondrá por 2 goles a 1 al Real Madrid en el partido de dieciseisavos de final de la Copa del Rey, que se disputará este jueves en el estadio municipal 'Adolfo Suárez'.",
+      "El regidor describió a los periodistas la \"alegría\" y el \"éxito\" que a su juicio supone recibir en la capital abulense al club \"con el mejor palmarés de la historia deportiva en España\".",
+      "\"Los abulenses lo vamos a disfrutar muchísimo, incluso los que somos culés\", comentó Sánchez Cabrera, recordando su condición de \"barcelonista\" y con el carné de la peña culé de Ávila, aunque también es socio de honor de la peña madridista.",
+      "Confió en que el Ávila \"gane este partido\" y como pronóstico lanzó un 2-1 en favor de los encarnados: \"Se va a adelantar el Real Madrid, les vamos a dejar que se confíen ; luego el gol del empate lo vamos a meter justo antes del descanso y posteriormente trabajaremos toda la segunda parte para tenerles entretenidos\".",
+      "\"Ahí tendremos que poner especial hincapié desde el Ayuntamiento para que haya mucho frío, mucho frío... la afición tendrá que animar mucho al Real Ávila y en el último minuto meteremos el gol de la victoria , nos clasificaremos y Madrid quedará eliminado\", narró."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-15T14:57:13.000Z",
+    "publishedAt": "2026-12-15T14:57:13.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/copa-rey/2026/12/15/alcalde-avila-declarado-cule-vaticina-derrota-2-1-madrid.html",
+    "canonicalUrl": "https://marca.com/futbol/copa-rey/2026/12/15/alcalde-avila-declarado-cule-vaticina-derrota-2-1-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-1dde96f2ee",
     "slug": "asencio-esta-de-vuelta",
     "title": "Asencio está de vuelta",
@@ -15,7 +49,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-15T12:02:45.000Z",
     "publishedAt": "2026-12-15T12:02:45.000Z",
     "sourceName": "Real Madrid // marca",
