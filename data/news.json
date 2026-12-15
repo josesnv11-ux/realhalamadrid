@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-983d8f3f39",
+    "slug": "el-real-madrid-busca-en-roma-un-milagro-para-alcanzar-el-top-4-de-la-champions",
+    "title": "El Real Madrid busca en Roma un milagro para alcanzar el top 4 de la Champions",
+    "summary": "El conjunto blanco se enfrenta este miércoles a la Roma con la necesidad de ganar y esperar resultados para lograr la clasificación directa a cuartos de final.",
+    "paragraphs": [
+      "El Real Madrid cerrará este miércoles a las 21:00 horas su participación en la fase Liga de la Women's Champions League visitando a la Roma en el Stadio Tre Fontane. Las madridistas necesitan la victoria ante el campeón de la Serie A y una carambola para finalizar en el top 4 y acceder directamente a los cuartos de final de la competición.",
+      "El técnico Pau Quesada señaló en la previa que el equipo buscará los tres puntos sin obsesionarse con los goles. El conjunto blanco llega al encuentro tras encadenar cuatro victorias seguidas y 11 partidos sin perder, aunque con quejas por el escaso margen de descanso tras su último compromiso y con varias dudas en la plantilla.",
+      "Por su parte, la Roma llega al duelo tras caer ante el Inter de Milán, un resultado que no le ha impedido mantenerse en el liderato de la Serie A. El partido será especialmente significativo para Arianna Caruso, jugadora romana que destacó la importancia del encuentro en su ciudad natal."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "team": "women",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-15T10:11:14.000Z",
+    "publishedAt": "2026-12-15T10:11:14.000Z",
+    "sourceName": "Real Madrid femenino // marca",
+    "sourceUrl": "https://www.marca.com/futbol/futbol-femenino/champions-league/2026/12/15/real-madrid-busca-milagro-navidad-obsesionarnos.html",
+    "canonicalUrl": "https://marca.com/futbol/futbol-femenino/champions-league/2026/12/15/real-madrid-busca-milagro-navidad-obsesionarnos.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-8c3286c770",
     "slug": "debate-sobre-los-penaltis-y-la-tendencia-de-los-jugadores-del-real-madrid",
     "title": "Debate sobre los penaltis y la tendencia de los jugadores del Real Madrid",
@@ -14,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-15T05:13:10.000Z",
     "publishedAt": "2026-12-15T05:13:10.000Z",
     "sourceName": "Real Madrid // marca",
