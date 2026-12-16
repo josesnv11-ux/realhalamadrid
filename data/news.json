@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-24bbfe467c",
+    "slug": "real-madrid-planea-negociar-con-kylian-mbappe-en-2027",
+    "title": "Real Madrid planea negociar con Kylian Mbappé en 2027",
+    "summary": "Según BBC Sport, Real Madrid iniciará conversaciones de contrato con el delantero francés Kylian Mbappé en 2027, mientras el jugador de 27 años no busca otros destinos actualmente.",
+    "paragraphs": [
+      "De acuerdo con información recogida por BBC Sport, el Real Madrid tiene previsto iniciar conversaciones para la renovación de contrato con el delantero francés Kylian Mbappé en el año 2027.",
+      "La fuente señala que el jugador, de 27 años, no se encuentra buscando otras opciones fuera del club en este momento."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T20:49:20.305Z",
+    "publishedAt": "2026-12-16T20:49:20.305Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cx62pyme4d35o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-4a093c4702",
     "slug": "mourinho-exige-maxima-seriedad-en-la-copa-y-avisa-de-las-rotaciones-del-real-mad",
     "title": "Mourinho exige máxima seriedad en la Copa y avisa de las rotaciones del Real Madrid ante el Ávila",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T19:13:43.000Z",
     "publishedAt": "2026-12-16T19:13:43.000Z",
     "sourceName": "Real Madrid // marca",
