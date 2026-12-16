@@ -1,5 +1,35 @@
 [
   {
+    "id": "editorial-fb388bd5ec",
+    "slug": "la-salida-de-jj-gabriel-y-la-situacion-de-los-jovenes-en-el-manchester-united",
+    "title": "La salida de JJ Gabriel y la situación de los jóvenes en el Manchester United",
+    "summary": "El entrenador del equipo sub-21 del Manchester United, Adam Lawrence, habló sobre el papel de los jóvenes en el primer equipo bajo la dirección de Mauricio Pochettino, mencionando también que JJ Gabriel está próximo a unirse al Real Madrid.",
+    "paragraphs": [
+      "El técnico del Manchester United Under-21, Adam Lawrence, ha señalado que los jóvenes talentos del club no deben conformarse con entrenar con la plantilla sénior de Mauricio Pochettino únicamente para completar el número de jugadores.",
+      "Durante el inicio de temporada marcado por la salida del delantero JJ Gabriel, quien está listo para unirse al Real Madrid, el United ha incorporado a otros jóvenes jugadores y mantiene su enfoque en el desarrollo adecuado de su cantera."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T07:52:48.233Z",
+    "publishedAt": "2026-12-16T07:52:48.233Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-40de39ef6e",
     "slug": "nico-paz-valora-su-futuro-y-el-como-repasa-la-opcion-de-recompra-del-real-madrid",
     "title": "Nico Paz valora su futuro y el Como repasa la opción de recompra del Real Madrid",
@@ -47,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T05:40:38.000Z",
     "publishedAt": "2026-12-16T05:40:38.000Z",
     "sourceName": "Real Madrid // marca",
