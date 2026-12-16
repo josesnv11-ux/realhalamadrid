@@ -1,5 +1,39 @@
 [
   {
+    "id": "editorial-0e214cdafb",
+    "slug": "aitor-karanka-reivindica-la-esencia-de-mourinho-iba-a-venir-a-competir-y-a-ser-e",
+    "title": "Aitor Karanka reivindica la esencia de Mourinho: \"Iba a venir a competir y a ser él mismo\"",
+    "summary": "El director técnico de Desarrollo y de la Selección Española absoluta masculina destaca en 'La Pizarra de Quintana' el carácter competitivo del portugués y asegura que, aunque ahora está más sosegado, mantiene intacta su esencia.",
+    "paragraphs": [
+      "El director técnico de Desarrollo y de la Selección Española absoluta masculina destaca en 'La Pizarra de Quintana' el carácter competitivo del portugués y asegura que, aunque ahora está más sosegado, mantiene intacta su esencia.",
+      "A itor Karanka reivindicó el trabajo de José Mourinho al frente del Real Madrid durante su entrevista en La Pizarra de Quintana. El director técnico de Desarrollo y de la Selección Española absoluta masculina destacó la personalidad competitiva del portugués y su rendimiento reciente en Europa.",
+      "Durante la conversación también abordó la captación de jugadores con varias nacionalidades y reconoció que algunos talentos han elegido otras selecciones. Además, recordó el encuentro ante Francia como su partido favorito del Mundial y destacó el trabajo defensivo de España.",
+      "Karanka reconoció diferencias en la actitud del entrenador respecto a otras etapas: \"Está más sosegado, quizás es la palabra\" . Sin embargo, inmediatamente precisó: \"La esencia de José es lo que se ve\" . Para su antiguo colaborador, el técnico mantiene su forma de afrontar la competición durante su nueva etapa en Madrid.",
+      "Mourinho está más sosegado, pero la esencia es lo que se ve",
+      "El dirigente recordó su pronóstico antes del regreso del portugués al banquillo madridista: \"Ya dije que iba a venir a competir y a ser José Mourinho\" . También elogió el encuentro contra el Arsenal, que permitió al Madrid situarse primero en su grupo de Champions."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T10:23:28.000Z",
+    "publishedAt": "2026-12-16T10:23:28.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/16/aitor-karanka-reivindica-esencia-mourinho-iba-venir-competir.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/16/aitor-karanka-reivindica-esencia-mourinho-iba-venir-competir.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-b37878dcdc",
     "slug": "la-audiencia-provincial-de-madrid-desestima-el-recurso-del-real-madrid-sobre-la-",
     "title": "La Audiencia Provincial de Madrid desestima el recurso del Real Madrid sobre la Asamblea de LaLiga en Dubái",
@@ -15,7 +49,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T08:49:10.000Z",
     "publishedAt": "2026-12-16T08:49:10.000Z",
     "sourceName": "Real Madrid // marca",
