@@ -1,5 +1,39 @@
 [
   {
+    "id": "editorial-a10660d115",
+    "slug": "arsenal-had-most-injuries-in-europe-as-they-won-premier-league-title",
+    "title": "Arsenal had most injuries in Europe as they won Premier League title",
+    "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+    "paragraphs": [
+      "Martin Odegaard had seven separate injury lay-offs in the 2025-26 season",
+      "Arsenal suffered more injuries than any other team in Europe's top-five leagues as they won the Premier League title last season.",
+      "The Howden Men's European Football Injury Index showed the Gunners had 102 separate injuries across the campaign - more than double the 50 of runners-up Manchester City .",
+      "The annual report, which has been capturing the impact of injury and player absence for the last six seasons, found that injury costs across the five divisions rose by 38.5% year-on-year, from £577.9m to £800.3m.",
+      "The cost is calculated by totalling the salaries of the injured players during the periods they are unavailable for.",
+      "The number of injuries only rose by 2.29%, meaning that more highly paid players were injured last season compared to the previous one."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T15:00:02.601Z",
+    "publishedAt": "2026-12-16T15:00:02.601Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0e214cdafb",
     "slug": "aitor-karanka-reivindica-la-esencia-de-mourinho-iba-a-venir-a-competir-y-a-ser-e",
     "title": "Aitor Karanka reivindica la esencia de Mourinho: \"Iba a venir a competir y a ser él mismo\"",
@@ -17,7 +51,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T10:23:28.000Z",
     "publishedAt": "2026-12-16T10:23:28.000Z",
     "sourceName": "Real Madrid // marca",
