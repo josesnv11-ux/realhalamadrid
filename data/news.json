@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-4e261d4a35",
+    "slug": "cucurella-desvela-su-charla-con-messi-en-la-final-del-mundial",
+    "title": "Cucurella desvela su charla con Messi en la final del Mundial",
+    "summary": "Marc Cucurella, defensa del Real Madrid y campeón del mundo con España, revela en un documental los detalles de su conversación con Leo Messi durante la final del Mundial de 2026.",
+    "paragraphs": [
+      "Marc Cucurella, defensa del Real Madrid que ganó el Mundial con España, ha desvelado en el documental 'Un equipo llamado España, campeones del Mundo 2026' de Amazon qué le dijo exactamente a Leo Messi durante el tenso momento en que el capitán de Argentina pidió su expulsión en la final del Mundial.",
+      "Leo Messi le pidió al árbitro Slavko Vincic que expulsase a Marc Cucurella por taparse la boca, amparándose en la llamada 'Ley Prestianni' o 'Ley Vinicius', ya que Cucurella se tapó la boca mientras atendían a Pau Cubarsí sobre el césped. Cucurella admitió que se llevó un susto ante el temor de recibir una tarjeta roja sin haber hecho nada.",
+      "Sobre su charla con Messi en el MetLife Stadium, el jugador del Real Madrid reveló: 'A Messi le dije que cómo se lo hacía, que siempre le caían los rebotes a él. Luego estuvimos ahí discutiendo. Me dijo '¿tú no lo harías?'. Yo le contesté que 'a ver... yo soy muy malo y tú eres muy bueno'."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T05:40:38.000Z",
+    "publishedAt": "2026-12-16T05:40:38.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/seleccion/2026/12/16/cucurella-desvela-charla-messi-pidio-expulsion-final-mundial-harias.html",
+    "canonicalUrl": "https://marca.com/futbol/seleccion/2026/12/16/cucurella-desvela-charla-messi-pidio-expulsion-final-mundial-harias.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-5f85361af6",
+    "slug": "gerard-lopez-acusa-al-real-madrid-de-presionar-a-los-arbitros-y-asegura-que-sus-",
+    "title": "Gerard López acusa al Real Madrid de presionar a los árbitros y asegura que sus jugadores tienen tendencia a tirarse",
+    "summary": "El exjugador del Barcelona analizó en medios la estrategia del Real Madrid respecto al arbitraje y las actuaciones de sus futbolistas.",
+    "paragraphs": [
+      "Gerard López, exjugador del F.C. Barcelona, ha hablado 'sin tapujos' en el programa 'El Partidazo de COPE' tras señalar en Movistar + que, por norma, los jugadores del Real Madrid tienen tendencia a tirarse fácilmente cuando notan un contacto.",
+      "El exdeportista comentó a Juanma Castaño que existe mucha presión desde Madrid desde hace semanas, desviando la atención hacia el aspecto arbitral para tapan las carencias del equipo. Asimismo, destacó que esta presión incluye a la televisión oficial del club, las ruedas de prensa del entrenador y las protestas desde el banquillo, lo que en su opinión influencia a los árbitros.",
+      "Las declaraciones se producen tras la polémica generada por Gerard López en el programa 'La Casa del Fútbol' al hablar sobre un penalti a Mbappé protestado por Osasuna en el Santiago Bernabéu, apuntando que esta situación no es nueva esta temporada ni con Mbappé, ni con Vinicius, ni con Bellingham."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-16T05:12:41.000Z",
+    "publishedAt": "2026-12-16T05:12:41.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/16/ex-barca-acuso-madrid-piscinero-habla-tapujos-estrategia-antiarbitral-blanca.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/16/ex-barca-acuso-madrid-piscinero-habla-tapujos-estrategia-antiarbitral-blanca.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-de227c3194",
     "slug": "representantes-del-real-madrid-viajan-a-hong-kong-y-pekin-para-abordar-la-crisis",
     "title": "Representantes del Real Madrid viajan a Hong Kong y Pekín para abordar la crisis comercial por el caso Mbappé",
@@ -15,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-15T18:30:09.000Z",
     "publishedAt": "2026-12-15T18:30:09.000Z",
     "sourceName": "Real Madrid // marca",
