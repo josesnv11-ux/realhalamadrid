@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-b37878dcdc",
+    "slug": "la-audiencia-provincial-de-madrid-desestima-el-recurso-del-real-madrid-sobre-la-",
+    "title": "La Audiencia Provincial de Madrid desestima el recurso del Real Madrid sobre la Asamblea de LaLiga en Dubái",
+    "summary": "La Justicia ha vuelto a dar la razón a LaLiga tras desestimar íntegramente el recurso de apelación presentado por el Real Madrid contra la sentencia que avaló la Asamblea General Extraordinaria celebrada en Dubái en diciembre de 2022, condenando además al club blanco al pago de l",
+    "paragraphs": [
+      "La Audiencia Provincial de Madrid, mediante la Sentencia número 367/2026 dictada el pasado 9 de diciembre, ha confirmado íntegramente la resolución emitida el 7 de mayo de 2024 por el Juzgado de Primera Instancia número 53 de Madrid, desestimando el recurso de apelación del Real Madrid y condenándole al pago de las costas judiciales de esta segunda instancia.",
+      "El origen del conflicto se remonta a la Asamblea General Extraordinaria que LaLiga celebró en Dubái el 7 de diciembre de 2022. El club blanco acudió a los tribunales al considerar que tanto la convocatoria como los acuerdos adoptados vulneraban el ordenamiento jurídico y afectaban a su derecho fundamental de asociación.",
+      "El tribunal ha determinado que la intervención telemática del Real Madrid, realizada a petición propia, garantizó plenamente sus derechos de asistencia, intervención y voto, recordando además que los Estatutos de LaLiga no establecen un lugar concreto para sus asambleas.",
+      "Asimismo, la Audiencia Provincial respalda la aplicación del plazo de 40 días para impugnar los acuerdos y descarta que el club blanco consiguiera acreditar que lo aprobado en Dubái vulnerase alguna norma imperativa. No obstante, el Real Madrid todavía puede recurrir la resolución al Tribunal Supremo a través de un recurso de casación."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T08:49:10.000Z",
+    "publishedAt": "2026-12-16T08:49:10.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/primera-division/2026/12/16/justicia-vuelve-dar-razon-laliga-frente-real-madrid-asamblea-dubai.html",
+    "canonicalUrl": "https://marca.com/futbol/primera-division/2026/12/16/justicia-vuelve-dar-razon-laliga-frente-real-madrid-asamblea-dubai.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-fb388bd5ec",
     "slug": "la-salida-de-jj-gabriel-y-la-situacion-de-los-jovenes-en-el-manchester-united",
     "title": "La salida de JJ Gabriel y la situación de los jóvenes en el Manchester United",
@@ -13,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T07:52:48.233Z",
     "publishedAt": "2026-12-16T07:52:48.233Z",
     "sourceName": "BBC Sport",
