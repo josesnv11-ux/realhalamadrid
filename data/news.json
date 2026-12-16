@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-838d4afc5c",
+    "slug": "pau-quesada-valora-la-clasificacion-a-octavos-de-la-champions-tras-el-1-6-ante-e",
+    "title": "Pau Quesada valora la clasificación a octavos de la Champions tras el 1-6 ante el Roma",
+    "summary": "El entrenador del Real Madrid femenino, Pau Quesada, se mostró muy contento tras golear al Roma y certificar el pase a los octavos de final de la Liga de Campeones, destacando la exigencia de una fase muy competida.",
+    "paragraphs": [
+      "El entrenador del Real Madrid, Pau Quesada, afirmó este miércoles, tras la victoria por 1-6 ante el Roma y la clasificación a los octavos de la Liga de Campeones, que está \"muy contento\" por el desempeño del equipo en el torneo, tras una fase de grupos muy competida frente a rivales de peso.",
+      "Desde el Stadio Tre Fontane, el técnico destacó el esfuerzo de medirse en la previa contra el Ajax, jugar a domicilio frente al City y al Bayern de Múnich, y cerrar esta etapa en casa del campeón de Italia. Tras los resultados de la jornada, el conjunto madrileño finalizó en la quinta posición y disputará la ronda de octavos de final, cuyo rival conocerá el próximo viernes.",
+      "Quesada felicitó a las jugadoras por disputar \"90 minutos de un nivel muy alto\" y resaltó el progreso del equipo, que se ha ido sintiendo mejor, más competitivo y más estable. Asimismo, valoró positivamente el compromiso defensivo mostrado hasta el último minuto del encuentro y elogió la competitividad de los equipos italianos en el panorama europeo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "team": "women",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T22:48:02.000Z",
+    "publishedAt": "2026-12-16T22:48:02.000Z",
+    "sourceName": "Real Madrid femenino // marca",
+    "sourceUrl": "https://www.marca.com/futbol/futbol-femenino/champions-league/2026/12/16/quesada-sido-fase-grupos-competida.html",
+    "canonicalUrl": "https://marca.com/futbol/futbol-femenino/champions-league/2026/12/16/quesada-sido-fase-grupos-competida.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-24bbfe467c",
     "slug": "real-madrid-planea-negociar-con-kylian-mbappe-en-2027",
     "title": "Real Madrid planea negociar con Kylian Mbappé en 2027",
@@ -13,7 +45,7 @@
     "transferStatus": "negotiation",
     "transferDirection": "loan",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T20:49:20.305Z",
     "publishedAt": "2026-12-16T20:49:20.305Z",
     "sourceName": "BBC Sport",
