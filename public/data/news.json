@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-4a093c4702",
+    "slug": "mourinho-exige-maxima-seriedad-en-la-copa-y-avisa-de-las-rotaciones-del-real-mad",
+    "title": "Mourinho exige máxima seriedad en la Copa y avisa de las rotaciones del Real Madrid ante el Ávila",
+    "summary": "José Mourinho ha pedido la máxima seriedad para el estreno del Real Madrid en la Copa del Rey contra el Real Ávila, anunciando que dará descanso a jugadores importantes como Mbappé, Konaté, Cucurella, Bellingham y Valverde, aunque garantizó un once competitivo.",
+    "paragraphs": [
+      "José Mourinho ha advertido a su plantilla de cara al debut en la Copa del Rey contra el Real Ávila, señalando que los partidos en esta competición no se pierden por dar descansos, sino por falta de respeto y profesionalidad. El técnico luso subrayó que no se puede ser eliminado por el Ávila y recordó que la Copa fue el inicio de su etapa exitosa en el club blanco con el título conquistado en 2011.",
+      "Para este encuentro, el entrenador portugués anunció que habrá descanso para jugadores importantes como Mbappé, Konaté, Cucurella, Bellingham y Valverde, a la espera de la lista definitiva. Pese a las rotaciones, Mou prometió un once de garantías formado por futbolistas como Lunin, Trent, Militao, Rüdiger, Carreras, Bernardo, Tchouaméni, Brahim, Endrick, Vinicius y Espí.",
+      "Por su parte, el Real Ávila se prepara para el encuentro en el estadio Adolfo Suárez con la intención de competir, habiendo preparado incluso la tanda de penaltis. Los blancos afrontarán el partido en la capital castellana con la advertencia de su entrenador de no bajar la guardia ni perder el respeto al rival."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-16T19:13:43.000Z",
+    "publishedAt": "2026-12-16T19:13:43.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/copa-rey/2026/12/16/real-avila-real-madrid-alineaciones-probables.html",
+    "canonicalUrl": "https://marca.com/futbol/copa-rey/2026/12/16/real-avila-real-madrid-alineaciones-probables.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-a10660d115",
     "slug": "arsenal-had-most-injuries-in-europe-as-they-won-premier-league-title",
     "title": "Arsenal had most injuries in Europe as they won Premier League title",
@@ -17,7 +48,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T15:00:02.601Z",
     "publishedAt": "2026-12-16T15:00:02.601Z",
     "sourceName": "BBC Sport",
