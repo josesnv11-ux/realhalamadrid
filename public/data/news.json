@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-9355eb0ea0",
+    "slug": "raul-asencio-sufre-una-nueva-fractura-en-la-tibia-y-pasa-de-nuevo-por-el-quirofa",
+    "title": "Raúl Asencio sufre una nueva fractura en la tibia y pasa de nuevo por el quirófano",
+    "summary": "El defensa del Real Madrid Raúl Asencio afronta una nueva baja de larga duración tras ser operado de una nueva fractura en la tibia producida en el entrenamiento de ayer.",
+    "paragraphs": [
+      "Nuevo revés para Raúl Asencio, que sufre una nueva fractura en la tibia y se enfrenta de nuevo a una baja de larga duración. El defensa fue operado esta misma temporada, tras pasar por el quirófano a primeros del mes de octubre, pero los problemas no se han solucionado correctamente.",
+      "Los problemas de Asencio comenzaron hace un año, cuando el jugador forzó al máximo para ayudar al equipo. En verano se planteó una operación, pero los servicios médicos apostaron por un tratamiento conservador. Tras la intervención en octubre, y a pesar de la recomendación de cuatro meses de baja, dos meses después ya estaba en el césped acortando plazos, lo que le provocó una periostitis antes de esta nueva fractura producida tras la sesión de entrenamiento de ayer.",
+      "Esta lesión obligó al doctor Leyes a operarle nuevamente. Asencio se había entrenado ayer en una sesión con los jugadores que no iban a disputar el partido de Copa frente al Ávila, entre los que se encontraban Bellingham, Mbappé, Valverde, Konaté y Cucurella. Ahora, el objetivo claro es que el defensa se recupere al cien por cien tras este nuevo parón en seco."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T13:36:17.000Z",
+    "publishedAt": "2026-12-17T13:36:17.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-c377cb337e",
     "slug": "mou-da-la-alegria-de-su-vida-a-naasei-el-nino-que-descargaba-camiones",
     "title": "Mou da la alegría de su vida a Naasei, el niño que descargaba camiones",
@@ -17,7 +48,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T10:53:57.000Z",
     "publishedAt": "2026-12-17T10:53:57.000Z",
     "sourceName": "Real Madrid // marca",
