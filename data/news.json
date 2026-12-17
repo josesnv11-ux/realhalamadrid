@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-f48254334d",
+    "slug": "el-real-avila-se-prepara-para-recibir-al-real-madrid-en-un-partido-historico-par",
+    "title": "El Real Ávila se prepara para recibir al Real Madrid en un partido histórico para el club",
+    "summary": "El presidente del Real Ávila, Luis Perote, destaca la gran expectación generada ante la visita del Real Madrid en la Copa del Rey, el partido más importante en la historia de la entidad, y resalta la excelente relación existente entre ambos clubes.",
+    "paragraphs": [
+      "El Real Ávila se prepara para vivir el partido más importante de su historia con la llegada del Real Madrid al estadio Adolfo Suárez en la Copa del Rey. El presidente del club, Luis Perote, explicó en MARCA cómo vivieron el sorteo y la magnitud del evento para la ciudad, que espera una asistencia récord de 9.000 espectadores gracias a la instalación de gradas supletorias.",
+      "Perote destacó la excelente relación que mantienen con la entidad madridista, señalando que siempre que les han pedido ayuda han respondido como un club señor. Asimismo, reconoció la dificultad de eliminar al conjunto blanco, aunque señaló que buscarán competir y hacer frente en la medida de lo posible en una cita que calificó como una fiesta.",
+      "Por último, el dirigente repasó la situación económica de los equipos modestos en Segunda Federación y explicó las fórmulas de supervivencia de su club, como los convenios con academias en África para la formación y posterior traspaso de futbolistas."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T05:16:17.000Z",
+    "publishedAt": "2026-12-17T05:16:17.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/siempre-hemos-pedido-ayuda-real-madrid-correspondido-club-senor.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/siempre-hemos-pedido-ayuda-real-madrid-correspondido-club-senor.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-fb57cb415d",
     "slug": "real-madrid-se-queda-fuera-de-los-cuatro-primeros-puestos-de-la-fase-de-liga-de-",
     "title": "Real Madrid se queda fuera de los cuatro primeros puestos de la fase de liga de la Champions League por un punto",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T00:20:59.608Z",
     "publishedAt": "2026-12-17T00:20:59.608Z",
     "sourceName": "BBC Sport",
