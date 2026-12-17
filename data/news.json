@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-a7153d5957",
+    "slug": "el-presidente-del-real-avila-analiza-la-visita-del-real-madrid-en-la-copa-del-re",
+    "title": "El presidente del Real Ávila analiza la visita del Real Madrid en la Copa del Rey",
+    "summary": "Luis Perote, presidente del Real Ávila, repasa en Radio MARCA los detalles deportivos y económicos del encuentro histórico de Copa del Rey ante el Real Madrid en el estadio Adolfo Suárez.",
+    "paragraphs": [
+      "El Real Ávila se prepara para recibir al Real Madrid en el estadio Adolfo Suárez en la eliminatoria de la Copa del Rey, un encuentro histórico para el conjunto abulense. Luis Perote, presidente del club, reconoció en declaraciones a Radio MARCA que los días previos han estado marcados por el trabajo y los preparativos, y confesó la emoción que le produce vivir este acontecimiento.",
+      "El conjunto abulense llega a este duelo tras eliminar a Unionistas y Getafe en la actual edición del torneo copero. Sobre las opciones de su equipo frente al conjunto madridista, Perote señaló que ganar es una utopía, pero garantizó que el equipo va a competir y a dar la cara. Además, respecto a la convocatoria del Real Madrid, el presidente expresó su preferencia por que acudan todos los jugadores para mantener la ilusión de los aficionados y, especialmente, de los niños.",
+      "En el aspecto económico, Perote detalló el impacto de la visita en un club cuyo presupuesto anual ronda los 1,2 millones de euros. Según explicó, sin contar los gastos, la llegada del Real Madrid puede suponer la mitad del presupuesto, cifra que se reduce a un tercio si se añaden los gastos derivados de los impuestos y el alquiler de gradas, desmintiendo así que este tipo de partidos garanticen la estabilidad económica para varias temporadas."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T07:07:03.000Z",
+    "publishedAt": "2026-12-17T07:07:03.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/17/presidente-real-avila-desvela-cuanto-dinero-supone-recibir-real-madrid-copa-rey.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/17/presidente-real-avila-desvela-cuanto-dinero-supone-recibir-real-madrid-copa-rey.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-f48254334d",
     "slug": "el-real-avila-se-prepara-para-recibir-al-real-madrid-en-un-partido-historico-par",
     "title": "El Real Ávila se prepara para recibir al Real Madrid en un partido histórico para el club",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T05:16:17.000Z",
     "publishedAt": "2026-12-17T05:16:17.000Z",
     "sourceName": "Real Madrid // marca",
