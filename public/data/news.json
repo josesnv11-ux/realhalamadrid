@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-fb57cb415d",
+    "slug": "real-madrid-se-queda-fuera-de-los-cuatro-primeros-puestos-de-la-fase-de-liga-de-",
+    "title": "Real Madrid se queda fuera de los cuatro primeros puestos de la fase de liga de la Champions League por un punto",
+    "summary": "El Real Madrid finalizó la fase de liga de la Liga de Campeones Femenina fuera de los cuatro primeros puestos por una diferencia de un punto, quedando relegado a los play-offs de la ronda eliminatoria.",
+    "paragraphs": [
+      "El Real Madrid se quedó a tan solo un punto de alcanzar las primeras cuatro posiciones de la tabla de la fase de liga en la Liga de Campeones Femenina, un grupo de puestos que otorgaba la clasificación directa a los cuartos de final.",
+      "Equipos como Lyon, Bayern Múnich, Chelsea y el vigente campeón Barcelona avanzaron directamente a los últimos ocho, mientras que el Manchester City y el Real Madrid quedaron fuera de ese grupo de cabeza por un punto de diferencia."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "team": "women",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T00:20:59.608Z",
+    "publishedAt": "2026-12-17T00:20:59.608Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c8p3vv946kdvo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-838d4afc5c",
     "slug": "pau-quesada-valora-la-clasificacion-a-octavos-de-la-champions-tras-el-1-6-ante-e",
     "title": "Pau Quesada valora la clasificación a octavos de la Champions tras el 1-6 ante el Roma",
@@ -15,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-16T22:48:02.000Z",
     "publishedAt": "2026-12-16T22:48:02.000Z",
     "sourceName": "Real Madrid femenino // marca",
