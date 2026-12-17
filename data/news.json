@@ -1,5 +1,69 @@
 [
   {
+    "id": "editorial-b7ac4dba9c",
+    "slug": "endrick-expresa-su-deseo-de-salir-del-real-madrid-en-busca-de-minutos",
+    "title": "Endrick expresa su deseo de salir del Real Madrid en busca de minutos",
+    "summary": "Tras el partido en Ávila y en medio de rumores sobre su futuro, Endrick ha manifestado públicamente su deseo de salir para tener minutos, un asunto condicionado por la falta de oportunidades y las declaraciones recientes de su entorno y del técnico José Mourinho.",
+    "paragraphs": [
+      "Al término del encuentro en Ávila, Endrick expresó públicamente su intención de abandonar el club al ser preguntado por su futuro: \"Quiero salir, quiero tener minutos, jugar... pero a ver lo que van a hacer. Tengo fe de que voy a poder salir y voy a poder jugar\". El delantero brasileño añadió que espera que su salida se produzca en enero o a finales de diciembre para volver a tener protagonismo.",
+      "Estas declaraciones llegan después de que el jugador fuera titular en el duelo de Copa y de las valoraciones realizadas por el técnico José Mourinho en la previa y tras el partido. Mourinho señaló que \"lo más difícil es mantener a los jugadores felices\" y apuntó a la influencia del entorno y de los representantes. Por su parte, el entrenador elogió el rendimiento de Endrick en el encuentro, calificándolo de \"serio y de mucho trabajo\".",
+      "La situación se había precipitado previamente tras las palabras del representante del futbolista, Frederico Pena, en la gala de los Golden Boy respecto a la falta de oportunidades. Con el mercado de invierno próximo, el delantero de 19 años ha manifestado su insatisfacción con su papel actual en el equipo, mientras que la dirección de la operación se mantiene en el ámbito de los rumores y las declaraciones públicas de las partes implicadas."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-17T22:29:52.000Z",
+    "publishedAt": "2026-12-17T22:29:52.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-4f84ffba42",
+    "slug": "mourinho-valora-la-seriedad-de-su-equipo-tras-el-pase-en-copa-del-rey-en-avila",
+    "title": "Mourinho valora la seriedad de su equipo tras el pase en Copa del Rey en Ávila",
+    "summary": "El técnico habló tras la clasificación para los octavos de final de la Copa del Rey, destacando el trabajo serio de sus jugadores y el desempeño de futbolistas como Endrick y Vinicius.",
+    "paragraphs": [
+      "Jose Mourinho habló en Ávila tras la clasificación de su equipo para los octavos de final de la Copa del Rey y agradeció a los suyos el haber disputado un partido \"serio\".",
+      "Sobre Endrick, el entrenador señaló que hizo un encuentro serio y de mucho trabajo, destacando que en el minuto 80 y algo se le vio trabajando defensivamente para el equipo, algo que para él tiene un significado importante más allá de los goles.",
+      "En cuanto a Vinicius, indicó que hizo un partido serio y trabajó bien para el equipo, marcando su gol antes de descansar pensando en el próximo encuentro del domingo, y explicó que su carga de minutos no se puede comparar con la de otros compañeros debido a la sanción por tarjeta roja y partidos en los que estuvo en el banquillo.",
+      "Finalmente, Mourinho repasó las dificultades del encuentro, la motivación del adversario y su respeto por la competición y los equipos más pequeños."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T22:27:46.000Z",
+    "publishedAt": "2026-12-17T22:27:46.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-partido-endrick-serio-trabajo-mi-significado-importante.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/mourinho-partido-endrick-serio-trabajo-mi-significado-importante.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-2b841ecf96",
     "slug": "carlos-espi-marca-en-todas-las-competiciones-con-el-real-madrid-tras-su-titulari",
     "title": "Carlos Espí marca en todas las competiciones con el Real Madrid tras su titularidad copera",
@@ -14,7 +78,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T21:47:43.000Z",
     "publishedAt": "2026-12-17T21:47:43.000Z",
     "sourceName": "Real Madrid // marca",
