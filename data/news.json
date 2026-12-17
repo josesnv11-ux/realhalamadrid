@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-2b841ecf96",
+    "slug": "carlos-espi-marca-en-todas-las-competiciones-con-el-real-madrid-tras-su-titulari",
+    "title": "Carlos Espí marca en todas las competiciones con el Real Madrid tras su titularidad copera",
+    "summary": "Carlos Espí fue titular por primera vez con el Real Madrid en el partido de Copa ante el Ávila, donde anotó un gol a pase de Brahim que eleva su cuenta a seis tantos repartidos entre todas las competiciones.",
+    "paragraphs": [
+      "Carlos Espí se vio por primera vez en el once titular del Real Madrid para empezar el camino copero del equipo. El delantero valenciano, que no se sorprendió porque sabía desde el inicio de la semana que estaría entre los elegidos, hizo en el estadio Adolfo Suárez lo que lleva haciendo desde que es jugador blanco: marcar.",
+      "A los 63 minutos y a pase de Brahim, Espí firmó el 0-2 que acabó con el entusiasmo del Ávila. Con este tanto, presenciado desde la grada por el seleccionador sub David Gordo, el delantero ya ha marcado en todas las competiciones, sumando seis goles en muy poco tiempo jugado desde su llegada al club.",
+      "Su registro incluye un gol de valor tres puntos en la primera jornada de Liga ante el Espanyol, su aparición con gol para iniciar la remontada ante la Roma en Champions tras un breve paso previo ante el Inter, y ahora su tanto en la Copa. Ante su rendimiento, el técnico ha tenido palabras de elogio para un jugador que responde trabajando y marcando."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T21:47:43.000Z",
+    "publishedAt": "2026-12-17T21:47:43.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/espi-marcado-todas-competiciones.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/espi-marcado-todas-competiciones.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-fe2526c51a",
     "slug": "dumfries-estrena-su-cuenta-goleadora-con-el-real-madrid",
     "title": "Dumfries estrena su cuenta goleadora con el Real Madrid",
@@ -15,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T20:56:24.000Z",
     "publishedAt": "2026-12-17T20:56:24.000Z",
     "sourceName": "Real Madrid // marca",
