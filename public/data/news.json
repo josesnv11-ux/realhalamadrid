@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-fb0fdfd452",
+    "slug": "el-real-madrid-cumple-y-supera-la-eliminatoria-con-minutos-para-los-menos-habitu",
+    "title": "El Real Madrid cumple y supera la eliminatoria con minutos para los menos habituales",
+    "summary": "El Real Madrid pasa la eliminatoria en un encuentro donde Mourinho dio oportunidad a jugadores menos habituales, destacando las actuaciones de Carlos Espí, Dumfries y Lunin.",
+    "paragraphs": [
+      "El Real Madrid cumplió con su objetivo de pasar la eliminatoria en un partido donde Mourinho dio entrada a muchos jugadores que no lo hacen habitualmente desde el principio. Aunque tuvieron la oportunidad de llamar la atención, pocos se reivindicaron para reclamar un puesto en el once titular en el futuro inmediato.",
+      "Endrick lo intentó y dio el pase del 0-2 a Carlos Espí, un gol que dejó prácticamente sentenciado el encuentro. Por su parte, Espí, a quien se define como un seguro de gol, también estrelló otro remate en el poste. El jugador que mejor aprovechó los minutos fue Dumfries, quien llevó peligro por la banda derecha y participó en el 0-1 gracias a un pase de Brahim, que hizo de Bellingham.",
+      "Lunin demostró estar preparado al evitar el 1-0 al inicio y el 2-3 en el alargue. En la segunda mitad, el equipo mejoró sus prestaciones tras la entrada de Bernardo Silva, mientras que Vinícius no pareció estar muy a gusto durante el desarrollo del partido dirigido por Mourinho."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T23:00:20.000Z",
+    "publishedAt": "2026-12-17T23:00:20.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/18/carlos-espi-marco-gol-importante.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/18/carlos-espi-marco-gol-importante.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-b7ac4dba9c",
     "slug": "endrick-expresa-su-deseo-de-salir-del-real-madrid-en-busca-de-minutos",
     "title": "Endrick expresa su deseo de salir del Real Madrid en busca de minutos",
@@ -48,7 +79,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T22:27:46.000Z",
     "publishedAt": "2026-12-17T22:27:46.000Z",
     "sourceName": "Real Madrid // marca",
