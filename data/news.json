@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-2e0c915ca1",
+    "slug": "situacion-de-salida-para-thiago-pitarch-y-endrick-analizan-el-futuro-de-ambos-ju",
+    "title": "Situación de salida para Thiago Pitarch y Endrick: analizan el futuro de ambos jugadores",
+    "summary": "Real Madrid // marca informa sobre los rumores y análisis en torno a una posible salida de Thiago Pitarch y Endrick debido a su falta de minutos con José Mourinho y el próximo regreso de Rodrygo, mientras existen conversaciones a la espera sobre el interés del Milan por Endrick.",
+    "paragraphs": [
+      "Thiago Pitarch y Endrick no están terminando de contar para José Mourinho, una situación que ha provocado que crezcan los rumores sobre sus posibles salidas de Chamartín, según Real Madrid // marca. El técnico luso señaló en rueda de prensa previa al encuentro ante el Ávila que con 19 años los jugadores necesitan estabilidad y que prefiere estar callado respecto a la historia del Milan y Endrick, mencionando además que si su agente le diera tranquilidad psicológica, igual jugaba más.",
+      "Por su parte, Emilio Contreras, director adjunto de MARCA, señaló en 'La Pizarra de Quintana' que a Thiago Pitarch y Endrick se les debería buscar una salida en el mercado, añadiendo también a Asencio. Esta valoración se sustenta en el regreso de Rodrygo tras su grave lesión de la temporada pasada, lo cual reduciría aún más las oportunidades para ambos futbolistas.",
+      "En el mismo programa, Matteo Moretto relacionó la situación de Endrick con el regreso de Rodrygo y reconoció que las conversaciones sobre su posible salida a Italia están ahí, a la espera del Milan. Sin embargo, Moretto indicó que, de momento, la postura de Mourinho y del club es que Endrick se queda, a la espera de ver cómo evoluciona su protagonismo a partir de enero."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T19:48:26.000Z",
+    "publishedAt": "2026-12-17T19:48:26.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/17/thiago-pitarch-endrick-sentenciados-son-dos-jugadores-hay-dar-salida-mercado.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/17/thiago-pitarch-endrick-sentenciados-son-dos-jugadores-hay-dar-salida-mercado.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-ee089ece02",
+    "slug": "el-real-madrid-afronta-el-partido-de-copa-ante-el-avila-con-numerosas-rotaciones",
+    "title": "El Real Madrid afronta el partido de Copa ante el Ávila con numerosas rotaciones",
+    "summary": "Mourinho deja a varios pesos pesados en Madrid y confía en el fondo de armario, presentando un once con múltiples cambios y jugadores menos habituales.",
+    "paragraphs": [
+      "El Real Madrid afronta su compromiso ante el Ávila con la intención de evitar sorpresas, para lo cual el técnico José Mourinho ha decidido dejar a muchos de sus pesos pesados en Madrid y confiar en el fondo de armario de la plantilla.",
+      "El planteamiento inicial incluye numerosos cambios, destacando la presencia de Trent y Pitarch en la dirección, Endrick acompañado por Espí y Vinicius en la zona de ataque, Tchouaméni ubicado en el centro de la defensa, y Dumfries junto a Carreras ocupando los laterales."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-17T19:39:25.000Z",
+    "publishedAt": "2026-12-17T19:39:25.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/real-madrid-frente-avila-comentarios-valoraciones.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/real-madrid-frente-avila-comentarios-valoraciones.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-2d704ee948",
     "slug": "la-actualidad-de-la-copa-del-rey-y-el-partido-del-real-madrid-centran-el-debate-",
     "title": "La actualidad de la Copa del Rey y el partido del Real Madrid centran el debate en Directo MARCA",
@@ -14,7 +76,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T15:29:22.000Z",
     "publishedAt": "2026-12-17T15:29:22.000Z",
     "sourceName": "Real Madrid // marca",
