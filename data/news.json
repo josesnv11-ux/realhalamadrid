@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-2d704ee948",
+    "slug": "la-actualidad-de-la-copa-del-rey-y-el-partido-del-real-madrid-centran-el-debate-",
+    "title": "La actualidad de la Copa del Rey y el partido del Real Madrid centran el debate en Directo MARCA",
+    "summary": "El espacio de opinión 'El Corrillo' en Directo MARCA analiza los partidos que completan los dieciseisavos de final de la Copa del Rey, destacando el encuentro de esta noche entre el Real Ávila y el Real Madrid.",
+    "paragraphs": [
+      "Manu Martín, Joan Prats, Alberto Pérez, Javi Gómara y Javi Casquero han formado 'El Corrillo' en la edición de este jueves.",
+      "Los partidos que completan los dieciseisavos de final de la Copa del Rey, con especial atención al encuentro de esta noche entre el Real Ávila y el Real Madrid, han copado el espacio de opinión de Directo MARCA.",
+      "Durante el programa también se ha comentado la victoria por 0-5 del Atlético de Madrid ante el Arosa para clasificarse a octavos, además de analizar la situación del Getafe y de Bordalás de cara a su partido de la Conference League contra el Ajax en Ámsterdam."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T15:29:22.000Z",
+    "publishedAt": "2026-12-17T15:29:22.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/17/mou-tomo-serio-primera-etapa-copa-contempla-real-avila-le-elimine.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/17/mou-tomo-serio-primera-etapa-copa-contempla-real-avila-le-elimine.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-9355eb0ea0",
     "slug": "raul-asencio-sufre-una-nueva-fractura-en-la-tibia-y-pasa-de-nuevo-por-el-quirofa",
     "title": "Raúl Asencio sufre una nueva fractura en la tibia y pasa de nuevo por el quirófano",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T13:36:17.000Z",
     "publishedAt": "2026-12-17T13:36:17.000Z",
     "sourceName": "Real Madrid // marca",
