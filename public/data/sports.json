@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T03:24:04.648Z",
+  "updatedAt": "2026-12-17T04:28:27.032Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-17T03:24:04.648Z",
+      "updatedAt": "2026-12-17T04:28:27.032Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-17T03:24:04.648Z"
+        "retrievedAt": "2026-12-17T04:28:27.032Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-17T03:24:04.648Z",
+        "attemptedAt": "2026-12-17T04:28:27.032Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-17T03:24:04.648Z",
+      "updatedAt": "2026-12-17T04:28:27.032Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-17T03:24:04.648Z"
+        "retrievedAt": "2026-12-17T04:28:27.032Z"
       },
       "standings": [
         {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-17T03:24:04.648Z",
+        "attemptedAt": "2026-12-17T04:28:27.032Z",
         "errors": []
       }
     },
@@ -3155,11 +3155,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-17T03:24:04.648Z",
+      "updatedAt": "2026-12-17T04:28:27.032Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-17T03:24:04.648Z"
+        "retrievedAt": "2026-12-17T04:28:27.032Z"
       },
       "standings": [
         {
@@ -3987,7 +3987,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-17T03:24:04.648Z",
+        "attemptedAt": "2026-12-17T04:28:27.032Z",
         "errors": []
       }
     },
@@ -3999,11 +3999,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-17T03:24:04.648Z",
+      "updatedAt": "2026-12-17T04:28:27.032Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-17T03:24:04.648Z"
+        "retrievedAt": "2026-12-17T04:28:27.032Z"
       },
       "standings": [
         {
@@ -4024,6 +4024,22 @@
         },
         {
           "position": 2,
+          "teamId": "cmr79jkrr087rrx06r0ctjmg8",
+          "team": "Bayern München W",
+          "shortName": "Bayern München W",
+          "crest": "https://media.goal-api.com/badges/31_bayern-munchen-w.jpg",
+          "played": 6,
+          "won": 4,
+          "drawn": 2,
+          "lost": 0,
+          "goalsFor": 17,
+          "goalsAgainst": 7,
+          "goalDifference": 10,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "position": 3,
           "teamId": "cmr7ben8h0y58rx061jw00kgk",
           "team": "Chelsea W",
           "shortName": "Chelsea W",
@@ -4039,23 +4055,23 @@
           "form": ""
         },
         {
-          "position": 3,
+          "position": 4,
           "teamId": "cmr7ben8c0y56rx061yxoxe5f",
           "team": "Barcelona W",
           "shortName": "Barcelona W",
           "crest": "https://media.goal-api.com/badges/25_barcelona-w.jpg",
-          "played": 5,
+          "played": 6,
           "won": 4,
           "drawn": 1,
-          "lost": 0,
-          "goalsFor": 26,
-          "goalsAgainst": 3,
-          "goalDifference": 23,
+          "lost": 1,
+          "goalsFor": 28,
+          "goalsAgainst": 7,
+          "goalDifference": 21,
           "points": 13,
           "form": ""
         },
         {
-          "position": 4,
+          "position": 5,
           "teamId": "cmr7benar0y73rx063ulywkqt",
           "team": "Real Madrid W",
           "shortName": "Real Madrid W",
@@ -4071,7 +4087,7 @@
           "form": ""
         },
         {
-          "position": 5,
+          "position": 6,
           "teamId": "cmr7jzesm4fyorx06wsi7z4oq",
           "team": "Manchester City W",
           "shortName": "Manchester City W",
@@ -4084,22 +4100,6 @@
           "goalsAgainst": 5,
           "goalDifference": 8,
           "points": 12,
-          "form": ""
-        },
-        {
-          "position": 6,
-          "teamId": "cmr79jkrr087rrx06r0ctjmg8",
-          "team": "Bayern München W",
-          "shortName": "Bayern München W",
-          "crest": "https://media.goal-api.com/badges/31_bayern-munchen-w.jpg",
-          "played": 5,
-          "won": 3,
-          "drawn": 2,
-          "lost": 0,
-          "goalsFor": 13,
-          "goalsAgainst": 5,
-          "goalDifference": 8,
-          "points": 11,
           "form": ""
         },
         {
@@ -4124,18 +4124,34 @@
           "team": "Juventus FC W",
           "shortName": "Juventus FC W",
           "crest": "https://media.goal-api.com/badges/44_juventus-fc-w.jpg",
-          "played": 5,
+          "played": 6,
           "won": 3,
           "drawn": 0,
-          "lost": 2,
+          "lost": 3,
           "goalsFor": 10,
-          "goalsAgainst": 9,
-          "goalDifference": 1,
+          "goalsAgainst": 10,
+          "goalDifference": 0,
           "points": 9,
           "form": ""
         },
         {
           "position": 9,
+          "teamId": "cmr7ben8m0y5crx06ccrs9wvl",
+          "team": "PSG W",
+          "shortName": "PSG W",
+          "crest": "https://media.goal-api.com/badges/29_psg-w.jpg",
+          "played": 6,
+          "won": 2,
+          "drawn": 2,
+          "lost": 2,
+          "goalsFor": 9,
+          "goalsAgainst": 5,
+          "goalDifference": 4,
+          "points": 8,
+          "form": ""
+        },
+        {
+          "position": 10,
           "teamId": "cmr7benab0y6srx06ks6ib5uc",
           "team": "Paris FC W",
           "shortName": "Paris FC W",
@@ -4151,7 +4167,23 @@
           "form": ""
         },
         {
-          "position": 10,
+          "position": 11,
+          "teamId": "cmr7ben9b0y5xrx06pawvp15l",
+          "team": "SL Benfica W",
+          "shortName": "SL Benfica W",
+          "crest": "https://media.goal-api.com/badges/49_sl-benfica-w.jpg",
+          "played": 6,
+          "won": 2,
+          "drawn": 1,
+          "lost": 3,
+          "goalsFor": 10,
+          "goalsAgainst": 14,
+          "goalDifference": -4,
+          "points": 7,
+          "form": ""
+        },
+        {
+          "position": 12,
           "teamId": "cmr7benal0y70rx06i9u6da1k",
           "team": "Roma W",
           "shortName": "Roma W",
@@ -4167,51 +4199,19 @@
           "form": ""
         },
         {
-          "position": 11,
-          "teamId": "cmr7ben9b0y5xrx06pawvp15l",
-          "team": "SL Benfica W",
-          "shortName": "SL Benfica W",
-          "crest": "https://media.goal-api.com/badges/49_sl-benfica-w.jpg",
-          "played": 5,
-          "won": 2,
-          "drawn": 0,
-          "lost": 3,
-          "goalsFor": 7,
-          "goalsAgainst": 11,
-          "goalDifference": -4,
-          "points": 6,
-          "form": ""
-        },
-        {
-          "position": 12,
-          "teamId": "cmr7ben8m0y5crx06ccrs9wvl",
-          "team": "PSG W",
-          "shortName": "PSG W",
-          "crest": "https://media.goal-api.com/badges/29_psg-w.jpg",
-          "played": 5,
-          "won": 1,
-          "drawn": 2,
-          "lost": 2,
-          "goalsFor": 8,
-          "goalsAgainst": 5,
-          "goalDifference": 3,
-          "points": 5,
-          "form": ""
-        },
-        {
           "position": 13,
           "teamId": "cmr7dkbm71wdgrx06tvyh7ffn",
           "team": "Køge W",
           "shortName": "Køge W",
           "crest": "",
-          "played": 5,
+          "played": 6,
           "won": 1,
-          "drawn": 1,
+          "drawn": 2,
           "lost": 3,
-          "goalsFor": 7,
-          "goalsAgainst": 13,
+          "goalsFor": 10,
+          "goalsAgainst": 16,
           "goalDifference": -6,
-          "points": 4,
+          "points": 5,
           "form": ""
         },
         {
@@ -4452,7 +4452,7 @@
       ],
       "upcomingMatches": [],
       "realMadrid": {
-        "position": 4,
+        "position": 5,
         "teamId": "cmr7benar0y73rx063ulywkqt",
         "team": "Real Madrid W",
         "shortName": "Real Madrid W",
@@ -4490,19 +4490,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-17T03:24:04.648Z",
+        "attemptedAt": "2026-12-17T04:28:27.032Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-17T03:24:04.648Z",
+      "updatedAt": "2026-12-17T04:28:27.032Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-17T03:24:04.648Z"
+        "retrievedAt": "2026-12-17T04:28:27.032Z"
       },
       "players": [
         {
@@ -4820,12 +4820,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-17T03:24:04.648Z",
+      "updatedAt": "2026-12-17T04:28:27.032Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-17T03:24:04.648Z"
+        "retrievedAt": "2026-12-17T04:28:27.032Z"
       },
       "players": [
         {
@@ -5121,7 +5121,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-17T03:24:04.648Z",
+    "attemptedAt": "2026-12-17T04:28:27.032Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5135,7 +5135,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-17T03:24:04.648Z"
+    "retrievedAt": "2026-12-17T04:28:27.032Z"
   },
   "standings": [
     {
