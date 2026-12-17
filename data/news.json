@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-fe2526c51a",
+    "slug": "dumfries-estrena-su-cuenta-goleadora-con-el-real-madrid",
+    "title": "Dumfries estrena su cuenta goleadora con el Real Madrid",
+    "summary": "El Real Madrid solventó con efectividad una ocasión inicial del rival y Dumfries marcó su primer gol con la camiseta blanca tras un pase de Trent.",
+    "paragraphs": [
+      "El partido comenzó con un susto importante para el Real Madrid, cuando Molina se plantó solo ante Lunin pero desaprovechó la oportunidad de poner el 1-0 al no buscar su pierna zurda con calma.",
+      "En la primera llegada del Real Madrid a la meta del Ávila, Trent asistió con un pase perfecto a Dumfries, quien rompió por detrás del lateral zurdo abulense para mandar el balón a la red sin problemas.",
+      "La celebración fue muy discreta con apenas unas palmadas, en un contexto donde se valoró la diferencia entre ambos conjuntos y que dejó al estadio Adolfo Suárez como el escenario del primer tanto del lateral neerlandés como madridista.",
+      "Este registro goleador no es nuevo para el jugador, que acumula 13 goles con el PSV, 20 con el Inter y 11 con la selección de Holanda, aunque hasta ahora había tenido poca participación debido a la preferencia de Mourinho por Valverde en el lateral."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-17T20:56:24.000Z",
+    "publishedAt": "2026-12-17T20:56:24.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/17/dumfries-estrena.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/17/dumfries-estrena.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-2e0c915ca1",
     "slug": "situacion-de-salida-para-thiago-pitarch-y-endrick-analizan-el-futuro-de-ambos-ju",
     "title": "Situación de salida para Thiago Pitarch y Endrick: analizan el futuro de ambos jugadores",
@@ -14,7 +46,7 @@
     "transferStatus": "negotiation",
     "transferDirection": "outgoing",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T19:48:26.000Z",
     "publishedAt": "2026-12-17T19:48:26.000Z",
     "sourceName": "Real Madrid // marca",
