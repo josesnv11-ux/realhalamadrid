@@ -1,5 +1,39 @@
 [
   {
+    "id": "editorial-7a84d74250",
+    "slug": "ronald-araujo-s-rise-from-cloth-bandages-to-barcelona-and-now-liverpool-favourit",
+    "title": "Ronald Araujo's rise from cloth bandages to Barcelona and now Liverpool favourite",
+    "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+    "paragraphs": [
+      "Ronald Araujo has quickly won over Anfield but the defender has experienced vulnerable times on his long and varied journey - from finding his way in Uruguayan football, to relying on sleeping tablets while enduring a difficult spell at Barcelona.",
+      "He was a boy who was taught very early not to be afraid, but that shell does not always work.",
+      "Araujo is from Rivera, right on the Brazilian border. \"It's literally just across the road.\" He grew up playing on little pitches and in the street, against older cousins and neighbours, and the winners got a bottle of pop. \"You'd stub your toe on the ground and break it, but you'd keep playing.\"",
+      "His mum bought him his first ball, and it was a good one. \"She spent a lot of money so I'd have something to remember. And I used to sleep with it every night, in my arms.\"",
+      "Originally he was a striker and his idol was (still is) Ronaldinho. He was trying to pick things from him. Try to tell a teenager that he was aiming too high.",
+      "At 13 he made his first-team debut for Huracan de Rivera. He was a tall boy among men, and they kicked him all afternoon, so the grown-ups found a solution."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-18T09:15:33.505Z",
+    "publishedAt": "2026-12-18T09:15:33.505Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-21fc21ac47",
     "slug": "endrick-expresa-su-deseo-de-salir-del-real-madrid-en-busca-de-minutos",
     "title": "Endrick expresa su deseo de salir del Real Madrid en busca de minutos",
@@ -47,7 +81,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-17T23:00:20.000Z",
     "publishedAt": "2026-12-17T23:00:20.000Z",
     "sourceName": "Real Madrid // marca",
