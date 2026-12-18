@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-5888773de9",
+    "slug": "la-confesion-de-endrick-sobre-su-salida-y-los-privilegios-en-la-copa-centran-el-",
+    "title": "La confesión de Endrick sobre su salida y los privilegios en la Copa centran el debate",
+    "summary": "Manel Bruña, Froilán Mora y Javier Estepa analizaron en 'El Corrillo' de Directo MARCA la confesión pública de Endrick de querer salir del Real Madrid, tras ser titular ante el Real Ávila, y los privilegios de los equipos de la Supercopa en la Copa del Rey.",
+    "paragraphs": [
+      "Manel Bruña, Froilán Mora y Javier Estepa participaron en el último 'El Corrillo' de la semana en Directo MARCA para debatir sobre los temas de actualidad.",
+      "Entre los asuntos centrales destacaron la confesión pública de Endrick de querer salir del Real Madrid, después de haber sido titular anoche frente al Real Ávila en el torneo del KO.",
+      "Asimismo, los contertulios comentaron los privilegios de los cuatro equipos participantes en la Supercopa de España en la Copa del Rey, que volvieron a ponerse de manifiesto tras el sorteo de los octavos de final."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-18T16:27:15.000Z",
+    "publishedAt": "2026-12-18T16:27:15.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/18/entiendo-endrick-quiera-salir-madrid-viendo-juega-espi.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/18/entiendo-endrick-quiera-salir-madrid-viendo-juega-espi.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-77d8ede334",
     "slug": "real-madrid-marca-rumor-situa-a-endrick-en-la-orbita-de-una-posible-cesion-al-mi",
     "title": "Real Madrid // marca: Rumor sitúa a Endrick en la órbita de una posible cesión al Milan",
@@ -50,7 +81,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-18T14:40:13.000Z",
     "publishedAt": "2026-12-18T14:40:13.000Z",
     "sourceName": "Real Madrid // marca",
