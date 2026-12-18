@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T11:21:31.584Z",
+  "updatedAt": "2026-12-18T12:21:37.216Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-18T11:21:31.584Z",
+      "updatedAt": "2026-12-18T12:21:37.216Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-18T11:21:31.584Z"
+        "retrievedAt": "2026-12-18T12:21:37.216Z"
       },
       "standings": [
         {
@@ -1468,7 +1468,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-18T11:21:31.584Z",
+        "attemptedAt": "2026-12-18T12:21:37.216Z",
         "errors": []
       }
     },
@@ -1480,11 +1480,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-18T11:21:31.584Z",
+      "updatedAt": "2026-12-18T12:21:37.216Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-18T11:21:31.584Z"
+        "retrievedAt": "2026-12-18T12:21:37.216Z"
       },
       "standings": [
         {
@@ -3143,7 +3143,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-18T11:21:31.584Z",
+        "attemptedAt": "2026-12-18T12:21:37.216Z",
         "errors": []
       }
     },
@@ -3155,11 +3155,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-18T11:21:31.584Z",
+      "updatedAt": "2026-12-18T12:21:37.216Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-18T11:21:31.584Z"
+        "retrievedAt": "2026-12-18T12:21:37.216Z"
       },
       "standings": [
         {
@@ -3987,7 +3987,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-18T11:21:31.584Z",
+        "attemptedAt": "2026-12-18T12:21:37.216Z",
         "errors": []
       }
     },
@@ -3999,11 +3999,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-18T11:21:31.584Z",
+      "updatedAt": "2026-12-18T12:21:37.216Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-18T11:21:31.584Z"
+        "retrievedAt": "2026-12-18T12:21:37.216Z"
       },
       "standings": [
         {
@@ -4490,19 +4490,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-18T11:21:31.584Z",
+        "attemptedAt": "2026-12-18T12:21:37.216Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-18T11:21:31.584Z",
+      "updatedAt": "2026-12-18T12:21:37.216Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-18T11:21:31.584Z"
+        "retrievedAt": "2026-12-18T12:21:37.216Z"
       },
       "players": [
         {
@@ -4513,7 +4513,7 @@
           "nationality": "Belgium",
           "age": "",
           "dateOfBirth": "1992-05-11",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois"
         },
@@ -4525,7 +4525,7 @@
           "nationality": "Ukraine",
           "age": "",
           "dateOfBirth": "1999-02-11",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin"
         },
@@ -4537,7 +4537,7 @@
           "nationality": "España",
           "age": 23,
           "dateOfBirth": "2003-02-13T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario"
         },
@@ -4549,7 +4549,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao",
           "sourceId": "realmadrid-official"
         },
@@ -4561,7 +4561,7 @@
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "2005-04-14",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen"
         },
@@ -4573,7 +4573,7 @@
           "nationality": "England",
           "age": "",
           "dateOfBirth": "1998-10-07",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold"
         },
@@ -4585,7 +4585,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "1999-05-25",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate"
         },
@@ -4597,7 +4597,7 @@
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "1998-07-22",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta"
         },
@@ -4609,7 +4609,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras",
           "sourceId": "realmadrid-official"
         },
@@ -4621,7 +4621,7 @@
           "nationality": "Germany",
           "age": "",
           "dateOfBirth": "1993-03-03",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger"
         },
@@ -4633,7 +4633,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy",
           "sourceId": "realmadrid-official"
         },
@@ -4645,7 +4645,7 @@
           "nationality": "Netherlands",
           "age": "",
           "dateOfBirth": "1996-04-18",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries"
         },
@@ -4657,7 +4657,7 @@
           "nationality": "England",
           "age": "",
           "dateOfBirth": "2003-06-29",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham"
         },
@@ -4669,7 +4669,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "2002-11-10",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga"
         },
@@ -4681,7 +4681,7 @@
           "nationality": "Uruguay",
           "age": "",
           "dateOfBirth": "1998-07-22",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta"
         },
@@ -4693,7 +4693,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "2000-01-27",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni"
         },
@@ -4705,7 +4705,7 @@
           "nationality": "Turkey",
           "age": "",
           "dateOfBirth": "2005-02-25",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler"
         },
@@ -4717,7 +4717,7 @@
           "nationality": "Portugal",
           "age": "",
           "dateOfBirth": "1994-08-10",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva"
         },
@@ -4729,7 +4729,7 @@
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "2007-08-03",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thiago-pitarch-pinar"
         },
@@ -4741,7 +4741,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior",
           "sourceId": "realmadrid-official"
         },
@@ -4753,7 +4753,7 @@
           "nationality": "Brazil",
           "age": "",
           "dateOfBirth": "2006-07-21",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa"
         },
@@ -4765,7 +4765,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "1998-12-20",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe"
         },
@@ -4777,7 +4777,7 @@
           "nationality": "Brazil",
           "age": "",
           "dateOfBirth": "2001-01-09",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes"
         },
@@ -4789,7 +4789,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi",
           "sourceId": "realmadrid-official"
         },
@@ -4801,7 +4801,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "1999-05-25",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz"
         },
@@ -4813,19 +4813,19 @@
           "nationality": "Ivory Coast",
           "age": "",
           "dateOfBirth": "2006-11-14",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande"
         }
       ]
     },
     "women": {
-      "updatedAt": "2026-12-18T11:21:31.584Z",
+      "updatedAt": "2026-12-18T12:21:37.216Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-18T11:21:31.584Z"
+        "retrievedAt": "2026-12-18T12:21:37.216Z"
       },
       "players": [
         {
@@ -4836,7 +4836,7 @@
           "nationality": "Alemania",
           "age": 31,
           "dateOfBirth": "1995-01-28T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/FROHMS_1500X2000-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/FROHMS_1500X2000-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/merle-frohms"
         },
@@ -4848,7 +4848,7 @@
           "nationality": "España",
           "age": 19,
           "dateOfBirth": "2007-01-29T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAIA_1500X2000%20%E2%80%93%203-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAIA_1500X2000%20%E2%80%93%203-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/laia-lopez-de-la-morena"
         },
@@ -4860,7 +4860,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/NOE_1500X2000%20%E2%80%93%206-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/NOE_1500X2000%20%E2%80%93%206-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/noemi-bejarano-beltran",
           "sourceId": "realmadrid-official"
         },
@@ -4872,7 +4872,7 @@
           "nationality": "Holanda",
           "age": 26,
           "dateOfBirth": "2000-10-30T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LEVELS_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LEVELS_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/janou-johanna-theodora-levels"
         },
@@ -4884,7 +4884,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SILVIA%20CRISTOBAL_1500X2000%20%E2%80%93%207?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SILVIA%20CRISTOBAL_1500X2000%20%E2%80%93%207?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/silvia-cristobal-fernandez",
           "sourceId": "realmadrid-official"
         },
@@ -4896,7 +4896,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MARIA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MARIA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/maria-mendez",
           "sourceId": "realmadrid-official"
         },
@@ -4908,7 +4908,7 @@
           "nationality": "España",
           "age": 25,
           "dateOfBirth": "2001-01-27T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/EVA%20NAVARRO_1500X2000%20%E2%80%93%204?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/EVA%20NAVARRO_1500X2000%20%E2%80%93%204?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/eva-navarro"
         },
@@ -4920,7 +4920,7 @@
           "nationality": "Dinamarca",
           "age": 27,
           "dateOfBirth": "1999-01-28T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HOLMGAARD_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HOLMGAARD_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sara-rosted-holmgaard"
         },
@@ -4932,7 +4932,7 @@
           "nationality": "Suecia",
           "age": 20,
           "dateOfBirth": "2006-07-12T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDERSSON_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDERSSON_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/bella-astrid-christina-andersson"
         },
@@ -4944,7 +4944,7 @@
           "nationality": "Francia",
           "age": 26,
           "dateOfBirth": "2000-05-27T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAKRAR_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAKRAR_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/maelle-lakrar"
         },
@@ -4956,7 +4956,7 @@
           "nationality": "Francia",
           "age": 31,
           "dateOfBirth": "1995-07-13T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TOLETTI_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TOLETTI_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sandie-toletti"
         },
@@ -4968,7 +4968,7 @@
           "nationality": "Alemania",
           "age": 31,
           "dateOfBirth": "1995-02-15T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DABRITZ_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DABRITZ_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sara-dabritz"
         },
@@ -4980,7 +4980,7 @@
           "nationality": "España",
           "age": 18,
           "dateOfBirth": "2008-03-22T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/IRUNE_1500X2000%20%E2%80%93%205?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/IRUNE_1500X2000%20%E2%80%93%205?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/irune-dorado-alosete"
         },
@@ -4992,7 +4992,7 @@
           "nationality": "Suecia",
           "age": 29,
           "dateOfBirth": "1997-07-14T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANGELDAHL_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANGELDAHL_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/ingrid-filippa-angeldahl"
         },
@@ -5004,7 +5004,7 @@
           "nationality": "Portugal",
           "age": 24,
           "dateOfBirth": "2002-06-08T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDREIA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDREIA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/andreia-jacinto"
         },
@@ -5016,7 +5016,7 @@
           "nationality": "Alemania",
           "age": 29,
           "dateOfBirth": "1997-10-01T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ELISA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ELISA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/elisa-sen"
         },
@@ -5028,7 +5028,7 @@
           "nationality": "Italia",
           "age": 27,
           "dateOfBirth": "1999-11-06T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARUSO_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARUSO_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/arianna-caruso"
         },
@@ -5040,7 +5040,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/pau?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/pau?$Mobile$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/paula-comendador-prado",
           "sourceId": "realmadrid-official"
         },
@@ -5052,7 +5052,7 @@
           "nationality": "Holanda",
           "age": 21,
           "dateOfBirth": "2005-09-25T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KEUKELAAR_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KEUKELAAR_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/lotte-jasmijn-keukelaar"
         },
@@ -5064,7 +5064,7 @@
           "nationality": "Dinamarca",
           "age": 28,
           "dateOfBirth": "1998-04-06T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRUUN_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRUUN_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/signe-bruun"
         },
@@ -5076,7 +5076,7 @@
           "nationality": "España",
           "age": 26,
           "dateOfBirth": "2000-10-24T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ATHENEA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ATHENEA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/athenea-del-castillo-beivide"
         },
@@ -5088,7 +5088,7 @@
           "nationality": "Holanda",
           "age": 30,
           "dateOfBirth": "1996-10-11T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BEERENSTEYN_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BEERENSTEYN_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/lineth-beerensteyn"
         },
@@ -5100,7 +5100,7 @@
           "nationality": "Suecia",
           "age": 19,
           "dateOfBirth": "2007-04-13T07:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SCHRODER_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/SCHRODER_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/felicia-schroder"
         },
@@ -5112,7 +5112,7 @@
           "nationality": "Colombia",
           "age": 21,
           "dateOfBirth": "2005-02-22T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LINDA_1500X2000-1?$Desktop$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LINDA_1500X2000-1?$Mobile$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/linda-caicedo-alegria"
         }
@@ -5121,7 +5121,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-18T11:21:31.584Z",
+    "attemptedAt": "2026-12-18T12:21:37.216Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5135,7 +5135,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-18T11:21:31.584Z"
+    "retrievedAt": "2026-12-18T12:21:37.216Z"
   },
   "standings": [
     {
