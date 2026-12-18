@@ -99,6 +99,71 @@
     "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg"
   },
   {
+    "id": "editorial-f6c2d3a912",
+    "slug": "asi-quedan-los-emparejamientos-del-sorteo-de-copa-del-rey-todos-los-cruces-de-oc",
+    "title": "Así quedan los emparejamientos del sorteo de Copa del Rey: todos los cruces de octavos de final",
+    "summary": "Estos son los ocho partidos del torneo del K.O. que se disputarán el 5,6 y 7 de enero",
+    "paragraphs": [
+      "Estos son los ocho partidos del torneo del K.O. que se disputarán el 5,6 y 7 de enero",
+      "La Copa del Rey 2026-27 ya conoce los emparejamientos definitivos de la ronda de octavos de final tras el sorteo celebrado este viernes en La Ciudad del Fútbol de Las Rozas, sede de la Real Federación Española de Fútbol.",
+      "Con un total de 16 equipos, 10 de ellos eran de Primera división, tres de Segunda división y tres de Primera Federación , el sorteo partió con varios condicionantes importantes y con los cuatro equipos de la Supercopa de España - Real Madrid, Barcelona, Atlético y Real Sociedad - en un bombo propio.",
+      "Los azulgranas son los únicos que no se medirán a un equipo de Primera Federación: su rival será el Sporting de Gijón , de LaLiga Hypermotion. El Real Madrid visitará al conjunto barcelonés del CE Europa , el Atlético a sus vecinos del Rayo Majadahonda y la Real Sociedad , vigente campeón del torneo, al Antequera .",
+      "Bajo la regla de que los equipos de categoría inferior siempre tendrían que medirse en esta ronda ante otro club de superior división, la eliminatoria se resolverá a partido único , por lo que cada enfrentamiento determinará directamente qué equipo accede a los cuartos de final ."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-18T12:35:02.000Z",
+    "publishedAt": "2026-12-18T12:35:02.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/copa-rey/2026/12/18/asi-quedan-emparejamientos-sorteo-copa-rey-todos-cruces-octavos-final.html",
+    "canonicalUrl": "https://marca.com/futbol/copa-rey/2026/12/18/asi-quedan-emparejamientos-sorteo-copa-rey-todos-cruces-octavos-final.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-4c8d0c36cc",
+    "slug": "el-real-madrid-se-medira-a-la-roma-en-los-play-off-de-la-champions-league",
+    "title": "El Real Madrid se medirá a la Roma en los play-off de la Champions League",
+    "summary": "El sorteo de la UEFA en Nyon empareja al Real Madrid con la Roma para los play-off previos a los cuartos de final de la Women's Champions League 2026/27, evitando al Barcelona.",
+    "paragraphs": [
+      "La sede de la UEFA en Nyon ha acogido el sorteo de la fase final de la Women's Champions League 2026/27, que finalizará el 28 de mayo en Varsovia. El Real Madrid ha quedado emparejado con la Roma en los play-off previos a unos cuartos de final en los que se mediría con el Chelsea.",
+      "El conjunto dirigido por Pau Quesada jugará la ida en el campo de la Roma entre el 3 y el 4 de febrero, mientras que la vuelta se disputará en el Alfredo Di Stéfano los días 10 y 11 de febrero. Ambos equipos se enfrentaron recientemente el pasado miércoles en la última jornada de la fase de grupos, con victoria a domicilio para las madridistas por 1-6.",
+      "Con este sorteo, el Real Madrid evita al Barcelona en los play-off y en los cuartos de final. Si el equipo blanco supera a la Roma y alcanza los cuartos, se enfrentará al Chelsea, un rival al que se ha medido en seis ocasiones en Europa sin lograr la victoria, registrando dos empates y cuatro derrotas. En caso de acceder a semifinales, el camino podría cruzarse con el ganador del cruce entre PSG, Arsenal y Bayern de Múnich."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "team": "women",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-18T12:28:34.000Z",
+    "publishedAt": "2026-12-18T12:28:34.000Z",
+    "sourceName": "Real Madrid femenino // marca",
+    "sourceUrl": "https://www.marca.com/futbol/futbol-femenino/champions-league/2026/12/18/sorteo-champions-sonrie-real-madrid-evita-barcelona-ol-lyonnes.html",
+    "canonicalUrl": "https://marca.com/futbol/futbol-femenino/champions-league/2026/12/18/sorteo-champions-sonrie-real-madrid-evita-barcelona-ol-lyonnes.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-85fbc80e47",
     "slug": "el-real-madrid-se-medira-al-ce-europa-en-los-octavos-de-final-de-la-copa-del-rey",
     "title": "El Real Madrid se medirá al CE Europa en los octavos de final de la Copa del Rey",
