@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-83623e0a9a",
+    "slug": "representantes-de-jj-gabriel-confian-en-confirmar-el-traspaso-al-real-madrid",
+    "title": "Representantes de JJ Gabriel confían en confirmar el traspaso al Real Madrid",
+    "summary": "Según BBC Sport, los representantes del extremo inglés JJ Gabriel esperan concretar su fichaje por el Real Madrid la próxima semana, mientras el club también sigue de cerca a Lennart Karl.",
+    "paragraphs": [
+      "Según informa BBC Sport, los representantes del extremo inglés JJ Gabriel, de 16 años, esperan confirmar su incorporación desde el Manchester United al Real Madrid la próxima semana.",
+      "Por otra parte, el Real Madrid mantiene una estrecha vigilancia sobre el centrocampista alemán del Bayern de Múnich, Lennart Karl, de 18 años, quien muestra interés en trasladarse a España, de acuerdo con la misma fuente."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-18T20:53:24.953Z",
+    "publishedAt": "2026-12-18T20:53:24.953Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-107ed4a5d0",
     "slug": "santi-canizares-analiza-el-caso-endrick-y-el-papel-de-los-representantes",
     "title": "Santi Cañizares analiza el caso Endrick y el papel de los representantes",
@@ -80,7 +111,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-18T16:27:15.000Z",
     "publishedAt": "2026-12-18T16:27:15.000Z",
     "sourceName": "Real Madrid // marca",
