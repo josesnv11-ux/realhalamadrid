@@ -1,5 +1,39 @@
 [
   {
+    "id": "editorial-cdd2f95d65",
+    "slug": "dumfries-se-asoma-al-muro-de-valverde",
+    "title": "Dumfries se asoma al muro de Valverde",
+    "summary": "El jugador de Países Bajos se asienta como la alternativa por Fede ante las dudas de Mou con Trent",
+    "paragraphs": [
+      "El jugador de Países Bajos se asienta como la alternativa por Fede ante las dudas de Mou con Trent",
+      "El Real Madrid ha fichado dos laterales derechos en los dos últimos años. Primer fue Trent, que llegó libre del Liverpool salvo un pago de 5 millones para jugar el Mundial de clubes, y esta campaña Dumfries , esta vez a cambio de 20 millones al Inter. Mou buscaba otro perfil para el lateral derecho, porque entonces en sus planes no estaba reubicar a Valverde en esa posición, sin olvidar que la campaña pasada el uruguayo mostró su desagrado por jugar en ese puesto.",
+      "Y lo cierto es que Mou enseñó sus cartas desde el inicio. Dumfries iba a ser su lateral derecho, mientras que Trent podría tener incluso opciones en el medio campo, como se ha vuelto a ver en la Copa ante el Ávila o en el debut de Champions ante el Inter, aunque siempre como caso de urgencia y con muchas rotaciones.",
+      "Sin embargo, la derrota en el derbi confirmó la caída del ex del Inter y el auge de Valverde de nuevo al lateral derecho. El neerlandés no ha vuelto a ser titular en Liga desde la derrota en el Metropolitano, pero Mou sabe que Fede no lo puede jugar todo y quiere un recambio de garantías. Ante el Ávila fue uno de los destacados, es un fijo con Xabi con Países Bajos y espera seguir ganando minutos en el lateral.",
+      "Dumfries ha jugado más que Trent, tanto en Liga como en la Champions. Ha anotado su primer gol en el Madrid con el debut del equipo en la Copa. Una competición que le va a servir para ganar confianza porque en enero llegan también los cuartos. Pero el lateral no vino para jugar la Copa y sabe que la situación en el club es complicada con tres jugadores para un puesto.",
+      "Mou no parece ya tener en la cabeza devolver a Valverde al medio campo. No hay sitio. Bernardo Silva o Camavinga tampoco tiene su puesto asegurado. Tchouaméni parece el único fijo junto a Güler y Bellingham. El Madrid de Mou encontró su mejor nivel ya con Fede en defensa y no ve motivos el luso para cambiar. Además, el uruguayo tiene libertad para pisar zona de ataque y lo hace para llegar a la frontal y ser protagonista. De hecho, ha anotado ya jugando en la zaga."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-18T14:40:13.000Z",
+    "publishedAt": "2026-12-18T14:40:13.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/18/dumfries-asoma-muro-valverde.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/18/dumfries-asoma-muro-valverde.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0650d64519",
     "slug": "el-dia-que-mourinho-se-hizo-socio-del-europa-contra-el-que-perdio-dos-finales",
     "title": "El día que Mourinho se hizo socio del Europa... contra el que perdió dos finales",
@@ -17,7 +51,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-18T13:21:26.000Z",
     "publishedAt": "2026-12-18T13:21:26.000Z",
     "sourceName": "Real Madrid // marca",
