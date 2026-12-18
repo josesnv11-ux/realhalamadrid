@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-77d8ede334",
+    "slug": "real-madrid-marca-rumor-situa-a-endrick-en-la-orbita-de-una-posible-cesion-al-mi",
+    "title": "Real Madrid // marca: Rumor sitúa a Endrick en la órbita de una posible cesión al Milan",
+    "summary": "Según Real Madrid // marca, Endrick y su representante buscan salir cedidos al AC Milan en este mercado de invierno ante la falta de minutos, un movimiento que la fuente califica como rumor, mientras que el club blanco prioriza la continuidad del delantero.",
+    "paragraphs": [
+      "Según informa Real Madrid // marca, tras las declaraciones de Endrick después del duelo de Copa ante el Real Ávila, en Valdebebas comprenden el malestar del brasileño de 20 años por sus escasos 261 minutos en 10 apariciones, atribuyéndolo a la impaciencia de su edad.",
+      "El medio señala como rumor que el jugador y su representante, Frederico Pena, pretenden cambiar el Real Madrid por el Milan mediante una posible operación en dirección de cesión, similar a la que le llevó al Lyon con anterioridad para buscar minutos.",
+      "Pese a una propuesta por el delantero que diversas fuentes cifran en unos 80 millones de euros y al interés del Milan, la fuente indica que el club blanco no tiene previsto atender dicha oferta ni hacer caja, ya que la idea tanto de la entidad como de José Mourinho es que Endrick continúe formando parte de la plantilla, descartando entradas ni salidas en enero."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-18T15:45:51.000Z",
+    "publishedAt": "2026-12-18T15:45:51.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-cdd2f95d65",
     "slug": "dumfries-se-asoma-al-muro-de-valverde",
     "title": "Dumfries se asoma al muro de Valverde",
