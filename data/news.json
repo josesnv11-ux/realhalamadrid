@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-dbe4e7a328",
+    "slug": "juanma-rodriguez-analiza-el-rumor-sobre-la-situacion-de-endrick-y-su-deseo-de-sa",
+    "title": "Juanma Rodríguez analiza el rumor sobre la situación de Endrick y su deseo de salir del Real Madrid",
+    "summary": "El periodista Juanma Rodríguez valoró en Radio MARCA el rumor sobre el deseo de Endrick de abandonar el Real Madrid en busca de minutos y criticó la gestión del entorno del jugador.",
+    "paragraphs": [
+      "En una entrevista concedida a Vicente Ortega en El Programa de Ortega en Radio MARCA, el periodista Juanma Rodríguez analizó la situación de Endrick y el rumor sobre su deseo de marchar del Real Madrid para tener mayor protagonismo.",
+      "Rodríguez valoró una fotografía de Mourinho junto al delantero brasileño e interpretó que el técnico cuenta con él actualmente y le emplaza a hablar en junio, sin contemplar una marcha en este momento. Asimismo, el colaborador consideró que el futbolista se equivocó al plantear públicamente su situación y señaló la responsabilidad de los representantes en este tipo de decisiones.",
+      "Por último, el periodista también repasó la actualidad deportiva del club blanco en la Liga y la Champions League durante la charla en el medio citado."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-18T17:33:26.000Z",
+    "publishedAt": "2026-12-18T17:33:26.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/18/juanma-rodriguez-lanza-aviso-endrick-puedes-echarle-pulso-nadie-madrid-nadie.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/18/juanma-rodriguez-lanza-aviso-endrick-puedes-echarle-pulso-nadie-madrid-nadie.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-5888773de9",
     "slug": "la-confesion-de-endrick-sobre-su-salida-y-los-privilegios-en-la-copa-centran-el-",
     "title": "La confesión de Endrick sobre su salida y los privilegios en la Copa centran el debate",
