@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-7d87926a7c",
+    "slug": "alvaro-arbeloa-ironiza-sobre-el-arbitraje-tras-la-derrota-del-fulham-ante-el-lee",
+    "title": "Alvaro Arbeloa ironiza sobre el arbitraje tras la derrota del Fulham ante el Leeds",
+    "summary": "El entrenador del Fulham, Alvaro Arbeloa, criticó con ironía las decisiones arbitrales en la derrota por 3-0 contra el Leeds en la Premier League, mencionando que su equipo sufrió varias acciones desfavorables.",
+    "paragraphs": [
+      "El Fulham sufrió una derrota por 3-0 ante el Leeds en un encuentro marcado por las decisiones arbitrales polémicas que desataron la frustración de su entrenador, Alvaro Arbeloa, en declaraciones a BBC Match of the Day.",
+      "Con el marcador 0-0, el Fulham reclamó la expulsión del defensa del Leeds Nico Elvedi por una falta sobre Rodrigo Muniz, aunque la acción ocurrió cerca del círculo central. Posteriormente, Antonee Robinson vio la segunda tarjeta amarilla y fue expulsado al filo del descanso, y Kenny Tete cometió un penalti tras una mano en la que los visitantes reclamaron falta previa sobre el defensa.",
+      "Tras el encuentro, Arbeloa ironizó diciendo que la Premier League tiene 'los mejores árbitros de la galaxia' y recordó la multa de 25.000 libras que le impuso la Asociación de Fútbol en octubre. Por su parte, el exárbitro asistente Darren Cann defendió las decisiones arbitrales, señalando que el penalti por mano y la segunda amarilla a Robinson fueron acciones correctas, mientras que el exjugador Pat Nevin consideró acertado no expulsar a Elvedi por la distancia a la portería."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-19T19:06:55.384Z",
+    "publishedAt": "2026-12-19T19:06:55.384Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cvde1epdw0jzo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-b1543cb0e9",
     "slug": "el-real-madrid-podria-jugar-los-octavos-de-copa-en-el-campo-del-sant-andreu",
     "title": "El Real Madrid podría jugar los octavos de Copa en el campo del Sant Andreu",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-19T17:02:28.000Z",
     "publishedAt": "2026-12-19T17:02:28.000Z",
     "sourceName": "Real Madrid // marca",
