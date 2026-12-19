@@ -9,7 +9,7 @@
       "Según la información aportada por Matteo Moretto, actualmente existe una negociación en marcha entre el club bávaro y el jugador, aunque por el momento no hay acuerdo. El periodista señala que Olise es consciente de que hay dos grandes clubes de Europa siguiendo de cerca su situación: el Real Madrid y el PSG.",
       "Por su parte, el Bayern de Múnich tiene la intención de hacer todo lo posible para retener al futbolista y convertirlo en un referente de su proyecto. La buena relación entre el jugador y el club bávaro mantiene la situación abierta, a la espera de ver si el delantero acepta la propuesta actual o si prefiere dar margen a acontecimientos futuros con otros equipos."
     ],
-    "category": "Noticias",
+    "category": "Fichajes",
     "section": "noticias",
     "transferStatus": null,
     "transferDirection": null,
@@ -28,7 +28,8 @@
       "current",
       "not-stale-preview",
       "no-safe-image"
-    ]
+    ],
+    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1bf96b7c4f0.jpeg"
   },
   {
     "id": "editorial-e6dffbdbfd",
@@ -59,7 +60,8 @@
       "transfer-window-verified",
       "not-stale-preview",
       "no-safe-image"
-    ]
+    ],
+    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/19/6b26a8227944f.jpeg"
   },
   {
     "id": "editorial-cb879d610f",
