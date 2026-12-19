@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-b1543cb0e9",
+    "slug": "el-real-madrid-podria-jugar-los-octavos-de-copa-en-el-campo-del-sant-andreu",
+    "title": "El Real Madrid podría jugar los octavos de Copa en el campo del Sant Andreu",
+    "summary": "El Real Madrid valora la posibilidad de disputar su eliminatoria de octavos de la Copa del Rey ante el Europa en el estadio del Sant Andreu debido al descontento del club blanco con el césped artificial del Nou Sardenya.",
+    "paragraphs": [
+      "El Real Madrid podría disputar el enfrentamiento de octavos de la Copa del Rey ante el Europa en el estadio del Sant Andreu. Este posible cambio de escenario vendría motivado por las presiones del club blanco, que no quiere jugar en el campo del Europa y porque ya estaba apercibido tras la eliminatoria contra el Rayo.",
+      "Tal y como informó MARCA, en el club blanco lamentaban la mala suerte de haber quedado emparejados con el único de los clubes presentes en el sorteo que juega en un campo de césped artificial, siendo la palabra 'descontento' la que mejor resumía ese sentir en Valdebebas.",
+      "El partido entre el Europa y el Real Madrid está previsto inicialmente para jugarse en el campo de Nou Sardenya, ubicado en el barrio de Gracia de Barcelona, un estadio construido en 1940, remodelado en 1995, con aforo para 4.000 espectadores y un terreno de juego de césped artificial homologado por la FIFA. El Europa milita en Primera RFEF —categoría que exige césped natural por normativa de la Federación— y juega sus partidos de Liga en Can Dragó, aunque esta temporada también ha utilizado otros estadios, como Cornellà para un derbi ante el Sant Andreu."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-19T17:02:28.000Z",
+    "publishedAt": "2026-12-19T17:02:28.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/19/madrid-podria-jugar-partido-copa-europa-campo-sant-andreu.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-b9b32c78ef",
     "slug": "el-futuro-de-michael-olise-sigue-abierto-entre-las-negociaciones-con-el-bayern-y",
     "title": "El futuro de Michael Olise sigue abierto entre las negociaciones con el Bayern y el seguimiento de Real Madrid y PSG",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-19T16:28:06.000Z",
     "publishedAt": "2026-12-19T16:28:06.000Z",
     "sourceName": "Real Madrid // marca",
