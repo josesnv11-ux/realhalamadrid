@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-be7516b274",
+    "slug": "la-salida-de-endrick-del-real-madrid-se-complica-segun-jose-mourinho",
+    "title": "La salida de Endrick del Real Madrid se complica según José Mourinho",
+    "summary": "El entrenador del Real Madrid, José Mourinho, señala que las opciones de marcha de Endrick son aún menores tras la petición pública del delantero brasileño de abandonar el club por falta de minutos.",
+    "paragraphs": [
+      "El delantero brasileño Endrick ha manifestado públicamente su deseo de abandonar el Real Madrid debido a la falta de minutos de juego, según ha informado la BBC Sport. El jugador, de 20 años, ha disputado 10 encuentros esta temporada, entrando desde el banquillo en ocho de ellos.",
+      "Previo al encuentro de La Liga frente al Deportivo de La Coruña, el técnico José Mourinho declaró que las posibilidades de salida del delantero se han reducido aún más tras su petición pública de marcha. La solicitud se produjo después de su segunda titularidad de la campaña en la victoria por 3-1 en la Copa del Rey contra el Real Ávila.",
+      "Mourinho afirmó confiar en la profesionalidad de Endrick y señaló que esta situación no afectará al rendimiento del equipo en la segunda mitad de la temporada. El club blanco se encuentra actualmente en la segunda posición de La Liga y lidera la fase de grupos de la Liga de Campeones."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-19T11:42:40.786Z",
+    "publishedAt": "2026-12-19T11:42:40.786Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c9vg2g8ejk0no",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-ecc006c0de",
     "slug": "el-real-madrid-femenino-se-enfrenta-al-argual-en-los-octavos-de-final-de-la-copa",
     "title": "El Real Madrid femenino se enfrenta al Argual en los octavos de final de la Copa de la Reina",
