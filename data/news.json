@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-cb879d610f",
+    "slug": "mourinho-convoca-a-endrick-y-a-otros-23-jugadores-para-el-partido-ante-el-deport",
+    "title": "Mourinho convoca a Endrick y a otros 23 jugadores para el partido ante el Deportivo",
+    "summary": "José Mourinho ha anunciado la lista de 24 futbolistas del Real Madrid para medirse al Deportivo de la Coruña, destacando la presencia de Endrick en medio de los debates sobre su futuro.",
+    "paragraphs": [
+      "José Mourinho ha dado a conocer la convocatoria del Real Madrid para enfrentarse al Deportivo de la Coruña. El entrenador portugués ha citado a 24 futbolistas en una lista en la que destaca la presencia de Endrick, cuyo futuro está siendo objeto de debate en las últimas semanas.",
+      "El brasileño forma parte de una nómina de atacantes en la que también figuran Vinicius, Mbappé, Carlos Espí, Brahim y Yan Diomande. Mourinho dispone igualmente de siete centrocampistas, entre los que se encuentran Bellingham, Valverde, Arda Güler y Bernardo Silva, además de ocho defensas y tres porteros. Brahim Díaz es el protagonista de la imagen elegida por el club blanco para anunciar la convocatoria.",
+      "La lista completa del Real Madrid está formada por los porteros Courtois, Lunin y Mestre; los defensas Militao, Trent, Konaté, Cucurella, Carreras, Rüdiger, Mendy y Dumfries; los centrocampistas Bellingham, Camavinga, Valverde, Tchouaméni, Arda Güler, Bernardo Silva y Thiago; y los delanteros Vinicius, Endrick, Mbappé, Carlos Espí, Brahim y Yan Diomande."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-19T12:40:22.000Z",
+    "publishedAt": "2026-12-19T12:40:22.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-convoca-endrick-medirse-deportivo.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/19/mourinho-convoca-endrick-medirse-deportivo.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-6e9ba3eefe",
+    "slug": "el-real-madrid-visita-riazor-ante-el-deportivo-para-cerrar-el-ano-2026",
+    "title": "El Real Madrid visita Riazor ante el Deportivo para cerrar el año 2026",
+    "summary": "El Real Madrid se enfrenta este domingo al Deportivo en Riazor en el último partido del año, con el objetivo de no perder la estela del Barcelona y con las bajas de Huijsen y Rodrygo.",
+    "paragraphs": [
+      "El Real Madrid regresa a A Coruña para medirse al Deportivo este domingo a las 21:00 horas, en directo a través de DAZN, en el que será el último encuentro oficial entre ambos equipos desde agosto de 2017 y el broche final al calendario antes de las uvas.",
+      "El conjunto blanco llega a territorio gallego con la intención de sumar para no perder la estela del Barcelona, al que ve demasiado lejos a estas alturas de la temporada. Para esta cita, el técnico mandará al campo a su primera unidad tras la rotación masiva en Ávila, aunque cuenta con las bajas ya conocidas de Huijsen y Rodrygo, quienes no han llegado a tiempo, además de tener a Konaté al borde de la suspensión.",
+      "Por su parte, el Deportivo se sitúa en mitad de tabla con 19 puntos, a seis de Europa y con la misma distancia sobre los puestos de descenso. Los locales afrontan el choque con las bajas seguras por lesión de Bright y por sanción de Giménez."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-19T12:22:41.000Z",
+    "publishedAt": "2026-12-19T12:22:41.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/19/alineaciones-probables-deportivo-real-madrid-jornada-17-liga-ea-sports.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/19/alineaciones-probables-deportivo-real-madrid-jornada-17-liga-ea-sports.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-be7516b274",
     "slug": "la-salida-de-endrick-del-real-madrid-se-complica-segun-jose-mourinho",
     "title": "La salida de Endrick del Real Madrid se complica según José Mourinho",
@@ -49,7 +111,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-19T09:24:16.000Z",
     "publishedAt": "2026-12-19T09:24:16.000Z",
     "sourceName": "Real Madrid femenino // marca",
