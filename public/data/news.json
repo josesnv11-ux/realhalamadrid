@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-51cca47ba4",
+    "slug": "lucas-vazquez-repasa-su-trayectoria-y-su-etapa-en-el-bayer-leverkusen",
+    "title": "Lucas Vázquez repasa su trayectoria y su etapa en el Bayer Leverkusen",
+    "summary": "El jugador gallego repasa su carrera, su exitoso paso por el Real Madrid y su actualidad en el Bayer Leverkusen, donde es feliz aunque echa de menos el sol y medita su futuro.",
+    "paragraphs": [
+      "Lucas Vázquez ha concedido una entrevista en el BayArena de Leverkusen, donde se muestra feliz en su etapa en el Bayer, aunque bromea con que echa de menos el sol.",
+      "Con una trayectoria marcada por sus cinco Champions League y su palmarés en el Real Madrid, el gallego mantiene la ambición a punto de cumplir 36 años y tras llegar al club blanco en 2015.",
+      "Durante la charla se repasan diferentes etapas de su vida, tanto los grandes triunfos como los momentos difíciles, incluyendo su etapa jugando como lateral y su carácter competitivo.",
+      "De cara al futuro, el jugador deberá tomar una decisión en verano, mientras continúa disfrutando de su etapa en Alemania a pesar de la ausencia del sol."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-19T06:05:26.000Z",
+    "publishedAt": "2026-12-19T06:05:26.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/19/lucas-vazquez-realidad-superado-suenos.html",
+    "canonicalUrl": "https://marca.com/especiales/calendario-adviento/entrevista-lucas-vazquez.shtml",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-83623e0a9a",
     "slug": "representantes-de-jj-gabriel-confian-en-confirmar-el-traspaso-al-real-madrid",
     "title": "Representantes de JJ Gabriel confían en confirmar el traspaso al Real Madrid",
@@ -13,7 +45,7 @@
     "transferStatus": "negotiation",
     "transferDirection": "loan",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-18T20:53:24.953Z",
     "publishedAt": "2026-12-18T20:53:24.953Z",
     "sourceName": "BBC Sport",
