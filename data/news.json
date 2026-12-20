@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-ea8b05759d",
+    "slug": "kylian-mbappe-celebra-su-28-cumpleanos-en-una-jornada-marcada-por-las-felicitaci",
+    "title": "Kylian Mbappé celebra su 28 cumpleaños en una jornada marcada por las felicitaciones",
+    "summary": "El delantero del Real Madrid Kylian Mbappé cumple 28 años este domingo 20 de diciembre y ha recibido numerosas felicitaciones, destacando especialmente la de la actriz Ester Expósito en redes sociales.",
+    "paragraphs": [
+      "Kylian Mbappé está de celebración. El delantero del Real Madrid cumple este domingo 20 de diciembre 28 años y ha recibido numerosas felicitaciones con motivo de esta fecha especial.",
+      "Una de las felicitaciones que más ha llamado la atención ha sido la de la actriz española Ester Expósito, quien ha compartido a través de las redes sociales una fotografía más personal del futbolista francés sonriente con una tarta de cumpleaños y un corazón rojo.",
+      "El gesto de la actriz, conocida internacionalmente por su participación en la serie 'Élite', ha despertado un notable interés y ha situado a ambos protagonistas en el centro de la conversación en las plataformas digitales durante la jornada del cumpleaños del internacional francés."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-20T15:31:34.000Z",
+    "publishedAt": "2026-12-20T15:31:34.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/tiramillas/sociedad/2026/12/20/felicitacion-especial-mbappe-28-cumpleanos.html",
+    "canonicalUrl": "https://marca.com/tiramillas/sociedad/2026/12/20/felicitacion-especial-mbappe-28-cumpleanos.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-9659a50ce1",
     "slug": "el-real-madrid-visita-este-domingo-al-casademont-zaragoza-en-la-liga-endesa",
     "title": "El Real Madrid visita este domingo al Casademont Zaragoza en la Liga Endesa",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T10:41:22.000Z",
     "publishedAt": "2026-12-20T10:41:22.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5262,37 +5293,5 @@
     "importance": 3,
     "editorialVersion": 2,
     "sourceFingerprint": "5467b18e15dc7be4a1bf68e1"
-  },
-  {
-    "id": "rhm-308ccc5301e14016a6e92e45",
-    "slug": "el-papel-del-realizador-de-television-y-su-relacion-con-las-imagenes-del",
-    "status": "published",
-    "featured": false,
-    "category": "Lesiones",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "El papel del realizador de televisión y su relación con las imágenes del VAR según fuentes de LaLiga",
-    "summary": "José Mourinho cuestionó las imágenes mostradas en el VAR tras un partido del Real Madrid, según publica Marca. Fuentes de LaLiga y responsables de realización aclaran que el realizador no influye en el VAR y que la sala VOR recibe todas las cámaras.",
-    "excerpt": "José Mourinho cuestionó las imágenes mostradas en el VAR tras un partido del Real Madrid, según publica Marca. Fuentes de LaLiga y responsables de realización aclaran que el realizador no influye en el VAR y que la sala VOR recibe todas las cámaras.",
-    "paragraphs": [
-      "José Mourinho puso el foco en el realizador televisivo tras el partido entre el Real Madrid y el Alavés. El técnico cuestionó el criterio utilizado para elegir las imágenes que posteriormente utiliza el VAR.",
-      "Estas declaraciones se produjeron después de un encuentro en el que el Real Madrid perdió por 1-2. En dicho partido, el árbitro Soto Grado anuló un penalti sobre Bellingham tras revisarlo en el monitor y expulsó al jugador inglés por considerar que había simulado.",
-      "El Real Madrid y Mourinho sostienen la creencia de que desde el VAR no se mostraron todas las imágenes necesarias para que el colegiado tomara una decisión correcta sobre la jugada.",
-      "Sin embargo, fuentes de LaLiga confirmaron a Marca que el realizador de televisión no tiene ninguna influencia en lo que se muestra en el VAR. Según estas fuentes, el realizador trabaja exclusivamente para la retransmisión televisiva.",
-      "La sala VOR recibe la señal de todas las cámaras disponibles durante el encuentro. Sergio Carranza, responsable de realización de LaLiga, ya apuntó anteriormente que entregan todas las cámaras al VAR para que puedan analizar lo que necesiten."
-    ],
-    "content": "José Mourinho puso el foco en el realizador televisivo tras el partido entre el Real Madrid y el Alavés. El técnico cuestionó el criterio utilizado para elegir las imágenes que posteriormente utiliza el VAR.\n\nEstas declaraciones se produjeron después de un encuentro en el que el Real Madrid perdió por 1-2. En dicho partido, el árbitro Soto Grado anuló un penalti sobre Bellingham tras revisarlo en el monitor y expulsó al jugador inglés por considerar que había simulado.\n\nEl Real Madrid y Mourinho sostienen la creencia de que desde el VAR no se mostraron todas las imágenes necesarias para que el colegiado tomara una decisión correcta sobre la jugada.\n\nSin embargo, fuentes de LaLiga confirmaron a Marca que el realizador de televisión no tiene ninguna influencia en lo que se muestra en el VAR. Según estas fuentes, el realizador trabaja exclusivamente para la retransmisión televisiva.\n\nLa sala VOR recibe la señal de todas las cámaras disponibles durante el encuentro. Sergio Carranza, responsable de realización de LaLiga, ya apuntó anteriormente que entregan todas las cámaras al VAR para que puedan analizar lo que necesiten.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/05/vueltas-realizador-tv-influencia-muestra-var.html",
-    "sourcePublishedAt": "2026-12-05T06:39:35.000Z",
-    "publishedAt": "2026-12-05T06:39:35.000Z",
-    "createdAt": "2026-12-07T01:37:28.539Z",
-    "date": "2026-12-05T06:39:35.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/6b134b6413d45.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/6b134b6413d45.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "308ccc5301e14016a6e92e45"
   }
 ]
