@@ -1,5 +1,67 @@
 [
   {
+    "id": "editorial-964325550c",
+    "slug": "mourinho-senala-errores-arbitrales-y-repasa-la-actualidad-del-real-madrid",
+    "title": "Mourinho señala errores arbitrales y repasa la actualidad del Real Madrid",
+    "summary": "José Mourinho valoró la situación del equipo tras sus últimas declaraciones, abordando los arbitrajes en partidos clave, la gestión de la plantilla y el rendimiento de jugadores como Vinicius.",
+    "paragraphs": [
+      "José Mourinho se refirió a las derrotas sufridas ante el Betis y el Atlético de Madrid en el mes de septiembre, señalando que hubo una 'mano negra' en dichos encuentros. El técnico matizó posteriormente que no hablaba de premeditación, sino de errores que penalizaron a su equipo, aclarando que no cuestiona la honestidad de las personas. Asimismo, asumió parte de la culpa en la derrota contra el Alavés, mencionando también al VAR.",
+      "Sobre la suplencia de Vinicius y la gestión de la plantilla, Mourinho reconoció que es una decisión extraordinariamente difícil dejar en el banquillo a uno de los mejores jugadores del mundo y destacó el gran potencial ofensivo del equipo con jugadores como Diomande, Arda, Brahim y Rodrygo. Respecto a Vinicius, afirmó que le pegan de un modo no natural y que ser él es difícil, aunque valoró la actuación arbitral para tranquilizar la situación con tarjetas amarillas.",
+      "Por último, el técnico analizó la victoria por 0-3 ante el Deportivo, destacando la dificultad del encuentro y las paradas de Courtois, además de elogiar el trabajo de jugadores como Konaté, Rüdiger, Cucu y Valverde. Para el nuevo año, Mourinho pidió salud y alegría, recordando a las personas que sufren en todo el mundo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-20T22:29:53.000Z",
+    "publishedAt": "2026-12-20T22:29:53.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-c8c22f8da6",
+    "slug": "el-barcelona-lidera-la-liga-con-ventaja-sobre-el-real-madrid-al-paron-invernal",
+    "title": "El Barcelona lidera La Liga con ventaja sobre el Real Madrid al parón invernal",
+    "summary": "La BBC Sport repasa la situación de las grandes ligas europeas en el parón invernal, destacando el liderato del Barcelona en La Liga con una ventaja de ocho puntos sobre el Real Madrid tras los primeros 18 partidos.",
+    "paragraphs": [
+      "Las principales ligas europeas se encuentran en su pausa invernal y la BBC Sport ha analizado el estado de los campeonatos nacionales en este tramo de la temporada.",
+      "En La Liga española, el Barcelona lidera la clasificación con 17 victorias en sus primeros 18 encuentros, estableciendo una ventaja de ocho puntos sobre su perseguidor más cercano, el Real Madrid. El conjunto dirigido por Hansi Flick destaca por su rendimiento ofensivo, con Raphinha como uno de los principales protagonistas.",
+      "Por su parte, el Atlético Madrid ocupa la tercera posición a cinco puntos del Real Madrid, mientras que el Real Betis se sitúa en el cuarto puesto que garantiza plaza en la Liga de Campeones."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-20T22:18:55.623Z",
+    "publishedAt": "2026-12-20T22:18:55.623Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c6800ekrn2j1o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-a2b07357c9",
     "slug": "gestos-de-vinicius-en-riazor-y-su-compleja-suplencia-en-el-real-madrid",
     "title": "Gestos de Vinicius en Riazor y su compleja suplencia en el Real Madrid",
@@ -14,7 +76,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T21:41:34.000Z",
     "publishedAt": "2026-12-20T21:41:34.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5230,69 +5292,5 @@
     "importance": 3,
     "editorialVersion": 2,
     "sourceFingerprint": "1c498ec2ef05c3d44b93e6fe"
-  },
-  {
-    "id": "rhm-d01a19365777514155220791",
-    "slug": "marca-com-senala-que-terzic-considera-especial-medirse-al-real-madrid",
-    "status": "published",
-    "featured": false,
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "title": "Marca.com señala que Terzic considera especial medirse al Real Madrid",
-    "summary": "Según publica marca.com en un rumor, Terzic destaca que enfrentarse al Real Madrid es un partido especial y considera que es el momento de ganarles. El técnico también valora la figura de Mourinho y repasa la actualidad de su equipo.",
-    "excerpt": "Según publica marca.com en un rumor, Terzic destaca que enfrentarse al Real Madrid es un partido especial y considera que es el momento de ganarles. El técnico también valora la figura de Mourinho y repasa la actualidad de su equipo.",
-    "paragraphs": [
-      "El medio marca.com recoge declaraciones en las que se apunta a un rumor sobre el próximo enfrentamiento del Athletic frente al Real Madrid en San Mamés. Terzic señala que es un encuentro especial porque significa mucho medirse a los campeones y a los mejores jugadores del mundo.",
-      "El entrenador afirma que han preparado al equipo de la mejor manera posible y que quieren ganar delante de su afición ante un rival muy duro. Asimismo, recuerda las victorias previas logradas ante el Atlético y la Real Sociedad como referencias de que en su campo cualquier cosa es posible.",
-      "Respecto a Mourinho, Terzic comenta que hay que hablar de él como un verdadero campeón y un técnico excepcional. Añade que le respeta muchísimo a nivel personal porque ha sido fantástico con él y destaca su figura como un entrenador que abrió puertas a los jóvenes.",
-      "Por otro lado, el técnico se refiere a la baja de Galarreta, a quien define como un mago en el campo y un tipo humilde al que van a echar de menos. También menciona que buscarán un alto rendimiento tanto en ataque como en defensa para poder superar a cualquier equipo del mundo.",
-      "Finalmente, Terzic recuerda la final de la Liga de Campeones que perdió con el Dortmund frente al Real Madrid como una gran decepción, aunque matiza que no ve el próximo partido como una venganza. El entrenador insiste en la necesidad de recuperar la consistencia y sumar puntos en casa."
-    ],
-    "content": "El medio marca.com recoge declaraciones en las que se apunta a un rumor sobre el próximo enfrentamiento del Athletic frente al Real Madrid en San Mamés. Terzic señala que es un encuentro especial porque significa mucho medirse a los campeones y a los mejores jugadores del mundo.\n\nEl entrenador afirma que han preparado al equipo de la mejor manera posible y que quieren ganar delante de su afición ante un rival muy duro. Asimismo, recuerda las victorias previas logradas ante el Atlético y la Real Sociedad como referencias de que en su campo cualquier cosa es posible.\n\nRespecto a Mourinho, Terzic comenta que hay que hablar de él como un verdadero campeón y un técnico excepcional. Añade que le respeta muchísimo a nivel personal porque ha sido fantástico con él y destaca su figura como un entrenador que abrió puertas a los jóvenes.\n\nPor otro lado, el técnico se refiere a la baja de Galarreta, a quien define como un mago en el campo y un tipo humilde al que van a echar de menos. También menciona que buscarán un alto rendimiento tanto en ataque como en defensa para poder superar a cualquier equipo del mundo.\n\nFinalmente, Terzic recuerda la final de la Liga de Campeones que perdió con el Dortmund frente al Real Madrid como una gran decepción, aunque matiza que no ve el próximo partido como una venganza. El entrenador insiste en la necesidad de recuperar la consistencia y sumar puntos en casa.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/athletic/2026/12/05/terzic-mourinho-sido-fantastico-le-conozco-le-respeto.html",
-    "sourcePublishedAt": "2026-12-05T13:05:57.000Z",
-    "publishedAt": "2026-12-05T13:05:57.000Z",
-    "createdAt": "2026-12-06T23:00:21.261Z",
-    "date": "2026-12-05T13:05:57.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/01/6ae7c0bea2abb.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/01/6ae7c0bea2abb.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "d01a19365777514155220791"
-  },
-  {
-    "id": "editorial-214f1747ba",
-    "slug": "la-montana-rusa-de-eduardo-camavinga-en-su-sexta-temporada-en-el-real-madrid",
-    "title": "La montaña rusa de Eduardo Camavinga en su sexta temporada en el Real Madrid",
-    "summary": "Eduardo Camavinga afronta su sexta temporada en el Real Madrid marcada por los altibajos, once títulos en su palmarés y el reto de encontrar la estabilidad en su rendimiento.",
-    "paragraphs": [
-      "Eduardo Camavinga cumple su sexta temporada como jugador del Real Madrid tras haber cumplido 24 años el pasado 10 de noviembre. En este tiempo, el centrocampista ha conquistado once títulos, entre ellos dos Ligas de Campeones, destacando por su participación clave en las remontadas de la competición europea desde su llegada en el verano de 2021.",
-      "La trayectoria del jugador ha estado llena de momentos explosivos tanto positivos como negativos. Tras una temporada pasada complicada marcada por una lesión de tobillo, una tarjeta roja en Múnich y su ausencia en el Mundial con su selección, Camavinga optó por resetear durante el verano mediante un trabajo enfocado en la disciplina, el gimnasio y la madurez.",
-      "En el tramo actual, arropado por su entrenador, el dorsal 6 del Real Madrid continúa mostrando su capacidad para romper líneas y decidir partidos, como evidenció con su reciente gol en San Sebastián. Camavinga afronta el final de este 2026 con las baterías cargadas y con el objetivo de alcanzar la estabilidad de rendimiento que ha buscado desde su fichaje."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-05T11:10:08.000Z",
-    "publishedAt": "2026-12-05T11:10:08.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/05/montana-rusa-camavinga.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/05/montana-rusa-camavinga.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/03/6b11529d50b12.jpeg"
   }
 ]
