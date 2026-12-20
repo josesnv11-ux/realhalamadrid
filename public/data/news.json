@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-9659a50ce1",
+    "slug": "el-real-madrid-visita-este-domingo-al-casademont-zaragoza-en-la-liga-endesa",
+    "title": "El Real Madrid visita este domingo al Casademont Zaragoza en la Liga Endesa",
+    "summary": "El Real Madrid se enfrenta este domingo al Casademont Zaragoza en el pabellón Príncipe Felipe en un encuentro de la Liga Endesa, con el conjunto blanco liderando las estadísticas anotadoras de las grandes ligas europeas.",
+    "paragraphs": [
+      "El Casademont Zaragoza y el Real Madrid se enfrentan este domingo 20 de diciembre en el Príncipe Felipe, en un encuentro correspondiente a la Liga Endesa. El conjunto aragonés llega al partido tras caer frente al Surne Bilbao Basket por 87-84, en un duelo donde Laurynas Birutis destacó con 21 puntos y 11 rebotes, bien secundado por Justin Jaworski (16 puntos) y Nico Brussino (15 puntos). Los locales buscan la victoria para sumar en su lucha por las plazas de acceso a la Copa del Rey.",
+      "Por su parte, el Real Madrid afronta el choque en un extraordinario momento ofensivo en la competición doméstica tras vencer al Río Breogán por 104-126. El equipo blanco lidera las estadísticas anotadoras de las grandes ligas europeas con una media de 106,58 puntos por partido y ha superado la barrera de los cien puntos en seis ocasiones esta temporada.",
+      "El partido dará comienzo a las 19:00 horas en el Príncipe Felipe. Los aficionados podrán seguir el resultado en directo, las estadísticas y las principales acciones a través de MARCA.com, donde también estarán disponibles la crónica y el resumen con los mejores momentos tras la conclusión del encuentro."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-20T10:41:22.000Z",
+    "publishedAt": "2026-12-20T10:41:22.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/baloncesto/acb/2026/12/20/casademont-zaragoza-real-madrid-horario-ver-hoy-tv-partido-liga-endesa.html",
+    "canonicalUrl": "https://marca.com/baloncesto/acb/2026/12/20/casademont-zaragoza-real-madrid-horario-ver-hoy-tv-partido-liga-endesa.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-336b56c845",
     "slug": "el-real-madrid-regresa-a-riazor-tras-anos-de-ausencia",
     "title": "El Real Madrid regresa a Riazor tras años de ausencia",
@@ -13,7 +44,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T09:36:32.000Z",
     "publishedAt": "2026-12-20T09:36:32.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5262,37 +5293,5 @@
     "importance": 3,
     "editorialVersion": 2,
     "sourceFingerprint": "308ccc5301e14016a6e92e45"
-  },
-  {
-    "id": "editorial-ea17ebf74d",
-    "slug": "el-real-madrid-camina-hacia-el-blindaje-total-de-su-centro-del-campo",
-    "title": "El Real Madrid camina hacia el blindaje total de su centro del campo",
-    "summary": "El club blanco avanza en la renovación de sus centrocampistas clave, con Güler, Tchouaméni, Brahim y Valverde ya blindados, mientras apunta a la ampliación de Bellingham como siguiente paso.",
-    "paragraphs": [
-      "El Real Madrid ha puesto en marcha una operación para blindar a los futbolistas que considera fundamentales para los próximos años, asegurando la continuidad de su centro del campo. Tras las renovaciones ya oficiales de Arda Güler y Aurélien Tchouaméni hasta 2032, y de Brahim Díaz y Fede Valverde hasta 2031, la entidad busca proteger su talento y adelantarse al mercado.",
-      "El siguiente en este proceso es Jude Bellingham, cuya ampliación de contrato hasta 2031 está encaminada, según apunta la información en forma de rumor al no haberse anunciado oficialmente todavía. Su continuidad completaría el blindaje de este grupo de centrocampistas esenciales para el proyecto del club.",
-      "Con estas operaciones, que también incluyen a Courtois, el Real Madrid busca mantener una base de talento joven, dar estabilidad a la medular y evitar tener que reconstruir el equipo o negociar desde una posición de debilidad en el futuro."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-04T22:48:37.000Z",
-    "publishedAt": "2026-12-04T22:48:37.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/04/6b132cc7b0fbb.jpeg"
   }
 ]
