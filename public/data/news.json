@@ -1,5 +1,35 @@
 [
   {
+    "id": "editorial-4c7fc2250f",
+    "slug": "analisis-del-once-y-de-la-primera-parte-del-real-madrid-frente-al-deportivo",
+    "title": "Análisis del once y de la primera parte del Real Madrid frente al Deportivo",
+    "summary": "Repaso de la actuación del Real Madrid en la primera parte de su partido contra el Deportivo, destacando el once inicial planteado por Mourinho, las valoraciones individuales y el desarrollo del encuentro.",
+    "paragraphs": [
+      "El Real Madrid saltó al campo con un once sin sorpresas en el que Rüdiger adelantó a Militão para cubrir la baja de Huijsen, mientras que Tchouaméni y Camavinga se consolidaron como pareja en la medular y Diomande volvió a dejar a Vinicius en el banquillo. El técnico Mourinho introdujo 10 cambios respecto al último once copero frente al Ávila.",
+      "Durante la primera parte, el equipo blanco generó muy poco en ataque y se marchó por delante en el marcador gracias a un gol de penalti anotado por Mbappé, en un encuentro sin el control blanco que se presumía y donde el Deportivo contó con varias llegadas de cierto peligro."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-20T19:01:12.000Z",
+    "publishedAt": "2026-12-20T19:01:12.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-ea8b05759d",
     "slug": "kylian-mbappe-celebra-su-28-cumpleanos-en-una-jornada-marcada-por-las-felicitaci",
     "title": "Kylian Mbappé celebra su 28 cumpleaños en una jornada marcada por las felicitaciones",
@@ -14,7 +44,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T15:31:34.000Z",
     "publishedAt": "2026-12-20T15:31:34.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5262,37 +5292,5 @@
     "importance": 2,
     "editorialVersion": 2,
     "sourceFingerprint": "39cb4f2360a49280b914ce92"
-  },
-  {
-    "id": "rhm-5467b18e15dc7be4a1bf68e1",
-    "slug": "real-madrid-tv-responde-a-deco-tras-sus-palabras-sobre-el-caso-negreira",
-    "status": "published",
-    "featured": false,
-    "category": "LaLiga",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "Real Madrid TV responde a Deco tras sus palabras sobre el caso Negreira",
-    "summary": "Real Madrid TV ha respondido al director deportivo del Barcelona, Deco, según publica Marca. La cadena replicó las ironías del portugués sobre el conocimiento de los jugadores madridistas respecto al exárbitro y los pagos del club azulgrana.",
-    "excerpt": "Real Madrid TV ha respondido al director deportivo del Barcelona, Deco, según publica Marca. La cadena replicó las ironías del portugués sobre el conocimiento de los jugadores madridistas respecto al exárbitro y los pagos del club azulgrana.",
-    "paragraphs": [
-      "Real Madrid TV respondió el viernes a las declaraciones del director deportivo del Barcelona, Deco. El portugués había ironizado previamente en Castelldefels sobre las continuas alusiones del club blanco al caso Negreira.",
-      "Deco declaró que parece que los jugadores van con una cartilla y que algunos no saben ni quién es Negreira. Ante esto, el periodista José Antonio Luque replicó en la programación del canal madridista.",
-      "Luque afirmó que todos los jugadores del Real Madrid saben perfectamente quién es José María Enríquez Negreira. Además, puso el foco en que los pagos al exárbitro los realizó el FC Barcelona, club que le ha pagado a Deco como futbolista y ahora como director deportivo.",
-      "Por otro lado, Jesús Alcaide trasladó la discusión a Bilbao ante la próxima visita del Real Madrid a San Mamés este domingo. Alcaide recordó los cánticos de la afición del Athletic sobre este asunto y la pancarta exhibida en el Santiago Bernabéu.",
-      "El conjunto blanco llega a este compromiso liguero situado a seis puntos del Barcelona de Hansi Flick en la clasificación."
-    ],
-    "content": "Real Madrid TV respondió el viernes a las declaraciones del director deportivo del Barcelona, Deco. El portugués había ironizado previamente en Castelldefels sobre las continuas alusiones del club blanco al caso Negreira.\n\nDeco declaró que parece que los jugadores van con una cartilla y que algunos no saben ni quién es Negreira. Ante esto, el periodista José Antonio Luque replicó en la programación del canal madridista.\n\nLuque afirmó que todos los jugadores del Real Madrid saben perfectamente quién es José María Enríquez Negreira. Además, puso el foco en que los pagos al exárbitro los realizó el FC Barcelona, club que le ha pagado a Deco como futbolista y ahora como director deportivo.\n\nPor otro lado, Jesús Alcaide trasladó la discusión a Bilbao ante la próxima visita del Real Madrid a San Mamés este domingo. Alcaide recordó los cánticos de la afición del Athletic sobre este asunto y la pancarta exhibida en el Santiago Bernabéu.\n\nEl conjunto blanco llega a este compromiso liguero situado a seis puntos del Barcelona de Hansi Flick en la clasificación.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/05/real-madrid-tv-replica-deco-caso-negreira-sobra.html",
-    "sourcePublishedAt": "2026-12-05T07:40:27.000Z",
-    "publishedAt": "2026-12-05T07:40:27.000Z",
-    "createdAt": "2026-12-07T01:37:28.539Z",
-    "date": "2026-12-05T07:40:27.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/hW9C21h4yzMWzVjJX.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/hW9C21h4yzMWzVjJX.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "5467b18e15dc7be4a1bf68e1"
   }
 ]
