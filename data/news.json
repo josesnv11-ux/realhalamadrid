@@ -1,5 +1,66 @@
 [
   {
+    "id": "editorial-336b56c845",
+    "slug": "el-real-madrid-regresa-a-riazor-tras-anos-de-ausencia",
+    "title": "El Real Madrid regresa a Riazor tras años de ausencia",
+    "summary": "El Real Madrid vuelve a jugar en Riazor en LaLiga, recordando antecedentes históricos como el último precedente en 2017 y el primer enfrentamiento en 1941 decidido por Chacho y Juan Acuña.",
+    "paragraphs": [
+      "El Real Madrid regresa a Riazor, un estadio que no pisa en LaLiga desde el 20 de agosto de 2017, cuando ganó 0-3 con goles de Bale, Casemiro y Kroos. Esta noche se reanuda una historia en Riazor que comenzó el 26 de octubre de 1941, en el estreno del Deportivo en Primera, donde el conjunto gallego se impuso por 1-0 con un gol de cabeza de Chacho tras una falta lanzada por Verdín y la actuación bajo palos de Juan Acuña.",
+      "El texto repasa la trayectoria de figuras históricas como Chacho, un goleador de época que rechazó ofertas para seguir en su trabajo como taquígrafo en el Banco Pastor y que posteriormente fichó por el Atlético de Madrid en el verano de 1934 tras no haber acuerdo previo con el Real Madrid. Asimismo, recuerda la figura del legendario portero Juan Acuña, cuatro veces el menos batido de la Liga y internacional con España en el Mundial de Brasil de 1950."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-20T09:36:32.000Z",
+    "publishedAt": "2026-12-20T09:36:32.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/20/acuna-paro-chacho-metio.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/20/acuna-paro-chacho-metio.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-ab9a8cfad7",
+    "slug": "la-nueva-realidad-de-vinicius-en-el-real-madrid-suplencia-casi-segura-en-riazor",
+    "title": "La nueva realidad de Vinicius en el Real Madrid: suplencia casi segura en Riazor",
+    "summary": "Vinicius apunta a la suplencia ante el Deportivo en Riazor, reflejando su pérdida de la condición de indiscutible en el once de Mourinho debido a un desplome en su nivel de juego y al empuje de compañeros como Diomande y Güler.",
+    "paragraphs": [
+      "Vinicius será suplente en Riazor casi con toda seguridad para cerrar el año ante el Deportivo, tras los indicios mostrados por Mourinho en el partido de Copa. Esta previsible suplencia es el reflejo de la nueva realidad del brasileño, quien ha perdido su condición de 'titularísimo' y ya no forma parte del once de gala del técnico.",
+      "Las últimas tres semanas han confirmado este cambio debido a un desplome en su nivel de juego y al empuje de jugadores como Diomande y Güler. A diferencia de otros compañeros como Courtois, Valverde, Cucurella, Konaté, Bellingham y Mbappé, que se quedaron descansando en Valdebebas, Vinicius lideró al equipo en el encuentro copero y no entró en el estratégico reparto de minutos pensado para Riazor.",
+      "El once inicial para el partido contra el Deportivo apunta a estar formado por los seis jugadores que se quedaron en Madrid, junto a Güler, Camavinga, Diomande, Rüdiger y Tchouaméni. Salvo un contratiempo de última hora o imprevistos como bajas y sanciones anteriores que le abrieron hueco temporalmente en las últimas semanas, Vinicius tiene las puertas del once cerradas en este momento."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-20T09:33:36.000Z",
+    "publishedAt": "2026-12-20T09:33:36.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-99acf7437e",
     "slug": "el-contraste-del-real-madrid-pleno-en-la-champions-league-y-con-altibajos-en-la-",
     "title": "El contraste del Real Madrid: pleno en la Champions League y con altibajos en La Liga",
@@ -15,7 +76,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T07:45:20.230Z",
     "publishedAt": "2026-12-20T07:45:20.230Z",
     "sourceName": "BBC Sport",
@@ -5231,68 +5292,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/04/6b132cc7b0fbb.jpeg"
-  },
-  {
-    "id": "editorial-baa63b43d7",
-    "slug": "deco-repasa-la-actualidad-del-mercado-y-valora-la-lucha-por-laliga",
-    "title": "Deco repasa la actualidad del mercado y valora la lucha por LaLiga",
-    "summary": "El director deportivo aborda la situación de fichajes, la pelea por el campeonato y la actualidad de la plantilla.",
-    "paragraphs": [
-      "Deco ha participado en un acto en el que ha abordado la actualidad de su club, refiriéndose a cuestiones como el mercado de fichajes, la situación de la plantilla y la marcha de LaLiga.",
-      "Respecto a posibles incorporaciones, señaló que no habrá fichajes si no se marcha nadie debido a la situación de las fichas y el fair play, incidiendo en que están centrados en recuperar jugadores.",
-      "Asimismo, al ser cuestionado por la competición doméstica, advirtió que el Real Madrid volverá a apretar y recordó que la liga no se gana en Navidad."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-04T18:39:10.000Z",
-    "publishedAt": "2026-12-04T18:39:10.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/barcelona/2026/12/04/deco-gatos-mourinho-estan.html",
-    "canonicalUrl": "https://marca.com/futbol/barcelona/2026/12/04/deco-gatos-mourinho-estan.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/09/19/6aae90a5d4a82.jpeg"
-  },
-  {
-    "id": "rhm-bd954823cd32baa724eb9416",
-    "slug": "tebas-arremete-contra-el-real-madrid-y-senala-un-estilo-de-victimismo-in",
-    "status": "published",
-    "featured": false,
-    "category": "Champions League",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "Tebas arremete contra el Real Madrid y señala un estilo de victimismo institucional",
-    "summary": "Según publica Marca, el presidente de LaLiga, Javier Tebas, criticó durante un acto en Málaga la línea editorial de Real Madrid Televisión y el discurso del club blanco, al que acusó de fomentar un estilo de victimismo y egocentrismo.",
-    "excerpt": "Según publica Marca, el presidente de LaLiga, Javier Tebas, criticó durante un acto en Málaga la línea editorial de Real Madrid Televisión y el discurso del club blanco, al que acusó de fomentar un estilo de victimismo y egocentrismo.",
-    "paragraphs": [
-      "El presidente de LaLiga, Javier Tebas, intervino en un coloquio organizado por la Asociación de Periodistas Deportivos de Málaga (APDM), donde centró parte de sus críticas en el Real Madrid y su presidente, Florentino Pérez. Durante el acto, presentado por Rafa Alcaraz, el dirigente abordó la tensión existente entre la patronal y la entidad madridista.",
-      "Tebas cuestionó las constantes quejas del club blanco sobre el arbitraje y criticó frontalmente la línea editorial de Real Madrid Televisión. Según declaró, desde la institución se ha creado un estilo basado en el victimismo y el egocentrismo.",
-      "El presidente de LaLiga lamentó que la junta directiva de un club como el Real Madrid llegue a afirmar que la competición está corrupta y adulterada. Para el dirigente, este tipo de declaraciones supera los límites aceptables de crispación en el fútbol profesional.",
-      "En el mismo coloquio, Tebas ironizó sobre las opciones de Florentino Pérez para ocupar el puesto de vicepresidente primero de LaLiga tras la dimisión de Jesús Gil Marín, afirmando que no obtendría más de dos o tres votos."
-    ],
-    "content": "El presidente de LaLiga, Javier Tebas, intervino en un coloquio organizado por la Asociación de Periodistas Deportivos de Málaga (APDM), donde centró parte de sus críticas en el Real Madrid y su presidente, Florentino Pérez. Durante el acto, presentado por Rafa Alcaraz, el dirigente abordó la tensión existente entre la patronal y la entidad madridista.\n\nTebas cuestionó las constantes quejas del club blanco sobre el arbitraje y criticó frontalmente la línea editorial de Real Madrid Televisión. Según declaró, desde la institución se ha creado un estilo basado en el victimismo y el egocentrismo.\n\nEl presidente de LaLiga lamentó que la junta directiva de un club como el Real Madrid llegue a afirmar que la competición está corrupta y adulterada. Para el dirigente, este tipo de declaraciones supera los límites aceptables de crispación en el fútbol profesional.\n\nEn el mismo coloquio, Tebas ironizó sobre las opciones de Florentino Pérez para ocupar el puesto de vicepresidente primero de LaLiga tras la dimisión de Jesús Gil Marín, afirmando que no obtendría más de dos o tres votos.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/primera-division/2026/12/04/tebas-real-madrid-creado-estilo-victimismo-egocentrismo.html",
-    "sourcePublishedAt": "2026-12-04T14:21:54.000Z",
-    "publishedAt": "2026-12-04T14:21:54.000Z",
-    "createdAt": "2026-12-07T02:45:40.034Z",
-    "date": "2026-12-04T14:21:54.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/04/6b12cb4f65621.png",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/04/6b12cb4f65621.png",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "bd954823cd32baa724eb9416"
   }
 ]
