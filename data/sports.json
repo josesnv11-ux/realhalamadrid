@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T21:25:00.676Z",
+  "updatedAt": "2026-12-20T21:58:39.362Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-20T21:25:00.676Z",
+      "updatedAt": "2026-12-20T21:58:39.362Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-20T21:25:00.676Z"
+        "retrievedAt": "2026-12-20T21:58:39.362Z"
       },
       "standings": [
         {
@@ -43,9 +43,9 @@
           "won": 14,
           "drawn": 1,
           "lost": 3,
-          "goalsFor": 45,
+          "goalsFor": 47,
           "goalsAgainst": 14,
-          "goalDifference": 31,
+          "goalDifference": 33,
           "points": 43,
           "form": ""
         },
@@ -220,8 +220,8 @@
           "drawn": 7,
           "lost": 6,
           "goalsFor": 20,
-          "goalsAgainst": 25,
-          "goalDifference": -5,
+          "goalsAgainst": 27,
+          "goalDifference": -7,
           "points": 19,
           "form": ""
         },
@@ -339,6 +339,23 @@
         }
       ],
       "recentResults": [
+        {
+          "id": "564796",
+          "utcDate": "2026-12-20T20:00:00Z",
+          "competition": "Primera Division",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "venue": "",
+          "status": "FINISHED",
+          "completed": true,
+          "homeTeam": "RC Deportivo La Coruña",
+          "awayTeam": "Real Madrid CF",
+          "homeCrest": "https://crests.football-data.org/560.png",
+          "awayCrest": "https://crests.football-data.org/86.png",
+          "homeScore": 0,
+          "awayScore": 3,
+          "sourceUrl": "https://www.football-data.org/"
+        },
         {
           "id": "564790",
           "utcDate": "2026-12-20T17:30:00Z",
@@ -830,23 +847,6 @@
           "awayCrest": "https://crests.football-data.org/80.png",
           "homeScore": 2,
           "awayScore": 2,
-          "sourceUrl": "https://www.football-data.org/"
-        },
-        {
-          "id": "564857",
-          "utcDate": "2026-12-02T20:30:00Z",
-          "competition": "Primera Division",
-          "matchday": 23,
-          "stage": "REGULAR_SEASON",
-          "venue": "",
-          "status": "FINISHED",
-          "completed": true,
-          "homeTeam": "FC Barcelona",
-          "awayTeam": "Club Atlético de Madrid",
-          "homeCrest": "https://crests.football-data.org/81.png",
-          "awayCrest": "https://crests.football-data.org/78.png",
-          "homeScore": 2,
-          "awayScore": 1,
           "sourceUrl": "https://www.football-data.org/"
         }
       ],
@@ -1372,12 +1372,29 @@
         "won": 14,
         "drawn": 1,
         "lost": 3,
-        "goalsFor": 45,
+        "goalsFor": 47,
         "goalsAgainst": 14,
-        "goalDifference": 31,
+        "goalDifference": 33,
         "points": 43,
         "form": "",
         "recentResults": [
+          {
+            "id": "564796",
+            "utcDate": "2026-12-20T20:00:00Z",
+            "competition": "Primera Division",
+            "matchday": 17,
+            "stage": "REGULAR_SEASON",
+            "venue": "",
+            "status": "FINISHED",
+            "completed": true,
+            "homeTeam": "RC Deportivo La Coruña",
+            "awayTeam": "Real Madrid CF",
+            "homeCrest": "https://crests.football-data.org/560.png",
+            "awayCrest": "https://crests.football-data.org/86.png",
+            "homeScore": 0,
+            "awayScore": 3,
+            "sourceUrl": "https://www.football-data.org/"
+          },
           {
             "id": "564780",
             "utcDate": "2026-12-13T20:00:00Z",
@@ -1434,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T21:25:00.676Z",
+        "attemptedAt": "2026-12-20T21:58:39.362Z",
         "errors": []
       }
     },
@@ -1446,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-20T21:25:00.676Z",
+      "updatedAt": "2026-12-20T21:58:39.362Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-20T21:25:00.676Z"
+        "retrievedAt": "2026-12-20T21:58:39.362Z"
       },
       "standings": [
         {
@@ -3109,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T21:25:00.676Z",
+        "attemptedAt": "2026-12-20T21:58:39.362Z",
         "errors": []
       }
     },
@@ -3121,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-20T21:25:00.676Z",
+      "updatedAt": "2026-12-20T21:58:39.362Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-20T21:25:00.676Z"
+        "retrievedAt": "2026-12-20T21:58:39.362Z"
       },
       "standings": [
         {
@@ -3953,7 +3970,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T21:25:00.676Z",
+        "attemptedAt": "2026-12-20T21:58:39.362Z",
         "errors": []
       }
     },
@@ -3965,11 +3982,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-20T21:25:00.676Z",
+      "updatedAt": "2026-12-20T21:58:39.362Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-20T21:25:00.676Z"
+        "retrievedAt": "2026-12-20T21:58:39.362Z"
       },
       "standings": [
         {
@@ -4456,19 +4473,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T21:25:00.676Z",
+        "attemptedAt": "2026-12-20T21:58:39.362Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-20T21:25:00.676Z",
+      "updatedAt": "2026-12-20T21:58:39.362Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-20T21:25:00.676Z"
+        "retrievedAt": "2026-12-20T21:58:39.362Z"
       },
       "players": [
         {
@@ -4479,7 +4496,7 @@
           "nationality": "Belgium",
           "age": "",
           "dateOfBirth": "1992-05-11",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois"
         },
@@ -4491,7 +4508,7 @@
           "nationality": "Ukraine",
           "age": "",
           "dateOfBirth": "1999-02-11",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin"
         },
@@ -4503,7 +4520,7 @@
           "nationality": "España",
           "age": 23,
           "dateOfBirth": "2003-02-13T08:00Z",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario"
         },
@@ -4515,7 +4532,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao",
           "sourceId": "realmadrid-official"
         },
@@ -4527,7 +4544,7 @@
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "2005-04-14",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen"
         },
@@ -4539,7 +4556,7 @@
           "nationality": "England",
           "age": "",
           "dateOfBirth": "1998-10-07",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold"
         },
@@ -4551,7 +4568,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "1999-05-25",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate"
         },
@@ -4563,7 +4580,7 @@
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "1998-07-22",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta"
         },
@@ -4575,7 +4592,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras",
           "sourceId": "realmadrid-official"
         },
@@ -4587,7 +4604,7 @@
           "nationality": "Germany",
           "age": "",
           "dateOfBirth": "1993-03-03",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger"
         },
@@ -4599,7 +4616,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy",
           "sourceId": "realmadrid-official"
         },
@@ -4611,7 +4628,7 @@
           "nationality": "Netherlands",
           "age": "",
           "dateOfBirth": "1996-04-18",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries"
         },
@@ -4623,7 +4640,7 @@
           "nationality": "England",
           "age": "",
           "dateOfBirth": "2003-06-29",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham"
         },
@@ -4635,7 +4652,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "2002-11-10",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga"
         },
@@ -4647,7 +4664,7 @@
           "nationality": "Uruguay",
           "age": "",
           "dateOfBirth": "1998-07-22",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta"
         },
@@ -4659,7 +4676,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "2000-01-27",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni"
         },
@@ -4671,7 +4688,7 @@
           "nationality": "Turkey",
           "age": "",
           "dateOfBirth": "2005-02-25",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler"
         },
@@ -4683,7 +4700,7 @@
           "nationality": "Portugal",
           "age": "",
           "dateOfBirth": "1994-08-10",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva"
         },
@@ -4695,7 +4712,7 @@
           "nationality": "Spain",
           "age": "",
           "dateOfBirth": "2007-08-03",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/THIAGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thiago-pitarch-pinar"
         },
@@ -4707,7 +4724,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior",
           "sourceId": "realmadrid-official"
         },
@@ -4719,7 +4736,7 @@
           "nationality": "Brazil",
           "age": "",
           "dateOfBirth": "2006-07-21",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa"
         },
@@ -4731,7 +4748,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "1998-12-20",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe"
         },
@@ -4743,7 +4760,7 @@
           "nationality": "Brazil",
           "age": "",
           "dateOfBirth": "2001-01-09",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes"
         },
@@ -4755,7 +4772,7 @@
           "nationality": "",
           "age": null,
           "dateOfBirth": "",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi",
           "sourceId": "realmadrid-official"
         },
@@ -4767,7 +4784,7 @@
           "nationality": "France",
           "age": "",
           "dateOfBirth": "1999-05-25",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz"
         },
@@ -4779,19 +4796,19 @@
           "nationality": "Ivory Coast",
           "age": "",
           "dateOfBirth": "2006-11-14",
-          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Mobile$&fit=wrap&wid=288&hei=384",
+          "photo": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
           "sourceId": "realmadrid-official",
           "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande"
         }
       ]
     },
     "women": {
-      "updatedAt": "2026-12-20T21:25:00.676Z",
+      "updatedAt": "2026-12-20T21:58:39.362Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-20T21:25:00.676Z"
+        "retrievedAt": "2026-12-20T21:58:39.362Z"
       },
       "players": [
         {
@@ -5087,7 +5104,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-20T21:25:00.676Z",
+    "attemptedAt": "2026-12-20T21:58:39.362Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5101,7 +5118,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-20T21:25:00.676Z"
+    "retrievedAt": "2026-12-20T21:58:39.362Z"
   },
   "standings": [
     {
@@ -5130,9 +5147,9 @@
       "won": 14,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": 45,
+      "goalsFor": 47,
       "goalsAgainst": 14,
-      "goalDifference": 31,
+      "goalDifference": 33,
       "points": 43,
       "form": ""
     },
@@ -5307,8 +5324,8 @@
       "drawn": 7,
       "lost": 6,
       "goalsFor": 20,
-      "goalsAgainst": 25,
-      "goalDifference": -5,
+      "goalsAgainst": 27,
+      "goalDifference": -7,
       "points": 19,
       "form": ""
     },
@@ -5426,6 +5443,23 @@
     }
   ],
   "recentResults": [
+    {
+      "id": "564796",
+      "utcDate": "2026-12-20T20:00:00Z",
+      "competition": "Primera Division",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "venue": "",
+      "status": "FINISHED",
+      "completed": true,
+      "homeTeam": "RC Deportivo La Coruña",
+      "awayTeam": "Real Madrid CF",
+      "homeCrest": "https://crests.football-data.org/560.png",
+      "awayCrest": "https://crests.football-data.org/86.png",
+      "homeScore": 0,
+      "awayScore": 3,
+      "sourceUrl": "https://www.football-data.org/"
+    },
     {
       "id": "564790",
       "utcDate": "2026-12-20T17:30:00Z",
@@ -5917,23 +5951,6 @@
       "awayCrest": "https://crests.football-data.org/80.png",
       "homeScore": 2,
       "awayScore": 2,
-      "sourceUrl": "https://www.football-data.org/"
-    },
-    {
-      "id": "564857",
-      "utcDate": "2026-12-02T20:30:00Z",
-      "competition": "Primera Division",
-      "matchday": 23,
-      "stage": "REGULAR_SEASON",
-      "venue": "",
-      "status": "FINISHED",
-      "completed": true,
-      "homeTeam": "FC Barcelona",
-      "awayTeam": "Club Atlético de Madrid",
-      "homeCrest": "https://crests.football-data.org/81.png",
-      "awayCrest": "https://crests.football-data.org/78.png",
-      "homeScore": 2,
-      "awayScore": 1,
       "sourceUrl": "https://www.football-data.org/"
     }
   ],
@@ -6459,12 +6476,29 @@
     "won": 14,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 45,
+    "goalsFor": 47,
     "goalsAgainst": 14,
-    "goalDifference": 31,
+    "goalDifference": 33,
     "points": 43,
     "form": "",
     "recentResults": [
+      {
+        "id": "564796",
+        "utcDate": "2026-12-20T20:00:00Z",
+        "competition": "Primera Division",
+        "matchday": 17,
+        "stage": "REGULAR_SEASON",
+        "venue": "",
+        "status": "FINISHED",
+        "completed": true,
+        "homeTeam": "RC Deportivo La Coruña",
+        "awayTeam": "Real Madrid CF",
+        "homeCrest": "https://crests.football-data.org/560.png",
+        "awayCrest": "https://crests.football-data.org/86.png",
+        "homeScore": 0,
+        "awayScore": 3,
+        "sourceUrl": "https://www.football-data.org/"
+      },
       {
         "id": "564780",
         "utcDate": "2026-12-13T20:00:00Z",
