@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-a2b07357c9",
+    "slug": "gestos-de-vinicius-en-riazor-y-su-compleja-suplencia-en-el-real-madrid",
+    "title": "Gestos de Vinicius en Riazor y su compleja suplencia en el Real Madrid",
+    "summary": "Durante el partido en Riazor, Vinicius respondió a las provocaciones de la grada y mostró desaprobación hacia Chendo, en medio de su suplencia y un momento complicado en el equipo.",
+    "paragraphs": [
+      "En el partido donde el Real Madrid se impuso con un segundo gol de Mbappé, Mourinho mandó a calentar a varios jugadores, entre ellos a Vinicius. Desde la grada de Riazor, aficionados provocaron al brasileño llamándole suplente. Vini miró el marcador y realizó un gesto de lloros con las manos hacia los ojos.",
+      "Posteriormente, el delegado del equipo, Chendo, se acercó a Vinicius para pedirle que no entrara en las provocaciones. El jugador mostró desaprobación con gestos y palabras, indicándole que volviera a su zona, antes de meterse en el banquillo con el resto del grupo, donde permaneció casi siempre con rostro serio.",
+      "La suplencia de Vinicius en Riazor confirma que atraviesa su momento más complicado en el Madrid, sumado a su tiempo de adaptación, dejando atrás su estatus de intocable. Por su parte, Mourinho insiste en que cuenta con él, que no hay caso, y destacó en ocasiones anteriores la madurez y tranquilidad del jugador, pidiendo a los medios que le dejaran en paz, aunque en Riazor la situación fue distinta."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-20T21:41:34.000Z",
+    "publishedAt": "2026-12-20T21:41:34.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/20/desplante-vinicius-chendo.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/20/desplante-vinicius-chendo.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-4c7fc2250f",
     "slug": "analisis-del-once-y-de-la-primera-parte-del-real-madrid-frente-al-deportivo",
     "title": "Análisis del once y de la primera parte del Real Madrid frente al Deportivo",
@@ -13,7 +44,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T19:01:12.000Z",
     "publishedAt": "2026-12-20T19:01:12.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5262,36 +5293,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/03/6b11529d50b12.jpeg"
-  },
-  {
-    "id": "rhm-39cb4f2360a49280b914ce92",
-    "slug": "marca-publica-que-la-euipo-rechaza-la-oposicion-de-la-sociedad-de-bellin",
-    "status": "published",
-    "featured": false,
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "title": "Marca publica que la EUIPO rechaza la oposición de la sociedad de Bellingham sobre su nombre de pila",
-    "summary": "Según publica Marca, la Oficina de Propiedad Intelectual de la Unión Europea ha rechazado la oposición de la sociedad del jugador del Real Madrid, Jude Bellingham, contra el registro de una marca que usa su nombre de pila.",
-    "excerpt": "Según publica Marca, la Oficina de Propiedad Intelectual de la Unión Europea ha rechazado la oposición de la sociedad del jugador del Real Madrid, Jude Bellingham, contra el registro de una marca que usa su nombre de pila.",
-    "paragraphs": [
-      "La Oficina de Propiedad Intelectual de la Unión Europea ha desestimado la oposición presentada por Bello&Bello Ltd., la sociedad que gestiona los intereses comerciales del centrocampista del Real Madrid Jude Bellingham.",
-      "La resolución, emitida el pasado 25 de noviembre y difundida por el medio Marca, permite que continúe la tramitación de una solicitud que utiliza el nombre de pila 'Jude' para determinados bolsos, calzado y accesorios.",
-      "La EUIPO considera que compartir únicamente el nombre 'Jude' no genera un riesgo de confusión con la marca del futbolista inglés, ya que el público tiende a otorgar mayor capacidad distintiva al apellido 'Bellingham'.",
-      "La sociedad del jugador dispone de un plazo de dos meses desde la notificación para presentar un recurso ante las Salas de Recurso de la EUIPO y demostrar la vinculación comercial exclusiva del nombre."
-    ],
-    "content": "La Oficina de Propiedad Intelectual de la Unión Europea ha desestimado la oposición presentada por Bello&Bello Ltd., la sociedad que gestiona los intereses comerciales del centrocampista del Real Madrid Jude Bellingham.\n\nLa resolución, emitida el pasado 25 de noviembre y difundida por el medio Marca, permite que continúe la tramitación de una solicitud que utiliza el nombre de pila 'Jude' para determinados bolsos, calzado y accesorios.\n\nLa EUIPO considera que compartir únicamente el nombre 'Jude' no genera un riesgo de confusión con la marca del futbolista inglés, ya que el público tiende a otorgar mayor capacidad distintiva al apellido 'Bellingham'.\n\nLa sociedad del jugador dispone de un plazo de dos meses desde la notificación para presentar un recurso ante las Salas de Recurso de la EUIPO y demostrar la vinculación comercial exclusiva del nombre.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/05/bellingham-batalla-jude-negocio-nombre-le-pertenece-exclusiva.html",
-    "sourcePublishedAt": "2026-12-05T10:02:06.000Z",
-    "publishedAt": "2026-12-05T10:02:06.000Z",
-    "createdAt": "2026-12-06T23:00:21.261Z",
-    "date": "2026-12-05T10:02:06.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/hWIfo1h4_7l2QbuQG.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/hWIfo1h4_7l2QbuQG.jpeg",
-    "importance": 2,
-    "editorialVersion": 2,
-    "sourceFingerprint": "39cb4f2360a49280b914ce92"
   }
 ]
