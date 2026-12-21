@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T23:51:31.511Z",
+  "updatedAt": "2026-12-21T01:45:06.108Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-20T23:51:31.511Z",
+      "updatedAt": "2026-12-21T01:45:06.108Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-20T23:51:31.511Z"
+        "retrievedAt": "2026-12-21T01:45:06.108Z"
       },
       "standings": [
         {
@@ -1451,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T23:51:31.511Z",
+        "attemptedAt": "2026-12-21T01:45:06.108Z",
         "errors": []
       }
     },
@@ -1463,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-20T23:51:31.511Z",
+      "updatedAt": "2026-12-21T01:45:06.108Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-20T23:51:31.511Z"
+        "retrievedAt": "2026-12-21T01:45:06.108Z"
       },
       "standings": [
         {
@@ -3126,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T23:51:31.511Z",
+        "attemptedAt": "2026-12-21T01:45:06.108Z",
         "errors": []
       }
     },
@@ -3138,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-20T23:51:31.511Z",
+      "updatedAt": "2026-12-21T01:45:06.108Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-20T23:51:31.511Z"
+        "retrievedAt": "2026-12-21T01:45:06.108Z"
       },
       "standings": [
         {
@@ -3970,7 +3970,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T23:51:31.511Z",
+        "attemptedAt": "2026-12-21T01:45:06.108Z",
         "errors": []
       }
     },
@@ -3982,11 +3982,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-20T23:51:31.511Z",
+      "updatedAt": "2026-12-21T01:45:06.108Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-20T23:51:31.511Z"
+        "retrievedAt": "2026-12-21T01:45:06.108Z"
       },
       "standings": [
         {
@@ -4433,7 +4433,144 @@
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401916972/barcelona-bayern-munich"
         }
       ],
-      "upcomingMatches": [],
+      "upcomingMatches": [
+        {
+          "id": "cmxv5ht7c53fam407zjywngpx",
+          "utcDate": "2027-02-03T17:45:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Paris FC W",
+          "awayTeam": "Juventus FC W",
+          "homeCrest": "https://media.goal-api.com/badges/310_paris-fc-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/44_juventus-fc-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5ht8253fcm407fzwcazbl",
+          "utcDate": "2027-02-03T20:00:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "SL Benfica W",
+          "awayTeam": "Manchester City W",
+          "homeCrest": "https://media.goal-api.com/badges/49_sl-benfica-w.jpg",
+          "awayCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5htlq53hem4078v0y9o43",
+          "utcDate": "2027-02-04T17:45:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Roma W",
+          "awayTeam": "Real Madrid W",
+          "homeCrest": "https://media.goal-api.com/badges/331_roma-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/486_real-madrid-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5hto253hgm407059mkhsj",
+          "utcDate": "2027-02-04T20:00:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "PSG W",
+          "awayTeam": "Arsenal FC W",
+          "homeCrest": "https://media.goal-api.com/badges/29_psg-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/11085_arsenal-fc-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5ibev55lem407pguc88gs",
+          "utcDate": "2027-02-10T17:45:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Manchester City W",
+          "awayTeam": "SL Benfica W",
+          "homeCrest": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+          "awayCrest": "https://media.goal-api.com/badges/49_sl-benfica-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5ibt555nvm40754frdb2o",
+          "utcDate": "2027-02-10T20:00:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Juventus FC W",
+          "awayTeam": "Paris FC W",
+          "homeCrest": "https://media.goal-api.com/badges/44_juventus-fc-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/310_paris-fc-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5ica355ppm407u708eb02",
+          "utcDate": "2027-02-11T17:45:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Real Madrid W",
+          "awayTeam": "Roma W",
+          "homeCrest": "https://media.goal-api.com/badges/486_real-madrid-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/331_roma-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        },
+        {
+          "id": "cmxv5iccm55psm407ulfvahpz",
+          "utcDate": "2027-02-11T20:00:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Arsenal FC W",
+          "awayTeam": "PSG W",
+          "homeCrest": "https://media.goal-api.com/badges/11085_arsenal-fc-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/29_psg-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        }
+      ],
       "realMadrid": {
         "position": 5,
         "teamId": "cmr7benar0y73rx063ulywkqt",
@@ -4468,24 +4605,40 @@
             "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401916973/real-madrid-roma"
           }
         ],
-        "nextMatch": null
+        "nextMatch": {
+          "id": "cmxv5htlq53hem4078v0y9o43",
+          "utcDate": "2027-02-04T17:45:00.000Z",
+          "competition": "Champions femenina",
+          "matchday": null,
+          "stage": "",
+          "venue": "",
+          "status": "SCHEDULED",
+          "completed": false,
+          "homeTeam": "Roma W",
+          "awayTeam": "Real Madrid W",
+          "homeCrest": "https://media.goal-api.com/badges/331_roma-w.jpg",
+          "awayCrest": "https://media.goal-api.com/badges/486_real-madrid-w.jpg",
+          "homeScore": null,
+          "awayScore": null,
+          "sourceUrl": "https://goal-api.com/"
+        }
       },
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-20T23:51:31.511Z",
+        "attemptedAt": "2026-12-21T01:45:06.108Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-20T23:51:31.511Z",
+      "updatedAt": "2026-12-21T01:45:06.108Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-20T23:51:31.511Z"
+        "retrievedAt": "2026-12-21T01:45:06.108Z"
       },
       "players": [
         {
@@ -4803,12 +4956,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-20T23:51:31.511Z",
+      "updatedAt": "2026-12-21T01:45:06.108Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-20T23:51:31.511Z"
+        "retrievedAt": "2026-12-21T01:45:06.108Z"
       },
       "players": [
         {
@@ -5104,7 +5257,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-20T23:51:31.511Z",
+    "attemptedAt": "2026-12-21T01:45:06.108Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5118,7 +5271,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-20T23:51:31.511Z"
+    "retrievedAt": "2026-12-21T01:45:06.108Z"
   },
   "standings": [
     {
