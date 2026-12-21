@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-a318c1d2bb",
+    "slug": "valdano-y-mourinho-analizan-el-nuevo-estatus-y-la-suplencia-de-vinicius-en-el-re",
+    "title": "Valdano y Mourinho analizan el nuevo estatus y la suplencia de Vinicius en el Real Madrid",
+    "summary": "Jorge Valdano y Jose Mourinho valoran la situación actual de Vinicius en el equipo blanco tras su suplencia en el partido contra el Deportivo en Riazor.",
+    "paragraphs": [
+      "Jorge Valdano, exjugador y exentrenador del Real Madrid, analizó en 'Movistar Plus Deportes' la situación que atraviesa Vinicius tras comenzar desde el banquillo en la victoria por 0-3 del Real Madrid ante el Deportivo en Riazor, encuentro en el que entró al campo en el minuto 81 en sustitución de Arda Güler.",
+      "En el programa 'La Casa del Fútbol', Valdano señaló que \"ha cambiado el estatus de Vinicius y debe ser muy difícil para el entrenador (Jose Mourinho) tratarlo con el jugador\". Además, añadió que lo que está haciendo el brasileño \"es una promesa de futuro\" y que cuando lleguen los partidos más exigentes estará en las mejores condiciones.",
+      "Por su parte, Jose Mourinho explicó tras el encuentro que dejar a Vinicius en el banquillo fue \"una decisión extraordinariamente difícil\" y que le duele el corazón al hacerlo. El técnico portugués también destacó el potencial ofensivo de la plantilla y denunció que al delantero brasileño \"le pegan de un modo no natural\", valorando la actuación arbitral para calmar la situación."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-21T05:09:58.000Z",
+    "publishedAt": "2026-12-21T05:09:58.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/21/valdano-revisa-nuevo-estatus-vinicus-madrid-dificultad-mourinho-legislarlo.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/21/valdano-revisa-nuevo-estatus-vinicus-madrid-dificultad-mourinho-legislarlo.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-964325550c",
     "slug": "mourinho-senala-errores-arbitrales-y-repasa-la-actualidad-del-real-madrid",
     "title": "Mourinho señala errores arbitrales y repasa la actualidad del Real Madrid",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-20T22:29:53.000Z",
     "publishedAt": "2026-12-20T22:29:53.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5262,37 +5293,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/07/6aef88d652ede.jpeg"
-  },
-  {
-    "id": "rhm-1c498ec2ef05c3d44b93e6fe",
-    "slug": "marca-com-apunta-a-un-nuevo-cruce-de-declaraciones-entre-jose-mourinho-y",
-    "status": "published",
-    "featured": false,
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "title": "Marca.com apunta a un nuevo cruce de declaraciones entre José Mourinho y Deco",
-    "summary": "Según publica marca.com, el técnico del Real Madrid, José Mourinho, respondió al director deportivo del Barça, Deco, afirmando que está feliz por su trabajo y por el que hacen otros por él. La información llega antes de visitar al Athletic en San Mamés.",
-    "excerpt": "Según publica marca.com, el técnico del Real Madrid, José Mourinho, respondió al director deportivo del Barça, Deco, afirmando que está feliz por su trabajo y por el que hacen otros por él. La información llega antes de visitar al Athletic en San Mamés.",
-    "paragraphs": [
-      "Según marca.com, el entrenador del Real Madrid ofreció una rueda de prensa previa al desplazamiento del equipo a Bilbao para enfrentarse este sábado al Athletic en San Mamés.",
-      "En su intervención, y siempre de acuerdo con la citada fuente, el técnico respondió a las recientes declaraciones del director deportivo del Barcelona, Deco, sobre el caso Negreira.",
-      "Mourinho ironizó, según marca.com, señalando que el directivo azulgrana está muy feliz por su labor en la dirección deportiva y por el trabajo que no hace él pero que alguien hace por él.",
-      "El entrenador madridista también recurrió a un dicho portugués sobre gatos escondidos para ilustrar que hay realidades que no se pueden ocultar, según la información difundida.",
-      "Finalmente, el técnico abordó cuestiones puramente deportivas de la plantilla, manifestando su deseo de no sufrir bajas en el mercado invernal y repasando el próximo compromiso liguero."
-    ],
-    "content": "Según marca.com, el entrenador del Real Madrid ofreció una rueda de prensa previa al desplazamiento del equipo a Bilbao para enfrentarse este sábado al Athletic en San Mamés.\n\nEn su intervención, y siempre de acuerdo con la citada fuente, el técnico respondió a las recientes declaraciones del director deportivo del Barcelona, Deco, sobre el caso Negreira.\n\nMourinho ironizó, según marca.com, señalando que el directivo azulgrana está muy feliz por su labor en la dirección deportiva y por el trabajo que no hace él pero que alguien hace por él.\n\nEl entrenador madridista también recurrió a un dicho portugués sobre gatos escondidos para ilustrar que hay realidades que no se pueden ocultar, según la información difundida.\n\nFinalmente, el técnico abordó cuestiones puramente deportivas de la plantilla, manifestando su deseo de no sufrir bajas en el mercado invernal y repasando el próximo compromiso liguero.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/05/mourinho-deco-feliz-trabajo-bien-alguien.html",
-    "sourcePublishedAt": "2026-12-05T14:59:40.000Z",
-    "publishedAt": "2026-12-05T14:59:40.000Z",
-    "createdAt": "2026-12-06T22:02:27.063Z",
-    "date": "2026-12-05T14:59:40.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/g1h52qAZdclht.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/g1h52qAZdclht.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "1c498ec2ef05c3d44b93e6fe"
   }
 ]
