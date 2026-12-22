@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-6efe801647",
+    "slug": "vinicius-jr-a-veces-me-canso-pero-estoy-aqui-para-defender-a-mi-familia-y-a-todo",
+    "title": "Vinicius Jr.: \"A veces me canso, pero estoy aquí para defender a mi familia y a todos los que sufren como yo\"",
+    "summary": "El delantero brasileño del Real Madrid repasa en una entrevista su faceta más personal, la gestión de la fama desde los 16 años, la presión en la elite y su firme postura contra el racismo.",
+    "paragraphs": [
+      "En una entrevista concedida a ABtalks, el jugador del Real Madrid Vinicius Jr. se ha sincerado sobre su vida personal, su relación con la fama y los momentos difíciles que ha atravesado a lo largo de su carrera. Al ser preguntado si alguna vez se cansa de ser Vini, el brasileño respondió: \"Sí. A veces, sí. Pero estoy aquí para defender a mi familia y a todos los que sufren como yo. Me he convertido en una cara visible contra el racismo junto a muchos otros\".",
+      "El delantero recordó uno de los episodios más duros que ha vivido: \"Cuando me llamaron mono y me insultaron por ser negro. Eso daña mi imagen y la de una parte enorme de la sociedad\". No obstante, destacó el apoyo recibido en España, señalando que agradece \"la ayuda de la gente de España, que hizo posible que esto hoy sea un delito\". Asimismo, reconoció que cuenta con referentes como LeBron James, Lewis Hamilton, Usain Bolt, Michael Jordan, Pelé y Simone Biles, quienes abren camino para los deportistas negros.",
+      "Vinicius también reflexionó sobre su llegada al Real Madrid con 18 años, destacando la presión a la que se enfrentó al ser un fichaje de 45 millones y tener que adaptarse a la vida pública. Sobre su momento actual en el club blanco, admitió que atraviesa una etapa difícil y que su inicio de temporada no ha sido bueno, aunque mantiene la fortaleza mental. \"Llegué al Real Madrid para aprender y ahora también vivo una etapa difícil\", indicó, añadiendo que el apoyo de sus padres resulta fundamental cuando le da demasiadas vueltas a las cosas.",
+      "Finalmente, el atacante aclaró cómo vive los partidos y la rivalidad: \"Cuando entro al campo soy Vinicius el futbolista y solo pienso en ganar. Juego con muchísima pasión y discuto mucho, es parte de mi forma de jugar\". Y sobre la percepción que algunos tienen de él, concluyó: \"Mientras juegue en el Real Madrid, los aficionados del Atlético y los del Barcelona no me querrán. Es normal\". Pese a todo, asegura que sigue disfrutando del fútbol como cuando jugaba de niño."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-22T18:57:41.000Z",
+    "publishedAt": "2026-12-22T18:57:41.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/22/vinicius-paso-momento-dificil.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/22/vinicius-paso-momento-dificil.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-ec577e85bb",
     "slug": "junts-per-barcelona-pide-pantalla-gigante-para-el-ce-europa-real-madrid-de-copa",
     "title": "Junts per Barcelona pide pantalla gigante para el CE Europa - Real Madrid de Copa",
@@ -14,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-22T17:08:55.000Z",
     "publishedAt": "2026-12-22T17:08:55.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5182,36 +5214,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15a695052e5.jpeg"
-  },
-  {
-    "id": "editorial-6f5ae76199",
-    "slug": "laporte-analiza-el-empate-ante-el-real-madrid-y-destaca-el-peligro-del-rival",
-    "title": "Laporte analiza el empate ante el Real Madrid y destaca el peligro del rival",
-    "summary": "El defensa del Athletic Laporte valoró el empate contra el Real Madrid en un partido donde destacó que el conjunto blanco supo lidiar con la situación tras ir por detrás en el marcador.",
-    "paragraphs": [
-      "El central del Athletic Laporte marcó un tanto en el encuentro frente al Real Madrid, un gol gestado desde el córner a partir del trabajo de estrategia que dirige el técnico Andrew Hughes.",
-      "Tras el partido, Laporte señaló que el punto les sabe a poco tras haberse puesto por delante y estar con un jugador más, reconociendo que el Real Madrid 'ha demostrado que sabe lidiar con estas situaciones' y que mostraron un buen fútbol aunque les faltó no encajar."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-06T18:09:13.000Z",
-    "publishedAt": "2026-12-06T18:09:13.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/athletic/2026/12/06/laporte-cita-nuevo-gol.html",
-    "canonicalUrl": "https://marca.com/futbol/athletic/2026/12/06/laporte-cita-nuevo-gol.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15a432c289b.jpeg"
   }
 ]
