@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-9f31e510b1",
+    "slug": "jude-bellingham-se-emociona-al-recibir-la-maxima-distincion-de-su-localidad-nata",
+    "title": "Jude Bellingham se emociona al recibir la máxima distinción de su localidad natal",
+    "summary": "El centrocampista del Real Madrid, Jude Bellingham, recibió la máxima distinción civil de su localidad natal, Dudley, en una emotiva ceremonia donde recordó los sacrificios de su familia.",
+    "paragraphs": [
+      "Jude Bellingham vivió un momento muy especial al regresar a sus raíces para recibir la máxima distinción civil de Dudley, su localidad natal, conocida oficialmente como Freedom of the Borough of Dudley. El reconocimiento se entregó en una ceremonia celebrada en el Black Country Living Museum.",
+      "Durante su intervención, el centrocampista del Real Madrid no pudo contener las lágrimas al hablar de su familia y, en especial, de su abuela, a quien definió como la persona más fuerte que ha conocido en su vida tras recordar su llegada desde Jamaica y cómo crio prácticamente sola a sus hijos tras el fallecimiento de su abuelo.",
+      "El futbolista destacó la influencia de su abuela en sus valores y lamentó que la distancia actual debida a su carrera profesional impida que compartan tanto tiempo como antes. Asimismo, Bellingham agradeció el apoyo de sus padres, Mark y Denise, y la presencia de algunos de sus antiguos profesores de la escuela primaria Hagley Primary en este acto tan significativo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-22T15:21:27.000Z",
+    "publishedAt": "2026-12-22T15:21:27.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-605dfb0fd0",
     "slug": "cuando-marcos-llorente-conquisto-el-mundial-de-clubes-con-el-real-madrid",
     "title": "Cuando Marcos Llorente conquistó el Mundial de Clubes con el Real Madrid",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-22T12:43:47.000Z",
     "publishedAt": "2026-12-22T12:43:47.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5179,37 +5210,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/05/6b1440d1607be.jpeg"
-  },
-  {
-    "id": "rhm-39e2839785c1bd7b5e6bff7a",
-    "slug": "el-real-madrid-empata-en-san-mames-y-el-barcelona-se-asegura-el-liderato",
-    "status": "published",
-    "featured": false,
-    "category": "LaLiga",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "El Real Madrid empata en San Mamés y el Barcelona se asegura el liderato antes del parón",
-    "summary": "Según publica Marca, el Real Madrid empató en su visita a San Mamés tras un partido condicionado por la expulsión de Tchouaméni. Con este resultado, el Barcelona se garantiza marchar de vacaciones como líder de LaLiga.",
-    "excerpt": "Según publica Marca, el Real Madrid empató en su visita a San Mamés tras un partido condicionado por la expulsión de Tchouaméni. Con este resultado, el Barcelona se garantiza marchar de vacaciones como líder de LaLiga.",
-    "paragraphs": [
-      "El Barcelona se ha garantizado terminar el año 2026 como líder de LaLiga tras su victoria sabatina ante el Celta y el empate del Real Madrid.",
-      "El conjunto dirigido por Mourinho afrontó un encuentro muy complicado en San Mamés tras la expulsión de Tchouaméni en la primera mitad y el posterior gol del Athletic tras la reanudación.",
-      "Pese a la adversidad, los blancos reaccionaron y lograron empatar gracias a un tanto de Huijsen anotado cinco minutos después.",
-      "El Real Madrid incluso tuvo la oportunidad de llevarse la victoria en la última jugada con un cabezazo de Espí, pero el guardameta Unai Simón evitó el tanto.",
-      "Tras estos resultados, la distancia entre el Barcelona y el Real Madrid es actualmente de ocho puntos a falta de dos jornadas para el parón navideño."
-    ],
-    "content": "El Barcelona se ha garantizado terminar el año 2026 como líder de LaLiga tras su victoria sabatina ante el Celta y el empate del Real Madrid.\n\nEl conjunto dirigido por Mourinho afrontó un encuentro muy complicado en San Mamés tras la expulsión de Tchouaméni en la primera mitad y el posterior gol del Athletic tras la reanudación.\n\nPese a la adversidad, los blancos reaccionaron y lograron empatar gracias a un tanto de Huijsen anotado cinco minutos después.\n\nEl Real Madrid incluso tuvo la oportunidad de llevarse la victoria en la última jugada con un cabezazo de Espí, pero el guardameta Unai Simón evitó el tanto.\n\nTras estos resultados, la distancia entre el Barcelona y el Real Madrid es actualmente de ocho puntos a falta de dos jornadas para el parón navideño.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/barcelona/2026/12/06/barca-ira-vacaciones-lider-laliga.html",
-    "sourcePublishedAt": "2026-12-06T17:35:03.000Z",
-    "publishedAt": "2026-12-06T17:35:03.000Z",
-    "createdAt": "2026-12-06T20:18:08.719Z",
-    "date": "2026-12-06T17:35:03.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b159b65afc80.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b159b65afc80.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "39e2839785c1bd7b5e6bff7a"
   }
 ]
