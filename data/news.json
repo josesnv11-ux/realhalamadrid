@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-e9c2af595d",
+    "slug": "endrick-expresa-su-deseo-de-salir-del-real-madrid-en-busca-de-minutos",
+    "title": "Endrick expresa su deseo de salir del Real Madrid en busca de minutos",
+    "summary": "Según Real Madrid // marca, el delantero brasileño Endrick ha manifestado públicamente su deseo de marchar en busca de minutos, contrastando con el camino de paciencia seguido por Arda Güler, mientras que el club no contempla facilitar su salida.",
+    "paragraphs": [
+      "Según Real Madrid // marca, el delantero brasileño Endrick ha expresado públicamente su deseo de marchar del club en el mercado invernal para tener minutos y jugar, tras no encontrar la continuidad esperada en el equipo.",
+      "La situación del brasileño contrasta con la de Arda Güler, quien aceptó un papel secundario en sus primeras etapas, trabajó en Valdebebas y logró asentarse como titular indiscutible y pieza clave en los planes de Mourinho, recordando unas palabras pronunciadas en marzo de 2025 por Carlo Ancelotti sobre la necesidad de paciencia para triunfar.",
+      "Por su parte, la dirección del club y el técnico Mourinho han mostrado su postura ante este rumor de salida. Tras las declaraciones del jugador en zona mixta, el entrenador portugués sentenció que el club no contemplaba facilitar su marcha y que, tras escuchar al futbolista, la puerta se encontraba aún más cerrada."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-21T23:23:12.000Z",
+    "publishedAt": "2026-12-21T23:23:12.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-7820a849a7",
     "slug": "cucurella-sorprende-a-trent-con-el-nombre-del-famoso-con-el-que-le-gustaria-cena",
     "title": "Cucurella sorprende a Trent con el nombre del famoso con el que le gustaría cenar esta Navidad: \"Voy a hablar con él de negocios\"",
@@ -5176,37 +5208,5 @@
     "importance": 3,
     "editorialVersion": 2,
     "sourceFingerprint": "13a748faaf23c1bc314fb875"
-  },
-  {
-    "id": "rhm-29559946458f51645e8683f3",
-    "slug": "marca-apunta-a-un-punto-de-merito-del-castilla-ante-el-jaen",
-    "status": "published",
-    "featured": false,
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "title": "Marca apunta a un punto de mérito del Castilla ante el Jaén",
-    "summary": "Según publica marca.com, el Castilla sumó un punto de mérito tras empatar sin goles ante el Jaén en un encuentro disputado en el Di Stéfano donde el filial resistió con inferioridad numérica.",
-    "excerpt": "Según publica marca.com, el Castilla sumó un punto de mérito tras empatar sin goles ante el Jaén en un encuentro disputado en el Di Stéfano donde el filial resistió con inferioridad numérica.",
-    "paragraphs": [
-      "El Castilla logró sumar un punto de mérito tras empatar sin goles frente al Jaén en el estadio Alfredo Di Stéfano, según la información difundida por marca.com.",
-      "Los de Julián López de Lerma tuvieron que disputar más de media hora de encuentro con un jugador menos tras la expulsión con roja directa de Mesonero en el minuto 58 por una falta a Moha Keita.",
-      "A pesar de la inferioridad numérica y de encadenar tres jornadas sin conseguir la victoria, el filial blanco mantuvo la resistencia con una actuación destacada en defensa y se mantiene en la mitad de la tabla.",
-      "El Jaén controló el juego y contó con la amenaza de Moha Keita, además de reclamar un posible penalti a Busi que el colegiado no estimó tras la revisión.",
-      "En los instantes finales, el Castilla también sufrió la expulsión de Naasei por doble amarilla en el último minuto, certificando el empate bajo la dirección arbitral de Joan Masip Vidal."
-    ],
-    "content": "El Castilla logró sumar un punto de mérito tras empatar sin goles frente al Jaén en el estadio Alfredo Di Stéfano, según la información difundida por marca.com.\n\nLos de Julián López de Lerma tuvieron que disputar más de media hora de encuentro con un jugador menos tras la expulsión con roja directa de Mesonero en el minuto 58 por una falta a Moha Keita.\n\nA pesar de la inferioridad numérica y de encadenar tres jornadas sin conseguir la victoria, el filial blanco mantuvo la resistencia con una actuación destacada en defensa y se mantiene en la mitad de la tabla.\n\nEl Jaén controló el juego y contó con la amenaza de Moha Keita, además de reclamar un posible penalti a Busi que el colegiado no estimó tras la revisión.\n\nEn los instantes finales, el Castilla también sufrió la expulsión de Naasei por doble amarilla en el último minuto, certificando el empate bajo la dirección arbitral de Joan Masip Vidal.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/primera-rfef/2026/12/06/castilla-suma-punto-merito-jaen.html",
-    "sourcePublishedAt": "2026-12-06T13:12:02.000Z",
-    "publishedAt": "2026-12-06T13:12:02.000Z",
-    "createdAt": "2026-12-06T22:02:27.063Z",
-    "date": "2026-12-06T13:12:02.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b155e85df24b.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b155e85df24b.jpeg",
-    "importance": 2,
-    "editorialVersion": 2,
-    "sourceFingerprint": "29559946458f51645e8683f3"
   }
 ]
