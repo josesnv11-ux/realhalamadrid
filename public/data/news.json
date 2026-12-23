@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-2c327923fc",
+    "slug": "el-real-madrid-blinda-a-sus-gemelos-de-oro-de-valdebebas",
+    "title": "El Real Madrid blinda a sus 'gemelos de oro' de Valdebebas",
+    "summary": "El club blanco renueva a Iker y Hugo Álvarez, dos de las grandes perlas de la generación de 2011, tras consolidarse como piezas clave del Cadete A en su cuarta temporada en La Fábrica",
+    "paragraphs": [
+      "El club blanco renueva a Iker y Hugo Álvarez, dos de las grandes perlas de la generación de 2011, tras consolidarse como piezas clave del Cadete A en su cuarta temporada en La Fábrica",
+      "El Real Madrid continúa asegurando el futuro de su cantera a golpe de talento y ha cerrado la renovación de los hermanos gemelos Iker y Hugo Álvarez . Ambos futbolistas asturianos, nacidos en 2011, aterrizaron en Valdebebas en el verano de 2023 procedentes de las categorías inferiores del Real Oviedo y, desde entonces, han protagonizado una progresión meteórica e inseparable .",
+      "En su cuarta campaña vistiendo la camiseta blanca, los dos ya lideran al Cadete A , confirmando que la apuesta del club por sacarlos de El Requexón fue un acierto pleno. Aunque comparten sangre, generación y escudo, sobre el césped representan dos perfiles complementarios que traen de cabeza a los rivales. Iker es un extremo zurdo eléctrico, vertical y especialista en romper defensas en el uno contra uno , una explosividad que ya le ha valido para debutar con el Juvenil C siendo aún cadete. Por su parte, Hugo aporta la pausa, la visión de juego y la polivalencia desde el perfil diestro , capaz de marcar diferencias tanto en la banda derecha como en la medular o incluso en el lateral.",
+      "La presencia de dos hermanos gemelos en la misma estructura formativa también aporta un punto de singularidad a su historia. No es una circunstancia completamente nueva en La Fábrica , donde ya pasaron otros gemelos como José y Juanmi Callejón , pero sí poco habitual. Iker y Hugo son dos jugadores importantes dentro del Cadete A y el Real Madrid ha querido reafirmar su confianza en ambos con esta renovación . El club sigue apostando por su talento y su progresión, conscientes de que todavía tienen mucho camino por recorrer y margen para seguir creciendo en Valdebebas ."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-23T14:25:53.000Z",
+    "publishedAt": "2026-12-23T14:25:53.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/23/real-madrid-blinda-gemelos-oro-valdebebas.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/23/real-madrid-blinda-gemelos-oro-valdebebas.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-8819f5b1b3",
     "slug": "roberto-gomez-defiende-a-vinicius-en-radio-marca-y-critica-los-pitos-en-el-berna",
     "title": "Roberto Gómez defiende a Vinicius en Radio MARCA y critica los pitos en el Bernabéu",
@@ -14,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-23T08:57:12.000Z",
     "publishedAt": "2026-12-23T08:57:12.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5182,37 +5214,5 @@
     "importance": 3,
     "editorialVersion": 2,
     "sourceFingerprint": "7681cfb58a05df4dcd247ecf"
-  },
-  {
-    "id": "editorial-dda895392b",
-    "slug": "empate-agonico-del-real-madrid-tras-un-partido-de-maxima-exigencia",
-    "title": "Empate agónico del Real Madrid tras un partido de máxima exigencia",
-    "summary": "El Real Madrid rescató un empate en un encuentro complicado que comenzó con la baja de Mbappé, la expulsión de Tchouameni y el gol inicial de Laporte. Huijsen firmó la igualada y Carlos Espí rozó el gol de la victoria en los instantes finales.",
-    "paragraphs": [
-      "El Real Madrid empató un encuentro que se le puso muy cuesta arriba desde el inicio debido a las pequeñas molestias que apartaron a Mbappé del once titular, obligando a Vinícius a ocupar una posición de delantero centro en la que no se siente cómodo. La situación empeoró con la expulsión de Tchouameni tras la revisión del VAR por un pisotón.",
-      "El marcador se desequilibró cuando Laporte adelantó al Athletic con un remate de cabeza en un córner en el que Huijsen no llegó a despejar el balón. Sin embargo, cinco minutos más tarde, el propio Huijsen enmendó la jugada al anotar el 1-1 tras un servicio de Arda Güler desde la izquierda, en una acción revisada por un posible fuera de juego de Vinícius.",
-      "En el tramo final, con Arda Güler sustituido y Mbappé ya sobre el terreno de juego tras recuperarse de sus molestias, el Real Madrid buscó la victoria. Carlos Espí estuvo cerca de obrar el milagro en el minuto 94 con un remate de cabeza que atrapó Unai Simón, dejando el definitivo empate en el marcador."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-06T19:05:52.000Z",
-    "publishedAt": "2026-12-06T19:05:52.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/06/carlos-espi-tuvo-milagro-cabeza.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/06/carlos-espi-tuvo-milagro-cabeza.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b159f34bcb92.jpeg"
   }
 ]
