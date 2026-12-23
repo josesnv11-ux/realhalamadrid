@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-8819f5b1b3",
+    "slug": "roberto-gomez-defiende-a-vinicius-en-radio-marca-y-critica-los-pitos-en-el-berna",
+    "title": "Roberto Gómez defiende a Vinicius en Radio MARCA y critica los pitos en el Bernabéu",
+    "summary": "El periodista Roberto Gómez analizó en Radio MARCA la situación de Vinicius, defendiendo al jugador y calificando de impresentables los pitos sufridos en su propio estadio.",
+    "paragraphs": [
+      "El periodista Roberto Gómez analizó en su conversación con Pablo Villa en La Tribu de Radio MARCA la situación deportiva y personal de Vinicius en el Real Madrid, saliendo en su defensa tras la reciente entrevista del futbolista brasileño.",
+      "Gómez cargó contra quienes justifican los silbidos y aseguró que nadie se merece los insultos y pitos. Además, puso el foco en la actitud de la propia afición madridista, señalando que donde más le han pitado ha sido en su estadio y calificando esta situación de impresentable.",
+      "El periodista recordó episodios de la pasada temporada que calificó de vergonzosos y que, a su juicio, afectan a Vinicius en lo deportivo y emocional. Asimismo, reivindicó el comportamiento del jugador en su reciente visita a Ávila y concluyó insistiendo en la necesidad de erradicar totalmente los insultos de los campos de fútbol."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-23T08:57:12.000Z",
+    "publishedAt": "2026-12-23T08:57:12.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/23/roberto-gomez-senala-bernabeu-viviendo-vinicius-cosa-parece-impresentable.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/23/roberto-gomez-senala-bernabeu-viviendo-vinicius-cosa-parece-impresentable.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-9b6c2b3e08",
     "slug": "alvaro-benito-senala-el-unico-inconveniente-del-real-madrid-este-curso",
     "title": "Álvaro Benito señala el único inconveniente del Real Madrid este curso",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-23T06:48:33.000Z",
     "publishedAt": "2026-12-23T06:48:33.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5182,37 +5213,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b159f34bcb92.jpeg"
-  },
-  {
-    "id": "rhm-66fa3c498f5691e0f618b129",
-    "slug": "malestar-en-el-real-madrid-con-el-var-tras-el-partido-en-san-mames",
-    "status": "published",
-    "featured": false,
-    "category": "Lesiones",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "Malestar en el Real Madrid con el VAR tras el partido en San Mamés",
-    "summary": "Según publica Marca, el Real Madrid mostró su malestar en su televisión oficial y en rueda de prensa por las diferencias de criterio del VAR, señalando directamente al colegiado González Francés.",
-    "excerpt": "Según publica Marca, el Real Madrid mostró su malestar en su televisión oficial y en rueda de prensa por las diferencias de criterio del VAR, señalando directamente al colegiado González Francés.",
-    "paragraphs": [
-      "Al finalizar el encuentro en San Mamés, la televisión oficial del Real Madrid centró sus críticas en la actuación de González Francés, árbitro de VAR en dicho partido.",
-      "Desde el canal oficial del club recordaron un precedente en Elche, señalando que en aquel encuentro no se sancionó un codazo de Osorio a Huijsen ni se revisó con la misma intensidad.",
-      "Asimismo, cuestionaron la actuación arbitral mencionando jugadas de otros partidos de Liga, como una acción de Kang-in Lee sobre Valverde en el derbi del Metropolitano.",
-      "En la misma línea, el técnico del Real Madrid valoró la expulsión pitada en su contra, calificándola como justa aunque extrañándose por la diferencia de criterio respecto al duelo de Elche.",
-      "El entrenador madridista insistió en que el trabajo del VAR en San Mamés fue correcto, comparándolo con su actuación previa y abriendo la puerta a las suspicacias sobre el trato arbitral."
-    ],
-    "content": "Al finalizar el encuentro en San Mamés, la televisión oficial del Real Madrid centró sus críticas en la actuación de González Francés, árbitro de VAR en dicho partido.\n\nDesde el canal oficial del club recordaron un precedente en Elche, señalando que en aquel encuentro no se sancionó un codazo de Osorio a Huijsen ni se revisó con la misma intensidad.\n\nAsimismo, cuestionaron la actuación arbitral mencionando jugadas de otros partidos de Liga, como una acción de Kang-in Lee sobre Valverde en el derbi del Metropolitano.\n\nEn la misma línea, el técnico del Real Madrid valoró la expulsión pitada en su contra, calificándola como justa aunque extrañándose por la diferencia de criterio respecto al duelo de Elche.\n\nEl entrenador madridista insistió en que el trabajo del VAR en San Mamés fue correcto, comparándolo con su actuación previa y abriendo la puerta a las suspicacias sobre el trato arbitral.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/06/queja-madrid-var-hoy-bien-trabajo-saca-metralleta-repeticiones.html",
-    "sourcePublishedAt": "2026-12-06T18:42:01.000Z",
-    "publishedAt": "2026-12-06T18:42:01.000Z",
-    "createdAt": "2026-12-06T23:59:05.177Z",
-    "date": "2026-12-06T18:42:01.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15a7ba2f712.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15a7ba2f712.jpeg",
-    "importance": 4,
-    "editorialVersion": 2,
-    "sourceFingerprint": "66fa3c498f5691e0f618b129"
   }
 ]
