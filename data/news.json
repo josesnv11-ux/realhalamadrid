@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-869cba5840",
+    "slug": "vicente-del-bosque-analiza-la-actualidad-del-futbol-y-se-muestra-optimista-con-l",
+    "title": "Vicente del Bosque analiza la actualidad del fútbol y se muestra optimista con la temporada del Real Madrid",
+    "summary": "En una extensa conversación en Radio MARCA con motivo de su cumpleaños, Vicente del Bosque repasó la actualidad del fútbol español, elogió a la selección y a Luis de la Fuente, valoró al Real Madrid y se pronunció sobre la posibilidad de que el Santiago Bernabéu acoja la final de",
+    "paragraphs": [
+      "Vicente del Bosque celebró su cumpleaños en una amplia conversación en Radio MARCA en la que repasó la actualidad del fútbol español, la selección, Luis de la Fuente, Lamine Yamal, el Real Madrid y la final del Mundial de 2030, entre otros asuntos.",
+      "Sobre el Real Madrid, el exentrenador se mostró optimista respecto a la temporada del conjunto blanco al afirmar que está jugando bien y que va a ser una campaña bonita, aunque pidió prudencia ante lo mucho que queda de campeonato y expresó su deseo de que el equipo se acerque al Barcelona para disfrutar de un gran torneo.",
+      "Del Bosque también puso en valor el momento de la selección española y el trabajo de Luis de la Fuente, elogió el talento del barcelonista Lamine Yamal, consideró que el Santiago Bernabéu parte con muchas opciones de albergar la final del Mundial de 2030 y reconoció el mérito de Diego Pablo Simeone por sus 15 años al frente del Atlético de Madrid."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-23T17:18:53.000Z",
+    "publishedAt": "2026-12-23T17:18:53.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/radio/2026/12/23/bosque-saca-pecho-2-estrella-bueno-espana.html",
+    "canonicalUrl": "https://marca.com/radio/2026/12/23/bosque-saca-pecho-2-estrella-bueno-espana.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-2c327923fc",
     "slug": "el-real-madrid-blinda-a-sus-gemelos-de-oro-de-valdebebas",
     "title": "El Real Madrid blinda a sus 'gemelos de oro' de Valdebebas",
@@ -15,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-23T14:25:53.000Z",
     "publishedAt": "2026-12-23T14:25:53.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5183,37 +5214,5 @@
     "importance": 4,
     "editorialVersion": 2,
     "sourceFingerprint": "20998121cbdd5af579676bd8"
-  },
-  {
-    "id": "rhm-7681cfb58a05df4dcd247ecf",
-    "slug": "arteta-ve-ante-el-real-madrid-una-gran-oportunidad-para-el-arsenal",
-    "status": "published",
-    "featured": false,
-    "category": "Lesiones",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "Arteta ve ante el Real Madrid una gran oportunidad para el Arsenal",
-    "summary": "Según publica Marca, Mikel Arteta valoró el próximo duelo ante el Real Madrid en la Champions League tras empatar contra el Tottenham. El técnico del Arsenal destacó la dificultad del calendario y animó a su plantilla a aprovechar la ocasión.",
-    "excerpt": "Según publica Marca, Mikel Arteta valoró el próximo duelo ante el Real Madrid en la Champions League tras empatar contra el Tottenham. El técnico del Arsenal destacó la dificultad del calendario y animó a su plantilla a aprovechar la ocasión.",
-    "paragraphs": [
-      "El entrenador del Arsenal, Mikel Arteta, compareció en rueda de prensa tras el derbi de Londres frente al Tottenham.",
-      "El encuentro, disputado en un ambiente difícil, finalizó con empate a uno gracias a un tanto de cabeza marcado por Gabriel después de ir por detrás en el marcador.",
-      "Para Arteta, el punto obtenido tiene gran mérito debido al desarrollo del choque y a las exigencias del calendario competitivo.",
-      "Con vistas al compromiso europeo del próximo miércoles, el técnico afirmó ante los medios que su equipo afronta una gran oportunidad frente al Real Madrid.",
-      "Arteta recordó a sus jugadores que se medirán al club poseedor de todos los récords en la Champions League, destacando la importancia de hacer buena la racha actual."
-    ],
-    "content": "El entrenador del Arsenal, Mikel Arteta, compareció en rueda de prensa tras el derbi de Londres frente al Tottenham.\n\nEl encuentro, disputado en un ambiente difícil, finalizó con empate a uno gracias a un tanto de cabeza marcado por Gabriel después de ir por detrás en el marcador.\n\nPara Arteta, el punto obtenido tiene gran mérito debido al desarrollo del choque y a las exigencias del calendario competitivo.\n\nCon vistas al compromiso europeo del próximo miércoles, el técnico afirmó ante los medios que su equipo afronta una gran oportunidad frente al Real Madrid.\n\nArteta recordó a sus jugadores que se medirán al club poseedor de todos los récords en la Champions League, destacando la importancia de hacer buena la racha actual.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/futbol/premier-league/2026/12/06/arteta-madrid-gran-oportunidad-romper-racha.html",
-    "sourcePublishedAt": "2026-12-06T19:21:43.000Z",
-    "publishedAt": "2026-12-06T19:21:43.000Z",
-    "createdAt": "2026-12-06T21:06:10.446Z",
-    "date": "2026-12-06T19:21:43.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15af2aaa476.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15af2aaa476.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "7681cfb58a05df4dcd247ecf"
   }
 ]
