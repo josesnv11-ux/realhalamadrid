@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-59d74c1b62",
+    "slug": "kylian-mbappe-apunta-a-la-lucha-por-el-balon-de-oro-2027-tras-sus-registros-con-",
+    "title": "Kylian Mbappé apunta a la lucha por el Balón de Oro 2027 tras sus registros con el Real Madrid",
+    "summary": "BBC Sport repasa a los primeros favoritos para el Balón de Oro 2027, señalando que Kylian Mbappé podría depender de que el Real Madrid conquiste la Liga de Campeones en su lucha por el galardón.",
+    "paragraphs": [
+      "A mitad de temporada, los análisis sobre quiénes podrían estar en la pelea por los Balones de Oro masculino y femenino de 2027 ya han comenzado. Según un repaso publicado por BBC Sport, Kylian Mbappé figura entre los nombres a seguir en la categoría masculina.",
+      "El delantero francés de 28 años, que terminó segundo por detrás de Harry Kane el año pasado y tercero en 2023, acumula 25 goles en 24 partidos en todas las competiciones esta temporada con el Real Madrid. Sin embargo, el informe señala que podría depender de que el club blanco gane la Liga de Campeones, ya que el Real Madrid se encontraba a ocho puntos del Barcelona en la carrera por el título de Liga antes del parón invernal.",
+      "Entre los rivales mencionados en la competición masculina también se encuentran jugadores del Barcelona como Lamine Yamal y Raphinha, además de los compromisos internacionales que se disputarán en 2027, como los cuartos de final de la Nations League en marzo, donde Francia se enfrentará a España."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-23T17:45:27.581Z",
+    "publishedAt": "2026-12-23T17:45:27.581Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c6x2w93xw0lro",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-869cba5840",
     "slug": "vicente-del-bosque-analiza-la-actualidad-del-futbol-y-se-muestra-optimista-con-l",
     "title": "Vicente del Bosque analiza la actualidad del fútbol y se muestra optimista con la temporada del Real Madrid",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-23T17:18:53.000Z",
     "publishedAt": "2026-12-23T17:18:53.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5183,37 +5214,5 @@
     "importance": 4,
     "editorialVersion": 2,
     "sourceFingerprint": "960bf16f8af7a9f44be9886c"
-  },
-  {
-    "id": "rhm-20998121cbdd5af579676bd8",
-    "slug": "mourinho-sin-certezas-sobre-mbappe-para-la-champions-y-analiza-el-empate",
-    "status": "published",
-    "featured": false,
-    "category": "Champions League",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "Mourinho sin certezas sobre Mbappé para la Champions y analiza el empate ante el Athletic",
-    "summary": "José Mourinho afirmó en espn.com que no puede asegurar la presencia de Kylian Mbappé ante el Arsenal en la Champions League tras un problema muscular.",
-    "excerpt": "José Mourinho afirmó en espn.com que no puede asegurar la presencia de Kylian Mbappé ante el Arsenal en la Champions League tras un problema muscular.",
-    "paragraphs": [
-      "José Mourinho declaró que no puede ofrecer garantías sobre la disponibilidad de Kylian Mbappé para el próximo partido de la Liga de Campeones contra el Arsenal. El delantero francés sufrió un problema muscular que le impidió ser titular en el empate 1-1 del domingo frente al Athletic Club en San Mamés.",
-      "Mbappé únicamente pudo disputar los últimos veinte minutos saliendo desde el banquillo. A causa de esta baja en el once inicial, Mourinho alineó a Vinícius Júnior en una demarcación poco habitual como delantero centro.",
-      "El técnico explicó que no se han realizado pruebas médicas definitivas porque los resultados suelen ser dudosos en las primeras horas posteriores a la lesión. Por este motivo, la decisión se basó en las sensaciones y el deseo del propio futbolista.",
-      "Durante el encuentro, Aurélien Tchouaméni fue expulsado en la primera mitad tras una revisión del VAR. Mourinho reconoció que la tarjeta roja fue justa, aunque cuestionó la actuación del árbitro de VAR en comparación con partidos anteriores.",
-      "Este empate deja al Real Madrid a ocho puntos de distancia del Barcelona en la clasificación de LaLiga. Respecto a la lucha por el título, Mourinho señaló que deben dar el máximo mientras sea matemáticamente posible."
-    ],
-    "content": "José Mourinho declaró que no puede ofrecer garantías sobre la disponibilidad de Kylian Mbappé para el próximo partido de la Liga de Campeones contra el Arsenal. El delantero francés sufrió un problema muscular que le impidió ser titular en el empate 1-1 del domingo frente al Athletic Club en San Mamés.\n\nMbappé únicamente pudo disputar los últimos veinte minutos saliendo desde el banquillo. A causa de esta baja en el once inicial, Mourinho alineó a Vinícius Júnior en una demarcación poco habitual como delantero centro.\n\nEl técnico explicó que no se han realizado pruebas médicas definitivas porque los resultados suelen ser dudosos en las primeras horas posteriores a la lesión. Por este motivo, la decisión se basó en las sensaciones y el deseo del propio futbolista.\n\nDurante el encuentro, Aurélien Tchouaméni fue expulsado en la primera mitad tras una revisión del VAR. Mourinho reconoció que la tarjeta roja fue justa, aunque cuestionó la actuación del árbitro de VAR en comparación con partidos anteriores.\n\nEste empate deja al Real Madrid a ocho puntos de distancia del Barcelona en la clasificación de LaLiga. Respecto a la lucha por el título, Mourinho señaló que deben dar el máximo mientras sea matemáticamente posible.",
-    "source": "espn.com",
-    "sourceName": "espn.com",
-    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-    "sourcePublishedAt": "2026-12-06T23:44:39.000Z",
-    "publishedAt": "2026-12-06T23:44:39.000Z",
-    "createdAt": "2026-12-06T23:59:05.177Z",
-    "date": "2026-12-06T23:44:39.000Z",
-    "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756439_1296x729_16%2D9.jpg",
-    "imageUrl": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756439_1296x729_16%2D9.jpg",
-    "importance": 4,
-    "editorialVersion": 2,
-    "sourceFingerprint": "20998121cbdd5af579676bd8"
   }
 ]
