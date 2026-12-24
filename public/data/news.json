@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-9be7cb3562",
+    "slug": "la-situacion-del-real-madrid-en-laliga-y-la-perspectiva-en-europa",
+    "title": "La situación del Real Madrid en LaLiga y la perspectiva en Europa",
+    "summary": "Análisis de la situación deportiva del Real Madrid ante el parón navideño, con una desventaja de ocho puntos respecto al Barcelona en LaLiga y las expectativas depositadas en la Champions League.",
+    "paragraphs": [
+      "El Real Madrid afronta el periodo navideño situado a ocho puntos de distancia del Barcelona en la clasificación de LaLiga, una ventaja que se considera significativa debido al momento de juego del conjunto culé y al rendimiento goleador de su delantero.",
+      "Ante las dificultades en el campeonato doméstico, la atención del madridismo se orienta hacia la Champions League, competición en la que el equipo mantiene un buen desempeño y busca asegurar el factor campo en los partidos de vuelta de las eliminatorias.",
+      "A pesar de señalar que al equipo le falta la fuerza y el vértigo continuo de otros rivales, se destaca que cuenta con argumentos como el mejor portero, un destacado delantero centro y la mística histórica del club en el ámbito europeo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-24T06:00:49.000Z",
+    "publishedAt": "2026-12-24T06:00:49.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/24/laliga-problema-champions-solucion.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/24/laliga-problema-champions-solucion.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-1b0b126756",
     "slug": "la-llamada-de-mourinho-que-cambio-el-destino-de-yan-diomande",
     "title": "La llamada de Mourinho que cambió el destino de Yan Diomande",
@@ -50,7 +81,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-23T17:45:27.581Z",
     "publishedAt": "2026-12-23T17:45:27.581Z",
     "sourceName": "BBC Sport",
@@ -5188,36 +5219,5 @@
     "importance": 2,
     "editorialVersion": 2,
     "sourceFingerprint": "d226864455f19d0434205651"
-  },
-  {
-    "id": "editorial-b0bc277f16",
-    "slug": "empate-del-real-madrid-ante-el-athletic-y-distancia-de-ocho-puntos-respecto-al-l",
-    "title": "Empate del Real Madrid ante el Athletic y distancia de ocho puntos respecto al liderato",
-    "summary": "El Real Madrid empató a uno frente al Athletic en un encuentro donde Tchouaméni vio la roja directa tras la revisión del VAR y el equipo se situó a ocho puntos del Barcelona en la clasificación.",
-    "paragraphs": [
-      "El Real Madrid cosechó un empate (1-1) en un partido marcado por la expulsión de Tchouaméni mediante el uso del VAR, acción que el técnico admitió como correcta aunque cuestionó el manejo arbitral. Con Vinicius situado como '9' para preservar a un Mbappé con molestias menores, y un centro del campo formado por Tchouaméni y Camavinga, al equipo le faltó brújula ante un Athletic que tampoco logró aprovechar su superioridad numérica durante una hora.",
-      "Pese a la inferioridad, el conjunto madridista protagonizó un segundo tiempo meritorio en el que logró la igualada gracias a un gran jugadón de Güler culminado por Huijsen. Posteriormente, con la entrada de Valverde, Espí y Mbappé, el equipo buscó la victoria sin éxito. Con este resultado, el Real Madrid se sitúa a ocho puntos del Barcelona en la clasificación de Liga."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T06:05:11.000Z",
-    "publishedAt": "2026-12-07T06:05:11.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/07/mourinho-negreira-flick.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/07/mourinho-negreira-flick.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15b1938ecbd.jpeg"
   }
 ]
