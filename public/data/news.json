@@ -1,5 +1,68 @@
 [
   {
+    "id": "editorial-0a006d7607",
+    "slug": "el-buen-momento-de-raphinha-coloca-al-barcelona-lider-con-ventaja-sobre-el-real-",
+    "title": "El buen momento de Raphinha coloca al Barcelona líder con ventaja sobre el Real Madrid",
+    "summary": "El Barcelona lidera La Liga con una ventaja de ocho puntos sobre el Real Madrid, impulsado por el rendimiento goleador de Raphinha bajo la dirección de Hansi Flick.",
+    "paragraphs": [
+      "El Barcelona se sitúa en la primera posición de La Liga con una ventaja de ocho puntos sobre el Real Madrid, tras una racha en la que ha sumado su duodécima victoria consecutiva.",
+      "El rendimiento del brasileño Raphinha, reubicado en la posición de delantero centro por el técnico Hansi Flick tras la marcha de Robert Lewandowski, destaca con 24 goles en 17 apariciones en la competición doméstica esta temporada.",
+      "Estas cifras sitúan a Raphinha al frente de la clasificación de máximos goleadores de La Liga, con una ventaja de siete goles sobre Kylian Mbappé, en una campaña donde el equipo azulgrana también intentó sin éxito fichar a Julián Álvarez en el mercado estival."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-24T07:57:18.099Z",
+    "publishedAt": "2026-12-24T07:57:18.099Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-6a07de0750",
+    "slug": "apunta-un-rumor-desde-alemania-sobre-el-futuro-de-michael-olise-y-el-real-madrid",
+    "title": "Apunta un rumor desde Alemania sobre el futuro de Michael Olise y el Real Madrid",
+    "summary": "Informaciones desde Alemania señalan un posible interés continuado del Real Madrid en Michael Olise, apuntando a futuras fechas para una hipotética incorporación, mientras el jugador mantiene contrato con el Bayern Munich.",
+    "paragraphs": [
+      "El fichaje de Michael Olise por el Real Madrid no pudo realizarse el pasado verano tras el Mundial del jugador francés, debido a que el Bayern Munich se negó a hablar de la posibilidad, según publica Real Madrid // marca. Pese a ello, el interés del club blanco no ha cesado y desde Alemania ya apuntan fechas para una posible llegada al Santiago Bernabéu.",
+      "De acuerdo con el periodista Florian Plettenberg, de Sky Alemania, su apuesta es que el fichaje se produzca en 2027 o, como mucho, en 2028, debido a la complejidad de la operación y a que el futbolista tiene contrato con el club bávaro hasta junio de 2029.",
+      "Por su parte, el Bayern Munich pretende la renovación del jugador con una propuesta de ficha anual de cerca de 20 millones de euros. Sin embargo, ante la falta de manifestación del jugador al respecto, aumentan las especulaciones sobre una posible salida."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-24T07:38:03.000Z",
+    "publishedAt": "2026-12-24T07:38:03.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-9be7cb3562",
     "slug": "la-situacion-del-real-madrid-en-laliga-y-la-perspectiva-en-europa",
     "title": "La situación del Real Madrid en LaLiga y la perspectiva en Europa",
@@ -14,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-24T06:00:49.000Z",
     "publishedAt": "2026-12-24T06:00:49.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5156,69 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16752da541d.jpeg"
-  },
-  {
-    "id": "rhm-cd16a5b41ce36fce6b1a66fd",
-    "slug": "roberto-gomez-critica-a-mourinho-y-analiza-el-tropiezo-del-real-madrid",
-    "status": "published",
-    "featured": false,
-    "category": "Partidos",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "Roberto Gómez critica a Mourinho y analiza el tropiezo del Real Madrid",
-    "summary": "Según publica Marca, el periodista Roberto Gómez criticó en Radio MARCA el juego del Real Madrid tras el tropiezo en San Mamés y pidió a José Mourinho centrarse en el fútbol en lugar de hablar de los árbitros.",
-    "excerpt": "Según publica Marca, el periodista Roberto Gómez criticó en Radio MARCA el juego del Real Madrid tras el tropiezo en San Mamés y pidió a José Mourinho centrarse en el fútbol en lugar de hablar de los árbitros.",
-    "paragraphs": [
-      "El periodista Roberto Gómez analizó la actualidad deportiva en La Tribu de Radio MARCA tras el tropiezo del Real Madrid en San Mamés, resultado que deja al conjunto blanco a ocho puntos del Barcelona.",
-      "Gómez cargó contra el técnico José Mourinho por centrar su discurso en las actuaciones arbitrales y en el caso Negreira, en lugar de analizar las carencias futbolísticas de su equipo.",
-      "Durante su intervención, el periodista consideró justa la expulsión de Tchouaméni y calificó el nivel de juego del Real Madrid como decepcionante, lamentando que el debate arbitral eclipse los problemas futbolísticos.",
-      "A pesar de sus críticas, Gómez valoró al entrenador portugués como uno de los dos o tres mejores del mundo, exigiéndole que ponga de su parte para sacar mayor rendimiento a la plantilla.",
-      "Por último, el periodista también repasó la derrota del Atlético de Madrid por 5-6 en el Metropolitano, señalando que este resultado deja hundido a Simeone y que su futuro se decidirá en febrero según los resultados."
-    ],
-    "content": "El periodista Roberto Gómez analizó la actualidad deportiva en La Tribu de Radio MARCA tras el tropiezo del Real Madrid en San Mamés, resultado que deja al conjunto blanco a ocho puntos del Barcelona.\n\nGómez cargó contra el técnico José Mourinho por centrar su discurso en las actuaciones arbitrales y en el caso Negreira, en lugar de analizar las carencias futbolísticas de su equipo.\n\nDurante su intervención, el periodista consideró justa la expulsión de Tchouaméni y calificó el nivel de juego del Real Madrid como decepcionante, lamentando que el debate arbitral eclipse los problemas futbolísticos.\n\nA pesar de sus críticas, Gómez valoró al entrenador portugués como uno de los dos o tres mejores del mundo, exigiéndole que ponga de su parte para sacar mayor rendimiento a la plantilla.\n\nPor último, el periodista también repasó la derrota del Atlético de Madrid por 5-6 en el Metropolitano, señalando que este resultado deja hundido a Simeone y que su futuro se decidirá en febrero según los resultados.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/07/roberto-gomez-mourinho-futbol-arbitros.html",
-    "sourcePublishedAt": "2026-12-07T07:22:18.000Z",
-    "publishedAt": "2026-12-07T07:22:18.000Z",
-    "createdAt": "2026-12-07T08:57:54.622Z",
-    "date": "2026-12-07T07:22:18.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/hZlG61h5bT3xk0ggA.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/hZlG61h5bT3xk0ggA.jpeg",
-    "importance": 3,
-    "editorialVersion": 2,
-    "sourceFingerprint": "cd16a5b41ce36fce6b1a66fd"
-  },
-  {
-    "id": "rhm-d226864455f19d0434205651",
-    "slug": "david-sanchez-analiza-la-ventaja-del-barcelona-y-critica-el-juego-del-re",
-    "status": "published",
-    "featured": false,
-    "category": "LaLiga",
-    "section": "noticias",
-    "transferStatus": null,
-    "title": "David Sánchez analiza la ventaja del Barcelona y critica el juego del Real Madrid",
-    "summary": "En declaraciones recogidas por Marca, el periodista David Sánchez analizó en Radio Marca los ocho puntos de ventaja del Barcelona en LaLiga, señalando el juego del Real Madrid y la figura de José Mourinho.",
-    "excerpt": "En declaraciones recogidas por Marca, el periodista David Sánchez analizó en Radio Marca los ocho puntos de ventaja del Barcelona en LaLiga, señalando el juego del Real Madrid y la figura de José Mourinho.",
-    "paragraphs": [
-      "El periodista David Sánchez ha analizado la situación actual de LaLiga y la ventaja de ocho puntos que el Barcelona mantiene sobre el Real Madrid. Sus valoraciones se produjeron durante su participación en el espacio La Tribu de Radio MARCA.",
-      "Según el análisis del comunicador, la distancia entre ambos conjuntos se debe al rendimiento sobre el terreno de juego y no a cuestiones arbitrales. Sánchez afirmó que el conjunto blanco no juega a nada desde la victoria en el Clásico y el regreso de Vinicius al once titular.",
-      "El periodista también hizo referencia a acciones polémicas recientes protagonizadas por jugadores madridistas. Defendió las decisiones arbitrales en jugadas que involucraron a Bellingham y Tchouaméni, considerándolas aciertos a pesar de las quejas desde el club blanco.",
-      "Asimismo, Sánchez apuntó a las diferencias existentes en los banquillos de ambos equipos como un factor clave. Elogió la vigencia y el nivel del técnico azulgrana Hansi Flick.",
-      "Por último, el periodista lanzó una dura crítica hacia el banquillo madridista y la trayectoria de José Mourinho. Afirmó que el entrenador portugués lleva una década dirigiendo únicamente a equipos de tercer nivel."
-    ],
-    "content": "El periodista David Sánchez ha analizado la situación actual de LaLiga y la ventaja de ocho puntos que el Barcelona mantiene sobre el Real Madrid. Sus valoraciones se produjeron durante su participación en el espacio La Tribu de Radio MARCA.\n\nSegún el análisis del comunicador, la distancia entre ambos conjuntos se debe al rendimiento sobre el terreno de juego y no a cuestiones arbitrales. Sánchez afirmó que el conjunto blanco no juega a nada desde la victoria en el Clásico y el regreso de Vinicius al once titular.\n\nEl periodista también hizo referencia a acciones polémicas recientes protagonizadas por jugadores madridistas. Defendió las decisiones arbitrales en jugadas que involucraron a Bellingham y Tchouaméni, considerándolas aciertos a pesar de las quejas desde el club blanco.\n\nAsimismo, Sánchez apuntó a las diferencias existentes en los banquillos de ambos equipos como un factor clave. Elogió la vigencia y el nivel del técnico azulgrana Hansi Flick.\n\nPor último, el periodista lanzó una dura crítica hacia el banquillo madridista y la trayectoria de José Mourinho. Afirmó que el entrenador portugués lleva una década dirigiendo únicamente a equipos de tercer nivel.",
-    "source": "marca.com",
-    "sourceName": "marca.com",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/07/david-sanchez-senala-mourinho-decada-entrena-equipos-tercer-nivel.html",
-    "sourcePublishedAt": "2026-12-07T06:43:49.000Z",
-    "publishedAt": "2026-12-07T06:43:49.000Z",
-    "createdAt": "2026-12-07T07:00:06.870Z",
-    "date": "2026-12-07T06:43:49.000Z",
-    "image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15c9636ed66.jpeg",
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15c9636ed66.jpeg",
-    "importance": 2,
-    "editorialVersion": 2,
-    "sourceFingerprint": "d226864455f19d0434205651"
   }
 ]
