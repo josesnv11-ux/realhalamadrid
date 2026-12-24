@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-d90e1440a5",
+    "slug": "pronosticos-de-la-bbc-situan-al-real-madrid-en-la-lucha-por-la-champions-league",
+    "title": "Pronósticos de la BBC sitúan al Real Madrid en la lucha por la Champions League",
+    "summary": "Reportes de la BBC Sport apuntan a las opciones del Real Madrid en Europa, destacando las expectativas sobre Jude Bellingham y la plantilla del club blanco.",
+    "paragraphs": [
+      "De cara al cierre de temporada, periodistas de fútbol de la BBC Sport han compartido sus predicciones sobre los posibles ganadores en el panorama europeo.",
+      "Entre los análisis mencionados, se destaca la proyección sobre Jude Bellingham para ganar la Champions League por segunda vez antes de cumplir 24 años.",
+      "Asimismo, el informe señala que el Real Madrid cuenta con jugadores capaces de vencer a cualquiera y menciona la presencia de José Mourinho en relación con el club."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-24T23:02:45.237Z",
+    "publishedAt": "2026-12-24T23:02:45.237Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0d879e45ba",
     "slug": "apunta-un-posible-movimiento-de-mercado-para-vinicius-jr-en-enero",
     "title": "Apunta un posible movimiento de mercado para Vinicius Jr en enero",
@@ -46,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-24T07:57:18.099Z",
     "publishedAt": "2026-12-24T07:57:18.099Z",
     "sourceName": "BBC Sport",
@@ -5188,37 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16980b68fb5.jpeg"
-  },
-  {
-    "id": "editorial-78d5c4cd51",
-    "slug": "un-centimetro-diferencia-la-accion-de-bartra-ante-el-atletico-de-la-vivida-contr",
-    "title": "Un centímetro diferencia la acción de Bartra ante el Atlético de la vivida contra el Real Madrid",
-    "summary": "Marc Bartra volvió a ser protagonista en una jugada de penalti por invadir el área, recordando a una acción previa ante el Real Madrid donde no se mandó repetir el lanzamiento.",
-    "paragraphs": [
-      "Marc Bartra volvió a protagonizar una jugada relacionada con un penalti debido a su posición en el momento del lanzamiento, recordando mucho a la acción que tuvo lugar el pasado mes de septiembre ante el Real Madrid.",
-      "En aquel encuentro contra el Real Madrid, el defensa hizo un salto para llegar antes al rechace del penalti fallado por Kylian Mbappé, una acción que explicó haber estudiado y en la que aquella vez no se mandó repetir la pena máxima.",
-      "Sin embargo, en el reciente partido en el Metropolitano, el árbitro sí consideró que Bartra pisaba la línea del área por apenas un centímetro justo antes del lanzamiento de Grimaldo, lo que obligó a repetir el penalti que terminó significando el gol del Atlético."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T10:30:11.000Z",
-    "publishedAt": "2026-12-07T10:30:11.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/betis/2026/12/07/centimetro-salvo-bartra-madrid-le-condeno-metropolitano.html",
-    "canonicalUrl": "https://marca.com/futbol/betis/2026/12/07/centimetro-salvo-bartra-madrid-le-condeno-metropolitano.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16880e1ad91.jpeg"
   }
 ]
