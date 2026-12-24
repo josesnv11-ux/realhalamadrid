@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-0d879e45ba",
+    "slug": "apunta-un-posible-movimiento-de-mercado-para-vinicius-jr-en-enero",
+    "title": "Apunta un posible movimiento de mercado para Vinicius Jr en enero",
+    "summary": "BBC Sport informa de un posible interés del Arsenal en el delantero del Real Madrid, Vinicius Jr, de cara al mercado de enero.",
+    "paragraphs": [
+      "Según publica BBC Sport, el Arsenal podría reactivar una operación en el mes de enero por el delantero del Real Madrid Vinicius Jr, internacional brasileño de 26 años.",
+      "La información señala que el club español estaría abierto a escuchar ofertas por el jugador, después de que el intento del conjunto inglés en el mercado de verano no llegara a concretarse."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-24T18:59:18.882Z",
+    "publishedAt": "2026-12-24T18:59:18.882Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cr5yy34dxx78o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0a006d7607",
     "slug": "el-buen-momento-de-raphinha-coloca-al-barcelona-lider-con-ventaja-sobre-el-real-",
     "title": "El buen momento de Raphinha coloca al Barcelona líder con ventaja sobre el Real Madrid",
@@ -5188,38 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16880e1ad91.jpeg"
-  },
-  {
-    "id": "editorial-ca6f58c029",
-    "slug": "detenidos-en-francia-seis-jovenes-por-una-trama-que-incluia-entre-sus-objetivos-",
-    "title": "Detenidos en Francia seis jóvenes por una trama que incluía entre sus objetivos la vivienda de Kylian Mbappé",
-    "summary": "La policía francesa ha detenido a seis jóvenes por su presunta implicación en robos y tentativas de asalto a domicilios de personas adineradas, figurando el delantero del Real Madrid Kylian Mbappé en una lista de objetivos.",
-    "paragraphs": [
-      "Seis jóvenes de entre 15 y 18 años han sido detenidos en Francia por su presunta participación en varios intentos de asalto a domicilios de personas adineradas, entre ellas el delantero del Real Madrid Kylian Mbappé, según publica el diario 'Le Parisien'.",
-      "Los arrestos se produjeron el pasado 30 de noviembre en localidades de los departamentos de Sena y Marne y Yvelines. La red habría estado organizada por Clément L., un joven de 18 años señalado como responsable de los planes y que se encontraba en prisión preventiva, desde donde presuntamente daba instrucciones a través de Snapchat utilizando el alias de 'Lester Z'.",
-      "Durante la investigación, tras la incautación de dos teléfonos móviles en prisión, los agentes descubrieron una lista con 26 direcciones de futbolistas, cantantes y comerciantes, entre los que figuraba Mbappé, ampliándose posteriormente a una cincuentena de domicilios objeto de vigilancia.",
-      "Según el medio francés, cinco de los detenidos fueron puestos a disposición del juez de instrucción de Nanterre tras reconocer su participación en los interrogatorios, mientras que el menor de 15 años quedó en libertad para ser citado posteriormente."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T09:01:29.000Z",
-    "publishedAt": "2026-12-07T09:01:29.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/07/trama-secuestrar-mbappe-implicaba-seis-jovenes-15-18-anos.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/07/trama-secuestrar-mbappe-implicaba-seis-jovenes-15-18-anos.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16752da541d.jpeg"
   }
 ]
