@@ -9,6 +9,67 @@
   <link rel="preconnect" href="https://site.api.espn.com">
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
+  <style>
+    .analytics-consent{position:fixed;z-index:9999;bottom:16px;left:16px;right:16px;max-width:760px;margin:auto;background:#10274b;color:#fff;border:1px solid #c9a76a;border-radius:12px;padding:18px;box-shadow:0 8px 35px #0007;font:15px/1.5 system-ui,sans-serif}
+    .analytics-consent[hidden]{display:none}.analytics-consent p{margin:0 0 12px}.analytics-actions{display:flex;flex-wrap:wrap;gap:10px}.analytics-actions button{border:1px solid #fff;background:#fff;color:#10274b;padding:9px 18px;border-radius:7px;font:700 14px system-ui;cursor:pointer;min-width:150px}.analytics-actions button:focus-visible,.analytics-settings:focus-visible{outline:3px solid #e5b960;outline-offset:3px}.analytics-settings{background:none;color:inherit;border:0;text-decoration:underline;cursor:pointer;font:inherit}
+  </style>
+  <script>
+    // Google Analytics 4: carga exclusivamente tras consentimiento afirmativo.
+    (() => {
+      const measurementId = 'G-R3Q0MSH9VW';
+      const key = 'rhm_analytics_consent_v1';
+      let enabled = false;
+      function loadAnalytics() {
+        if (enabled) return;
+        enabled = true;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function(){ window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', measurementId, {send_page_view:false});
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+        document.head.appendChild(tag);
+        trackPage();
+      }
+      function trackPage() {
+        if (!enabled) return;
+        window.gtag('event', 'page_view', {
+          page_location: window.location.href,
+          page_path: window.location.pathname + window.location.search + window.location.hash,
+          page_title: document.title
+        });
+      }
+      function stored() {
+        try { return localStorage.getItem(key); } catch { return null; }
+      }
+      function save(value) {
+        try { localStorage.setItem(key, value); } catch { /* El banner reaparecera si el navegador bloquea almacenamiento. */ }
+      }
+      function setup() {
+        const banner = document.getElementById('analytics-consent');
+        const settings = document.getElementById('analytics-settings');
+        const accept = document.getElementById('analytics-accept');
+        const reject = document.getElementById('analytics-reject');
+        function show() { banner.hidden = false; }
+        function choose(value) {
+          save(value);
+          banner.hidden = true;
+          if (value === 'accepted') loadAnalytics();
+          else if (enabled) location.reload(); // Evita nuevos eventos tras retirar el consentimiento.
+        }
+        accept.addEventListener('click', () => choose('accepted'));
+        reject.addEventListener('click', () => choose('rejected'));
+        settings.addEventListener('click', show);
+        const value = stored();
+        if (value === 'accepted') loadAnalytics();
+        else if (value !== 'rejected') show();
+        window.addEventListener('hashchange', trackPage);
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup);
+      else setup();
+    })();
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -135,7 +196,12 @@
 
   <footer class="site-footer">
     <div class="container"><div class="brand footer-brand"><img src="/images/logo-hala.png" width="44" height="44" alt=""><span>REAL <strong>HALA</strong> MADRID</span></div><p>Información madridista independiente. Los datos deportivos proceden de proveedores externos identificados; las noticias enlazan sus fuentes.</p></div>
+    <button id="analytics-settings" class="analytics-settings" type="button">Configurar cookies de análisis</button>
   </footer>
+  <div id="analytics-consent" class="analytics-consent" role="region" aria-label="Preferencias de cookies" hidden>
+    <p><strong>Cookies de análisis</strong><br>Usamos Google Analytics para conocer las visitas y las páginas consultadas. Solo se activará si aceptas. Puedes rechazarlo y cambiar tu decisión en cualquier momento desde el pie de página. Más información: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" style="color:#ffe0a0">uso de datos por Google</a>.</p>
+    <div class="analytics-actions"><button type="button" id="analytics-reject">Rechazar</button><button type="button" id="analytics-accept">Aceptar</button></div>
+  </div>
   <noscript>Activa JavaScript para consultar las noticias, las clasificaciones, los resultados y las plantillas.</noscript>
 </body>
 </html>
