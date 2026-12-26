@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-86d97cc0cf",
+    "slug": "el-rendimiento-de-marc-cucurella-consolida-el-lateral-zurdo-del-real-madrid",
+    "title": "El rendimiento de Marc Cucurella consolida el lateral zurdo del Real Madrid",
+    "summary": "Marc Cucurella se ha afianzado en el lateral izquierdo del Real Madrid tras el empeño de Mourinho en su fichaje, participando en 23 de los 25 partidos disputados por el equipo en lo que va de temporada.",
+    "paragraphs": [
+      "Antes del debut de la selección española ante Cabo Verde en el Mundial, se anunció la llegada de Marc Cucurella al Real Madrid procedente del Chelsea, tras un mensaje directo de Mourinho pidiendo su fichaje. El técnico luso valoró la situación del equipo en esa demarcación, contando con Carreras, fichado en el verano de 2025 desde el Benfica, y con un Ferland Mendy frecuentemente lesionado.",
+      "Llegados a las fechas navideñas, Cucurella ha respondido a la confianza de Mourinho aportando la estabilidad y confianza que el club buscaba en el lateral zurdo desde la etapa de Marcelo. De los 25 encuentros oficiales disputados por el equipo esta temporada, el catalán ha participado en 23 y ha sido titular en 17, siendo suplente únicamente ante el Leipzig en la Champions League.",
+      "Tras diversas alternativas probadas por los entrenadores debido a los problemas físicos de Mendy y al paso de otros jugadores como Nacho, Alaba, Fran García, Camavinga o Miguel Gutiérrez, la llegada de Cucurella ha dotado de constancia a la posición. Ahora, el lateral zurdo busca estrenarse como goleador con la camiseta del Real Madrid."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-26T22:30:34.000Z",
+    "publishedAt": "2026-12-26T22:30:34.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/26/cucurella-acaba-baile.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/26/cucurella-acaba-baile.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-57e863b243",
     "slug": "valencia-real-sociedad-y-levante-realizan-consultas-de-cesion-por-lamare-bogarde",
     "title": "Valencia, Real Sociedad y Levante realizan consultas de cesión por Lamare Bogarde, según la fuente",
@@ -12,7 +43,7 @@
     "transferStatus": "negotiation",
     "transferDirection": "loan",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-26T20:21:21.677Z",
     "publishedAt": "2026-12-26T20:21:21.677Z",
     "sourceName": "BBC Sport",
@@ -5188,37 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/08/6b17e3a982cf5.jpeg"
-  },
-  {
-    "id": "editorial-978ea4c123",
-    "slug": "rodri-avisa-al-manchester-city-antes-de-su-reencuentro-en-la-champions-league",
-    "title": "Rodri avisa al Manchester City antes de su reencuentro en la Champions League",
-    "summary": "El centrocampista Rodri advierte a su exequipo, el Manchester City, antes del enfrentamiento de Champions League y destaca que el Barcelona no tiene límites en su mejora.",
-    "paragraphs": [
-      "Rodri se enfrenta a un reencuentro con su antiguo club, el Manchester City, en la Champions League este martes. De cara al encuentro, el centrocampista ha lanzado una advertencia señalando que no hay límite en cuanto a cuánto puede mejorar el Barcelona.",
-      "El centrocampista regresó a La Liga este verano tras su etapa en Inglaterra y actualmente forma parte de un Barcelona que lidera la clasificación liguera con una ventaja de ocho puntos sobre el Real Madrid, mientras busca su primer título de Champions League desde 2015.",
-      "En la previa del partido, Rodri destacó las cualidades del equipo azulgrana y analizó el reto de medirse a un Manchester City que atraviesa una campaña turbulenta y cuenta con un nuevo proyecto bajo la dirección del entrenador Enzo Maresca."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-08T08:46:12.847Z",
-    "publishedAt": "2026-12-08T08:46:12.847Z",
-    "sourceName": "BBC Sport",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
-    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cm20vddz7qp8o",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5d1a/live/03bebfc0-f264-11f1-96a0-edd3735fea89.jpg"
   }
 ]
