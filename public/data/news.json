@@ -1,5 +1,66 @@
 [
   {
+    "id": "editorial-57e863b243",
+    "slug": "valencia-real-sociedad-y-levante-realizan-consultas-de-cesion-por-lamare-bogarde",
+    "title": "Valencia, Real Sociedad y Levante realizan consultas de cesión por Lamare Bogarde, según la fuente",
+    "summary": "Valencia, Real Sociedad y Levante se interesan mediante consultas por la cesión del defensa del Aston Villa, Lamare Bogarde, según informa la fuente.",
+    "paragraphs": [
+      "Lamare Bogarde, defensa holandés de 22 años perteneciente al Aston Villa, ha sido objeto de consultas de cesión por parte de Valencia, Real Sociedad y Levante, según recoge la información de BBC Sport basada en un reporte de Marca."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-26T20:21:21.677Z",
+    "publishedAt": "2026-12-26T20:21:21.677Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c5m22errnkdxo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-c44302c42e",
+    "slug": "raul-asencio-asiste-en-muletas-a-la-inauguracion-de-laliga-fc-futures-internacio",
+    "title": "Raúl Asencio asiste en muletas a la inauguración de LaLiga FC Futures Internacional",
+    "summary": "El jugador del Real Madrid Raúl Asencio, recuperándose tras ser operado de una fractura de tibia, acudió en muletas a la inauguración del torneo sub13 en Gran Canaria.",
+    "paragraphs": [
+      "Raúl Asencio estuvo presente en la ceremonia de inauguración de LaLiga FC Futures Internacional, torneo que se disputará desde mañana hasta el próximo martes en el estadio de Gran Canaria.",
+      "El madridista, que acudió con muletas tras ser operado hace unos días de una fractura de tibia, aprovechó su estancia en su tierra durante el parón navideño para acercarse a la Plaza de Santa Ana de Las Palmas de Gran Canaria y acompañar a los equipos participantes en la competición sub13.",
+      "En la presentación también participó Rafael Louzán portando la copa del mundo, trofeo con el que posaron todos los equipos y que este domingo estará en Tenerife."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-26T20:18:15.000Z",
+    "publishedAt": "2026-12-26T20:18:15.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/26/asencio-muletas-protagonista-ceremonia-inauguracion-laliga-fc-futures.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/26/asencio-muletas-protagonista-ceremonia-inauguracion-laliga-fc-futures.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-5d5f998bd6",
     "slug": "raul-asencio-participa-en-la-inauguracion-del-palco-sensorial-del-estadio-de-gra",
     "title": "Raúl Asencio participa en la inauguración del Palco Sensorial del Estadio de Gran Canaria",
@@ -14,7 +75,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-26T16:47:02.000Z",
     "publishedAt": "2026-12-26T16:47:02.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5158,69 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15b05626fab.jpeg"
-  },
-  {
-    "id": "editorial-896efc7297",
-    "slug": "el-real-madrid-busca-la-estabilidad-tras-las-dudas-en-las-alineaciones",
-    "title": "El Real Madrid busca la estabilidad tras las dudas en las alineaciones",
-    "summary": "El equipo blanco atraviesa un periodo de dudas tácticas tras la derrota ante el Alavés y el empate en San Mamés, con cambios en el once inicial que han afectado el protagonismo de jugadores como Bernardo Silva y Yan Diomande.",
-    "paragraphs": [
-      "El Real Madrid recuperó la confianza tras vencer en el Camp Nou y encadenar diez triunfos consecutivos, una racha que se cortó con la derrota frente al Alavés y el posterior empate en San Mamés contra el Athletic.",
-      "Jugadores como Bernardo Silva y Yan Diomande habían ganado peso y se habían asentado en el once tras la remontada en Roma, pero en los últimos encuentros han perdido protagonismo debido a las rotaciones y decisiones tácticas del técnico, que en San Mamés optó por alinear a Camavinga y Tchouaméni en el centro del campo.",
-      "Por su parte, Arda Güler se ha ganado un puesto en los planes del entrenador y ha mostrado mayor influencia jugando como organizador, mientras que Yan Diomande ha tenido que adaptarse a la banda derecha tras la vuelta de Vinicius, después de brillar previamente en el costado izquierdo."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-08T06:27:23.000Z",
-    "publishedAt": "2026-12-08T06:27:23.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/madrid-jugones-dejo-escapar-mourinho.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/madrid-jugones-dejo-escapar-mourinho.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b16f546635b1.jpeg"
-  },
-  {
-    "id": "editorial-3e50db269f",
-    "slug": "analizan-la-situacion-de-vinicius-y-su-impacto-en-el-real-madrid",
-    "title": "Analizan la situación de Vinicius y su impacto en el Real Madrid",
-    "summary": "El rendimiento de Vinicius Júnior y su encaje en el equipo bajo la gestión de Mourinho generan debate y dudas sobre su capacidad para recuperar su mejor versión.",
-    "paragraphs": [
-      "El nivel de Vinicius Júnior en el Real Madrid ha sido objeto de análisis en 'Marcador' por parte del periodista Iñaki Cano, quien ha señalado que el jugador ha ido perdiendo progresivamente el nivel que le llevó a ser segundo en el Balón de Oro y una gran referencia del club hasta la llegada de Mbappé.",
-      "Cano ha expresado su escepticismo sobre el futuro futbolístico del brasileño, afirmando que no cree que vuelva a ser el jugador de 2024 ni que recupere su mejor versión, argumentando que actualmente ya no consigue superar a su rival en el uno contra uno.",
-      "Asimismo, el periodista ha apuntado que la gestión de este caso por parte de José Mourinho es un quebradero de cabeza y un arma de doble filo, ya que el técnico confía en él para intentar recuperarle y mantenerlo como activo del club, pero a costa de alterar la dinámica colectiva y generar molestias en otros jugadores."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T21:57:51.000Z",
-    "publishedAt": "2026-12-07T21:57:51.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/07/sentencia-definitiva-sobre-vinicius-nunca-volvera-2024.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/07/sentencia-definitiva-sobre-vinicius-nunca-volvera-2024.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15b1938ecbd.jpeg"
   }
 ]
