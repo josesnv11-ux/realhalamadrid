@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-876b7ba0ad",
+    "slug": "trent-alexander-arnold-vinculado-con-un-posible-traspaso-al-bayern-de-munich",
+    "title": "Trent Alexander-Arnold vinculado con un posible traspaso al Bayern de Múnich",
+    "summary": "Según BBC Sport, el jugador del Real Madrid Trent Alexander-Arnold ha sido vinculado con un posible movimiento al Bayern de Múnich tras sumar siete titularidades esta temporada.",
+    "paragraphs": [
+      "El jugador del Real Madrid Trent Alexander-Arnold podría recalar en el Bayern de Múnich, equipo de la Bundesliga, según los datos de la prensa recopilados por BBC Sport.",
+      "Esta vinculación surge después de que el futbolista solo haya disputado siete partidos como titular con el Real Madrid en la presente temporada."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-26T12:17:02.340Z",
+    "publishedAt": "2026-12-26T12:17:02.340Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmgrrwdljenno",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-24cb4402ec",
     "slug": "el-despliegue-fisico-de-bernardo-silva-en-el-real-madrid",
     "title": "El despliegue físico de Bernardo Silva en el Real Madrid",
@@ -5192,37 +5223,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b1707d958785.jpeg"
-  },
-  {
-    "id": "editorial-4cc0df1f53",
-    "slug": "la-gestion-de-los-minutos-de-arda-guler-bajo-la-lupa-tras-el-partido-en-bilbao",
-    "title": "La gestión de los minutos de Arda Güler bajo la lupa tras el partido en Bilbao",
-    "summary": "El cambio recurrente de Arda Güler por parte de José Mourinho genera debate entre la afición del Real Madrid, a pesar de que el jugador asume las sustituciones con normalidad.",
-    "paragraphs": [
-      "La sustitución de Arda Güler en el minuto 71 del encuentro en San Mamés volvió a poner de manifiesto una tónica habitual esta temporada. El centrocampista turco, cambiado también ante el Alavés en el minuto 60, abandonó el terreno de juego en un momento en el que el equipo necesitaba recursos en ataque y con el conjunto blanco jugando con un jugador menos.",
-      "José Mourinho buscaba con este cambio un perfil más veloz para estirar el campo y acercar al equipo al área rival, tras un encuentro intenso en el que Güler aportó tanto en ataque como en defensa. El jugador asume estas decisiones con normalidad, aunque no le gusten, confiando en su entrenador.",
-      "Por su parte, la afición muestra menos comprensión ante estas sustituciones, al considerar al turco como uno de los principales generadores de juego y peligro del equipo en Europa, gracias a sus cifras de asistencias y goles. El resultado en Bilbao deja al Real Madrid lejos de la cabeza de la tabla y mantiene el interrogante sobre la gestión de los minutos del centrocampista."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "outgoing",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T13:27:37.000Z",
-    "publishedAt": "2026-12-07T13:27:37.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/07/siempre-gueler.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/07/siempre-gueler.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/03/6b116446d9e54.jpeg"
   }
 ]
