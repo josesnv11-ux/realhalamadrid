@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T11:46:40.070Z",
+  "updatedAt": "2026-12-26T12:21:01.727Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-26T11:46:40.070Z",
+      "updatedAt": "2026-12-26T12:21:01.727Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-26T11:46:40.070Z"
+        "retrievedAt": "2026-12-26T12:21:01.727Z"
       },
       "standings": [
         {
@@ -1451,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-26T11:46:40.070Z",
+        "attemptedAt": "2026-12-26T12:21:01.727Z",
         "errors": []
       }
     },
@@ -1463,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-26T11:46:40.070Z",
+      "updatedAt": "2026-12-26T12:21:01.727Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-26T11:46:40.070Z"
+        "retrievedAt": "2026-12-26T12:21:01.727Z"
       },
       "standings": [
         {
@@ -3126,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-26T11:46:40.070Z",
+        "attemptedAt": "2026-12-26T12:21:01.727Z",
         "errors": []
       }
     },
@@ -3138,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-26T11:46:40.070Z",
+      "updatedAt": "2026-12-26T12:21:01.727Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-26T11:46:40.070Z"
+        "retrievedAt": "2026-12-26T12:21:01.727Z"
       },
       "standings": [
         {
@@ -3970,7 +3970,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-26T11:46:40.070Z",
+        "attemptedAt": "2026-12-26T12:21:01.727Z",
         "errors": []
       }
     },
@@ -3982,11 +3982,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-26T11:46:40.070Z",
+      "updatedAt": "2026-12-26T12:21:01.727Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-26T11:46:40.070Z"
+        "retrievedAt": "2026-12-26T12:21:01.727Z"
       },
       "standings": [
         {
@@ -4626,19 +4626,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-26T11:46:40.070Z",
+        "attemptedAt": "2026-12-26T12:21:01.727Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-26T11:46:40.070Z",
+      "updatedAt": "2026-12-26T12:21:01.727Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-26T11:46:40.070Z"
+        "retrievedAt": "2026-12-26T12:21:01.727Z"
       },
       "players": [
         {
@@ -4956,12 +4956,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-26T11:46:40.070Z",
+      "updatedAt": "2026-12-26T12:21:01.727Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-26T11:46:40.070Z"
+        "retrievedAt": "2026-12-26T12:21:01.727Z"
       },
       "players": [
         {
@@ -5257,7 +5257,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-26T11:46:40.070Z",
+    "attemptedAt": "2026-12-26T12:21:01.727Z",
     "freshParts": 6,
     "totalParts": 6
   },
@@ -5271,7 +5271,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-26T11:46:40.070Z"
+    "retrievedAt": "2026-12-26T12:21:01.727Z"
   },
   "standings": [
     {
