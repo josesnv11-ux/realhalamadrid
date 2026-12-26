@@ -813,6 +813,36 @@
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/03/17/69b986ec2b62b.jpeg"
   },
   {
+    "id": "editorial-8a3eeaaa54",
+    "slug": "arsenal-intento-convencer-a-vinicius-junior-antes-de-su-renovacion",
+    "title": "Arsenal intentó convencer a Vinícius Junior antes de su renovación",
+    "summary": "Según www.espn.com - SOCCER, el Arsenal intentó convencer a Vinícius Junior para que abandonara el Real Madrid antes de que firmara un nuevo contrato.",
+    "paragraphs": [
+      "De acuerdo con la información publicada por www.espn.com - SOCCER, el Arsenal fracasó en su intento de convencer a Vinícius Junior para que marchara del Real Madrid antes de que el jugador estampara su firma en un nuevo contrato de renovación con el club blanco."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "renewal",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-22T08:00:00.000Z",
+    "publishedAt": "2026-12-22T08:00:00.000Z",
+    "sourceName": "www.espn.com - SOCCER",
+    "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+    "canonicalUrl": "https://espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+    "image": "https://a.espncdn.com/photo/2026/1218/r1761624_1296x729_16-9.jpg",
+    "imageAlt": "January transfer needs for all 20 Premier League teams - ESPN",
+    "imageSourceUrl": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "related-image"
+    ]
+  },
+  {
     "id": "editorial-d407624194",
     "slug": "reflexiones-sobre-el-momento-de-vinicius-y-la-actualidad-futbolistica",
     "title": "Reflexiones sobre el momento de Vinicius y la actualidad futbolística",
@@ -5191,37 +5221,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15b1938ecbd.jpeg"
-  },
-  {
-    "id": "editorial-c3578b72df",
-    "slug": "nuevos-detalles-sobre-la-investigacion-en-francia-tras-la-detencion-de-varios-jo",
-    "title": "Nuevos detalles sobre la investigación en Francia tras la detención de varios jóvenes por presuntos asaltos",
-    "summary": "Seis jóvenes han sido detenidos en Francia por su presunta implicación en asaltos y en un supuesto plan que incluía el intento de secuestro de Kylian Mbappé, organizándose a través de redes sociales y presuntamente dirigido desde prisión.",
-    "paragraphs": [
-      "Seis jóvenes de entre 15 y 18 años fueron detenidos en Francia el pasado 30 de noviembre por su presunta participación en varios intentos de asalto a domicilios de personas adineradas, entre los que figura el del jugador del Real Madrid, Kylian Mbappé. Según la investigación publicada por 'Le Parisien', el supuesto cerebro de la organización habría dirigido la operación desde su celda en la prisión de Villepinte.",
-      "La investigación apunta a que el presunto cabecilla coordinaba los ataques a través de la red social Snapchat utilizando el nombre de 'Lester Z'. Los agentes localizaron dos teléfonos móviles en el interior de su celda, claves para descubrir una lista con 26 direcciones de personalidades conocidas, incluidos cantantes, empresarios y otros futbolistas.",
-      "El periodista Pierre Chaperon explicó en el programa 'Marcador' de Radio MARCA que entre los planes de la organización figuraba la intención de organizar el secuestro de Kylian Mbappé, quien aparecía en una lista junto a otras víctimas potenciales. Por el momento, las autoridades francesas continúan con las investigaciones para esclarecer el alcance real de los hechos."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T20:04:02.000Z",
-    "publishedAt": "2026-12-07T20:04:02.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/07/salen-luz-nuevos-detalles-intento-secuestro-mbappe-kylian-lista-organizaba-traves-snapchat.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/07/salen-luz-nuevos-detalles-intento-secuestro-mbappe-kylian-lista-organizaba-traves-snapchat.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b17110fccbdc.jpeg"
   }
 ]
