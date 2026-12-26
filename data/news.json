@@ -31,6 +31,36 @@
     "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png"
   },
   {
+    "id": "editorial-9dcde190d4",
+    "slug": "raul-asencio-asiste-con-muletas-a-la-inauguracion-de-laliga-fc-futures-internaci",
+    "title": "Raúl Asencio asiste con muletas a la inauguración de LaLiga FC Futures Internacional en Gran Canaria",
+    "summary": "El jugador del Real Madrid, convaleciente tras ser operado de una fractura de tibia, acudió a la presentación del torneo sub13 en Las Palmas durante el parón navideño.",
+    "paragraphs": [
+      "Raúl Asencio estuvo presente en la ceremonia de inauguración de LaLiga FC Futures Internacional, que se celebra en el estadio de Gran Canaria. El madridista, que acudió con muletas tras haber sido operado recientemente de una fractura de tibia, aprovechó su estancia en su tierra durante el parón navideño para acercarse a la Plaza de Santa Ana de Las Palmas de Gran Canaria.",
+      "El acto sirvió para acompañar a los equipos participantes en este torneo sub13, en una presentación que también contó con la presencia de Rafael Louzán, quien llevó la copa del mundo con la que posaron todos los equipos. La XXX edición de este torneo internacional, organizado por LaLiga y la Fundación José Ramón De la Morena, reúne a 16 equipos y rendirá homenaje al fallecido delantero del Tenerife Jesús de Miguel, cuyos jóvenes jugadores llevarán su nombre en la espalda."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-26T20:18:15.000Z",
+    "publishedAt": "2026-12-26T20:18:15.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/26/asencio-muletas-protagonista-ceremonia-inauguracion-laliga-fc-futures.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/26/asencio-muletas-protagonista-ceremonia-inauguracion-laliga-fc-futures.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-c44302c42e",
     "slug": "raul-asencio-asiste-en-muletas-a-la-inauguracion-de-laliga-fc-futures-internacio",
     "title": "Raúl Asencio asiste en muletas a la inauguración de LaLiga FC Futures Internacional",
@@ -5189,37 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5d1a/live/03bebfc0-f264-11f1-96a0-edd3735fea89.jpg"
-  },
-  {
-    "id": "editorial-4180f16241",
-    "slug": "el-real-madrid-afronta-un-reto-historico-en-laliga-tras-el-tropiezo-en-san-mames",
-    "title": "El Real Madrid afronta un reto histórico en LaLiga tras el tropiezo en San Mamés",
-    "summary": "El Real Madrid se encuentra a ocho puntos del líder tras 16 partidos, una distancia que ningún equipo ha remontado en la historia de LaLiga a estas alturas del campeonato.",
-    "paragraphs": [
-      "El tropiezo del Real Madrid ante el Athletic en San Mamés deja al equipo dirigido por Mourinho ante una situación inédita en la historia de LaLiga. Ningún conjunto ha logrado ganar el campeonato tras verse a ocho puntos o más del líder después de haber disputado 16 partidos.",
-      "A falta de 22 encuentros para el final, el conjunto blanco necesita mejorar sus resultados y esperar que el líder ceda puntos. En lo que va de siglo, el Madrid se ha encontrado en esta misma situación en cuatro ocasiones, finalizando segundo en las temporadas 2005/06, 2008/09 y 2012/13, y tercero en la 2017/18, con el Barcelona como campeón en todas ellas.",
-      "El margen de la distancia actual se complica debido a la dinámica del Barcelona, que prácticamente cuenta sus partidos por victorias y solo ha perdido un encuentro en todo el campeonato ante el Real Madrid. Para los blancos, el objetivo inmediato es empezar a recortar puntos en los partidos que le quedan hasta final de año frente a Osasuna y Deportivo."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-08T06:45:09.000Z",
-    "publishedAt": "2026-12-08T06:45:09.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/real-madrid-remontada-imposible.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/real-madrid-remontada-imposible.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/06/6b15b05626fab.jpeg"
   }
 ]
