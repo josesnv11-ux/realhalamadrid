@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-5d5f998bd6",
+    "slug": "raul-asencio-participa-en-la-inauguracion-del-palco-sensorial-del-estadio-de-gra",
+    "title": "Raúl Asencio participa en la inauguración del Palco Sensorial del Estadio de Gran Canaria",
+    "summary": "El defensa del Real Madrid, Raúl Asencio, asistió a la apertura oficial del Palco Sensorial en el Estadio de Gran Canaria, donde también habló sobre su recuperación, la actualidad del equipo y el próximo derbi canario.",
+    "paragraphs": [
+      "El Estadio de Gran Canaria inauguró oficialmente este sábado su Palco Sensorial, una iniciativa de la Fundación Canaria de la Real Federación Interinsular de Fútbol de Las Palmas (RFIFLP) destinada a facilitar que personas con necesidades sensoriales o cognitivas puedan disfrutar del fútbol. El acto contó con la presencia del defensa del Real Madrid, Raúl Asencio, quien mostró su apoyo al proyecto y su orgullo por poder aportar su granito de arena.",
+      "La inauguración estuvo encabezada por Rafael Louzán, presidente de la Real Federación Española de Fútbol, junto a Juan José Arencibia, presidente de la RFIFLP y de su Fundación, la gerente Gloria Álvarez, y diversos representantes de las instituciones canarias y de la UD Las Palmas.",
+      "Durante el evento, Asencio también valoró su proceso de recuperación tras su última lesión, admitiendo que ha sido un golpe anímico muy fuerte, aunque se mostró convencido de poder superarlo. Respecto a la actualidad madridista, indicó que el equipo está en el buen camino y destacó la cercanía y capacidad de unión de Mourinho en el vestuario. Asimismo, de cara al derbi canario del 3 de enero, el jugador expresó sus preferencias por el conjunto amarillo y deseó un lleno absoluto y una victoria en el Estadio de Gran Canaria."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-26T16:47:02.000Z",
+    "publishedAt": "2026-12-26T16:47:02.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/26/raul-asencio-suma-inauguracion-palco-sensorial-estadio-gran-canaria.html",
+    "canonicalUrl": "https://marca.com/futbol/las-palmas/2026/12/26/raul-asencio-suma-inauguracion-palco-sensorial-estadio-gran-canaria.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-876b7ba0ad",
     "slug": "trent-alexander-arnold-vinculado-con-un-posible-traspaso-al-bayern-de-munich",
     "title": "Trent Alexander-Arnold vinculado con un posible traspaso al Bayern de Múnich",
@@ -46,7 +77,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-25T17:04:55.000Z",
     "publishedAt": "2026-12-25T17:04:55.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5191,38 +5222,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b17110fccbdc.jpeg"
-  },
-  {
-    "id": "editorial-028bff2fe2",
-    "slug": "mbappe-duda-para-londres-pendiente-de-evolucion-y-konate-apunta-a-la-convocatori",
-    "title": "Mbappé, duda para Londres pendiente de evolución, y Konaté apunta a la convocatoria",
-    "summary": "El Real Madrid prepara su visita al Arsenal con la incógnita de Kylian Mbappé, cuya participación no está asegurada tras trabajar en el gimnasio por molestias, mientras que Konaté apunta a la convocatoria para el encuentro europeo.",
-    "paragraphs": [
-      "El Real Madrid prepara su próximo compromiso europeo para visitar al Arsenal tras el duro golpe recibido en San Mamés y un momento complicado por los resultados recientes y las dudas físicas. La principal incógnita es Kylian Mbappé, quien arrastraba molestias en el encuentro ante el Athletic Club, fue suplente y trabajó este lunes en el gimnasio.",
-      "La participación de Mbappé en Londres todavía no está asegurada y su evolución durante las próximas horas será determinante en la última sesión en Valdebebas antes de viajar a Inglaterra. El periodista Miguel Ángel Toribio recomendó en Radio MARCA apostar por la cautela y no forzar al delantero francés, señalando que el club debe valorar todas las circunstancias y el contexto de la fase de la Champions.",
-      "Por otro lado, Toribio adelantó que Konaté se apunta a la convocatoria y acompañará al equipo en su desplazamiento a Londres. El Real Madrid completará su preparación este martes en la Ciudad Real Madrid para viajar a las 15:00 horas, con las comparecencias previas de José Mourinho y un futbolista previstas para las 18:30 en tierras inglesas.",
-      "El análisis también abordó la distancia con el Barcelona en LaLiga tras dejarse cinco puntos en la última semana. A pesar de la considerable brecha y de que el conjunto azulgrana firma una primera vuelta extraordinaria, Toribio considera que el Real Madrid no debe dar por perdida la competición y debe estar fino para aprovechar los tropiezos que puedan venir."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-07T19:27:42.000Z",
-    "publishedAt": "2026-12-07T19:27:42.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/07/claves-toribio-viajar-londres-mbappe-pendiente-evolucion-konate-apunta-convocatoria.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/07/claves-toribio-viajar-londres-mbappe-pendiente-evolucion-konate-apunta-convocatoria.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/07/6b1707d958785.jpeg"
   }
 ]
