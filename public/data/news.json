@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-80ba693151",
+    "slug": "el-real-madrid-encara-el-regreso-a-la-competicion-en-paz-interior-pese-a-la-dist",
+    "title": "El Real Madrid encara el regreso a la competición en paz interior pese a la distancia en Liga",
+    "summary": "El Real Madrid afronta el retorno a la competición liguera a ocho puntos del Barcelona, una situación peor que la de hace un año, aunque con un clima interno radicalmente más tranquilo y pleno de victorias en la Champions League.",
+    "paragraphs": [
+      "Cuando el Real Madrid vuelva a competir el próximo día 3 ante el Getafe, lo hará como mínimo a ocho puntos del Barcelona, una distancia superior a los cuatro puntos que separaban a ambos equipos en estas mismas fechas de la temporada pasada.",
+      "A diferencia del ambiente de polvorín que se vivía hace un año con el anterior cuerpo técnico, el club atraviesa actualmente por un escenario de paz interior. Las únicas incidencias destacadas han sido las palabras de Endrick pidiendo salir y la suplencia de Vinicius gestionada por Mourinho, sin que se hayan producido mayores conflictos en el vestuario.",
+      "En contraste con la situación en el campeonato doméstico, el rendimiento en la Liga de Campeones es completamente opuesto, ya que el equipo lo ha ganado todo y es el único clasificado con seguridad para evitar el play-in, fase que no pudo esquivar en las dos ediciones anteriores."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-27T10:26:36.000Z",
+    "publishedAt": "2026-12-27T10:26:36.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/27/mou-lejos-barca-vestuario-paz.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/27/mou-lejos-barca-vestuario-paz.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-86d97cc0cf",
     "slug": "el-rendimiento-de-marc-cucurella-consolida-el-lateral-zurdo-del-real-madrid",
     "title": "El rendimiento de Marc Cucurella consolida el lateral zurdo del Real Madrid",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-26T22:30:34.000Z",
     "publishedAt": "2026-12-26T22:30:34.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5189,36 +5220,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/08/hclcQ1h61AmTzk33Y.jpeg"
-  },
-  {
-    "id": "editorial-d8aeb546d1",
-    "slug": "florentino-perez-operado-con-exito-del-tendon-de-aquiles",
-    "title": "Florentino Pérez, operado con éxito del tendón de Aquiles",
-    "summary": "El Real Madrid ha confirmado mediante un comunicado que su presidente, Florentino Pérez, ha sido intervenido satisfactoriamente de una rotura en el tendón de Aquiles y afronta ahora unas semanas de convalecencia en su domicilio.",
-    "paragraphs": [
-      "El Real Madrid ha emitido un comunicado oficial para confirmar que el presidente del club, Florentino Pérez, ha sido intervenido quirúrgicamente con éxito de una rotura en el tendón de Aquiles de la pierna derecha.",
-      "La operación se desarrolló de forma satisfactoria el pasado sábado y el presidente ya ha recibido el alta hospitalaria. A partir de ahora, Florentino Pérez iniciará un periodo de recuperación y convalecencia domiciliaria cuya duración estimada se calcula entre dos y tres semanas."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-08T11:02:20.000Z",
-    "publishedAt": "2026-12-08T11:02:20.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/florentino-perez-operado-exito-tendon-aquiles.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/florentino-perez-operado-exito-tendon-aquiles.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/08/6b17e3a982cf5.jpeg"
   }
 ]
