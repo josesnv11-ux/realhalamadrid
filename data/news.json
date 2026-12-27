@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-6a653b546d",
+    "slug": "la-situacion-contractual-de-rudiger-en-el-real-madrid-ante-el-fin-de-contratos-e",
+    "title": "La situación contractual de Rüdiger en el Real Madrid ante el fin de contratos en Primera",
+    "summary": "Un informe de Real Madrid // marca detalla que el defensa Antonio Rüdiger ha quedado descolgado en el Real Madrid y apunta a que ni el club ni el jugador estarían por la labor de extender la relación contractual, enmarcado en el contexto de los numerosos futbolistas de Primera di",
+    "paragraphs": [
+      "A pocos días de acabar el año, un total de 80 futbolistas de Primera división entrarán en una fase diferente al concluir sus contratos el próximo mes de junio, según publica Real Madrid // marca. Desde el 1 de enero, estos jugadores serán libres para firmar o comprometerse con cualquier otro club para la siguiente temporada.",
+      "Mientras algunos clubes de la categoría han acelerado sus renovaciones para no dejar cabos sueltos, el Real Madrid presenta el caso particular de Antonio Rüdiger. Según la información, el alemán ha quedado descolgado tras los movimientos del club para atar a la plantilla a largo plazo, y todo apunta a que ni la entidad ni el jugador están muy por la labor de extender la relación contractual."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "renewal",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-27T12:00:01.000Z",
+    "publishedAt": "2026-12-27T12:00:01.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/primera-division/2026/12/27/80-futbolistas-primera-seran-libres-1-enero.html",
+    "canonicalUrl": "https://marca.com/futbol/primera-division/2026/12/27/80-futbolistas-primera-seran-libres-1-enero.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-80ba693151",
     "slug": "el-real-madrid-encara-el-regreso-a-la-competicion-en-paz-interior-pese-a-la-dist",
     "title": "El Real Madrid encara el regreso a la competición en paz interior pese a la distancia en Liga",
@@ -5186,40 +5217,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/08/6b17f36c71230.jpeg"
-  },
-  {
-    "id": "editorial-3d29609db4",
-    "slug": "lista-de-convocados-del-real-madrid-vs-arsenal-de-la-jornada-6-de-la-champions-e",
-    "title": "Lista de convocados del Real Madrid vs Arsenal de la jornada 6 de la Champions: entran Mbappé, Rüdiger y Konaté",
-    "summary": "Mourinho toma la palabra en Londres a partir de las seis y media",
-    "paragraphs": [
-      "Mourinho toma la palabra en Londres a partir de las seis y media",
-      "E l Real Madrid se ha entrenado esta mañana en su Ciudad Deportiva antes de poner rumbo a Londres. Ha sido la última sesión de trabajo del equipo de Mourinho antes de buscar mañana el seis de seis en la Champions. Para ello deberá imponerse en la casa del rival más duro de su calendario europeo: el Arsenal.",
-      "Con Asencio y Rodrygo inmersos en sus procesos de recuperación, Mbappé participó con normalidad desde el primer momento. No así Rüdiger , que se quedó en el interior de las instalaciones, pero entró finalmente en la convocatoria junto a Konaté . Acabada la sesión, el equipo comió en Valdebebas y voló a Londres. La rueda de prensa de Mourinho y un jugador está prevista para las 18:30 horas de España, una menos en la capital del Reino Unido.",
-      "El Real Madrid llega como líder de la Liga de Campeones tras disputarse las cinco primeras jornadas de la fase liga. El conjunto blanco ocupa la primera plaza de la clasificación general, con el billete encarrilado para los octavos de final y margen suficiente para afrontar con calma el tramo final de esta liguilla, aunque todavía restan partidos decisivos para certificar su posición definitiva en la tabla. Su pleno de victorias le sitúa en una posición desconocida, porque desde que se implementó este formato tuvo que pasar las dos veces por el play-in .",
-      "El Arsenal afronta este tramo decisivo de la fase liga de la Liga de Campeones con la obligación de ganar tras haber encadenado cinco empates consecutivos y situarse séptimo en la tabla después de cinco jornadas. El equipo de Arteta se mantiene en la zona alta, pero el margen de maniobra empieza a estrecharse y sumar de tres en tres se vuelve urgente para no comprometer el pase directo a los octavos de final y evitar los apuros de una eliminatoria extra.",
-      "Defensas : Militao, Huijsen, Trent, Konaté, Rüdiger, Carreras, Cucurella y Dumfries."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-08T13:45:42.000Z",
-    "publishedAt": "2026-12-08T13:45:42.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/08/lista-convocados-real-madrid-vs-arsenal-jornada-6-champions-entran-mbappe-ruediger-konate.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/08/lista-convocados-real-madrid-vs-arsenal-jornada-6-champions-entran-mbappe-ruediger-konate.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/08/hclcQ1h61AmTzk33Y.jpeg"
   }
 ]
