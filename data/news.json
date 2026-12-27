@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-3bea51b259",
+    "slug": "los-gemelos-hugo-y-joel-mateo-destacan-con-el-real-madrid-en-laliga-fc-futures",
+    "title": "Los gemelos Hugo y Joel Mateo destacan con el Real Madrid en LaLiga FC Futures",
+    "summary": "Las parejas de gemelos del Real Madrid y del Sevilla, formadas por Hugo y Joel Mateo, y Héctor y Hugo Alvarado respectivamente, acapararon la atención en la primera jornada de LaLiga FC Futures Internacional.",
+    "paragraphs": [
+      "La primera jornada de LaLiga FC Futures Internacional dejó grandes actuaciones de dos parejas de gemelos: Héctor y Hugo Alvarado, del Sevilla, y Hugo y Joel Mateo, futbolistas del Real Madrid.",
+      "Los hermanos madridistas Hugo y Joel, hijos del exfutbolista Iván Mateo, llevan en el club desde prebenjamines B y comparten la línea de ataque. En el debut contra el Borussia Dortmund, donde el Real Madrid anotó ocho goles, Hugo marcó dos tantos y Joel anotó uno.",
+      "Por su parte, los sevillistas Héctor y Hugo Alvarado también destacaron en el torneo disputado en Canarias, donde Hugo marcó dos goles frente a Las Palmas y Héctor ejerce como defensa."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-27T23:02:28.000Z",
+    "publishedAt": "2026-12-27T23:02:28.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/28/vaya-par-gemelos.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/28/vaya-par-gemelos.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-33d0c522bf",
     "slug": "el-real-madrid-brilla-en-el-inicio-de-laliga-fc-futures-internacional",
     "title": "El Real Madrid brilla en el inicio de LaLiga FC Futures Internacional",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-27T20:30:21.000Z",
     "publishedAt": "2026-12-27T20:30:21.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5183,37 +5214,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/hg6cc1h6aGPYAdK_z.jpeg"
-  },
-  {
-    "id": "editorial-8e79164350",
-    "slug": "courtois-destaca-el-golpe-en-la-mesa-del-real-madrid-ante-el-arsenal-y-compara-e",
-    "title": "Courtois destaca el \"golpe en la mesa\" del Real Madrid ante el Arsenal y compara el arbitraje",
-    "summary": "Thibaut Courtois analizó la victoria del Real Madrid frente al Arsenal en Champions League, valoró la situación del equipo en ambas competiciones y se refirió a la suplencia de Vinicius.",
-    "paragraphs": [
-      "Thibaut Courtois, portero del Real Madrid, analizó el triunfo del equipo blanco por 2-4 ante el Arsenal en la Champions League, destacando \"el golpe en la mesa\" que han dado los jugadores en la zona mixta del Emirates Stadium. El guardameta afirmó que están \"muy felices de ganar aquí\" y señaló que, aunque están en una buena posición, querían ganar por orgullo.",
-      "El guardameta belga comparó el arbitraje europeo con el nacional al declarar que \"en la Champions League se cumple todo a rajatabla. Cada norma. Se cumple lo que los árbitros nos han explicado y es verdad que en España no siempre pasa eso\". Asimismo, hizo autocrítica sobre LaLiga, mencionando que han perdido puntos tontos y que el Barcelona tiene una regularidad enorme.",
-      "Courtois también descartó que existieran dudas en el vestuario tras la derrota contra el Alavés y el empate en San Mamés, asegurando que \"la duda la creáis vosotros\". Respecto a la suplencia de Vinicius, el guardameta subrayó que \"la temporada es muy larga, son decisiones del míster\" y que todos pasan por baches en una carrera larga, añadiendo que el brasileño \"encontrará ese momento\"."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-10T04:44:08.000Z",
-    "publishedAt": "2026-12-10T04:44:08.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/10/golpe-mesa-courtois-champions-cumplen-normas-rajatabla-espana-pasa.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/10/golpe-mesa-courtois-champions-cumplen-normas-rajatabla-espana-pasa.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/Bu.jpeg"
   }
 ]
