@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-33d0c522bf",
+    "slug": "el-real-madrid-brilla-en-el-inicio-de-laliga-fc-futures-internacional",
+    "title": "El Real Madrid brilla en el inicio de LaLiga FC Futures Internacional",
+    "summary": "El Real Madrid sella su clasificación tras una contundente victoria ante el Borussia Dortmund y un ajustado triunfo contra el Tenerife en la primera jornada del torneo.",
+    "paragraphs": [
+      "El primer día de LaLiga FC Futures Internacional dejó cinco clasificados, entre ellos el Real Madrid, tras una intensa jornada de partidos en la fase de grupos.",
+      "El conjunto madridista protagonizó una de las grandes goleadas de la jornada al imponerse por 8-0 al Borussia Dortmund, con tantos de Pavlin (2), Hugo Mateo (2), Balboa (2), Joel Mateo y Ángel. Posteriormente, el equipo blanco logró una sufrida victoria por 1-0 ante el Tenerife gracias a un gol de Ángel, que sirvió para doblegar la resistencia tinerfeña.",
+      "Con estos resultados, el Real Madrid lidera el grupo A con 6 puntos y un balance de +9, y se medirá al Atlético de Madrid para definir el primer puesto del grupo en el siguiente encuentro del torneo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-27T20:30:21.000Z",
+    "publishedAt": "2026-12-27T20:30:21.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/27/barcelona-real-madrid-atletico-espanyol-psg-clasificados-derbi-sevillano-pasar.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/27/barcelona-real-madrid-atletico-espanyol-psg-clasificados-derbi-sevillano-pasar.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-f5842007e1",
     "slug": "la-situacion-de-la-renovacion-de-vinicius-y-el-mercado-de-enero-del-real-madrid",
     "title": "La situación de la renovación de Vinicius y el mercado de enero del Real Madrid",
@@ -14,7 +45,7 @@
     "transferStatus": "negotiation",
     "transferDirection": "renewal",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-27T15:17:29.000Z",
     "publishedAt": "2026-12-27T15:17:29.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5183,38 +5214,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/Bu.jpeg"
-  },
-  {
-    "id": "editorial-6d87a3e31e",
-    "slug": "mbappe-analiza-su-rendimiento-las-criticas-personales-y-su-actuacion-en-la-champ",
-    "title": "Mbappé analiza su rendimiento, las críticas personales y su actuación en la Champions",
-    "summary": "Tras el partido contra el Arsenal, Kylian Mbappé repasó su actuación en la Champions League, habló sobre su relación con los medios y valoró las críticas recibidas tanto en el ámbito deportivo como en el personal.",
-    "paragraphs": [
-      "Kylian Mbappé dejó una destacada actuación en el partido contra el Arsenal, culminada con un gol que ya forma parte de la historia de la competición europea. Tras el encuentro, el delantero del Real Madrid atendió a CBS Sports en un espacio conducido por Thierry Henry.",
-      "Durante su intervención, Mbappé reflexionó sobre su relación con los medios de comunicación y las diferencias a la hora de afrontar las declaraciones en distintos contextos, señalando la tranquilidad que encuentra en formatos donde se prioriza el análisis del juego frente a las polémicas.",
-      "El jugador también abordó la cuestión de las críticas, distinguiendo entre las valoraciones sobre su rendimiento sobre el césped, que asume con naturalidad, y aquellos ataques de índole personal que buscan hacerle daño fuera de los terrenos de juego.",
-      "Asimismo, el delantero se refirió al Balón de Oro, destacando los méritos de Harry Kane y reconociendo que, aunque estuvo cerca y se sintió triste la noche siguiente, mantiene su ambición de cara al futuro y su compromiso de inspirar a las nuevas generaciones."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-10T00:11:06.000Z",
-    "publishedAt": "2026-12-10T00:11:06.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-criticas-quieren-ti-personalmente-quieren-hacerte-dano.html",
-    "canonicalUrl": "https://marca.com/futbol/champions-league/2026/12/10/mbappe-criticas-quieren-ti-personalmente-quieren-hacerte-dano.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/6b19edf947dce.jpeg"
   }
 ]
