@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-f5842007e1",
+    "slug": "la-situacion-de-la-renovacion-de-vinicius-y-el-mercado-de-enero-del-real-madrid",
+    "title": "La situación de la renovación de Vinicius y el mercado de enero del Real Madrid",
+    "summary": "El Real Madrid no espera salidas en enero y la renovación de Vinicius hasta 2032 complica cualquier operación de traspaso, según publica Real Madrid // marca.",
+    "paragraphs": [
+      "El Real Madrid no espera salidas en enero, según dejó claro el propio Mourinho, y los rumores desde Inglaterra sobre una posible nueva ofensiva por Vinicius no deberían alterar la situación. El club blanco logró renovar al jugador con un vínculo hasta 2032 y un megacontrato, lo que hace que toda operación de traspaso sea complicada.",
+      "Antes de la renovación hubo contactos con el Arsenal y Arteta lo quería en su equipo, pero ahora la operación es mucho más costosa para los gunners tanto por lo que habría que pagar al Madrid como por su salario, que está fuera de su escala salarial. Por su parte, el PSG no contempla la operación por ahora.",
+      "El Real Madrid no es muy dado al mercado de enero y, aunque Endrick cuenta con un agente que presiona para salir este mes, el club no se iba a desprender de otro jugador de banda y menos de Vinicius. Sin embargo, la fuente señala que si las cosas no cambian y la tendencia sigue, el jugador podría cambiar de idea y quizá el Madrid escuchar ofertas."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "renewal",
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-27T15:17:29.000Z",
+    "publishedAt": "2026-12-27T15:17:29.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/27/madrid-vinicius-renovacion-consecuencias.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/27/madrid-vinicius-renovacion-consecuencias.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-4d7981b863",
     "slug": "el-real-madrid-firma-una-contundente-goleada-ante-el-borussia-dortmund-en-laliga",
     "title": "El Real Madrid firma una contundente goleada ante el Borussia Dortmund en LaLiga FC Futures",
@@ -13,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-27T14:03:15.000Z",
     "publishedAt": "2026-12-27T14:03:15.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5183,37 +5215,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/6b19edf947dce.jpeg"
-  },
-  {
-    "id": "editorial-630c7cb4f5",
-    "slug": "mbappe-y-diomande-sacuden-el-emirates-en-cuatro-minutos",
-    "title": "Mbappé y Diomande sacuden el Emirates en cuatro minutos",
-    "summary": "El Real Madrid solventó el inicio del encuentro ante el Arsenal con dos goles tempraneros en cuatro minutos anotados por Kylian Mbappé y Diomande, según publica Real Madrid // marca.",
-    "paragraphs": [
-      "El encuentro en el Emirates comenzó con un tanto de Kylian Mbappé a los dos minutos de juego. El delantero francés recibió un balón de Diomande dentro del área, superó el marcaje de Konsa y disparó con la derecha para batir a Raya, adelantando al Real Madrid y situándolo en lo más alto de la clasificación.",
-      "Sin tiempo de reacción para el rival, apenas dos minutos después llegó el segundo tanto madridista. Una jugada iniciada con un pase largo de Valverde permitió a Camavinga ganar la espalda de la defensa contraria y asistir a Diomande, quien culminó la acción con la colaboración de Rice para ampliar la ventaja del Real Madrid."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "outgoing",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-09T20:18:11.000Z",
-    "publishedAt": "2026-12-09T20:18:11.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/09/mbappe-diomande-sacuden-emirates-cuatro-minutos.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/09/mbappe-diomande-sacuden-emirates-cuatro-minutos.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "transfer-window-verified",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/09/6b19b65e4c172.jpeg"
   }
 ]
