@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-df528eb9a0",
+    "slug": "mbappe-carlos-espi-y-arda-guler-premiados-en-los-galardones-de-laliga-en-dubai",
+    "title": "Mbappé, Carlos Espí y Arda Güler, premiados en los galardones de LALIGA en Dubái",
+    "summary": "El Real Madrid tuvo representación en los Premios LALIGA EA Sports celebrados en Dubái con los galardones individuales para Mbappé, Carlos Espí y Arda Güler.",
+    "paragraphs": [
+      "Los Premios LALIGA EA Sports de la temporada 2025-2026 se celebraron en Dubái dando inicio a los Globe Soccer Awards, con protagonismo para varios jugadores del Real Madrid.",
+      "Kylian Mbappé fue distinguido como el mejor goleador de la temporada, aunque su ausencia en la ceremonia fue excusada por los presentadores debido al tráfico, a la espera de su presencia en los posteriores Globe Soccer Awards.",
+      "Asimismo, el joven Carlos Espí recibió el premio a 'Mejor Jugador Sub-23' tras su desempeño en el Real Madrid y su irrupción en el Levante UD. Por su parte, el turco Arda Güler se llevó el galardón al 'Gol de la Temporada' gracias a su disparo desde su propio campo frente al Elche."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T15:56:20.000Z",
+    "publishedAt": "2026-12-28T15:56:20.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/28/laliga-distingue-dubai-lamine-flick-olvida-real-madrid.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/28/laliga-distingue-dubai-lamine-flick-olvida-real-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-9fe93893bb",
     "slug": "el-real-madrid-termina-lider-de-grupo-tras-empatar-con-el-atletico",
     "title": "El Real Madrid termina líder de grupo tras empatar con el Atlético",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T13:42:33.000Z",
     "publishedAt": "2026-12-28T13:42:33.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5182,37 +5213,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/09/hfc921h6TUotOZZQy.jpeg"
-  },
-  {
-    "id": "editorial-9eb96c2215",
-    "slug": "laporta-menciona-al-real-madrid-en-su-tradicional-brindis-navideno",
-    "title": "Laporta menciona al Real Madrid en su tradicional brindis navideño",
-    "summary": "Joan Laporta repasó la actualidad de su club en el brindis navideño con los medios de comunicación, hizo balance de 2026 y lanzó un mensaje sobre el Real Madrid.",
-    "paragraphs": [
-      "Joan Laporta no se olvidó del Real Madrid durante el tradicional brindis navideño con los medios de comunicación. El presidente del Barcelona aprovechó el encuentro anual con los periodistas para hacer balance de un 2026 que considera muy positivo a nivel social, institucional, económico y deportivo.",
-      "Más allá de mostrar su satisfacción por el año que termina, el máximo dirigente barcelonista quiso lanzar un mensaje a su eterno rival, señalando que el Barça no está dispuesto a tolerar determinadas acusaciones que considera inaceptables dentro del respeto deportivo e institucional.",
-      "En su intervención, Laporta también repasó los éxitos deportivos del año, como la consecución de LaLiga y la Supercopa por segunda vez consecutiva, y valoró de cara a 2027 el objetivo de competir por todos los títulos tanto en el ámbito nacional como europeo."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-10T14:20:47.000Z",
-    "publishedAt": "2026-12-10T14:20:47.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/barcelona/2026/12/10/laporta-buscan-gatos-todos-lados-alla.html",
-    "canonicalUrl": "https://marca.com/futbol/barcelona/2026/12/10/laporta-buscan-gatos-todos-lados-alla.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/hgwMg1h6hU3eY6Av_.jpeg"
   }
 ]
