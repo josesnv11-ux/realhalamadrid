@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-83f4d497b0",
+    "slug": "la-fiorentina-se-pronuncia-sobre-el-futuro-de-franco-mastantuono",
+    "title": "La Fiorentina se pronuncia sobre el futuro de Franco Mastantuono",
+    "summary": "Fabio Paratici, director deportivo de la Fiorentina, ha valorado la situación del centrocampista argentino Franco Mastantuono, cedido por el Real Madrid, tras los rumores surgidos en torno a su continuidad en el club italiano.",
+    "paragraphs": [
+      "Ante los rumores aparecidos sobre el futuro de Franco Mastantuono y una posible ruptura de su cesión para la temporada 2026-27, el director deportivo de la Fiorentina, Fabio Paratici, se ha pronunciado en 'Radio Anch'io Sport'. El dirigente ha señalado que se habla demasiado del jugador de 19 años, cedido por el Real Madrid.",
+      "Paratici ha recordado que el centrocampista llegó para ganar experiencia y ha destacado su importancia en el equipo, señalando que ha sido titular en 15 de los 16 partidos disputados, siendo suplente únicamente en la última derrota frente al Bolonia. Asimismo, ha afirmado que mantienen una excelente relación con el Real Madrid y que hablan a menudo sobre este y otros asuntos.",
+      "Por último, el director deportivo ha indicado que el jugador debe estar contento de quedarse en la Fiorentina y convencido de que es el equipo adecuado para él, restando importancia a su suplencia en el último encuentro y a la posible decepción del futbolista."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-28T10:27:50.000Z",
+    "publishedAt": "2026-12-28T10:27:50.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/liga-italiana/2026/12/28/fiorentina-pronuncia-sobre-mastantuono-claro-debe-contento-quedarse-aqui.html",
+    "canonicalUrl": "https://marca.com/futbol/liga-italiana/2026/12/28/fiorentina-pronuncia-sobre-mastantuono-claro-debe-contento-quedarse-aqui.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-64c783e3d5",
     "slug": "el-racing-de-santander-muestra-interes-en-thiago-pitarch",
     "title": "El Racing de Santander muestra interés en Thiago Pitarch",
@@ -5180,38 +5212,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/6b1a6edb71421.jpeg"
-  },
-  {
-    "id": "editorial-a20d7891fa",
-    "slug": "historica-victoria-del-real-madrid-ante-el-arsenal-en-londres",
-    "title": "Histórica victoria del Real Madrid ante el Arsenal en Londres",
-    "summary": "El Real Madrid consiguió su primera victoria oficial en competición continental ante el Arsenal gracias a un excelente primer tiempo y al planteamiento táctico de José Mourinho.",
-    "paragraphs": [
-      "Para el madridismo supuso una sensación nueva la de la última jornada europea, ya que por primera vez el Real Madrid lograba derrotar al Arsenal en la competición continental. El conjunto londinense representaba una anomalía en el historial europeo de los blancos, que finalmente fue corregida con una victoria fraguada tras el empate liguero del pasado domingo en San Mamés.",
-      "José Mourinho trabajó para contener el pesimismo tras el partido en Bilbao, apelando al orgullo de la plantilla y recordando que el club nunca había ganado al Arsenal en partido oficial. En el plano táctico, el técnico diseñó un once para contrarrestar la presión alta del equipo de Mikel Arteta mediante posesiones cerca de su área y jugadores veloces para romper al espacio.",
-      "El plan inicial funcionó con eficacia, destacando las acciones de jugadores como Camavinga, Diomande, Bellingham y Mbappé. Con una renta favorable al descanso, Mourinho varió la estrategia en el segundo tiempo para bajar el ritmo, asegurar el control y evitar un partido anárquico frente al dinamismo del Arsenal.",
-      "El resultado permite al Real Madrid sumar un nuevo triunfo en la Champions League, manteniéndose como líder de la Fase Liga y logrando el acceso directo a los octavos de final para evitar el playoff de las dos temporadas anteriores."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-10T09:14:10.000Z",
-    "publishedAt": "2026-12-10T09:14:10.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/10/plan-emirates-mou-mision-cuatro-fases.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/10/plan-emirates-mou-mision-cuatro-fases.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/09/6b19d6f5ca78c.jpeg"
   }
 ]
