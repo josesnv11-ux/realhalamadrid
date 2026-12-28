@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-29cef71519",
+    "slug": "cristiano-ronaldo-habla-sobre-su-retirada-en-los-globe-soccer-awards",
+    "title": "Cristiano Ronaldo habla sobre su retirada en los Globe Soccer Awards",
+    "summary": "Cristiano Ronaldo coincidió con Kylian Mbappé en la 17ª edición de los Globe Soccer Awards, donde habló sobre su posible retirada y pidió la paz mundial.",
+    "paragraphs": [
+      "La 17ª edición de los Beyond Developments Globe Soccer Awards ha reunido a destacadas figuras del fútbol, entre ellas Cristiano Ronaldo y Kylian Mbappé. Mbappé, quien se ha confesado ídolo del portugués, sigue sus pasos en el Real Madrid.",
+      "Durante el evento, Cristiano Ronaldo respondió a las dudas sobre su futuro en los terrenos de juego. \"No he decidido mi retirada aún. Estoy aún en buena forma y no sé aún qué va a pasar. Mi mujer me dice que me retire tras el gol 1.000 y yo aún no lo sé\", declaró el delantero.",
+      "Asimismo, el luso aprovechó la ocasión para mandar un mensaje dirigido a los líderes mundiales en relación al ataque de Estados Unidos a Cuba: \"Por favor. Líderes del mundo, paremos las guerras ya. La gente necesita paz y divertirse\"."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T18:04:19.000Z",
+    "publishedAt": "2026-12-28T18:04:19.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/28/cristiano-mi-mujer-me-dice-me-retire-gol-1-000-aun-forma.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/28/cristiano-mi-mujer-me-dice-me-retire-gol-1-000-aun-forma.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-45f1e7395a",
     "slug": "mbappe-y-arda-guler-premiados-en-la-17-edicion-de-los-globe-soccer-awards-en-dub",
     "title": "Mbappé y Arda Güler, premiados en la 17ª edición de los Globe Soccer Awards en Dubái",
@@ -13,7 +44,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T17:51:19.000Z",
     "publishedAt": "2026-12-28T17:51:19.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5181,37 +5212,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/hiFaU1h6wtFLw5yv3.jpeg"
-  },
-  {
-    "id": "editorial-d4687e7175",
-    "slug": "joselu-niega-su-presencia-en-un-atropello-investigado-y-emprende-acciones-legale",
-    "title": "Joselu niega su presencia en un atropello investigado y emprende acciones legales",
-    "summary": "El exjugador del Real Madrid Joselu Matu ha publicado un comunicado para desmentir su implicación en un atropello a la fuga en Alcorcón, asegurando que se encontraba en Catar y anunciando acciones legales.",
-    "paragraphs": [
-      "Joselu Matu, exjugador del Real Madrid y actual delantero del Al-Sailiya SC catarí, ha emitido un comunicado oficial para desmentir rotundamente cualquier implicación en un accidente de tráfico y atropello a la fuga ocurrido en la autovía A-5, a la altura de Alcorcón.",
-      "Según informó previamente 'El Español', el Juzgado de Instrucción número 4 de Alcorcón investiga un siniestro en el que está implicado un vehículo propiedad del futbolista, apuntando las informaciones a que era un familiar quien iba al volante en el momento de los hechos.",
-      "Ante las informaciones difundidas, el delantero de 36 años ha negado categóricamente su presencia en el lugar del suceso, afirmando que se encontraba en Catar, país donde reside con su familia. Además, ha anunciado que ha puesto el asunto en manos de sus abogados para emprender acciones civiles y penales en defensa de su honor y su imagen."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T07:49:22.000Z",
-    "publishedAt": "2026-12-11T07:49:22.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/2026/12/11/joselu-desmiente-implicacion-atropello-fuga-alcorcon-estuve-lugar-hechos.html",
-    "canonicalUrl": "https://marca.com/futbol/2026/12/11/joselu-desmiente-implicacion-atropello-fuga-alcorcon-estuve-lugar-hechos.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1baad384752.jpeg"
   }
 ]
