@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-e0c63403a3",
+    "slug": "el-encuentro-entre-cristiano-ronaldo-y-kylian-mbappe-en-la-gala-globe-soccer",
+    "title": "El encuentro entre Cristiano Ronaldo y Kylian Mbappé en la gala Globe Soccer",
+    "summary": "Cristiano Ronaldo elogió a Kylian Mbappé durante la gala Globe Soccer, afirmando que ganará el Balón de Oro fácilmente si mantiene su nivel, mientras que el delantero francés destacó la mentalidad y el hambre de títulos de su ídolo.",
+    "paragraphs": [
+      "Uno de los momentos destacados de la gala Globe Soccer fue el encuentro entre Kylian Mbappé y Cristiano Ronaldo, acompañado de imágenes del francés de niño junto a su ídolo.",
+      "Durante el evento, Cristiano Ronaldo afirmó sobre Mbappé: \"Kylian Mbappé ganará el Balón de Oro fácilmente si sigue así\", y añadió que \"incluso podría haberlo ganado este año, pero Kane también lo merecía\". CR7 también señaló que su hijo Mateo estará feliz y que el francés es rápido, marca goles y está en forma.",
+      "Por su parte, Kylian Mbappé expresó su admiración por el portugués: \"De Cristiano me encanta todo, pero me gustaría tener siempre su hambre de títulos cada día, una mentalidad de campeón. Nadie recuerda lo que hiciste, siempre tienes que dar más. Este hombre es un ejemplo\".",
+      "En respuesta, Cristiano bromeó sobre las cualidades del delantero del Real Madrid: \"De Kylian me gustaría tener hoy su velocidad. Es una gacela. Con su velocidad hoy en día llegaría a los 2.000 goles\". Asimismo, el portugués repasó sus próximos objetivos personales al afirmar que \"sin duda llegarán los 1.000 goles\" y que \"el futuro será brillante. Yo ahora mismo creo que 2027 será mejor que 2026\"."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T16:16:35.000Z",
+    "publishedAt": "2026-12-28T16:16:35.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/28/encuentro-cristiano-mbappe-kylian-ganara-balon-oro-facilmente.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/28/encuentro-cristiano-mbappe-kylian-ganara-balon-oro-facilmente.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-df528eb9a0",
     "slug": "mbappe-carlos-espi-y-arda-guler-premiados-en-los-galardones-de-laliga-en-dubai",
     "title": "Mbappé, Carlos Espí y Arda Güler, premiados en los galardones de LALIGA en Dubái",
@@ -14,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T15:56:20.000Z",
     "publishedAt": "2026-12-28T15:56:20.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5180,39 +5212,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/hiLMI1h6xy4ozOf5h.jpeg"
-  },
-  {
-    "id": "editorial-15a61ee094",
-    "slug": "carragher-senala-al-responsable-tactico-del-arsenal-tras-el-doblete-de-mbappe-co",
-    "title": "Carragher señala al responsable táctico del Arsenal tras el doblete de Mbappé con el Real Madrid",
-    "summary": "Jamie Carragher criticó la táctica del Arsenal en su derrota ante el Real Madrid en la Champions League, tras un partido en el que Kylian Mbappé anotó dos goles en una primera parte en la que el conjunto blanco marcó cuatro tantos.",
-    "paragraphs": [
-      "Jamie Carragher, leyenda del Liverpool, señaló los motivos de la derrota del Arsenal frente al Real Madrid en la Champions League, un encuentro en el que Kylian Mbappé brilló con dos goles en una primera mitad en la que el equipo madridista anotó cuatro tantos en 45 minutos.",
-      "El exfutbolista cuestionó que el Arsenal permitiese un duelo individual a campo abierto entre Mbappé y Ezri Konsa tras un saque de esquina de los 'gunners', jugada que propició el segundo tanto del francés. Carragher exculpó al entrenador Mikel Arteta y centró sus críticas en Nicolas Jover, entrenador de jugadas a balón parado del Arsenal, por el planteamiento en dicha acción.",
-      "\"No es cuestión de Konsa. Es cuestión del planteamiento. No respetaron a quién tenían enfrente: posiblemente, el mejor jugador del mundo\", declaró Carragher en CBS Sports, calificando de locura dejar al defensa en un uno contra uno frente al jugador más rápido del planeta.",
-      "En la misma línea, el exjugador del Arsenal Matt Upson criticó en BBC Radio 5 Live que se dejara a Konsa en un uno contra uno ante Mbappé, señalando que esto favoreció las fortalezas del Real Madrid en un partido que se volvió demasiado abierto.",
-      "Por su parte, Jude Bellingham, compañero de Mbappé en el Real Madrid y de Konsa en la selección inglesa, defendió a su compatriota afirmando que es un defensa de primer nivel, aunque reconoció que dejar a Mbappé en un uno contra uno permite que haga su magia."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T05:19:44.000Z",
-    "publishedAt": "2026-12-11T05:19:44.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/champions-league/2026/12/11/carragher-sangre-arsenal-golazo-mbappe-senala-culpable-le-respetaron.html",
-    "canonicalUrl": "https://marca.com/futbol/champions-league/2026/12/11/carragher-sangre-arsenal-golazo-mbappe-senala-culpable-le-respetaron.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/09/hfc921h6TUotOZZQy.jpeg"
   }
 ]
