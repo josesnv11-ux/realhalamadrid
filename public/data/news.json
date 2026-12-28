@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-85d5de0d7e",
+    "slug": "la-sequia-de-gonzalo-garcia-en-el-fulham-se-alarga",
+    "title": "La sequía de Gonzalo García en el Fulham se alarga",
+    "summary": "El exjugador del Real Madrid, Gonzalo García, acumula 17 partidos sin marcar en el Fulham y busca romper su mala racha goleadora bajo las órdenes de Arbeloa.",
+    "paragraphs": [
+      "Gonzalo García, formado en la cantera del Real Madrid y traspasado al Fulham, atraviesa un momento complicado en la Premier League. Tras un inicio prometedor en el que marcó en su debut y en la Copa de la Liga, el delantero español encadena 17 partidos oficiales y 977 minutos sin ver puerta.",
+      "La sequía goleadora ha provocado que Rodrigo Muniz lo adelante en la rotación del técnico Arbeloa, quien ha pedido paciencia y confianza en el jugador. El propio delantero ha reconocido la alta exigencia y velocidad del fútbol inglés en comparación con el español.",
+      "A pesar de la mala racha y de que el Fulham ha vuelto a caer en puestos de descenso, Gonzalo cuenta con el apoyo de su entrenador y de figuras históricas del club como Gordon Davies, quienes confían en que recuperará su olfato goleador."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T19:15:39.000Z",
+    "publishedAt": "2026-12-28T19:15:39.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/premier-league/2026/12/28/gonzalo-queda-seco.html",
+    "canonicalUrl": "https://marca.com/futbol/premier-league/2026/12/28/gonzalo-queda-seco.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-29cef71519",
     "slug": "cristiano-ronaldo-habla-sobre-su-retirada-en-los-globe-soccer-awards",
     "title": "Cristiano Ronaldo habla sobre su retirada en los Globe Soccer Awards",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T18:04:19.000Z",
     "publishedAt": "2026-12-28T18:04:19.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5178,40 +5209,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1bc20fb42cb.jpeg"
-  },
-  {
-    "id": "editorial-3880ae54ce",
-    "slug": "roberto-gomez-deberia-dimitir-florentino-por-haber-renovado-seis-anos-a-vinicius",
-    "title": "Roberto Gómez: \"¿Debería dimitir Florentino por haber renovado seis años a Vinicius?\"",
-    "summary": "El periodista cuestionó a Raúl Varela por plantear si el Real Madrid debería escuchar ofertas por el brasileño en el mercado de invierno",
-    "paragraphs": [
-      "El periodista cuestionó a Raúl Varela por plantear si el Real Madrid debería escuchar ofertas por el brasileño en el mercado de invierno",
-      "Roberto Gómez ha salido en defensa de Vinicius en su conversación de este viernes con Raúl Varela en La Tribu de Radio MARCA . El periodista mostró su malestar por el debate generado alrededor del futuro del futbolista brasileño y la posibilidad de que el Real Madrid atienda ofertas por él en el próximo mercado de invierno.",
-      "Gómez reprochó al presentador el tratamiento que se está dando a la situación del delantero madridista: \"Habéis creado, y ahí te incluyo a ti, un caldo de cultivo contra Vinicius\" . El periodista reconoció que había escuchado las respuestas de los tertulianos, pero desconocía la pregunta exacta que había planteado Varela.",
-      "Habéis creado, y ahí te incluyo a ti, un caldo de cultivo contra Vinicius",
-      "Tras conocer que el debate giraba en torno a si el Real Madrid debería escuchar ofertas por el brasileño en enero, Gómez mostró su disconformidad con el presentador: \"Ya te vale, Varela, ya te vale\" .",
-      "El periodista puso sobre la mesa la renovación del futbolista brasileño por seis años y lanzó una pregunta al respecto: \"¿Debería dimitir Florentino Pérez por haber renovado seis años a un futbolista?\" . Una cuestión con la que Gómez quiso trasladar el debate a la figura del presidente del conjunto blanco."
-    ],
-    "category": "Fichajes",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T08:10:25.000Z",
-    "publishedAt": "2026-12-11T08:10:25.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/11/roberto-gomez-deberia-dimitir-haber-renovado-seis-anos-vinicius.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/11/roberto-gomez-deberia-dimitir-haber-renovado-seis-anos-vinicius.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/hiFaU1h6wtFLw5yv3.jpeg"
   }
 ]
