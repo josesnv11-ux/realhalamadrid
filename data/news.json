@@ -1,5 +1,35 @@
 [
   {
+    "id": "editorial-45f1e7395a",
+    "slug": "mbappe-y-arda-guler-premiados-en-la-17-edicion-de-los-globe-soccer-awards-en-dub",
+    "title": "Mbappé y Arda Güler, premiados en la 17ª edición de los Globe Soccer Awards en Dubái",
+    "summary": "Kylian Mbappé y Arda Güler han sido reconocidos en los Beyond Developments Globe Soccer Awards celebrados en Dubái, donde el delantero francés fue elegido como mejor jugador masculino de la actualidad y mejor delantero, mientras que el centrocampista turco recibió el Premio Marad",
+    "paragraphs": [
+      "La 17ª edición de los Beyond Developments Globe Soccer Awards, conocidos como los Dubai D'Or y organizados junto al Consejo de Deportes de Dubái, la ECA y la EFAA, se celebró este domingo en el hotel Atlantis The Palm con la entrega de premios en casi una veintena de categorías.",
+      "Entre los galardonados del evento, Kylian Mbappé, jugador del Real Madrid, fue designado como el mejor jugador masculino de la actualidad y ganador en la categoría de mejor delantero. Asimismo, su compañero de equipo Arda Güler fue galardonado con el Premio Maradona."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T17:51:19.000Z",
+    "publishedAt": "2026-12-28T17:51:19.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-e0c63403a3",
     "slug": "el-encuentro-entre-cristiano-ronaldo-y-kylian-mbappe-en-la-gala-globe-soccer",
     "title": "El encuentro entre Cristiano Ronaldo y Kylian Mbappé en la gala Globe Soccer",
@@ -15,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T16:16:35.000Z",
     "publishedAt": "2026-12-28T16:16:35.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5182,36 +5212,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1baad384752.jpeg"
-  },
-  {
-    "id": "editorial-6a182a538b",
-    "slug": "david-sanchez-desea-una-final-de-champions-entre-el-real-madrid-y-el-barcelona",
-    "title": "David Sánchez desea una final de Champions entre el Real Madrid y el Barcelona",
-    "summary": "El periodista David Sánchez ha analizado en Radio MARCA una hipotética final de la Liga de Campeones entre el Real Madrid y el Barcelona, señalando que el conjunto azulgrana tendría mucho más que ganar en un duelo de estas características.",
-    "paragraphs": [
-      "David Sánchez ha analizado en La Tribu de Radio MARCA la posibilidad de que Real Madrid y Barcelona se enfrenten en una hipotética final de la Liga de Campeones. El periodista considera que el conjunto azulgrana tendría mucho más que ganar que el madridista en un duelo por el título europeo.",
-      "Durante su intervención, Sánchez reconoció que el Real Madrid sería su rival preferido para una final de la máxima competición continental, argumentando que ganarle al conjunto blanco aportaría al Barcelona un impacto y una trascendencia mucho mayores en la rivalidad entre ambos clubes en comparación a derrotar a otros grandes candidatos como el Bayern de Múnich o el PSG."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T06:41:34.000Z",
-    "publishedAt": "2026-12-11T06:41:34.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/11/david-sanchez-desea-final-champions-barcelona-real-madrid-anulas-15-madrid.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/11/david-sanchez-desea-final-champions-barcelona-real-madrid-anulas-15-madrid.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/hiLMI1h6xy4ozOf5h.jpeg"
   }
 ]
