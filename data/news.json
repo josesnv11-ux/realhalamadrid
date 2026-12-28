@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-9fe93893bb",
+    "slug": "el-real-madrid-termina-lider-de-grupo-tras-empatar-con-el-atletico",
+    "title": "El Real Madrid termina líder de grupo tras empatar con el Atlético",
+    "summary": "El Real Madrid finaliza la fase de grupos de LaLiga FC Futures Internacional como líder gracias a la diferencia de goles y se enfrentará al Villarreal en cuartos de final.",
+    "paragraphs": [
+      "En la tercera jornada de la fase de grupos de LaLiga FC Futures Internacional se disputó el derbi madrileño entre el Real Madrid y el Atlético, que terminó con empate a dos goles (2-2). Este resultado deja al cuadro blanco en la primera posición del grupo gracias a los goles, siendo determinantes los ocho tantos anotados frente al Borussia Dortmund en la primera jornada.",
+      "Con esta clasificación, el Real Madrid se medirá contra el Villarreal en los cuartos de final del torneo, los cuales se jugarán el lunes 28 de diciembre. Por su parte, el Atlético de Madrid se enfrentará a la Juventus.",
+      "El resto de emparejamientos de cuartos de final se completa con los duelos entre el PSG y el Barcelona, y el Espanyol frente al Betis. Debido a la posición del Barcelona como segundo de grupo, se abre la posibilidad de un enfrentamiento de semifinales entre el Real Madrid y el Barcelona, siempre que ambos superen sus respectivos encuentros de cuartos."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T13:42:33.000Z",
+    "publishedAt": "2026-12-28T13:42:33.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/28/betis-elimina-sevilla-espanyol-golea-barca-madrid-termina-lider-grupo.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/28/betis-elimina-sevilla-espanyol-golea-barca-madrid-termina-lider-grupo.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-0feaec9e76",
     "slug": "canteranos-y-exjugadores-del-real-madrid-brillan-en-los-onces-ideales-de-la-seri",
     "title": "Canteranos y exjugadores del Real Madrid brillan en los onces ideales de la Serie A y Bundesliga",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T11:00:46.000Z",
     "publishedAt": "2026-12-28T11:00:46.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5182,37 +5213,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/hgwMg1h6hU3eY6Av_.jpeg"
-  },
-  {
-    "id": "editorial-d3621a2e88",
-    "slug": "el-real-madrid-golea-al-arsenal-en-la-liga-de-campeones-con-una-primera-mitad-hi",
-    "title": "El Real Madrid golea al Arsenal en la Liga de Campeones con una primera mitad histórica",
-    "summary": "El Real Madrid anotó cuatro goles en la primera mitad contra el Arsenal en su estadio, igualando un registro negativo del equipo inglés que no ocurría desde octubre de 1963.",
-    "paragraphs": [
-      "El Real Madrid firmó una destacada actuación en la Liga de Campeones al marcar cuatro goles en la primera mitad de un partido como visitante frente al Arsenal. Esta situación dejó al conjunto londinense concediendo cuatro tantos en los primeros 45 minutos de un encuentro en casa por primera vez desde octubre de 1963, mientras su racha sin ganar continúa.",
-      "Durante el encuentro, Kylian Mbappé anotó dos goles en el Emirates Stadium y Jude Bellingham consiguió el cuarto tanto para el Real Madrid. Las jugadas ofensivas y la circulación del balón, apoyándose en jugadores como Thibaut Courtois y Eduardo Camavinga, permitieron desorganizar la presión alta y hombre a hombre que intentó aplicar el Arsenal.",
-      "Tras el partido, declaraciones recogidas señalaron el planteamiento táctico del equipo y la libertad otorgada a los futbolistas para resolver las situaciones del juego. Guillem Balague destacó tras el encuentro que el conjunto madridista funcionó tanto a nivel individual como colectivo de manera sobresaliente."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-10T13:47:11.659Z",
-    "publishedAt": "2026-12-10T13:47:11.659Z",
-    "sourceName": "BBC Sport",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
-    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmq8l10qykl3o",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg"
   }
 ]
