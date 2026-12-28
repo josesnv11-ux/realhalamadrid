@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-fb28ba4753",
+    "slug": "el-real-madrid-se-medira-a-la-juventus-en-las-semifinales-de-laliga-fc-futures-i",
+    "title": "El Real Madrid se medirá a la Juventus en las semifinales de LaLiga FC Futures Internacional",
+    "summary": "El Real Madrid avanzó a las semifinales de LaLiga FC Futures Internacional tras vencer al Villarreal por 4-1 y se enfrentará a la Juventus en la siguiente fase del torneo.",
+    "paragraphs": [
+      "Dos equipos españoles y dos internacionales se disputarán LaLiga FC Futures Internacional. La Juventus y el Real Madrid buscarán su lugar en la final, mientras que por el otro lado lo harán el PSG y el Betis.",
+      "El Real Madrid superó en los cuartos de final al Villarreal por 4-1, con goles de De Andrés, Hugo Mateo, Joel Mateo de penalti y Ángel, tras un tanto momentáneo de Baffo para el Villarreal. El equipo dirigido por Iván García se medirá en semifinales a la Juventus.",
+      "Los encuentros de semifinales se disputarán el martes 29 de diciembre, enfrentando a la Juventus contra el Real Madrid a las 12.00 horas, y al PSG frente al Betis a las 12.45 horas."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T20:01:15.000Z",
+    "publishedAt": "2026-12-28T20:01:15.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/28/recital-gemelos-mateo-conducir-madrid-semis-psg-elimina-barca.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/28/recital-gemelos-mateo-conducir-madrid-semis-psg-elimina-barca.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-85d5de0d7e",
     "slug": "la-sequia-de-gonzalo-garcia-en-el-fulham-se-alarga",
     "title": "La sequía de Gonzalo García en el Fulham se alarga",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-28T19:15:39.000Z",
     "publishedAt": "2026-12-28T19:15:39.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5178,37 +5209,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/XWzICcel.jpeg"
-  },
-  {
-    "id": "editorial-79cad2b2bc",
-    "slug": "muere-punch-el-mono-viral-japones-que-conmovio-al-ex-del-real-madrid-chicharito-",
-    "title": "Muere Punch, el mono viral japonés que conmovió al ex del Real Madrid Chicharito Hernández",
-    "summary": "El famoso macaco japonés Punch, cuya historia emocionó a nivel mundial e hizo reaccionar al exmadridista Chicharito Hernández, ha muerto a la edad de un año en el Zoológico de Ichikawa.",
-    "paragraphs": [
-      "Punch, el mono viral japonés que se hizo conocido por abrazar un peluche tras ser rechazado por su madre, ha muerto a la edad de un año. La noticia fue confirmada por el zoológico de Ichikawa en Japón, desde donde informaron que el fallecimiento ocurrió el viernes 11 de diciembre de 2026 en el hospital veterinario del recinto.",
-      "La tierna historia del pequeño macaco, que se volvió un fenómeno viral en redes sociales en febrero de 2026 tras refugiarse en un peluche de IKEA en busca de cariño, conmovió a millones de personas en todo el mundo.",
-      "Entre las reacciones destacó la del delantero mexicano Chicharito Hernández, exfutbolista del Real Madrid entre 2014 y 2015, quien expresó su emoción ante la historia del primate al señalar que 'Punch Monkey' conmovió por mostrar emoción, inocencia y ganas de existir."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T09:28:08.000Z",
-    "publishedAt": "2026-12-11T09:28:08.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/11/muere-punch-mono-viral-ano-emociono-mundo-e-hizo-llorar-ex-real-madrid.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/11/muere-punch-mono-viral-ano-emociono-mundo-e-hizo-llorar-ex-real-madrid.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1bc20fb42cb.jpeg"
   }
 ]
