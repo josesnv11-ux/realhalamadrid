@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-0c58416f07",
+    "slug": "oscar-aranda-brilla-en-portugal-con-un-triplete-tras-superar-su-lesion",
+    "title": "Óscar Aranda brilla en Portugal con un triplete tras superar su lesión",
+    "summary": "El canterano del Real Madrid y actual jugador del Famalicao anota el primer 'hat-trick' de su carrera profesional ante el Oporto, tras dejar atrás una grave lesión de rodilla.",
+    "paragraphs": [
+      "Óscar Aranda ha dejado atrás la rotura de ligamento cruzado que le mantuvo apartado la temporada pasada. El canterano del Real Madrid, que milita en el Famalicao, asegura encontrarse al 100% y ser un jugador mucho más maduro tras superar un momento duro que le permitió aprender y valorar más el trabajo de prevención en el gimnasio.",
+      "El centrocampista ofensivo se reivindicó recientemente firmando el primer 'hat-trick' de su carrera profesional en el encuentro ante el Oporto (3-4). No obstante, el triplete tuvo un regusto agridulce para el español, ya que admitió que da rabia marcar tres goles y no conseguir la victoria para el equipo.",
+      "A nivel numérico, la temporada de Aranda en el Famalicao destaca por acumular cinco goles y una asistencia en 437 minutos en Liga. Además, datos de plataformas como 'Driblab' y 'Footmob' le sitúan como el jugador de la Liga portuguesa que más disparos promedia por cada 90 minutos y el segundo con más regates con éxito."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-28T04:58:02.000Z",
+    "publishedAt": "2026-12-28T04:58:02.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/liga-portuguesa/2026/12/28/renascimento-oscar-aranda-da-rabia-marcar-hat-trick-oporto-ganar.html",
+    "canonicalUrl": "https://marca.com/futbol/liga-portuguesa/2026/12/28/renascimento-oscar-aranda-da-rabia-marcar-hat-trick-oporto-ganar.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-3bea51b259",
     "slug": "los-gemelos-hugo-y-joel-mateo-destacan-con-el-real-madrid-en-laliga-fc-futures",
     "title": "Los gemelos Hugo y Joel Mateo destacan con el Real Madrid en LaLiga FC Futures",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-27T23:02:28.000Z",
     "publishedAt": "2026-12-27T23:02:28.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5183,37 +5214,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/hg6yQ1h6aOxrCnB1U.jpeg"
-  },
-  {
-    "id": "editorial-eb158c3332",
-    "slug": "mbappe-rompe-un-record-de-messi-e-iguala-una-marca-de-cristiano-con-el-real-madr",
-    "title": "Mbappé rompe un récord de Messi e iguala una marca de Cristiano con el Real Madrid",
-    "summary": "El delantero francés Kylian Mbappé anotó dos goles ante el Arsenal, superando los 77 goles en Champions League que tenía Leo Messi antes de los 28 años e igualando los ocho partidos consecutivos marcando que logró Cristiano Ronaldo con el Real Madrid.",
-    "paragraphs": [
-      "Con sus dos goles ante el Arsenal, el delantero francés Kylian Mbappé rompió un récord de Leo Messi en la Champions League y una marca de Cristiano Ronaldo en el Real Madrid. Mbappé suma 78 goles en la competición, la mayor cifra alcanzada por cualquier jugador antes de cumplir los 28 años, superando los 77 tantos que ostentaba el argentino.",
-      "Además, Mbappé sumó ocho partidos consecutivos marcando en la Champions League, una cifra que sólo había conseguido Cristiano Ronaldo con la camiseta del Real Madrid. El francés marcó dos goles en los cuartos ante el Bayern de Múnich, y continuó su racha frente a Inter de Milán, Roma, Leipzig, AEK de Atenas, PSV Eindhoven y Arsenal.",
-      "Tras el encuentro, Aurélien Tchouaméni comentó en Movistar Plus+: \"No me sorprende, porque Mbappé es el mejor del mundo, y cuando juega a ese nivel es increíble\". Por su parte, Mbappé habló en CBS Sports sobre las críticas que recibe y sobre el Balón de Oro, señalando que Harry Kane se lo merecía y que, aunque estuvo triste la noche siguiente, irá a por el siguiente."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-10T05:11:16.000Z",
-    "publishedAt": "2026-12-10T05:11:16.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html",
-    "canonicalUrl": "https://marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/hg6cc1h6aGPYAdK_z.jpeg"
   }
 ]
