@@ -1,5 +1,70 @@
 [
   {
+    "id": "editorial-5f3aae3fbc",
+    "slug": "real-madrid-betis-la-final-de-laliga-fc-futures-la-decima-o-triplete",
+    "title": "Real Madrid-Betis, la final de LaLiga FC Futures: la décima o triplete",
+    "summary": "Los blancos se imponen a la Juventus y los verdiblancos se tomaron la revancha ante el PSG de su derrota en la fase de grupos",
+    "paragraphs": [
+      "Los blancos se imponen a la Juventus y los verdiblancos se tomaron la revancha ante el PSG de su derrota en la fase de grupos",
+      "Real Madrid y Betis disputarán la final de LaLiga FC Futures Internacional esta tarde a las 20.00 horas en el estadio de Gran Canaria tras superar en las semifinales a la Juventus (3-2) y el PSG (2-1) , respectivamente. Será el décimo título en el palmarés para los blancos o el triplete anual para los verdiblancos, que ya vencieron en Brunete y en Orlando .",
+      "Fueron dos semifinales muy igualadas. En la primera, el Real Madrid tuvo que sobreponerse al gol inicial de Camara , el tanque de la Juventus. El cuadro italiano vive en ataque de su delantero y en defensa es un equipo muy solidario. Sin un juego excesivamente vistoso, ha demostrado competir de forma magnífica durante todo el torneo, por lo que el Madrid tuvo que remar. El empate lo hizo Ethan Balboa , que cruzó bien ante Rusu tras un soberbio pase de Hugo Mateo con el exterior .",
+      "El equipo dirigido por Iván García tuvo que remontar un segundo golpe, el gol de Scaglia tras un córner. De nuevo la sociedad entre Hugo Mateo y Ethan Balboa acudió al rescate. La Juve se desnudó en busca del tercero y, en la contra, Hugo condujo, atrajo y se la cedió a Balboa, que no perdonó. Doblete... y al banquillo para que entrara Pavlin . La decisión le salió redonda al técnico, porque el búlgaro marcó un gol de bandera , el gol del torneo, con una volea estratosférica, a la escuadra. Todavía necesitó el Madrid una parada salvadora de Marcos para alcanzar la final.",
+      "Lo advertía el técnico del Betis, Lucas Ferrer, en la previa: \"Mis jugadores son unos 'picaos' y quieren jugar contra el PSG porque nos ganaron\" . Y tenía razón. El Betis es un equipazo y, con un extra de motivación, más todavía.",
+      "El cuadro verdiblanco había perdido contra el PSG en el debut en el torneo y salió con la lección aprendida. Antonio adelantó al Betis tras un pase delicioso de Jesús . Empató Bagayoko , quién si no, seis goles lleva en el torneo, pero apareció Candela en una acción a balón parado para imponer su gran juego aéreo y poner el 1-2. El Betis buscará su triplete de Futures en un mismo año."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-29T12:22:30.000Z",
+    "publishedAt": "2026-12-29T12:22:30.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/29/real-madrid-betis-final-laliga-fc-futures-decima-triplete.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/29/real-madrid-betis-final-laliga-fc-futures-decima-triplete.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-fb4a48cb37",
+    "slug": "pavlin-zhivkov-anota-un-gol-identico-al-de-zidane-en-laliga-fc-futures-internaci",
+    "title": "Pavlin Zhivkov anota un gol idéntico al de Zidane en LaLiga FC Futures Internacional",
+    "summary": "El delantero madridista Pavlin Zhivkov marcó un gol de volea a la escuadra en las semifinales del torneo, replicando el histórico tanto de Zinedine Zidane en Glasgow en 2002.",
+    "paragraphs": [
+      "Pavlin Zhivkov firmó el gol del torneo en las semifinales de LaLiga FC Futures Internacional. El delantero blanco calcó el tanto que marcó Zidane en el año 2002 en la final de la Champions de Glasgow contra el Bayer Leverkusen, ejecutando una volea idéntica a la escuadra.",
+      "El delantero búlgaro se incorporó al Real Madrid esta temporada tras militar en el Levante hasta la campaña pasada. Su tanto cerró la remontada del equipo blanco, que llegó a ir perdiendo por 1-0 y 2-1.",
+      "El encuentro, en el que el Real Madrid atravesó momentos complicados, contó con un doblete previo de Balboa que rescató al conjunto madridista antes de que Pavlin sentenciara con su fabuloso gol."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-29T11:51:59.000Z",
+    "publishedAt": "2026-12-29T11:51:59.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/29/madridista-pavlin-marca-gol-torneo-calco-gol-zidane-glasgow.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/29/madridista-pavlin-marca-gol-torneo-calco-gol-zidane-glasgow.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-2d6996afb9",
     "slug": "el-milan-presiona-por-endrick-y-el-real-madrid-frena-su-salida",
     "title": "El Milan presiona por Endrick y el Real Madrid frena su salida",
@@ -47,7 +112,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-29T10:11:39.884Z",
     "publishedAt": "2026-12-29T10:11:39.884Z",
     "sourceName": "BBC Sport",
@@ -5146,69 +5211,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1b86fa6714f.jpeg"
-  },
-  {
-    "id": "editorial-7e2746cf65",
-    "slug": "los-notables-numeros-de-la-segunda-etapa-de-jose-mourinho-en-el-real-madrid",
-    "title": "Los notables números de la segunda etapa de José Mourinho en el Real Madrid",
-    "summary": "La segunda etapa de José Mourinho en el Real Madrid registra un 81,82% de victorias en este curso, superando los registros de su primera etapa, aunque el equipo afronta el desafío europeo tras los tropiezos en la competición doméstica y la distancia con el Barcelona.",
-    "paragraphs": [
-      "La segunda etapa de José Mourinho en el Real Madrid arrancó el pasado mes de agosto. A pesar de algunos disgustos, como la derrota ante el Alavés, los números del técnico en la presente temporada son notables, alcanzando los 18 triunfos en 22 partidos oficiales.",
-      "Este porcentaje de victorias se sitúa en casi el 82% (81,82%), mejorando incluso el registro de la temporada 2011-12, la de la 'Liga de los Récords', que se saldó con un porcentaje superior al 79%. Sumando sus dos etapas, Mourinho ha conseguido la victoria en el 73% de sus 200 partidos con el conjunto blanco.",
-      "En el plano general, la marcha del equipo en la Champions League contrasta con la situación en la Liga, donde el Barcelona mantiene una trayectoria muy sólida con una sola derrota en todo el curso, precisamente ante el Real Madrid. No obstante, la reciente victoria ante el Arsenal en el Emirates Stadium ha insuflado moral a la afición madridista de cara al gran desafío europeo."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-12T10:25:03.000Z",
-    "publishedAt": "2026-12-12T10:25:03.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/12/mou-pone-bases.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/12/mou-pone-bases.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/08/6b184c786a279.jpeg"
-  },
-  {
-    "id": "editorial-bac7e97120",
-    "slug": "mourinho-descarta-arbitros-extranjeros-en-la-liga-defiende-el-comportamiento-de-",
-    "title": "Mourinho descarta árbitros extranjeros en la Liga, defiende el comportamiento de Vinicius y elogia a Giménez",
-    "summary": "José Mourinho abordó en rueda de prensa la situación arbitral en la Liga descartando la llegada de colegiados extranjeros, defendió el trabajo y el comportamiento de Vinicius, y valoró las palabras del atlético José Giménez sobre el Real Madrid.",
-    "paragraphs": [
-      "José Mourinho ha expresado sus dudas sobre lo que sucede en la Liga con los arbitrajes y mencionó que existen datos que deberían hacer pensar a sus líderes por el prestigio del fútbol. Sin embargo, el entrenador blanco descartó la posibilidad de que haya árbitros extranjeros en la competición española, al considerar que sería una falta de respeto a los colegiados españoles y a los jóvenes que quieren serlo.",
-      "Sobre la situación de Vinicius y su relación con el Bernabéu, Mourinho afirmó que el comportamiento del brasileño desde que él está en el club ha sido intachable. El técnico destacó su trabajo, su sentido táctico y su esfuerzo, señalando que merece respeto y que jugará el próximo partido porque lo merece. Asimismo, indicó que el jugador está feliz y que comparte el principio madridista de que el esfuerzo no es negociable.",
-      "Por otro lado, Mourinho defendió a José María Giménez tras las críticas recibidas por decir que el Real Madrid es el mejor equipo de la historia, señalando que el jugador del Atlético simplemente dijo la verdad. El entrenador también aseguró estar muy orgulloso de sus jugadores y de su comportamiento, y evitó responder a una pregunta sobre Joan Laporta."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-12T09:49:05.000Z",
-    "publishedAt": "2026-12-12T09:49:05.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/12/hkW9A1h7HDdq3cfPR.jpeg"
   }
 ]
