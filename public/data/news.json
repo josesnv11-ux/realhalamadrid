@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-0fe1ffc04c",
+    "slug": "xavi-mocholi-vinculado-con-la-red-de-captacion-del-valencia",
+    "title": "Xavi Mocholi, vinculado con la red de captacion del Valencia",
+    "summary": "Segun Real Madrid // marca, Xavi Mocholi, coordinador nacional de reclutamiento del Real Madrid, trabajara en la red de captacion del Valencia desde el proximo cuatro de enero.",
+    "paragraphs": [
+      "Segun la informacion publicada por Real Madrid // marca, el mercado de fichajes registra movimientos mas alla de los jugadores, afectando tambien a clubes y agencias. En este contexto, Xavi Mocholi, coordinador nacional de reclutamiento del Real Madrid y uno de los hombres fuertes de la cantera blanca, cambiara de bando.",
+      "De acuerdo con la fuente, Braulio Vazquez ha lanzado sus redes en el equipo de la capital y, desde el proximo cuatro de enero, Mocholi trabajara en la red de captacion del Valencia para dirigir dicha red tras el adios de Jose Jimenez y dar un aire nuevo a la Academia del club de Mestalla.",
+      "El texto recuerda la trayectoria del valenciano, quien estuvo en la academia del Valencia hace 18 anos, paso despues a La Masia como coordinador del departamento de Scout del Barcelona durante seis anos, y en 2020 fue fichado por el Real Madrid."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-29T07:59:26.000Z",
+    "publishedAt": "2026-12-29T07:59:26.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/valencia/2026/12/29/valencia-pesca-red-fichajes-real-madrid.html",
+    "canonicalUrl": "https://marca.com/futbol/valencia/2026/12/29/valencia-pesca-red-fichajes-real-madrid.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-fb28ba4753",
     "slug": "el-real-madrid-se-medira-a-la-juventus-en-las-semifinales-de-laliga-fc-futures-i",
     "title": "El Real Madrid se medirá a la Juventus en las semifinales de LaLiga FC Futures Internacional",
@@ -5178,37 +5210,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/10/1h6Upedyjy8y.jpeg"
-  },
-  {
-    "id": "editorial-3ae5585c12",
-    "slug": "jose-maria-gimenez-aclara-sus-palabras-sobre-el-real-madrid-tras-la-polemica",
-    "title": "José María Giménez aclara sus palabras sobre el Real Madrid tras la polémica",
-    "summary": "El central uruguayo del Deportivo zanja la confusión generada tras alabar al Real Madrid y asegura en un vídeo que no busca polémicas.",
-    "paragraphs": [
-      "El defensa central uruguayo José María Giménez salió al paso de las declaraciones que concedió a DSports Uruguay antes del enfrentamiento de su equipo contra el Real Madrid, donde afirmó que el club blanco es \"el más grande del fútbol mundial\" y que sus jugadores a nivel individual \"son mejores que nosotros\".",
-      "Ante el revuelo generado, el exrojiblanco quiso zanjar el tema este viernes mediante un vídeo publicado en sus redes sociales.",
-      "Desde A Coruña, el jugador fue directo en su mensaje dirigido a su gente: \"El fútbol es de lo más importante que hay en mi vida, pero no es lo más importante. Polémica y confusión conmigo, no. Un beso a todos\"."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T09:47:46.000Z",
-    "publishedAt": "2026-12-11T09:47:46.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/deportivo/2026/12/11/jose-maria-gimenez-polemica-confusion.html",
-    "canonicalUrl": "https://marca.com/futbol/deportivo/2026/12/11/jose-maria-gimenez-polemica-confusion.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/XWzICcel.jpeg"
   }
 ]
