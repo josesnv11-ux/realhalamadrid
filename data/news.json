@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-5f5af1b157",
+    "slug": "el-real-madrid-cae-ante-el-betis-en-la-final-de-laliga-fc-futures",
+    "title": "El Real Madrid cae ante el Betis en la final de LaLiga FC Futures",
+    "summary": "El Real Madrid perdió por 0-2 ante el Betis en la final de LaLiga FC Futures Internacional celebrada en Gran Canaria, donde el conjunto verdiblanco conquistó el título y el triplete del año.",
+    "paragraphs": [
+      "El Real Madrid se proclamó subcampeón de LaLiga FC Futures Internacional disputada en Gran Canaria tras caer en la final ante el Betis por 0-2.",
+      "El conjunto bético dominó el encuentro desde el inicio, con intervenciones destacadas del guardameta madridista Marcos para evitar los primeros tantos. Jesús abrió el marcador con un gol tras recibir de espaldas y superar a la defensa, mientras que Antonio sentenció el partido en la segunda mitad al aprovechar un error defensivo tras un pase de Lucas.",
+      "El equipo madridista intentó reaccionar durante el encuentro con ocasiones de Joel Mateo y Hugo Mateo, pero no logró materializar sus oportunidades, permitiendo que el Betis se alzara con el título y completara su triplete de torneos Futures en el año."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-29T20:03:04.000Z",
+    "publishedAt": "2026-12-29T20:03:04.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/2026/12/29/betis-tumba-madrid-firma-triplete-futures.html",
+    "canonicalUrl": "https://marca.com/futbol/2026/12/29/betis-tumba-madrid-firma-triplete-futures.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-54e86df8ae",
     "slug": "football-gossip-fofana-amad-fernandez-donnarumma-gakpo-quansah",
     "title": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
@@ -52,7 +83,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-29T13:03:05.000Z",
     "publishedAt": "2026-12-29T13:03:05.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5191,37 +5222,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/12/6b1db214a34cc.jpeg"
-  },
-  {
-    "id": "editorial-e197c7cb9c",
-    "slug": "el-entorno-de-vinicius-valora-una-salida-del-real-madrid-ante-su-perdida-de-prot",
-    "title": "El entorno de Vinicius valora una salida del Real Madrid ante su pérdida de protagonismo",
-    "summary": "Personas de confianza del jugador consideran que su etapa en el club podría haber llegado a su fin, contrastando con el deseo del brasileño de continuar, en un contexto marcado por su suplencia en partidos importantes y el desgaste en la relación.",
-    "paragraphs": [
-      "El entorno de confianza de Vinicius le está aconsejando que ponga fin a su etapa en el Real Madrid al considerar que la situación se ha deteriorado demasiado. Esta postura contrasta con los deseos del propio futbolista, quien todavía mantiene la ilusión de seguir haciendo historia en el club blanco.",
-      "Las señales de un cambio en su estatus son evidentes, ya que ha dejado de ser indiscutible y su suplencia en las grandes citas se ha vuelto habitual. A esto se suman las decisiones técnicas respaldadas por el club y un desgaste en la relación que genera tensión y dificulta la convivencia.",
-      "Mientras el jugador busca sentirse importante y protagonista, sus allegados consideran que lo mejor es buscar un nuevo proyecto donde recuperar el respaldo perdido, a pesar de que una marcha representaría un golpe muy difícil de asumir para el delantero."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-12T22:10:45.000Z",
-    "publishedAt": "2026-12-12T22:10:45.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-hora-volar.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/12/vinicius-hora-volar.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/12/6b1db1b13cf8a.jpeg"
   }
 ]
