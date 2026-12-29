@@ -1,5 +1,40 @@
 [
   {
+    "id": "editorial-54e86df8ae",
+    "slug": "football-gossip-fofana-amad-fernandez-donnarumma-gakpo-quansah",
+    "title": "Football gossip: Fofana, Amad, Fernandez, Donnarumma, Gakpo, Quansah",
+    "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "paragraphs": [
+      "Chelsea are open to selling Wesley Fofana, Manchester United 's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "Chelsea are open to permanent bids for out-of-favour French defender Wesley Fofana, 26 - but will not allow him to leave on loan. ( Standard , external )",
+      "Manchester United could cash in on Amad Diallo in January, with the club's former boss Ruben Amorim targeting a £50m deal to take the Ivory Coast winger to AC Milan . (i Paper) , external",
+      "Diallo, 24, is also being targeted by Paris Saint-Germain . ( Sun , external )",
+      "While Everton are ready to trigger the £29m release clause of Espanyol's Spanish forward Roberto Fernandez, it remains to be seen whether the 24-year-old will hold out for an offer from Arsenal or Manchester United . (Standard) , external",
+      "Tottenham and Newcastle are among several Premier League clubs tracking Ajax's Israel attacking midfielder Oscar Gloukh, 22. ( Teamtalk , external )"
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-29T19:21:32.758Z",
+    "publishedAt": "2026-12-29T19:21:32.758Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-1c77e7fcb2",
     "slug": "la-charla-motivadora-de-asencio-a-los-infantiles-de-la-futures-a-reventar-al-que",
     "title": "La charla motivadora de Asencio a los infantiles de la Futures: \"A reventar al que se ponga por delante\"",
@@ -5187,35 +5222,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/12/6b1db1b13cf8a.jpeg"
-  },
-  {
-    "id": "editorial-dc92e34c2d",
-    "slug": "ipswich-town-avanza-en-el-interes-por-vitao-por-delante-del-real-madrid",
-    "title": "Ipswich Town avanza en el interés por Vitao por delante del Real Madrid",
-    "summary": "El Ipswich Town lidera la pugna por el defensa brasileño Vitao, superando el interés de clubes como el Real Madrid, según informes recientes.",
-    "paragraphs": [
-      "Ipswich Town está avanzando por delante de Como, Real Madrid y Everton en su interés por el defensa central sub-21 de Brasil Vitao, de 18 años, quien cuenta con una cláusula de rescisión de 17 millones de libras en su contrato con el Atlético Mineiro."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-12T20:33:13.199Z",
-    "publishedAt": "2026-12-12T20:33:13.199Z",
-    "sourceName": "BBC Sport",
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
-    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqkgm3z54dg1o",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f6d1/live/4bb05cc0-f64d-11f1-a11e-7d1d67700488.png"
   }
 ]
