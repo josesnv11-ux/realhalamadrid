@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-b37141ef8b",
+    "slug": "ibrahima-konate-mi-salida-del-liverpool-no-es-lo-que-los-aficionados-piensan",
+    "title": "Ibrahima Konaté: \"Mi salida del Liverpool no es lo que los aficionados piensan\"",
+    "summary": "Ibrahima Konaté repasa los motivos de su marcha del Liverpool y su fichaje por el Real Madrid en verano, señalando que su sueño se ha hecho realidad y que aspira a convertirse en el mejor central del mundo.",
+    "paragraphs": [
+      "Ibrahima Konaté ha roto su silencio sobre las circunstancias que rodearon su marcha del Liverpool en verano para fichar por el Real Madrid. El defensa francés de 27 años llegó al club blanco en junio con la carta de libertad tras finalizar su contrato, firmando por cuatro temporadas. Meses antes, en abril, el jugador había reconocido que estuvo cerca de ampliar su vinculación con los Reds.",
+      "Preguntado por la BBC Sport, Konaté afirmó que lo sucedido \"no es lo que los aficionados piensan\", aunque evitó dar detalles concretos por el momento y aseguró que su sueño de jugar en el Real Madrid se ha cumplido. Actualmente, el central se muestra muy feliz bajo las órdenes de Jose Mourinho, con el objetivo de ganar títulos al final de la temporada y la ambición personal de convertirse en el mejor central del mundo.",
+      "El defensa francés también tuvo palabras de cariño para la afición del Liverpool, asegurando que mantiene una historia especial con ellos y que sigue viendo sus partidos. Tras una campaña anterior complicada marcada por momentos personales difíciles y una menor regularidad en su rendimiento, Konaté ya suma 14 titularidades en LaLiga y cuatro apariciones en la Champions League con el Real Madrid, destacando que entrena muy duro para estar a la altura de las exigencias del club."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-29T10:11:39.884Z",
+    "publishedAt": "2026-12-29T10:11:39.884Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-d209ab6cb8",
     "slug": "eder-militao-afronta-su-cuarto-intento-de-regreso-tras-un-calvario-de-lesiones",
     "title": "Eder Militão afronta su cuarto intento de regreso tras un calvario de lesiones",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-29T08:58:37.000Z",
     "publishedAt": "2026-12-29T08:58:37.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5177,39 +5208,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1c3f27f1b7e.jpeg"
-  },
-  {
-    "id": "editorial-a62e29217c",
-    "slug": "rodrygo-da-el-primer-paso-hacia-su-vuelta-y-realiza-parte-del-entrenamiento-con-",
-    "title": "Rodrygo da el primer paso hacia su vuelta y realiza parte del entrenamiento con el grupo",
-    "summary": "Según informa el Real Madrid, Rodrygo ha realizado parte del entrenamiento con el grupo en su proceso de recuperación y apunta a enero.",
-    "paragraphs": [
-      "El Real Madrid cuenta con una buena noticia de cara al mes de enero, según informa el propio club en sus canales oficiales: Rodrygo realizó parte del entrenamiento con el grupo como primer paso hacia su vuelta.",
-      "Mou ya le está integrando en la dinámica de grupo y le hizo viajar esta semana a Londres para el partido ante el Arsenal, tras su grave lesión de rodilla por la que fue operado el 10 de marzo de una rotura del ligamento cruzado anterior y del menisco externo de la rodilla derecha.",
-      "El delantero trabajará con más tiempo junto al resto del grupo para obtener el alta y ganar ritmo de cara a su regreso en enero, en una etapa donde Mourinho valora su capacidad para jugar por todo el frente de ataque y dentro del área.",
-      "La otra noticia del entrenamiento fue la presencia de Fede Valverde con el grupo, quedando en un susto las molestias en el tendón de aquiles que sufrió el uruguayo."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-11T12:58:32.000Z",
-    "publishedAt": "2026-12-11T12:58:32.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "transfer-window-verified",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/6b1bf36c282e6.jpeg"
   }
 ]
