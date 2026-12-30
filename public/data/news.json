@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-bb1196dc91",
+    "slug": "mikel-arteta-descarta-la-salida-de-myles-lewis-skelly-en-enero-tras-su-partido-c",
+    "title": "Mikel Arteta descarta la salida de Myles Lewis-Skelly en enero tras su partido contra el Real Madrid",
+    "summary": "El técnico del Arsenal, Mikel Arteta, ha descartado los rumores de marcha sobre Myles Lewis-Skelly, quien ha tenido poca participación desde la derrota de su equipo ante el Real Madrid.",
+    "paragraphs": [
+      "El centrocampista y lateral izquierdo del Arsenal, Myles Lewis-Skelly, ha sumado 19 apariciones en todas las competiciones esta temporada, aunque solo ha jugado un minuto desde que fue sustituido al descanso en la derrota de su equipo en la Liga de Campeones frente al Real Madrid a principios de este mes.",
+      "El jugador de 20 años se ha quedado fuera de las últimas tres convocatorias de los partidos contra el Manchester United, el Crystal Palace y el Fulham, una situación que el técnico Mikel Arteta calificó como \"extremadamente dolorosa\", a pesar de afirmar que es un futbolista al que \"ama\" y valora enormemente.",
+      "Ante las especulaciones sobre su futuro, Arteta ha zanjado cualquier charla sobre una posible salida del canterano en la ventana de fichajes de enero, atribuyendo sus ausencias a cuestiones de forma y a las necesidades tácticas de los encuentros, y confirmó que tanto él como Mosquera volverán a tener participación con el equipo."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-30T23:45:38.239Z",
+    "publishedAt": "2026-12-30T23:45:38.239Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-b583e06788",
     "slug": "jude-bellingham-amplia-su-vinculacion-con-el-real-madrid",
     "title": "Jude Bellingham amplía su vinculación con el Real Madrid",
@@ -13,7 +44,7 @@
     "transferStatus": "negotiation",
     "transferDirection": "loan",
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-30T19:11:08.124Z",
     "publishedAt": "2026-12-30T19:11:08.124Z",
     "sourceName": "BBC Sport",
@@ -5190,37 +5221,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/hmo7Q1h7mvofisQi7.jpeg"
-  },
-  {
-    "id": "editorial-0dbe49a302",
-    "slug": "analisis-arbitral-sobre-la-accion-de-mbappe-en-el-bernabeu",
-    "title": "Análisis arbitral sobre la acción de Mbappé en el Bernabéu",
-    "summary": "El analista arbitral González Fuertes valoró la jugada en la que Mbappé reclamó penalti tras notar unos brazos en su espalda, calificando el contacto de \"poquita cosa\".",
-    "paragraphs": [
-      "González Fuertes analizó la decisión de Alejandro Quintero González en el Santiago Bernabéu respecto a una acción protagonizada por Kylian Mbappé.",
-      "\"Le pone los brazos en la espalda, pero me parece poquita cosa para pitar penalti\", comentó el analista arbitral de Radio MARCA, añadiendo que no se trata de la típica acción de empuje con los dos brazos que incomoda al jugador antes de golpear el balón.",
-      "González Fuertes señaló que se trata de un jugador de espaldas a portería que nota unos brazos y va al suelo: \"Sinceramente, me cuesta mucho pensar que un contacto así pueda hacer caer a un jugador de la talla de Mbappé, o de cualquier otro. Me cuesta mucho\"."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-13T20:29:32.000Z",
-    "publishedAt": "2026-12-13T20:29:32.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1effef48f32.jpeg"
   }
 ]
