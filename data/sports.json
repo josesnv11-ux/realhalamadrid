@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T06:37:48.145Z",
+  "updatedAt": "2026-12-30T07:48:10.159Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-30T06:37:48.145Z",
+      "updatedAt": "2026-12-30T07:48:10.159Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-30T06:37:48.145Z"
+        "retrievedAt": "2026-12-30T07:48:10.159Z"
       },
       "standings": [
         {
@@ -1451,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T06:37:48.145Z",
+        "attemptedAt": "2026-12-30T07:48:10.159Z",
         "errors": []
       }
     },
@@ -3123,11 +3123,14 @@
           "sourceUrl": "https://www.football-data.org/"
         }
       },
-      "availability": "available",
+      "availability": "stale",
       "refresh": {
-        "status": "fresh",
-        "attemptedAt": "2026-12-30T06:37:48.145Z",
-        "errors": []
+        "status": "stale",
+        "attemptedAt": "2026-12-30T07:48:10.159Z",
+        "errors": [
+          "football-data.org: football-data.org no devolvió una clasificación completa de Champions League",
+          "ESPN: ESPN no devolvió una clasificación completa de Champions League"
+        ]
       }
     },
     "ligaF": {
@@ -3138,11 +3141,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-30T06:37:48.145Z",
+      "updatedAt": "2026-12-30T07:48:10.159Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-30T06:37:48.145Z"
+        "retrievedAt": "2026-12-30T07:48:10.159Z"
       },
       "standings": [
         {
@@ -3952,7 +3955,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T06:37:48.145Z",
+        "attemptedAt": "2026-12-30T07:48:10.159Z",
         "errors": []
       }
     },
@@ -3964,11 +3967,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-30T06:37:48.145Z",
+      "updatedAt": "2026-12-30T07:48:10.159Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-30T06:37:48.145Z"
+        "retrievedAt": "2026-12-30T07:48:10.159Z"
       },
       "standings": [
         {
@@ -4608,19 +4611,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T06:37:48.145Z",
+        "attemptedAt": "2026-12-30T07:48:10.159Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-07T00:00:00.000Z",
-      "availability": "stale",
+      "updatedAt": "2026-12-30T07:48:10.159Z",
+      "availability": "available",
       "source": {
-        "name": "Real Madrid CF (instantánea oficial verificada)",
+        "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-07T00:00:00.000Z"
+        "retrievedAt": "2026-12-30T07:48:10.159Z"
       },
       "players": [
         {
@@ -4632,7 +4635,8 @@
           "age": "",
           "dateOfBirth": "1992-05-11",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/COURTOIS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/thibaut-courtois"
         },
         {
           "id": "official-men-13",
@@ -4643,7 +4647,8 @@
           "age": "",
           "dateOfBirth": "1999-02-11",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/LUNIN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/andriy-lunin"
         },
         {
           "id": "official-men-2",
@@ -4654,7 +4659,8 @@
           "age": 23,
           "dateOfBirth": "2003-02-13T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ASENCIO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/raul-asencio-del-rosario"
         },
         {
           "id": "official-men-3",
@@ -4665,7 +4671,8 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/MILITAO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eder-gabriel-militao",
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-4",
@@ -4676,7 +4683,8 @@
           "age": "",
           "dateOfBirth": "2005-04-14",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/HUIJSEN_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/dean-huijsen"
         },
         {
           "id": "official-men-12",
@@ -4687,7 +4695,8 @@
           "age": "",
           "dateOfBirth": "1998-10-07",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/TRENT_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/trent-alexander-arnold"
         },
         {
           "id": "official-men-16",
@@ -4698,7 +4707,8 @@
           "age": "",
           "dateOfBirth": "1999-05-25",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/KONATE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ibrahima-konate"
         },
         {
           "id": "official-men-17",
@@ -4709,7 +4719,8 @@
           "age": "",
           "dateOfBirth": "1998-07-22",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/CUCURELLA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/marc-cucurella-saseta"
         },
         {
           "id": "official-men-18",
@@ -4720,7 +4731,8 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARRERAS_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/alvaro-fernandez-carreras",
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-22",
@@ -4731,7 +4743,8 @@
           "age": "",
           "dateOfBirth": "1993-03-03",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/RUDIGER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/antonio-rudiger"
         },
         {
           "id": "official-men-23",
@@ -4742,7 +4755,8 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/MENDY_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/ferland-mendy",
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-24",
@@ -4753,7 +4767,8 @@
           "age": "",
           "dateOfBirth": "1996-04-18",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/DUMFRIES_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/denzel-dumfries"
         },
         {
           "id": "official-men-5",
@@ -4764,7 +4779,8 @@
           "age": "",
           "dateOfBirth": "2003-06-29",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/BELLINGHAM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/jude-bellingham"
         },
         {
           "id": "official-men-6",
@@ -4775,7 +4791,8 @@
           "age": "",
           "dateOfBirth": "2002-11-10",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/CAMAVINGA_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/eduardo-camavinga"
         },
         {
           "id": "official-men-8",
@@ -4786,7 +4803,8 @@
           "age": "",
           "dateOfBirth": "1998-07-22",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/VALVERDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/federico-santiago-valverde-dipetta"
         },
         {
           "id": "official-men-14",
@@ -4797,7 +4815,8 @@
           "age": "",
           "dateOfBirth": "2000-01-27",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/TCHOUAMENI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/aurelien-tchouameni"
         },
         {
           "id": "official-men-15",
@@ -4808,7 +4827,8 @@
           "age": "",
           "dateOfBirth": "2005-02-25",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/GULER_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/arda-guler"
         },
         {
           "id": "official-men-20",
@@ -4819,18 +4839,8 @@
           "age": "",
           "dateOfBirth": "1994-08-10",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/BERNARDO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
-        },
-        {
-          "id": "official-men-27",
-          "name": "Thiago",
-          "shirtNumber": "27",
-          "position": "Centrocampista",
-          "nationality": "Spain",
-          "age": "",
-          "dateOfBirth": "2007-08-03",
-          "photo": "",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/bernardo-silva"
         },
         {
           "id": "official-men-7",
@@ -4841,7 +4851,8 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/VINI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/vinicius-paixao-de-oliveira-junior",
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-9",
@@ -4852,7 +4863,8 @@
           "age": "",
           "dateOfBirth": "2006-07-21",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ENDRICK_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/endrick-felipe-moreira-de-sousa"
         },
         {
           "id": "official-men-10",
@@ -4863,7 +4875,8 @@
           "age": "",
           "dateOfBirth": "1998-12-20",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/MBAPPE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/kylian-mbappe"
         },
         {
           "id": "official-men-11",
@@ -4874,7 +4887,8 @@
           "age": "",
           "dateOfBirth": "2001-01-09",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/RODRYGO_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/rodrygo-goes"
         },
         {
           "id": "official-men-19",
@@ -4885,7 +4899,8 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ESPI_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/carlos-espi",
+          "sourceId": "realmadrid-official"
         },
         {
           "id": "official-men-21",
@@ -4896,7 +4911,8 @@
           "age": "",
           "dateOfBirth": "1999-05-25",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRAHIM_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/brahim-diaz"
         },
         {
           "id": "official-men-25",
@@ -4907,24 +4923,18 @@
           "age": "",
           "dateOfBirth": "2006-11-14",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/DIOMANDE_CARITA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official-snapshot"
+          "sourceId": "realmadrid-official",
+          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla/yan-diomande"
         }
-      ],
-      "refresh": {
-        "status": "stale",
-        "attemptedAt": "2026-12-30T06:37:48.145Z",
-        "errors": [
-          "Real Madrid CF: la web oficial no devolvió una plantilla completa"
-        ]
-      }
+      ]
     },
     "women": {
-      "updatedAt": "2026-12-30T06:37:48.145Z",
+      "updatedAt": "2026-12-30T07:48:10.159Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-30T06:37:48.145Z"
+        "retrievedAt": "2026-12-30T07:48:10.159Z"
       },
       "players": [
         {
@@ -5220,7 +5230,7 @@
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-30T06:37:48.145Z",
+    "attemptedAt": "2026-12-30T07:48:10.159Z",
     "freshParts": 5,
     "totalParts": 6
   },
@@ -5234,7 +5244,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-30T06:37:48.145Z"
+    "retrievedAt": "2026-12-30T07:48:10.159Z"
   },
   "standings": [
     {
