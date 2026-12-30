@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T13:39:29.500Z",
+  "updatedAt": "2026-12-30T14:14:29.158Z",
   "competitions": {
     "laliga": {
       "competition": {
@@ -10,11 +10,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-30T13:39:29.500Z",
+      "updatedAt": "2026-12-30T14:14:29.158Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-30T13:39:29.500Z"
+        "retrievedAt": "2026-12-30T14:14:29.158Z"
       },
       "standings": [
         {
@@ -1451,7 +1451,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T13:39:29.500Z",
+        "attemptedAt": "2026-12-30T14:14:29.158Z",
         "errors": []
       }
     },
@@ -1463,11 +1463,11 @@
         "season": "2026-2027",
         "gender": "men"
       },
-      "updatedAt": "2026-12-30T13:39:29.500Z",
+      "updatedAt": "2026-12-30T14:14:29.158Z",
       "source": {
         "name": "football-data.org",
         "url": "https://www.football-data.org/",
-        "retrievedAt": "2026-12-30T13:39:29.500Z"
+        "retrievedAt": "2026-12-30T14:14:29.158Z"
       },
       "standings": [
         {
@@ -3126,7 +3126,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T13:39:29.500Z",
+        "attemptedAt": "2026-12-30T14:14:29.158Z",
         "errors": []
       }
     },
@@ -3138,11 +3138,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-30T13:39:29.500Z",
+      "updatedAt": "2026-12-30T14:14:29.158Z",
       "source": {
         "name": "GOAL API",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-30T13:39:29.500Z"
+        "retrievedAt": "2026-12-30T14:14:29.158Z"
       },
       "standings": [
         {
@@ -3952,7 +3952,7 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T13:39:29.500Z",
+        "attemptedAt": "2026-12-30T14:14:29.158Z",
         "errors": []
       }
     },
@@ -3964,11 +3964,11 @@
         "season": "2026-2027",
         "gender": "women"
       },
-      "updatedAt": "2026-12-30T13:39:29.500Z",
+      "updatedAt": "2026-12-30T14:14:29.158Z",
       "source": {
         "name": "GOAL API + ESPN (resultados)",
         "url": "https://goal-api.com/",
-        "retrievedAt": "2026-12-30T13:39:29.500Z"
+        "retrievedAt": "2026-12-30T14:14:29.158Z"
       },
       "standings": [
         {
@@ -4608,19 +4608,19 @@
       "availability": "available",
       "refresh": {
         "status": "fresh",
-        "attemptedAt": "2026-12-30T13:39:29.500Z",
+        "attemptedAt": "2026-12-30T14:14:29.158Z",
         "errors": []
       }
     }
   },
   "squads": {
     "men": {
-      "updatedAt": "2026-12-30T13:39:29.500Z",
+      "updatedAt": "2026-12-30T14:14:29.158Z",
       "availability": "available",
       "source": {
         "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino/plantilla",
-        "retrievedAt": "2026-12-30T13:39:29.500Z"
+        "retrievedAt": "2026-12-30T14:14:29.158Z"
       },
       "players": [
         {
@@ -4926,12 +4926,12 @@
       ]
     },
     "women": {
-      "updatedAt": "2026-12-30T13:39:29.500Z",
-      "availability": "available",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "availability": "stale",
       "source": {
-        "name": "Real Madrid CF + datos biográficos de proveedores deportivos",
+        "name": "Real Madrid CF (instantánea oficial verificada)",
         "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla",
-        "retrievedAt": "2026-12-30T13:39:29.500Z"
+        "retrievedAt": "2026-12-07T00:00:00.000Z"
       },
       "players": [
         {
@@ -4943,8 +4943,7 @@
           "age": 31,
           "dateOfBirth": "1995-01-28T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/FROHMS_1500X2000-1?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/merle-frohms"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-13",
@@ -4955,8 +4954,7 @@
           "age": 19,
           "dateOfBirth": "2007-01-29T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAIA_1500X2000%20%E2%80%93%203-1?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/laia-lopez-de-la-morena"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-2",
@@ -4967,8 +4965,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/NOE_1500X2000%20%E2%80%93%206-1?$Desktop$&fit=wrap&wid=288&hei=384",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/noemi-bejarano-beltran",
-          "sourceId": "realmadrid-official"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-3",
@@ -4979,8 +4976,7 @@
           "age": 26,
           "dateOfBirth": "2000-10-30T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/LEVELS_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/janou-johanna-theodora-levels"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-4",
@@ -4991,8 +4987,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/SILVIA%20CRISTOBAL_1500X2000%20%E2%80%93%207?$Desktop$&fit=wrap&wid=288&hei=384",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/silvia-cristobal-fernandez",
-          "sourceId": "realmadrid-official"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-14",
@@ -5003,8 +4998,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/MARIA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/maria-mendez",
-          "sourceId": "realmadrid-official"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-19",
@@ -5015,8 +5009,7 @@
           "age": 25,
           "dateOfBirth": "2001-01-27T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/EVA%20NAVARRO_1500X2000%20%E2%80%93%204?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/eva-navarro"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-21",
@@ -5027,8 +5020,7 @@
           "age": 27,
           "dateOfBirth": "1999-01-28T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/HOLMGAARD_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sara-rosted-holmgaard"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-22",
@@ -5039,8 +5031,7 @@
           "age": 20,
           "dateOfBirth": "2006-07-12T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDERSSON_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/bella-astrid-christina-andersson"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-23",
@@ -5051,8 +5042,7 @@
           "age": 26,
           "dateOfBirth": "2000-05-27T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/LAKRAR_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/maelle-lakrar"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-6",
@@ -5063,8 +5053,7 @@
           "age": 31,
           "dateOfBirth": "1995-07-13T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/TOLETTI_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sandie-toletti"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-8",
@@ -5075,8 +5064,7 @@
           "age": 31,
           "dateOfBirth": "1995-02-15T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/DABRITZ_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/sara-dabritz"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-15",
@@ -5087,8 +5075,7 @@
           "age": 18,
           "dateOfBirth": "2008-03-22T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/IRUNE_1500X2000%20%E2%80%93%205?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/irune-dorado-alosete"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-16",
@@ -5099,8 +5086,7 @@
           "age": 29,
           "dateOfBirth": "1997-07-14T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANGELDAHL_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/ingrid-filippa-angeldahl"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-17",
@@ -5111,8 +5097,7 @@
           "age": 24,
           "dateOfBirth": "2002-06-08T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ANDREIA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/andreia-jacinto"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-20",
@@ -5123,8 +5108,7 @@
           "age": 29,
           "dateOfBirth": "1997-10-01T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ELISA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/elisa-sen"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-24",
@@ -5135,8 +5119,7 @@
           "age": 27,
           "dateOfBirth": "1999-11-06T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/CARUSO_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/arianna-caruso"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-5",
@@ -5147,8 +5130,7 @@
           "age": null,
           "dateOfBirth": "",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/pau?$Desktop$&fit=wrap&wid=288&hei=384",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/paula-comendador-prado",
-          "sourceId": "realmadrid-official"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-7",
@@ -5159,8 +5141,7 @@
           "age": 21,
           "dateOfBirth": "2005-09-25T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/KEUKELAAR_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/lotte-jasmijn-keukelaar"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-9",
@@ -5171,8 +5152,7 @@
           "age": 28,
           "dateOfBirth": "1998-04-06T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/BRUUN_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/signe-bruun"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-10",
@@ -5183,8 +5163,7 @@
           "age": 26,
           "dateOfBirth": "2000-10-24T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/ATHENEA_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/athenea-del-castillo-beivide"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-11",
@@ -5195,8 +5174,7 @@
           "age": 30,
           "dateOfBirth": "1996-10-11T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/BEERENSTEYN_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/lineth-beerensteyn"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-12",
@@ -5207,8 +5185,7 @@
           "age": 19,
           "dateOfBirth": "2007-04-13T07:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/SCHRODER_1500X2000?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/felicia-schroder"
+          "sourceId": "realmadrid-official-snapshot"
         },
         {
           "id": "official-women-18",
@@ -5219,16 +5196,22 @@
           "age": 21,
           "dateOfBirth": "2005-02-22T08:00Z",
           "photo": "https://assets.realmadrid.com/is/image/realmadrid/LINDA_1500X2000-1?$Desktop$&fit=wrap&wid=288&hei=384",
-          "sourceId": "realmadrid-official",
-          "profileUrl": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-femenino/plantilla/linda-caicedo-alegria"
+          "sourceId": "realmadrid-official-snapshot"
         }
-      ]
+      ],
+      "refresh": {
+        "status": "stale",
+        "attemptedAt": "2026-12-30T14:14:29.158Z",
+        "errors": [
+          "Real Madrid CF: la web oficial no devolvió una plantilla completa"
+        ]
+      }
     }
   },
   "refresh": {
     "status": "fresh",
-    "attemptedAt": "2026-12-30T13:39:29.500Z",
-    "freshParts": 6,
+    "attemptedAt": "2026-12-30T14:14:29.158Z",
+    "freshParts": 5,
     "totalParts": 6
   },
   "competition": {
@@ -5241,7 +5224,7 @@
   "source": {
     "name": "football-data.org",
     "url": "https://www.football-data.org/",
-    "retrievedAt": "2026-12-30T13:39:29.500Z"
+    "retrievedAt": "2026-12-30T14:14:29.158Z"
   },
   "standings": [
     {
