@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-1ad555088d",
+    "slug": "la-situacion-del-mercado-en-el-real-madrid-segun-real-madrid-marca",
+    "title": "La situación del mercado en el Real Madrid según Real Madrid // marca",
+    "summary": "Real Madrid // marca informa sobre la postura del Real Madrid respecto al mercado invernal y la situación de sus jugadores.",
+    "paragraphs": [
+      "Según Real Madrid // marca, el mensaje constante ante el mercado invernal ha sido que no se quiere a nadie para entrar ni para salir, añadiendo que la salida en calidad de cesión de Thiago Pitarch al Racing no parece cambiar ese discurso.",
+      "La fuente también señala que la solución de Trent como centrocampista gusta y vale, y que en lo que no se está dispuesto a ceder es en la marcha de Endrick, concluyendo que el Real Madrid no mira al mercado."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "negotiation",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-30T05:26:00.000Z",
+    "publishedAt": "2026-12-30T05:26:00.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/primera-division/2026/12/30/mercado-fichajes-busca-equipo-laliga-enero.html",
+    "canonicalUrl": "https://marca.com/futbol/primera-division/2026/12/30/mercado-fichajes-busca-equipo-laliga-enero.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-5f5af1b157",
     "slug": "el-real-madrid-cae-ante-el-betis-en-la-final-de-laliga-fc-futures",
     "title": "El Real Madrid cae ante el Betis en la final de LaLiga FC Futures",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-29T20:03:04.000Z",
     "publishedAt": "2026-12-29T20:03:04.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5191,37 +5222,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/11/64355645392464.png"
-  },
-  {
-    "id": "editorial-0ea33cf895",
-    "slug": "jokin-aperribay-impulsa-una-propuesta-sobre-el-modelo-de-laliga-y-una-nueva-comp",
-    "title": "Jokin Aperribay impulsa una propuesta sobre el modelo de LaLiga y una nueva competición europea",
-    "summary": "El presidente de la Real Sociedad, Jokin Aperribay, ha expuesto a presidentes de Primera División una idea para estructurar LaLiga en dos grupos —uno selecto de 8 equipos sin descensos y otro de 12— y crear una nueva Liga Europea de tres categorías. Además, ha convocado por video",
-    "paragraphs": [
-      "El presidente de la Real Sociedad, Jokin Aperribay, ha planteado a algún presidente de Primera División una propuesta general para dividir LaLiga de 20 equipos en dos divisiones: una inicial de 8 equipos que aportan mayor valor y generan el grueso de los derechos de televisión —sin descensos y con reparto exclusivo de ingresos entre ellos— y otra de 12 equipos con ascensos a la división principal.",
-      "Junto a esta división de la competición nacional, Aperribay expuso la creación de una nueva Liga Europea estructurada en tres categorías fijas de las que los ocho equipos españoles formarían parte de manera permanente sin salir de la competición continental. Según fuentes consultadas en la Presidencia de la EFC y en el Comité Ejecutivo de UEFA, no se ha hablado ni existe acuerdo sobre dicha Liga Europea de tres divisiones.",
-      "En paralelo, Aperribay ha convocado a una reunión por videoconferencia a 15 presidentes de clubes de Primera División adscritos a la EFC, excluyendo a cinco equipos de LaLiga integrados en la UEC. El objetivo de la convocatoria es firmar una carta dirigida a Javier Tebas para solicitar que cese la ayuda económica de 300.000 euros otorgada a la Unión Europea de Clubes y se devuelva dicha cantidad."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-13T09:39:53.000Z",
-    "publishedAt": "2026-12-13T09:39:53.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/primera-division/opinion/2026/12/13/superliga-espanola-ocho-equipos-aperribay-florentino.html",
-    "canonicalUrl": "https://marca.com/futbol/primera-division/opinion/2026/12/13/superliga-espanola-ocho-equipos-aperribay-florentino.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/12/6b1db214a34cc.jpeg"
   }
 ]
