@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-97f5c4d7a1",
+    "slug": "vinicius-jr-vinculado-con-el-arsenal-y-nico-paz-con-el-real-madrid-segun-bbc-spo",
+    "title": "Vinicius Jr vinculado con el Arsenal y Nico Paz con el Real Madrid según BBC Sport",
+    "summary": "Un informe de BBC Sport repasa los rumores y la situación de varios futbolistas de cara al mercado de fichajes de enero, señalando que Vinicius Jr sigue vinculado con el Arsenal y que Nico Paz ha sido relacionado con el Real Madrid.",
+    "paragraphs": [
+      "De cara al mercado de fichajes que se abre el 1 de enero, un análisis publicado por BBC Sport repasa la situación de diversos jugadores que podrían buscar un cambio de aires. Entre los nombres mencionados en el informe, Vinicius Jr continúa siendo vinculado con el Arsenal en medio de una temporada complicada de cara al gol.",
+      "Asimismo, el informe de la BBC señala que el argentino Nico Paz, de 22 años, quien se ha establecido en el Como con cinco asistencias en la Liga de Campeones, ha sido vinculado con clubes como el Manchester United y su anterior club, el Real Madrid. La publicación no confirma ninguna negociación cerrada ni acuerdos oficiales al respecto."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "loan",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-31T19:07:30.370Z",
+    "publishedAt": "2026-12-31T19:07:30.370Z",
+    "sourceName": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+    "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmrllk63201no",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-8779786b3d",
     "slug": "mazazo-para-endrick-lesion-grave-y-un-escenario-de-salida-que-cambia-por-complet",
     "title": "Mazazo para Endrick: lesión grave y un escenario de salida que cambia por completo",
@@ -5188,37 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b21120d114bf.jpeg"
-  },
-  {
-    "id": "editorial-8c3286c770",
-    "slug": "debate-sobre-los-penaltis-y-la-tendencia-de-los-jugadores-del-real-madrid",
-    "title": "Debate sobre los penaltis y la tendencia de los jugadores del Real Madrid",
-    "summary": "Analistas y futbolistas discuten sobre los penaltis señalados al Real Madrid, con declaraciones cruzadas entre Gerard López, Jorge Valdano, Jon Moncayola y Mourinho.",
-    "paragraphs": [
-      "Gerard López, analista futbolístico y exjugador, comentó en 'La Casa del Fútbol' de Movistar Plus Deportes sobre el penalti reclamado a Mbappé en el partido disputado en el Santiago Bernabéu entre el Real Madrid y Osasuna. López señaló que, aunque el defensa se equivoca, \"por norma los jugadores del Real Madrid tienen tendencia a poder tirarse fácilmente cuando notan un contacto\", añadiendo que esto no es nuevo esta temporada con Mbappé, Vinicius ni Bellingham.",
-      "Jorge Valdano replicó a Gerard López afirmando que \"al Real Madrid no le pitan los suficientes penaltis para tener esa premisa de tirarse\", a lo que López contestó que \"sólo faltaría que al Madrid le pitaran todos los contactos que hay en el área\".",
-      "Por su parte, el jugador de Osasuna Jon Moncayola ya se había quejado tras la conclusión del encuentro, que terminó con victoria del Real Madrid por 5-0, manifestando que \"ya sabemos donde estamos, sabemos los penaltis que le pitan al Madrid y, bueno, no podemos hacer nada\". En rueda de prensa, Mourinho respondió con ironía a Moncayola recordando otra jugada con un empujón a Jude Bellingham y señalando que ese tipo de quejas pertenecen a un casete antiguo."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-15T05:13:10.000Z",
-    "publishedAt": "2026-12-15T05:13:10.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b20ca8c0e74a.jpeg"
   }
 ]
