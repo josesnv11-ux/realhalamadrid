@@ -1,5 +1,69 @@
 [
   {
+    "id": "editorial-a7acef8254",
+    "slug": "endrick-y-trent-unicas-ausencias-en-el-entrenamiento-a-puertas-abiertas-del-real",
+    "title": "Endrick y Trent, únicas ausencias en el entrenamiento a puertas abiertas del Real Madrid",
+    "summary": "Endrick y Trent Alexander-Arnold se ausentaron del entrenamiento a puerta abierta en el estadio Alfredo Di Stéfano por un golpe y molestias musculares, respectivamente, en una jornada marcada también por la lesión de Courtois.",
+    "paragraphs": [
+      "Endrick y Trent Alexander-Arnold fueron las dos únicas ausencias en el tradicional entrenamiento a puerta abierta, además de los lesionados de larga duración Huijsen y Asencio, con el que el Real Madrid despidió el año junto a sus aficionados en el estadio Alfredo Di Stéfano.",
+      "El delantero brasileño sufrió un golpe durante la sesión de trabajo del miércoles, mientras que el lateral inglés arrastra unas molestias musculares que le impidieron ejercitarse con el resto de sus compañeros. El contratiempo de Endrick coincide con la rumorología sobre su futuro y el posible interés del Milan en el mercado de invierno.",
+      "El futbolista insiste en su deseo de abandonar el Real Madrid para tener minutos, aunque cuenta con la oposición del técnico José Mourinho, que no quiere perder efectivos ante el exigente calendario de enero. Además, la sesión dejó el susto de la lesión de Courtois poco después de empezar."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-31T10:06:28.000Z",
+    "publishedAt": "2026-12-31T10:06:28.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/31/endrick-trent-unicas-ausencias-fiesta-di-stefano.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/31/endrick-trent-unicas-ausencias-fiesta-di-stefano.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
+    "id": "editorial-9e2468cbf4",
+    "slug": "courtois-se-lesiona-en-el-entrenamiento-a-puerta-abierta",
+    "title": "¡Courtois se lesiona en el entrenamiento a puerta abierta!",
+    "summary": "El belga se hizo daño en el tobillo a los diez minutos en un ejercicio con los porteros",
+    "paragraphs": [
+      "El belga se hizo daño en el tobillo a los diez minutos en un ejercicio con los porteros",
+      "Courtois dio el susto en el entrenamiento a puerta abierta del Madrid y tuvo que retirarse de la sesión acompañado de los servicios médicos. A la espera del parte médico, todo apunta a que el portero notó unas molestias en el tobillo derecho y tuvo que abandonar. Huele a la lesión, aunque las pruebas dictaminarán el alcance exacto.",
+      "No tiene buena suerte el Real Madrid con el último día del año. La temporada pasada, Kylian Mbappé se resintió de sus problemas en la rodilla y fue baja durante diez días, con un viaje exprés para la final de la Supercopa de España que luego le pasó factura.",
+      "En este 2026, Courtois, que no había tenido ningún percance en lo que llevamos de curso más allá de la gripe que le dejó fuera del Clásico, es el que ha sufrido una lesión por la que el Real Madrid cruza los dedos. No se lo podía creer José Mourinho cuando veía que el belga tenía que abandonar la sesión, por su propio pie pero acompañado por los médicos.",
+      "El belga se llevó el cariño de la grada, con una impresionante ovación, pero su cara reflejaba que no se podía creer lo que le había sucedido. Una lesión que a falta de pruebas parece que le dejará fuera del primer partido del año, el domingo 3 de enero ante el Getafe."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-31T09:49:32.000Z",
+    "publishedAt": "2026-12-31T09:49:32.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/31/courtois-lesiona-entrenamiento-puerta-abierta.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/31/courtois-lesiona-entrenamiento-puerta-abierta.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-e1531bc9e9",
     "slug": "socios-expulsados-del-real-madrid-llevan-al-club-a-los-tribunales-por-la-via-pen",
     "title": "Socios expulsados del Real Madrid llevan al club a los tribunales por la vía penal",
@@ -15,7 +79,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-31T08:44:10.000Z",
     "publishedAt": "2026-12-31T08:44:10.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5156,69 +5220,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1efcd769fbe.jpeg"
-  },
-  {
-    "id": "editorial-55e086f99c",
-    "slug": "roberto-gomez-califica-en-la-tribu-de-politico-el-penalti-senalado-al-real-madri",
-    "title": "Roberto Gómez califica en 'La Tribu' de 'político' el penalti señalado al Real Madrid ante Osasuna",
-    "summary": "El periodista analiza la polémica arbitral del partido del Real Madrid y define la acción desde el Santiago Bernabéu como un penalti para 'callar bocas', cuestionando la intensidad del contacto.",
-    "paragraphs": [
-      "Roberto Gómez ha analizado junto a Raúl Varela en La Tribu la polémica arbitral surgida tras la victoria del Real Madrid frente a Osasuna, cuestionando de manera directa el penalti señalado a favor del conjunto blanco en el Santiago Bernabéu.",
-      "Durante el debate, el periodista ha calificado la decisión del colegiado como un 'penalti político' y ha afirmado de forma contundente que el árbitro lo pitó para 'callar bocas', rechazando a su vez que se utilicen jugadas de jornadas anteriores para justificar la acción.",
-      "Asimismo, Gómez ha reconocido la existencia de contacto entre los futbolistas, aunque ha puesto el foco en la intensidad del mismo al definirlo como 'un empujoncito', señalando que cada jugada es diferente."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-14T08:43:59.000Z",
-    "publishedAt": "2026-12-14T08:43:59.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1f015b5bba0.jpeg"
-  },
-  {
-    "id": "editorial-20a3285731",
-    "slug": "analisis-en-radio-marca-sobre-la-victoria-del-real-madrid-y-la-polemica-arbitral",
-    "title": "Análisis en Radio MARCA sobre la victoria del Real Madrid y la polémica arbitral",
-    "summary": "El periodista David Sánchez analiza en Radio MARCA el triunfo del Real Madrid, la polémica por el penalti señalado a favor de los blancos y la superioridad del Barcelona en la Liga.",
-    "paragraphs": [
-      "David Sánchez ha analizado en La Tribu de Radio MARCA la victoria del Real Madrid y la polémica arbitral generada por el penalti señalado a favor del conjunto blanco, mostrando su postura crítica con los arbitrajes que recibe el equipo dirigido por José Mourinho.",
-      "Durante su intervención, el periodista ha señalado que la situación con los penaltis refleja lo que ocurre en el estadio Santiago Bernabéu y ha relacionado estas decisiones con las críticas del club blanco al estamento arbitral durante las últimas semanas.",
-      "Por último, Sánchez ha restado importancia al triunfo madridista en la lucha por el campeonato y ha destacado la superioridad del Barcelona de Hansi Flick, al que considera el gran favorito y el mejor equipo de la competición."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-14T07:14:44.000Z",
-    "publishedAt": "2026-12-14T07:14:44.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
-    "canonicalUrl": "https://marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1f0299ce1d8.jpeg"
   }
 ]
