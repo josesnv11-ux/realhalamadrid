@@ -9,7 +9,7 @@
       "Aunque el Manchester United conserva el registro del adolescente hasta el final de la temporada, esto no le impide fichar por un club de la Unión Europea debido a que cuenta con pasaporte de la UE gracias a su madre. En declaraciones recientes al diario español Marca, el futbolista señaló que su sueño es ganar el Balón de Oro.",
       "A pesar de los acontecimientos de finales de 2026, el movimiento del jugador hacia el Real Madrid aún está pendiente de confirmación total, quedando por ver si se concretará de manera definitiva o si otro club intervendrá."
     ],
-    "category": "Noticias",
+    "category": "Fichajes",
     "section": "noticias",
     "transferStatus": null,
     "transferDirection": null,
@@ -28,7 +28,8 @@
       "current",
       "not-stale-preview",
       "no-safe-image"
-    ]
+    ],
+    "imageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"
   },
   {
     "id": "editorial-44ddf8e8e9",
@@ -59,7 +60,8 @@
       "current",
       "not-stale-preview",
       "no-safe-image"
-    ]
+    ],
+    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/20/6b28569910766.jpeg"
   },
   {
     "id": "editorial-bb1196dc91",
