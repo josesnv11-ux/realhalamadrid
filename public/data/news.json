@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-e1531bc9e9",
+    "slug": "socios-expulsados-del-real-madrid-llevan-al-club-a-los-tribunales-por-la-via-pen",
+    "title": "Socios expulsados del Real Madrid llevan al club a los tribunales por la vía penal",
+    "summary": "Una querella por falsedad contra la Comisión de Disciplina Social del Real Madrid cuestiona el procedimiento de expulsión de más de un centenar de socios tras una operación por reventa de carnés.",
+    "paragraphs": [
+      "La expulsión de varios socios del Real Madrid ha derivado en una querella por falsedad presentada por dos despachos de abogados contra la Comisión de Disciplina Social del club. La defensa sostiene que las bajas se ejecutaron sin la ratificación de la Junta Directiva que exigen los estatutos, afectando a más de un centenar de personas, algunas con hasta cuatro décadas de antigüedad.",
+      "El origen se remonta a mayo de 2024, tras una operación policial contra la reventa que supuso la incautación de varios carnés. La Comisión propuso la expulsión y los afectados recibieron una carta indicando que la Junta Directiva había ratificado la medida, lo que motivó que algunos acudieran a los tribunales.",
+      "Mientras que en los primeros casos la justicia dio la razón al club, los siguientes afectados centraron su atención en la documentación. Los querellantes afirman que el acta aportada por el club, fechada el 16 de marzo de 2026 tras requerimiento judicial, autoriza al director del área social a ratificar la sanción, por lo que consideran que fue impuesta por un órgano sin competencias.",
+      "Desde los despachos denunciantes señalan que el club se ha negado a negociar y critican que los estatutos no recojan las posibles sanciones por incumplir las obligaciones de los socios. Según la misma versión, las expulsiones se detuvieron en febrero y los casos desde enero de 2025 están en fase de propuesta, estimando los afectados que este proceder se repite desde 2017."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2026-12-31T08:44:10.000Z",
+    "publishedAt": "2026-12-31T08:44:10.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/31/socios-expulsados-real-madrid-llevan-club-tribunales.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/31/socios-expulsados-real-madrid-llevan-club-tribunales.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-518a232ef7",
     "slug": "la-situacion-de-jj-gabriel-y-su-futuro-vinculado-al-real-madrid",
     "title": "La situación de JJ Gabriel y su futuro vinculado al Real Madrid",
@@ -14,7 +46,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-31T08:05:56.518Z",
     "publishedAt": "2026-12-31T08:05:56.518Z",
     "sourceName": "BBC Sport",
@@ -5187,38 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/13/6b1f0299ce1d8.jpeg"
-  },
-  {
-    "id": "editorial-251b4293d9",
-    "slug": "gran-partido-del-real-madrid-para-despedir-el-ano-en-el-bernabeu",
-    "title": "Gran partido del Real Madrid para despedir el año en el Bernabéu",
-    "summary": "El Real Madrid despide el año en el Bernabéu con una gran actuación, destacando las actuaciones de Vinícius, Arda Güler, Camavinga y Carlos Espí.",
-    "paragraphs": [
-      "El Real Madrid despidió el año en el Bernabéu con un gran partido, calmando a una afición que estaba mosqueada tras la derrota ante el Alavés y recordando el reciente recital en Londres ante el Arsenal.",
-      "Mourinho introdujo cambios como dejar en el banquillo a Diomande para reforzar el centro del campo y mantener a Vinícius hasta el final, quien anotó un golazo desde fuera del área para poner el 4-0.",
-      "Arda Güler también dejó resuelto el encuentro con otro golazo desde el borde del área que superó a Sergio Herrera. Por su parte, Camavinga sigue consolidando su gran rendimiento con una notable ocupación de espacios y entrega defensiva, sumando aportaciones ofensivas destacadas.",
-      "Finalmente, Carlos Espí continúa manteniendo un promedio de goles por minuto inigualable tanto en el Real Madrid como posiblemente en el fútbol español."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-13T23:02:20.000Z",
-    "publishedAt": "2026-12-13T23:02:20.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/14/6b1f23f2934fc.jpeg"
   }
 ]
