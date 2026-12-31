@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-8779786b3d",
+    "slug": "mazazo-para-endrick-lesion-grave-y-un-escenario-de-salida-que-cambia-por-complet",
+    "title": "Mazazo para Endrick: lesión grave y un escenario de salida que cambia por completo",
+    "summary": "Endrick sufre una fractura en un metatarsiano que le mantendrá unos cuatro meses de baja, frenando sus intenciones de buscar una salida en enero por la falta de minutos, según Real Madrid // marca.",
+    "paragraphs": [
+      "Según informa Real Madrid // marca, el delantero brasileño Endrick sufre una fractura en un metatarsiano del pie tras recibir un golpe durante el entrenamiento en Valdebebas. Las pruebas médicas han confirmado una lesión de gravedad que le mantendrá aproximadamente cuatro meses de baja.",
+      "El contratiempo llega en un momento delicado, ya que el futbolista afrontaba el mes de enero con la intención de buscar una salida del conjunto blanco ante la falta de minutos y el escaso protagonismo a las órdenes de José Mourinho.",
+      "Sin embargo, tras confirmarse su ausencia en la sesión a puerta abierta en el Alfredo Di Stéfano, el escenario cambia por completo para el delantero, cuya prioridad pasa ahora por recuperarse de su lesión para dejar atrás este duro golpe."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "outgoing",
+    "status": "published",
+    "featured": false,
+    "date": "2026-12-31T17:28:55.000Z",
+    "publishedAt": "2026-12-31T17:28:55.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/31/mazazo-endrick.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/31/mazazo-endrick.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-38cb09be8d",
     "slug": "jj-gabriel-negocia-su-incorporacion-al-real-madrid-tras-dejar-el-manchester-unit",
     "title": "JJ Gabriel negocia su incorporación al Real Madrid tras dejar el Manchester United",
@@ -5187,38 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b20ca8c0e74a.jpeg"
-  },
-  {
-    "id": "editorial-0d76a21f54",
-    "slug": "la-situacion-de-rachad-fettal-en-el-castilla-genera-dudas-de-cara-a-enero-segun-",
-    "title": "La situación de Rachad Fettal en el Castilla genera dudas de cara a enero según Real Madrid // marca",
-    "summary": "El delantero Rachad Fettal ha perdido protagonismo en el Castilla tras acumular suplencias y quedarse sin jugar en el último encuentro, una situación que lo sitúa como un asunto a tratar en el mercado invernal según Real Madrid // marca.",
-    "paragraphs": [
-      "Durante el partido en el que el Castilla perdía por 0-2 ante el Zaragoza, el técnico Julián López de Lerma ordenó calentar a varios suplentes, entre ellos Rachad Fettal. Sin embargo, el delantero no llegó a saltar al terreno de juego, ya que el entrenador apostó por dar entrada a otros jugadores como Izan Regueira, De Llanos y el juvenil Sergio Castellón. Esta suplencia sin minutos ocurre por segunda vez en los cuatro últimos partidos del filial, tramo en el que el equipo no ha conseguido anotar ningún gol.",
-      "El protagonismo de Rachad ha disminuido tras encadenar 12 partidos consecutivos sin ser titular. La fuente señala que el club pagó 900.000 euros la pasada temporada por su fichaje para el proyecto de Arbeloa. Tras un curso anterior condicionado por las lesiones, el delantero comenzó esta campaña como titular, pero perdió el puesto tras los primeros cuatro encuentros, un periodo en el que falló dos penaltis y posteriormente se sometió a un tratamiento por molestias en una rodilla.",
-      "Ante este escenario y sus apariciones testimoniales en los últimos dos meses y medio, la situación del jugador se perfila para ser abordada en el próximo mercado invernal en busca de una solución, recordando que el delantero ya coqueteó con el mercado al final del verano."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-15T05:12:14.000Z",
-    "publishedAt": "2026-12-15T05:12:14.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "transfer-window-verified",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/14/6b201ce976e75.jpeg"
   }
 ]
