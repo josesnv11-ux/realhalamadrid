@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-df94c0911f",
+    "slug": "el-real-madrid-prepara-el-partido-ante-el-getafe-pendiente-de-varias-bajas",
+    "title": "El Real Madrid prepara el partido ante el Getafe pendiente de varias bajas",
+    "summary": "El Real Madrid continúa su preparación para el encuentro del domingo contra el Getafe con numerosas ausencias y dudas en la plantilla debido a las lesiones recientes.",
+    "paragraphs": [
+      "El Real Madrid sigue preparando el regreso a la competición del domingo ante el Getafe con bastantes ausencias y pendiente de algunos jugadores para la primera convocatoria del año. Entre las bajas seguras se encuentran Asencio, Huijsen, Endrick y Courtois, además de Thiago Pitarch, ya fuera de los planes de Mourinho el resto de la temporada tras su cesión al Racing.",
+      "Por su parte, Trent sigue sin entrenarse con el grupo recuperándose de una sobrecarga muscular. Este sábado será clave para saber si regresa a las órdenes de Mourinho, aunque lo normal es que no se arriesgue pensando en su titularidad ante el Europa en la Copa. En cuanto a Rodrygo, continúa trabajando en su vuelta, cada vez más próxima, la cual será muy progresiva tras 10 meses sin competir.",
+      "El equipo blanco, que despidió el año con solo tres bajas (Asencio, Rodrygo y Huijsen), podría volver a la competición con hasta siete ausencias. Tras meses de tranquilidad, los problemas en la enfermería han crecido en las últimas semanas con 10 lesiones en los dos últimos meses, elevando un total de 21 lesiones y 11 jugadores lesionados en lo que va de temporada."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2027-01-01T17:57:49.000Z",
+    "publishedAt": "2027-01-01T17:57:49.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2027/01/01/trent-sigue-entrenarse-mou-le-disparan-bajas.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2027/01/01/trent-sigue-entrenarse-mou-le-disparan-bajas.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-845ea9022f",
     "slug": "el-getafe-agota-las-entradas-visitantes-para-visitar-al-real-madrid-en-el-santia",
     "title": "El Getafe agota las entradas visitantes para visitar al Real Madrid en el Santiago Bernabéu",
@@ -14,7 +45,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2027-01-01T12:13:10.000Z",
     "publishedAt": "2027-01-01T12:13:10.000Z",
     "sourceName": "Real Madrid // marca",
@@ -5184,38 +5215,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b2155354dec5.png"
-  },
-  {
-    "id": "editorial-1dde96f2ee",
-    "slug": "asencio-esta-de-vuelta",
-    "title": "Asencio está de vuelta",
-    "summary": "El canterano, que aún no ha podido debutar con Mourinho, ha vuelto a entrenarse hoy con el grupo",
-    "paragraphs": [
-      "El canterano, que aún no ha podido debutar con Mourinho, ha vuelto a entrenarse hoy con el grupo",
-      "El Real Madrid se estrena en la Copa mañana en Ávila a partir de las 21:00 horas. Mourinho ha podido contar ya con Raúl Asencio, que esta mañana se ha entrenado con el resto de sus compañeros pero que en principio no va a entrar en la lista ya que lleva todo lo que va de campaña en blanco después de pasar por el quirófano el pasado 1 de octubre. La idea es que el central debute con Mou esta campaña ya en el mes de enero.",
-      "El entrenador del Real Madrid ha tirado del Castilla y podría haber más novedades ya que más de uno de los titulares habituales va a descansar en este partido. Solo queda ya Rodrygo en la enfermería, aunque la idea es que tenga también el alta con el arranque de 2027.",
-      "Con la Copa a la vuelta de la esquina, el central tenía previsto estar en condiciones de volver y dar carpetazo a la fractura de tibia pero una periostitis tibial (una inflamación del periostio, la membrana que recubre y protege el hueso de la tibia) le obligó a frenar el mes pasado y su regreso no será ya hasta el 2027."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-15T12:02:45.000Z",
-    "publishedAt": "2026-12-15T12:02:45.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/asencio-vuelta.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/asencio-vuelta.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b212c5599ff2.jpeg"
   }
 ]
