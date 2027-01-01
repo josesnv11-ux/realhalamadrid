@@ -1,5 +1,36 @@
 [
   {
+    "id": "editorial-845ea9022f",
+    "slug": "el-getafe-agota-las-entradas-visitantes-para-visitar-al-real-madrid-en-el-santia",
+    "title": "El Getafe agota las entradas visitantes para visitar al Real Madrid en el Santiago Bernabéu",
+    "summary": "La afición del Getafe agota todas las localidades visitantes para el partido de este domingo en el Santiago Bernabéu, un encuentro clave para el Real Madrid en LaLiga.",
+    "paragraphs": [
+      "El Getafe contará con el apoyo de su afición este domingo en su visita al Real Madrid en el Santiago Bernabéu, en el que será el primer encuentro de ambos conjuntos en este 2027.",
+      "La hinchada azulona ha agotado todas las localidades visitantes disponibles con más de cuatro días de antelación, colgando el cartel de 'sold out'. Alrededor de 300 seguidores poblarán las gradas del estadio madridista.",
+      "El conjunto getafense llega tras varios días de descanso y con moral crecida, mientras que el equipo dirigido por Mourinho busca la victoria para no perder la estela del Barça en LaLiga, consciente de que un tropiezo complicaría sus opciones al título."
+    ],
+    "category": "Noticias",
+    "section": "noticias",
+    "transferStatus": null,
+    "transferDirection": null,
+    "status": "published",
+    "featured": true,
+    "date": "2027-01-01T12:13:10.000Z",
+    "publishedAt": "2027-01-01T12:13:10.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html",
+    "canonicalUrl": "https://marca.com/futbol/getafe/2027/01/01/getafe-estara-bernabeu-aficion-azulona-agota-entradas-zona-visitante.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-c0d142cd4c",
     "slug": "el-real-madrid-despide-el-ano-entre-lesiones-y-la-oficialidad-de-jj-gabriel",
     "title": "El Real Madrid despide el año entre lesiones y la oficialidad de JJ Gabriel",
@@ -112,7 +143,7 @@
     "transferStatus": null,
     "transferDirection": null,
     "status": "published",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-31T16:28:02.714Z",
     "publishedAt": "2026-12-31T16:28:02.714Z",
     "sourceName": "BBC Sport",
@@ -5185,40 +5216,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b212c5599ff2.jpeg"
-  },
-  {
-    "id": "editorial-fa5477d71d",
-    "slug": "el-presidente-del-como-todo-puede-pasar-con-nico-paz",
-    "title": "El presidente del Como: \"Todo puede pasar con Nico Paz\"",
-    "summary": "Mirwan Suwarso admite que el Real Madrid y el propio jugador tienen la última palabra",
-    "paragraphs": [
-      "Mirwan Suwarso admite que el Real Madrid y el propio jugador tienen la última palabra",
-      "El presidente del Como Mirwan Suwarso ha hablado de la situación de Nico Paz durante la gala del Golden Boy que se celebró anoche en Turín y admitió que el futuro del futbolista depende del Real Madrid, si decide ejecutar en un futuro la cláusula de recompra, y de la voluntad del propio futbolista.",
-      "\"Todos sabemos lo mismo. El Real Madrid tiene el derecho a recomprarlo. Lo que ocurra dependerá de si quiere recuperarlo y de lo que decida Nico. Solo él, José Ángel Sánchez (director general del Real Madrid) y quizá su representante lo saben\", apuntó Suwarso.",
-      "\"Nosotros lo compramos por seis millones cuando lo incorporamos por primera vez. Creo que hicimos un buen negocio al pasar de seis a 80. Puede pasar de todo\", añadió.",
-      "La cláusula de recompra actual del sobre Nico Paz del Real Madrid asciende a 80 millones de euros y solo puede ejecutarse en una ventana estricta durante el mes de julio de 2027 tras el acuerdo alcanzado entre ambos clubes el pasado mes de junio por el que el club italiano se hacía con los derechos del jugador por 60 millones de euros. El Real Madrid conserva una opción preferencial para igualar cualquier oferta que otro club presente al Como por el futbolista."
-    ],
-    "category": "Fichajes",
-    "section": "fichajes",
-    "transferStatus": "rumor",
-    "transferDirection": "incoming",
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-15T11:05:44.000Z",
-    "publishedAt": "2026-12-15T11:05:44.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
-    "canonicalUrl": "https://marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "transfer-window-verified",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/hpl3U1h8I4rJriBPf.jpeg"
   }
 ]
