@@ -1,5 +1,37 @@
 [
   {
+    "id": "editorial-c0d142cd4c",
+    "slug": "el-real-madrid-despide-el-ano-entre-lesiones-y-la-oficialidad-de-jj-gabriel",
+    "title": "El Real Madrid despide el año entre lesiones y la oficialidad de JJ Gabriel",
+    "summary": "Según Real Madrid // marca, el 31 de diciembre se ha convertido en una fecha negativa para el club blanco debido a diversas lesiones en los últimos años, coincidiendo recientemente con la oficialidad del fichaje de JJ Gabriel.",
+    "paragraphs": [
+      "El departamento médico del Real Madrid ha vuelto a afrontar una jornada complicada en un 31 de diciembre. Según Real Madrid // marca, la fecha se ha convertido en los últimos años en motivo de malas noticias en forma de lesiones, algunas de ellas producidas durante el tradicional entrenamiento a puerta abierta con los aficionados.",
+      "En la última jornada de 2026 se confirmó la oficialidad de la incorporación de JJ Gabriel. Sin embargo, el día también estuvo marcado por las bajas de Courtois, quien sufrió un esguince en el tobillo derecho durante la sesión de trabajo, y de Endrick, quien deberá pasar por el quirófano tras confirmarse una fractura en el metatarso del pie izquierdo producida el día anterior.",
+      "La fuente Real Madrid // marca recuerda antecedentes similares en fechas navideñas de años anteriores, incluyendo partes médicos y lesiones de jugadores como Mbappé en 2025, el propio Endrick en 2024, Marcos Llorente y Mariano en 2018, o Benzema en 2017, además de ausencias por coronavirus y gripe en 2021."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2027-01-01T09:14:10.000Z",
+    "publishedAt": "2027-01-01T09:14:10.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2027/01/01/maldicion-nochevieja-real-madrid-mbappe-doblete-endrick-rotura-llorente.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2027/01/01/maldicion-nochevieja-real-madrid-mbappe-doblete-endrick-rotura-llorente.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-97f5c4d7a1",
     "slug": "vinicius-jr-vinculado-con-el-arsenal-y-nico-paz-con-el-real-madrid-segun-bbc-spo",
     "title": "Vinicius Jr vinculado con el Arsenal y Nico Paz con el Real Madrid según BBC Sport",
@@ -5187,38 +5219,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/hpl3U1h8I4rJriBPf.jpeg"
-  },
-  {
-    "id": "editorial-983d8f3f39",
-    "slug": "el-real-madrid-busca-en-roma-un-milagro-para-alcanzar-el-top-4-de-la-champions",
-    "title": "El Real Madrid busca en Roma un milagro para alcanzar el top 4 de la Champions",
-    "summary": "El conjunto blanco se enfrenta este miércoles a la Roma con la necesidad de ganar y esperar resultados para lograr la clasificación directa a cuartos de final.",
-    "paragraphs": [
-      "El Real Madrid cerrará este miércoles a las 21:00 horas su participación en la fase Liga de la Women's Champions League visitando a la Roma en el Stadio Tre Fontane. Las madridistas necesitan la victoria ante el campeón de la Serie A y una carambola para finalizar en el top 4 y acceder directamente a los cuartos de final de la competición.",
-      "El técnico Pau Quesada señaló en la previa que el equipo buscará los tres puntos sin obsesionarse con los goles. El conjunto blanco llega al encuentro tras encadenar cuatro victorias seguidas y 11 partidos sin perder, aunque con quejas por el escaso margen de descanso tras su último compromiso y con varias dudas en la plantilla.",
-      "Por su parte, la Roma llega al duelo tras caer ante el Inter de Milán, un resultado que no le ha impedido mantenerse en el liderato de la Serie A. El partido será especialmente significativo para Arianna Caruso, jugadora romana que destacó la importancia del encuentro en su ciudad natal."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "team": "women",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-15T10:11:14.000Z",
-    "publishedAt": "2026-12-15T10:11:14.000Z",
-    "sourceName": "Real Madrid femenino // marca",
-    "sourceUrl": "https://www.marca.com/futbol/futbol-femenino/champions-league/2026/12/15/real-madrid-busca-milagro-navidad-obsesionarnos.html",
-    "canonicalUrl": "https://marca.com/futbol/futbol-femenino/champions-league/2026/12/15/real-madrid-busca-milagro-navidad-obsesionarnos.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b21120d114bf.jpeg"
   }
 ]
