@@ -1,5 +1,38 @@
 [
   {
+    "id": "editorial-0d02581971",
+    "slug": "mourinho-integra-al-canterano-jorge-cestero-en-la-dinamica-del-primer-equipo",
+    "title": "Mourinho integra al canterano Jorge Cestero en la dinámica del primer equipo",
+    "summary": "El Real Madrid incorpora a Jorge Cestero a la dinámica del primer equipo para cubrir la salida de Thiago, alternando entrenamientos con la plantilla de Mourinho y partidos con el Castilla.",
+    "paragraphs": [
+      "Jorge Cestero, centrocampista de 20 años del Castilla, formará parte desde ahora de la dinámica habitual del primer equipo del Real Madrid y contará con su propia taquilla en el vestuario, según publica Real Madrid // marca. Esta decisión surge como una solución para cubrir la salida de Thiago.",
+      "El jugador ya realizó la pretemporada con la primera plantilla en verano y cuenta con buenas referencias por parte del técnico portugués, quien destacó su madurez. Además, el zaragozano cuenta con el aval previo de Arbeloa, quien lo había definido como \"el mejor seis de España\".",
+      "La apuesta del cuerpo técnico incluye una fórmula para que Cestero alterne ambos equipos y mantenga el ritmo de partidos. De este modo, podrá jugar con el filial con un límite de minutos establecido para estar disponible y entrar en el banquillo del primer equipo.",
+      "La promoción del centrocampista se suma a su presencia en la lista B del Real Madrid para la Champions League, donde figura junto a otros jóvenes de La Fábrica como Sergio Mestre, Javi Navarro, Illia Voloshyn, Jesús Fortea, Joan Martínez, Mario Rivas, Thiago Pitarch, Diego Villalba, Sergio Martínez, Gabriel Valero y Daniel Yáñez."
+    ],
+    "category": "Fichajes",
+    "section": "fichajes",
+    "transferStatus": "rumor",
+    "transferDirection": "incoming",
+    "status": "published",
+    "featured": false,
+    "date": "2027-01-02T10:31:34.000Z",
+    "publishedAt": "2027-01-02T10:31:34.000Z",
+    "sourceName": "Real Madrid // marca",
+    "sourceUrl": "https://www.marca.com/futbol/real-madrid/2027/01/02/fichaje-invierno-mourinho-buen-jugador-madurez.html",
+    "canonicalUrl": "https://marca.com/futbol/real-madrid/2027/01/02/fichaje-invierno-mourinho-buen-jugador-madurez.html",
+    "image": "",
+    "imageAlt": "",
+    "imageSourceUrl": "",
+    "qualityFlags": [
+      "reliable-source",
+      "current",
+      "transfer-window-verified",
+      "not-stale-preview",
+      "no-safe-image"
+    ]
+  },
+  {
     "id": "editorial-db7e9925e5",
     "slug": "rodrygo-encara-la-recta-final-de-su-recuperacion-para-regresar-al-real-madrid",
     "title": "Rodrygo encara la recta final de su recuperación para regresar al Real Madrid",
@@ -5180,39 +5213,5 @@
       "no-safe-image"
     ],
     "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b21695fa757b.jpeg"
-  },
-  {
-    "id": "editorial-7118e495a1",
-    "slug": "el-barca-supera-en-ingresos-audiovisuales-al-madrid",
-    "title": "El Barça supera en ingresos audiovisuales al Madrid",
-    "summary": "LaLiga publica el Reparto de la temporada 2025/2026, con el Atleti tercero y el Oviedo último",
-    "paragraphs": [
-      "LaLiga publica el Reparto de la temporada 2025/2026, con el Atleti tercero y el Oviedo último",
-      "El Barcelona le ha quitado el cetro al Real Madrid de ser el equipo que más dinero ha recibido de LaLiga (167,51 millones) en el reparto de los ingresos audiovisuales, superando al Real Madrid (167,42) y al Atlético de Madrid (116,03). El año anterior fue el club blanco el agraciado con 157 por 156 de su gran rival.",
-      "Los dos primeros de la pasada Liga son los que más han engordado sus arcas respecto al reparto original, con 9 millones cada uno , tras el ajuste del Plan Impulso, suscrito por algunos equipos pero no por todos, mientras que el Atleti recibió dos millones menos tras este ajuste, al igual que el resto de equipos de Primera excepto el Athletic , que también asciende cuatro millones más. El Oviedo, con 42 millones en la campaña del descenso, fue el que menos cobró.",
-      "En total se repartieron 1.393,50 millones entre todos los equipos, a los que hay que sumar la Liga Hypermotion, donde los más 'ricos' fueron los recién descendidos, en función de la compensación por el descenso: Las Palmas y Valladolid 20 millones y Leganés 17.",
-      "La cifra sumando ambos campeonatos asciende a 1.545,57, con un retorno de 135,59 millones de todos los equipos por obligaciones con el resto de equpos y el campeonato."
-    ],
-    "category": "Noticias",
-    "section": "noticias",
-    "transferStatus": null,
-    "transferDirection": null,
-    "status": "published",
-    "featured": false,
-    "date": "2026-12-15T18:15:14.000Z",
-    "publishedAt": "2026-12-15T18:15:14.000Z",
-    "sourceName": "Real Madrid // marca",
-    "sourceUrl": "https://www.marca.com/futbol/barcelona/2026/12/15/barca-supera-ingresos-audiovisuales-madrid.html",
-    "canonicalUrl": "https://marca.com/futbol/barcelona/2026/12/15/barca-supera-ingresos-audiovisuales-madrid.html",
-    "image": "",
-    "imageAlt": "",
-    "imageSourceUrl": "",
-    "qualityFlags": [
-      "reliable-source",
-      "current",
-      "not-stale-preview",
-      "no-safe-image"
-    ],
-    "imageUrl": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/15/6b217b04ce6c3.jpeg"
   }
 ]
